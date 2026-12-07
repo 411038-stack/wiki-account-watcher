@@ -31,7 +31,7 @@ jobs:
       - name: Run monitor (dry-run)
         env:
           WIKI_USER_AGENT: ${{ secrets.WIKI_USER_AGENT }}
-          WIKI_SUBSCRIPTION_PAGE: Wikipedia:Wiki Account Watcher/訂閱名單
+          WIKI_SUBSCRIPTION_PAGE: WIKI_SUBSCRIPTION_PAGE: User:Foxy.bot/訂閱
           WIKI_WINDOW_MINUTES: "10"
           WIKI_RETENTION_MINUTES: "40"
           WIKI_BURST_THRESHOLD: "10"
