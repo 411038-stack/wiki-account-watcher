@@ -1,51 +1,34 @@
-# Wiki Account Watcher 2.0
+# Wiki Account Watcher 2.1
 
-- Detection: 10 or more new-account log entries within a rolling 10-minute window.
-- Schedule: GitHub Actions every 15 minutes (best effort; may be delayed).
-- Retention: event history kept for 40 minutes to inspect rolling 10-minute windows between runs.
-- Subscribers: read from `Wikipedia:Wiki Account Watcher/訂閱名單`.
-- Delivery: individual user-talk-page notices are prepared in dry-run mode.
-- Publishing: disabled until the task has the required Chinese Wikipedia bot approval.
+- Detection: 10 or more new-account log events in a rolling 10-minute window.
+- Schedule: GitHub Actions every 15 minutes (best effort; not real-time).
+- Subscription page: `User:Foxy.bot/訂閱`.
+- Per-recipient states: pending, failed, posted, already_present, skipped_opt_out.
+- Dry-run previews do not count as successful delivery.
+- Failed recipients remain retryable on subsequent runs.
+- A stable marker is checked before appending a notice to reduce duplicate posts after ambiguous network failures.
+- State migration preserves 2.0 `sent_alerts` as legacy audit data, not delivery receipts.
+- API pagination has a safety cap; the checkpoint is not advanced if the cap is reached.
 
-## Subscription page format
+## Subscription format
 
-Create the page on Chinese Wikipedia and add one entry per line:
+One opted-in user per line:
 
 ```wikitext
 * [[User:ExampleA]] — alerts=all
 * [[User:ExampleB]] — alerts=high
 ```
 
-The parser defaults to `all` when no setting is supplied. `high` is reserved for a
-future severity tier; the current initial implementation has one threshold alert.
+`high` currently behaves like `all`; a separate severity tier is not implemented. Users subscribe/unsubscribe by adding/removing their own line on the subscription page.
 
-## GitHub installation
+## Safety
 
-1. Upload `main.py`, `requirements.txt`, and `.github/workflows/monitor.yml`.
-2. Keep the repository private during development if possible.
-3. Actions needs `contents: write` to commit `data/state.json`.
-4. The first manual run initializes the log ID baseline and sends no alert.
-5. Review workflow logs for `[DRY-RUN]` recipient lines.
+The included workflow hard-codes `WIKI_POST_ENABLED: "0"` and `WIKI_BOT_APPROVED: "0"`. Do not enable publishing until the task has the required Chinese Wikipedia bot approval and its scope is settled. Never put passwords or tokens in source files or chat.
 
-Optional repository Actions secrets:
-- `WIKI_USER_AGENT`: descriptive User-Agent with a contact method.
-- `WIKI_BOT_USERNAME`: Bot Password login username.
-- `WIKI_BOT_PASSWORD`: Bot Password secret.
+## Upgrade
 
-Do not put credentials in source files or commit them. The workflow hard-codes
-`WIKI_POST_ENABLED=0` and `WIKI_BOT_APPROVED=0`. Do not change those values until
-the bot task has been approved and its permitted scope is clear.
+Replace `main.py`, `.github/workflows/monitor.yml`, and `README.md` with this package. Keep the existing `data/state.json`; the program migrates it automatically. Commit the changes, run Actions manually, and inspect the dry-run logs. Keep the repository private during development if possible.
 
-## Important timing limitation
+## Timing and interpretation
 
-The workflow is scheduled every 15 minutes, while the detection window is 10 minutes.
-The program scans the interval since the previous run and checks rolling windows, so
-it can identify a burst that occurred between runs. However, notification arrives
-at the next successful run and may be delayed. GitHub scheduled workflows are
-best-effort, not real-time, and are not guaranteed to start exactly on schedule.
-
-## Caution
-
-The alert indicates only a rise in account-creation volume. It does not establish
-sockpuppetry, identity, abuse, or a policy violation. Respect bot-exclusion templates
-and community policy. Subscription is opt-in, not permission to bypass exclusions.
+GitHub scheduled workflows are best-effort and may be delayed. A 15-minute schedule is not real-time. An account-creation burst is only an activity-volume signal; it does not establish sockpuppetry, common identity, abuse, or a policy violation.
