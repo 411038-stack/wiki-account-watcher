@@ -1,5 +1,5 @@
 {
-  "last_logid": 17196044,
+  "last_logid": 17196096,
   "recent_events": [
     {
       "logid": 17195967,
@@ -185,9 +185,200 @@
       "logid": 17196044,
       "title": "User:黃慈恩",
       "timestamp": "2026-12-07T05:33:35Z"
+    },
+    {
+      "logid": 17196048,
+      "title": "User:~2026-63951-62",
+      "timestamp": "2026-12-07T05:34:47Z"
+    },
+    {
+      "logid": 17196050,
+      "title": "User:Zhang871206",
+      "timestamp": "2026-12-07T05:38:43Z"
+    },
+    {
+      "logid": 17196052,
+      "title": "User:Samca249",
+      "timestamp": "2026-12-07T05:39:09Z"
+    },
+    {
+      "logid": 17196054,
+      "title": "User:~2026-63783-91",
+      "timestamp": "2026-12-07T05:40:05Z"
+    },
+    {
+      "logid": 17196055,
+      "title": "User:~2026-63899-29",
+      "timestamp": "2026-12-07T05:40:30Z"
+    },
+    {
+      "logid": 17196063,
+      "title": "User:~2026-63824-46",
+      "timestamp": "2026-12-07T05:46:56Z"
+    },
+    {
+      "logid": 17196064,
+      "title": "User:~2026-63926-17",
+      "timestamp": "2026-12-07T05:47:16Z"
+    },
+    {
+      "logid": 17196065,
+      "title": "User:Canvasen",
+      "timestamp": "2026-12-07T05:47:30Z"
+    },
+    {
+      "logid": 17196066,
+      "title": "User:TomLaiCATCAT",
+      "timestamp": "2026-12-07T05:47:32Z"
+    },
+    {
+      "logid": 17196068,
+      "title": "User:KEIESKEY",
+      "timestamp": "2026-12-07T05:47:42Z"
+    },
+    {
+      "logid": 17196070,
+      "title": "User:097867你好",
+      "timestamp": "2026-12-07T05:47:47Z"
+    },
+    {
+      "logid": 17196072,
+      "title": "User:~2026-63908-74",
+      "timestamp": "2026-12-07T05:49:30Z"
+    },
+    {
+      "logid": 17196074,
+      "title": "User:Sonaglio",
+      "timestamp": "2026-12-07T05:50:26Z"
+    },
+    {
+      "logid": 17196080,
+      "title": "User:A15755540825",
+      "timestamp": "2026-12-07T05:53:13Z"
+    },
+    {
+      "logid": 17196083,
+      "title": "User:YShan035",
+      "timestamp": "2026-12-07T05:53:57Z"
+    },
+    {
+      "logid": 17196086,
+      "title": "User:Dosismeutal",
+      "timestamp": "2026-12-07T05:54:13Z"
+    },
+    {
+      "logid": 17196088,
+      "title": "User:~2026-58151-31",
+      "timestamp": "2026-12-07T05:54:39Z"
+    },
+    {
+      "logid": 17196089,
+      "title": "User:SolidusSnake911",
+      "timestamp": "2026-12-07T05:54:47Z"
+    },
+    {
+      "logid": 17196092,
+      "title": "User:~2026-63341-27",
+      "timestamp": "2026-12-07T05:57:42Z"
+    },
+    {
+      "logid": 17196095,
+      "title": "User:Jay86blncs",
+      "timestamp": "2026-12-07T05:59:03Z"
+    },
+    {
+      "logid": 17196096,
+      "title": "User:Tom3989arrow",
+      "timestamp": "2026-12-07T05:59:07Z"
     }
   ],
-  "sent_alerts": {
+  "alerts": {
+    "8f0976ee77fe65f7da270cf5": {
+      "created_at": "2026-12-07T05:59:15.023176+00:00",
+      "event_ids": [
+        17195967,
+        17195969,
+        17195971,
+        17195973,
+        17195974,
+        17195976,
+        17195977,
+        17195978,
+        17195979,
+        17195980
+      ],
+      "event_count": 10,
+      "events": [
+        {
+          "logid": 17195967,
+          "title": "User:Oxxxn",
+          "timestamp": "2026-12-07T04:55:22Z"
+        },
+        {
+          "logid": 17195969,
+          "title": "User:Aloysius Fardinand",
+          "timestamp": "2026-12-07T04:56:15Z"
+        },
+        {
+          "logid": 17195971,
+          "title": "User:~2026-62068-14",
+          "timestamp": "2026-12-07T04:57:03Z"
+        },
+        {
+          "logid": 17195973,
+          "title": "User:~2026-63783-84",
+          "timestamp": "2026-12-07T04:57:05Z"
+        },
+        {
+          "logid": 17195974,
+          "title": "User:123HELLOITSJE",
+          "timestamp": "2026-12-07T04:57:10Z"
+        },
+        {
+          "logid": 17195976,
+          "title": "User:~2026-63825-59",
+          "timestamp": "2026-12-07T04:59:40Z"
+        },
+        {
+          "logid": 17195977,
+          "title": "User:Ariesgodofwar23",
+          "timestamp": "2026-12-07T04:59:52Z"
+        },
+        {
+          "logid": 17195978,
+          "title": "User:~2026-63919-85",
+          "timestamp": "2026-12-07T05:00:25Z"
+        },
+        {
+          "logid": 17195979,
+          "title": "User:~2026-63920-77",
+          "timestamp": "2026-12-07T05:00:59Z"
+        },
+        {
+          "logid": 17195980,
+          "title": "User:CEHP B1",
+          "timestamp": "2026-12-07T05:01:42Z"
+        }
+      ],
+      "recipients": {
+        "就是一隻狐狸": {
+          "level": "all",
+          "status": "pending",
+          "attempts": 0,
+          "last_preview_at": "2026-12-07T05:59:15.023254+00:00"
+        }
+      }
+    }
+  },
+  "run_history": [
+    {
+      "at": "2026-12-07T05:59:15.023259+00:00",
+      "result": "alert",
+      "new_events": 21,
+      "retained_events": 58
+    }
+  ],
+  "legacy_v20_sent_alerts": {
     "8f0976ee77fe65f7da27": {
       "created_at": "2026-12-07T05:34:33.631695+00:00",
       "event_count": 10,
@@ -196,5 +387,6 @@
       ],
       "mode": "dry-run"
     }
-  }
+  },
+  "schema_version": 2
 }
