@@ -1,5 +1,16 @@
 {
-  "last_logid": 17195962,
-  "recent_events": [],
+  "last_logid": 17195966,
+  "recent_events": [
+    {
+      "logid": 17195964,
+      "title": "User:Chris-Williams-68",
+      "timestamp": "2026-12-07T04:53:15Z"
+    },
+    {
+      "logid": 17195966,
+      "title": "User:Hetlalani",
+      "timestamp": "2026-12-07T04:53:37Z"
+    }
+  ],
   "sent_alerts": {}
 }
