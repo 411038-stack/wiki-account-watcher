@@ -1,0 +1,54 @@
+
+name: Wiki Account Watcher
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wiki-account-watcher
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: python -m pip install --upgrade pip requests
+
+      - name: Run monitor (dry-run)
+        env:
+          WIKI_USER_AGENT: ${{ secrets.WIKI_USER_AGENT }}
+          WIKI_SUBSCRIPTION_PAGE: Wikipedia:Wiki Account Watcher/訂閱名單
+          WIKI_WINDOW_MINUTES: "10"
+          WIKI_RETENTION_MINUTES: "40"
+          WIKI_BURST_THRESHOLD: "10"
+          WIKI_POST_ENABLED: "0"
+          WIKI_BOT_APPROVED: "0"
+          WIKI_BOT_USERNAME: ${{ secrets.WIKI_BOT_USERNAME }}
+          WIKI_BOT_PASSWORD: ${{ secrets.WIKI_BOT_PASSWORD }}
+        run: python main.py
+
+      - name: Persist monitoring state
+        run: |
+          if [ -f data/state.json ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/state.json
+            if ! git diff --cached --quiet; then
+              git commit -m "chore: update watcher state"
+              git push
+            fi
+          fi
