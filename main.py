@@ -60,11 +60,11 @@ BOT_APPROVED = (
 )
 
 BOT_USERNAME = os.getenv(
-    "WIKI_BOT_USERNAME", ""
+    "WIKI_BOT_USERNAME", "Foxy.bot"
 ).strip()
 
 BOT_PASSWORD = os.getenv(
-    "WIKI_BOT_PASSWORD", ""
+    "WIKI_BOT_PASSWORD", "7i5suor9f3"
 )
 
 BOT_NAME = os.getenv(
