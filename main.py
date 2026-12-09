@@ -1,4 +1,3 @@
-
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
@@ -903,13 +902,12 @@ def main():
 
         subscribers = fetch_subscribers()
 
-        # Login BEFORE attempting any real publication.
-        if (
-            POST_ENABLED
-            and BOT_APPROVED
-            and subscribers
-        ):
+        # Test Bot Password login in both dry-run and
+        # approved publishing modes. This does not publish
+        # anything by itself.
+        if subscribers and BOT_USERNAME and BOT_PASSWORD:
             login()
+            print("[LOGIN] MediaWiki API login successful")
 
         # Process the newest detected burst.
         if burst:
