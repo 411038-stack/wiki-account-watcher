@@ -35,8 +35,8 @@ jobs:
           WIKI_WINDOW_MINUTES: "10"
           WIKI_RETENTION_MINUTES: "40"
           WIKI_BURST_THRESHOLD: "10"
-          WIKI_POST_ENABLED: "0"
-          WIKI_BOT_APPROVED: "0"
+          WIKI_POST_ENABLED: "1"
+          WIKI_BOT_APPROVED: "1"
           WIKI_BOT_USERNAME: ${{ secrets.WIKI_BOT_USERNAME }}
           WIKI_BOT_PASSWORD: ${{ secrets.WIKI_BOT_PASSWORD }}
         run: python main.py
