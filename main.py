@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+9#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
 import hashlib
@@ -17,7 +17,7 @@ import requests
 # Configuration
 # ============================================================
 
-VERSION = "2.1.3"
+VERSION = "2.1.2"
 
 API_URL = "https://zh.wikipedia.org/w/api.php"
 
@@ -45,14 +45,6 @@ RETENTION_MINUTES = int(
 
 MAX_API_PAGES = int(
     os.getenv("WIKI_MAX_API_PAGES", "20")
-)
-
-MAX_RETRY_ATTEMPTS = int(
-    os.getenv("WIKI_MAX_RETRY_ATTEMPTS", "5")
-)
-
-RETRY_COOLDOWN_SECONDS = int(
-    os.getenv("WIKI_RETRY_COOLDOWN_SECONDS", "300")
 )
 
 STATE_FILE = Path(
@@ -103,8 +95,6 @@ def now():
 
 
 def parse_dt(value):
-    if not value or not isinstance(value, str):
-        raise ValueError(f"Invalid timestamp value: {value!r}")
     return datetime.fromisoformat(
         value.replace("Z", "+00:00")
     )
@@ -407,7 +397,12 @@ def talk_text(name):
     )
 
 
-def is_opted_out_text(content):
+def opted_out(name):
+
+    if not is_allowed_recipient(name):
+        return True
+
+    content = talk_text(name)
 
     templates = re.findall(
         r"\{\{\s*(nobots|bots)\b(.*?)\}\}",
@@ -443,14 +438,6 @@ def is_opted_out_text(content):
                 return True
 
     return False
-
-
-def opted_out(name):
-
-    if not is_allowed_recipient(name):
-        return True
-
-    return is_opted_out_text(talk_text(name))
 
 
 # ============================================================
@@ -495,13 +482,13 @@ def login():
 # Notification generation
 # ============================================================
 
-def build_notice(events, alert_id, window_minutes=WINDOW_MINUTES):
+def build_notice(events, alert_id):
 
     lines = [
         "== Wiki Account Watcher：新帳號建立活動提醒 ==",
 
         (
-            f"最近 {window_minutes} 分鐘內觀察到 "
+            f"最近 {WINDOW_MINUTES} 分鐘內觀察到 "
             f"{len(events)} 筆新帳號建立日誌。"
         ),
 
@@ -564,12 +551,10 @@ def post_notice(name, message, alert_id):
         f"<!-- WikiAccountWatcher:{alert_id} -->"
     )
 
-    content = talk_text(name)
-
-    if is_opted_out_text(content):
+    if opted_out(name):
         return "skipped_opt_out"
 
-    if marker in content:
+    if marker in talk_text(name):
         return "already_present"
 
     token = (
@@ -608,6 +593,484 @@ def post_notice(name, message, alert_id):
             f"Edit failed: {result.get('edit')}"
         )
 
-return (
-    "posted"
-)
+    return "posted"
+
+
+# ============================================================
+# Burst detection
+# ============================================================
+
+def find_burst(events):
+
+    ordered = sorted(
+        events,
+        key=lambda event: parse_dt(event["timestamp"])
+    )
+
+    # Search newest windows first.
+    for end_event in reversed(ordered):
+
+        end_time = parse_dt(
+            end_event["timestamp"]
+        )
+
+        start_time = (
+            end_time
+            - timedelta(minutes=WINDOW_MINUTES)
+        )
+
+        group = [
+            event
+            for event in ordered
+            if (
+                start_time
+                <= parse_dt(event["timestamp"])
+                <= end_time
+            )
+        ]
+
+        if len(group) >= BURST_THRESHOLD:
+            return group
+
+    return None
+
+
+# ============================================================
+# Alert deduplication
+# ============================================================
+
+def find_existing_alert(state, ids):
+
+    current = set(ids)
+
+    for key, alert in state["alerts"].items():
+
+        existing = set(
+            alert.get("event_ids", [])
+        )
+
+        if (
+            len(current & existing)
+            >= BURST_THRESHOLD
+        ):
+            return key
+
+    return None
+
+
+# ============================================================
+# Process one alert
+# ============================================================
+
+def process_alert(
+    state,
+    burst,
+    subscribers,
+    alert_key=None
+):
+
+    # Defense in depth: filter again immediately before processing.
+    subscribers = {
+        name: level
+        for name, level in subscribers.items()
+        if is_allowed_recipient(name)
+    }
+
+    ids = [
+        int(event["logid"])
+        for event in burst
+    ]
+
+    # A supplied key means this is an existing alert retry.
+    if alert_key is None:
+
+        key = (
+            find_existing_alert(state, ids)
+            or hashlib.sha256(
+                ",".join(
+                    map(str, sorted(ids))
+                ).encode()
+            ).hexdigest()[:24]
+        )
+
+    else:
+        key = alert_key
+
+    alert = state["alerts"].setdefault(
+        key,
+        {
+            "created_at": now().isoformat(),
+            "event_ids": ids,
+            "event_count": len(burst),
+            "events": burst,
+            "recipients": {}
+        }
+    )
+
+    notice = build_notice(
+        burst,
+        key
+    )
+
+    for name, level in subscribers.items():
+
+        if not is_allowed_recipient(name):
+            print(
+                f"[BLOCKED-RECIPIENT] User talk:{name}"
+            )
+            continue
+
+        recipient = alert["recipients"].setdefault(
+            name,
+            {
+                "level": level,
+                "status": "pending",
+                "attempts": 0
+            }
+        )
+
+        recipient["level"] = level
+
+        if recipient["status"] in (
+            "posted",
+            "already_present",
+            "skipped_opt_out"
+        ):
+
+            print(
+                f"[SKIP {recipient['status']}] "
+                f"User talk:{name}"
+            )
+
+            continue
+
+        # Safe dry-run mode.
+        if not (POST_ENABLED and BOT_APPROVED):
+
+            # Do not preview the same pending alert repeatedly.
+            if recipient.get("last_preview_at"):
+                print(
+                    f"[SKIP already_previewed] "
+                    f"User talk:{name}"
+                )
+                continue
+
+            recipient["last_preview_at"] = (
+                now().isoformat()
+            )
+
+            print(
+                f"[DRY-RUN] would notify "
+                f"User talk:{name} "
+                f"(alerts={level}; "
+                f"status={recipient['status']})"
+            )
+
+            continue
+
+        recipient["attempts"] += 1
+
+        recipient["last_attempt_at"] = (
+            now().isoformat()
+        )
+
+        try:
+
+            status = post_notice(
+                name,
+                notice,
+                key
+            )
+
+            recipient["status"] = status
+
+            recipient.pop(
+                "last_error",
+                None
+            )
+
+            print(
+                f"[{status.upper()}] "
+                f"User talk:{name}"
+            )
+
+        except Exception as exc:
+
+            recipient["status"] = "failed"
+
+            recipient["last_error"] = str(exc)[:500]
+
+            print(
+                f"[RETRY-PENDING] "
+                f"User talk:{name}: {exc}",
+                file=sys.stderr
+            )
+
+    return key
+
+
+# ============================================================
+# Data retention
+# ============================================================
+
+def prune(state):
+
+    cutoff = (
+        now()
+        - timedelta(
+            minutes=max(
+                RETENTION_MINUTES,
+                WINDOW_MINUTES
+            ) * 2
+        )
+    )
+
+    state["recent_events"] = [
+        event
+        for event in state["recent_events"]
+        if (
+            event.get("timestamp")
+            and parse_dt(event["timestamp"]) >= cutoff
+        )
+    ]
+
+    alert_cutoff = (
+        now() - timedelta(days=7)
+    )
+
+    state["alerts"] = {
+        key: alert
+        for key, alert in state["alerts"].items()
+        if (
+            parse_dt(alert["created_at"]) >= alert_cutoff
+            or any(
+                recipient.get("status")
+                in ("pending", "failed")
+                for recipient in alert.get(
+                    "recipients", {}
+                ).values()
+            )
+        )
+    }
+
+    state["run_history"] = (
+        state["run_history"][-100:]
+    )
+
+
+# ============================================================
+# Main execution
+# ============================================================
+
+def main():
+
+    # Safety stop: publishing requires explicit approval.
+    if POST_ENABLED and not BOT_APPROVED:
+
+        raise SystemExit(
+            "Safety stop: publishing requires explicit bot approval"
+        )
+
+    state = load_state()
+
+    # --------------------------------------------------------
+    # First run: establish baseline
+    # --------------------------------------------------------
+
+    if state["last_logid"] is None:
+
+        events = get_events(None)
+
+        state["last_logid"] = max(
+            (
+                int(event["logid"])
+                for event in events
+            ),
+            default=0
+        )
+
+        state["run_history"].append({
+            "at": now().isoformat(),
+            "result": "baseline",
+            "events": len(events)
+        })
+
+        save_state(state)
+
+        print(
+            f"[INIT] baseline logid="
+            f"{state['last_logid']}; "
+            "no historical alerts"
+        )
+
+        return
+
+    # --------------------------------------------------------
+    # Fetch new events
+    # --------------------------------------------------------
+
+    new_events = get_events(
+        state["last_logid"]
+    )
+
+    if new_events:
+
+        state["last_logid"] = max(
+            int(event["logid"])
+            for event in new_events
+        )
+
+        state["recent_events"].extend(
+            {
+                "logid": int(event["logid"]),
+                "title": event.get("title", ""),
+                "timestamp": event.get("timestamp", "")
+            }
+            for event in new_events
+        )
+
+    # --------------------------------------------------------
+    # Clean old data and detect bursts
+    # --------------------------------------------------------
+
+    prune(state)
+
+    burst = find_burst(
+        state["recent_events"]
+    )
+
+    print(
+        f"[OK] new events={len(new_events)}; "
+        f"retained events={len(state['recent_events'])}"
+    )
+
+    # --------------------------------------------------------
+    # Find pending notifications
+    # --------------------------------------------------------
+
+    pending = [
+        alert
+        for alert in state["alerts"].values()
+        if any(
+            recipient.get("status")
+            in ("pending", "failed")
+            for recipient in alert.get(
+                "recipients", {}
+            ).values()
+        )
+    ]
+
+    processed_key = None
+
+    # --------------------------------------------------------
+    # Process alerts and retries
+    # --------------------------------------------------------
+
+    if burst or pending:
+
+        subscribers = fetch_subscribers()
+
+        # Test Bot Password login in both dry-run and
+        # approved publishing modes. This does not publish
+        # anything by itself.
+        if subscribers and BOT_USERNAME and BOT_PASSWORD:
+            login()
+            print("[LOGIN] MediaWiki API login successful")
+
+        # Process the newest detected burst.
+        if burst:
+
+            print(
+                f"[ALERT] {len(burst)} events in "
+                f"rolling {WINDOW_MINUTES}-minute window; "
+                f"subscribers={len(subscribers)}"
+            )
+
+            processed_key = process_alert(
+                state,
+                burst,
+                subscribers
+            )
+
+        else:
+
+            print(
+                f"[RETRY] checking pending notifications; "
+                f"subscribers={len(subscribers)}"
+            )
+
+        # Retry older alerts.
+        # Skip the alert already processed above.
+        for alert_key, alert in list(
+            state["alerts"].items()
+        ):
+
+            if alert_key == processed_key:
+                continue
+
+            has_pending = any(
+                recipient.get("status")
+                in ("pending", "failed")
+                for recipient in alert.get(
+                    "recipients", {}
+                ).values()
+            )
+
+            if alert.get("events") and has_pending:
+
+                process_alert(
+                    state,
+                    alert["events"],
+                    subscribers,
+                    alert_key=alert_key
+                )
+
+    else:
+
+        print(
+            "[INFO] no qualifying burst "
+            "or pending notifications"
+        )
+
+    # --------------------------------------------------------
+    # Save state
+    # --------------------------------------------------------
+
+    state["run_history"].append({
+        "at": now().isoformat(),
+        "result": (
+            "alert"
+            if burst
+            else (
+                "retry"
+                if pending
+                else "normal"
+            )
+        ),
+        "new_events": len(new_events),
+        "retained_events": len(
+            state["recent_events"]
+        )
+    })
+
+    save_state(state)
+
+
+# ============================================================
+# Entry point
+# ============================================================
+
+if __name__ == "__main__":
+
+    try:
+
+        main()
+
+    except Exception as exc:
+
+        print(
+            f"[ERROR] {exc}",
+            file=sys.stderr
+        )
+
+        raise
