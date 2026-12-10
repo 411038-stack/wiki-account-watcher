@@ -608,4 +608,6 @@ def post_notice(name, message, alert_id):
             f"Edit failed: {result.get('edit')}"
         )
 
-    return "
+return (
+    "posted"
+)
