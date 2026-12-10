@@ -17,7 +17,7 @@ import requests
 # Configuration
 # ============================================================
 
-VERSION = "2.1"
+VERSION = "2.1.1"
 
 API_URL = "https://zh.wikipedia.org/w/api.php"
 
@@ -72,6 +72,12 @@ BOT_NAME = os.getenv(
     "wikiaccountwatcher"
 ).strip().lower()
 
+# Hard allowlist: this program may notify this account only.
+# Do not replace this with the subscription-page contents.
+ALLOWED_RECIPIENTS = {
+    "就是一隻狐狸"
+}
+
 
 S = requests.Session()
 
@@ -92,6 +98,19 @@ def parse_dt(value):
     return datetime.fromisoformat(
         value.replace("Z", "+00:00")
     )
+
+
+def normalize_username(name):
+    """Normalize a MediaWiki username for allowlist comparison."""
+    return re.sub(r"\s+", " ", name.replace("_", " ").strip())
+
+
+def is_allowed_recipient(name):
+    normalized = normalize_username(name)
+    return normalized in {
+        normalize_username(item)
+        for item in ALLOWED_RECIPIENTS
+    }
 
 
 def api(params, post=False):
@@ -308,11 +327,7 @@ def fetch_subscribers():
         if not match:
             continue
 
-        name = (
-            match.group(1)
-            .strip()
-            .replace("_", " ")
-        )
+        name = normalize_username(match.group(1))
 
         level = re.search(
             r"\balerts\s*=\s*(all|high)\b",
@@ -326,7 +341,25 @@ def fetch_subscribers():
             else "all"
         )
 
-    return users
+    # Enforce the hard allowlist independently of the page.
+    allowed_users = {
+        name: level
+        for name, level in users.items()
+        if is_allowed_recipient(name)
+    }
+
+    blocked = sorted(
+        name for name in users
+        if not is_allowed_recipient(name)
+    )
+
+    for name in blocked:
+        print(
+            f"[BLOCKED-RECIPIENT] User talk:{name} "
+            "(not in hard allowlist)"
+        )
+
+    return allowed_users
 
 
 # ============================================================
@@ -334,6 +367,11 @@ def fetch_subscribers():
 # ============================================================
 
 def talk_text(name):
+
+    if not is_allowed_recipient(name):
+        raise RuntimeError(
+            f"Recipient blocked by hard allowlist: {name}"
+        )
 
     data = api({
         "action": "query",
@@ -360,6 +398,9 @@ def talk_text(name):
 
 
 def opted_out(name):
+
+    if not is_allowed_recipient(name):
+        return True
 
     content = talk_text(name)
 
@@ -500,6 +541,12 @@ def build_notice(events, alert_id):
 
 def post_notice(name, message, alert_id):
 
+    # Defense in depth: never edit a page outside the allowlist.
+    if not is_allowed_recipient(name):
+        raise RuntimeError(
+            f"Refusing to publish to non-allowlisted recipient: {name}"
+        )
+
     marker = (
         f"<!-- WikiAccountWatcher:{alert_id} -->"
     )
@@ -622,6 +669,13 @@ def process_alert(
     alert_key=None
 ):
 
+    # Defense in depth: filter again immediately before processing.
+    subscribers = {
+        name: level
+        for name, level in subscribers.items()
+        if is_allowed_recipient(name)
+    }
+
     ids = [
         int(event["logid"])
         for event in burst
@@ -659,6 +713,12 @@ def process_alert(
     )
 
     for name, level in subscribers.items():
+
+        if not is_allowed_recipient(name):
+            print(
+                f"[BLOCKED-RECIPIENT] User talk:{name}"
+            )
+            continue
 
         recipient = alert["recipients"].setdefault(
             name,
