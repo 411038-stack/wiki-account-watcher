@@ -52,11 +52,11 @@ STATE_FILE = Path(
 )
 
 POST_ENABLED = (
-    os.getenv("WIKI_POST_ENABLED", "0") == "1"
+    os.getenv("WIKI_POST_ENABLED", "1") == "1"
 )
 
 BOT_APPROVED = (
-    os.getenv("WIKI_BOT_APPROVED", "0") == "1"
+    os.getenv("WIKI_BOT_APPROVED", "1") == "1"
 )
 
 BOT_USERNAME = os.getenv(
