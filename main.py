@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+9#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
 import hashlib
@@ -17,7 +17,7 @@ import requests
 # Configuration
 # ============================================================
 
-VERSION = "2.1.1"
+VERSION = "2.1.2"
 
 API_URL = "https://zh.wikipedia.org/w/api.php"
 
@@ -746,6 +746,14 @@ def process_alert(
 
         # Safe dry-run mode.
         if not (POST_ENABLED and BOT_APPROVED):
+
+            # Do not preview the same pending alert repeatedly.
+            if recipient.get("last_preview_at"):
+                print(
+                    f"[SKIP already_previewed] "
+                    f"User talk:{name}"
+                )
+                continue
 
             recipient["last_preview_at"] = (
                 now().isoformat()
