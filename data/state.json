@@ -1,330 +1,295 @@
 {
-  "last_logid": 17229636,
+  "last_logid": 17229747,
   "recent_events": [
-    {
-      "logid": 17229550,
-      "title": "User:Katmagedone",
-      "timestamp": "2026-12-10T22:09:43Z"
-    },
-    {
-      "logid": 17229551,
-      "title": "User:~2026-63608-77",
-      "timestamp": "2026-12-10T22:10:44Z"
-    },
-    {
-      "logid": 17229552,
-      "title": "User:Marvinthechessguy",
-      "timestamp": "2026-12-10T22:10:53Z"
-    },
-    {
-      "logid": 17229553,
-      "title": "User:Reid1990",
-      "timestamp": "2026-12-10T22:10:56Z"
-    },
-    {
-      "logid": 17229554,
-      "title": "User:Gleimer",
-      "timestamp": "2026-12-10T22:11:00Z"
-    },
-    {
-      "logid": 17229555,
-      "title": "User:AdrianeBorger",
-      "timestamp": "2026-12-10T22:11:02Z"
-    },
-    {
-      "logid": 17229556,
-      "title": "User:Ilse2012",
-      "timestamp": "2026-12-10T22:11:15Z"
-    },
-    {
-      "logid": 17229557,
-      "title": "User:Flixko",
-      "timestamp": "2026-12-10T22:12:38Z"
-    },
-    {
-      "logid": 17229559,
-      "title": "User:Sebyazdani",
-      "timestamp": "2026-12-10T22:15:02Z"
-    },
-    {
-      "logid": 17229560,
-      "title": "User:Fifonio90",
-      "timestamp": "2026-12-10T22:15:30Z"
-    },
-    {
-      "logid": 17229561,
-      "title": "User:Benkss",
-      "timestamp": "2026-12-10T22:16:27Z"
-    },
-    {
-      "logid": 17229562,
-      "title": "User:Entropicfeline",
-      "timestamp": "2026-12-10T22:17:38Z"
-    },
-    {
-      "logid": 17229563,
-      "title": "User:Renamed user f04f77c910236d488b56de857d7af8b3",
-      "timestamp": "2026-12-10T22:18:18Z"
-    },
-    {
-      "logid": 17229564,
-      "title": "User:~2026-64302-53",
-      "timestamp": "2026-12-10T22:18:23Z"
-    },
-    {
-      "logid": 17229565,
-      "title": "User:Dzikiswistak",
-      "timestamp": "2026-12-10T22:18:33Z"
-    },
-    {
-      "logid": 17229566,
-      "title": "User:Sopitan",
-      "timestamp": "2026-12-10T22:20:41Z"
-    },
-    {
-      "logid": 17229567,
-      "title": "User:Mlaiver",
-      "timestamp": "2026-12-10T22:22:03Z"
-    },
-    {
-      "logid": 17229568,
-      "title": "User:Romcrsn",
-      "timestamp": "2026-12-10T22:22:25Z"
-    },
-    {
-      "logid": 17229570,
-      "title": "User:Philip Britain",
-      "timestamp": "2026-12-10T22:22:44Z"
-    },
-    {
-      "logid": 17229571,
-      "title": "User:Armin Rödiger",
-      "timestamp": "2026-12-10T22:26:28Z"
-    },
-    {
-      "logid": 17229572,
-      "title": "User:Uikibito",
-      "timestamp": "2026-12-10T22:28:15Z"
-    },
-    {
-      "logid": 17229573,
-      "title": "User:~2026-64530-49",
-      "timestamp": "2026-12-10T22:29:09Z"
-    },
-    {
-      "logid": 17229574,
-      "title": "User:LugBe",
-      "timestamp": "2026-12-10T22:29:33Z"
-    },
-    {
-      "logid": 17229575,
-      "title": "User:Felipp123",
-      "timestamp": "2026-12-10T22:30:39Z"
-    },
-    {
-      "logid": 17229576,
-      "title": "User:Flisa707311",
-      "timestamp": "2026-12-10T22:31:24Z"
-    },
-    {
-      "logid": 17229577,
-      "title": "User:Yosipvladic",
-      "timestamp": "2026-12-10T22:32:51Z"
-    },
-    {
-      "logid": 17229581,
-      "title": "User:Akilic1",
-      "timestamp": "2026-12-10T22:35:26Z"
-    },
-    {
-      "logid": 17229583,
-      "title": "User:Benham87",
-      "timestamp": "2026-12-10T22:39:02Z"
-    },
-    {
-      "logid": 17229584,
-      "title": "User:Moriaogaeru0328",
-      "timestamp": "2026-12-10T22:39:13Z"
-    },
-    {
-      "logid": 17229585,
-      "title": "User:Bąbelkowagęś",
-      "timestamp": "2026-12-10T22:40:15Z"
-    },
-    {
-      "logid": 17229586,
-      "title": "User:~2026-53241-03",
-      "timestamp": "2026-12-10T22:40:24Z"
-    },
-    {
-      "logid": 17229587,
-      "title": "User:Kekel7",
-      "timestamp": "2026-12-10T22:41:29Z"
-    },
-    {
-      "logid": 17229588,
-      "title": "User:~2026-58766-25",
-      "timestamp": "2026-12-10T22:41:47Z"
-    },
-    {
-      "logid": 17229589,
-      "title": "User:Shaked yona",
-      "timestamp": "2026-12-10T22:41:54Z"
-    },
-    {
-      "logid": 17229591,
-      "title": "User:Hasancemalll",
-      "timestamp": "2026-12-10T22:43:30Z"
-    },
-    {
-      "logid": 17229592,
-      "title": "User:Alameen.l",
-      "timestamp": "2026-12-10T22:43:53Z"
-    },
-    {
-      "logid": 17229593,
-      "title": "User:Teic2",
-      "timestamp": "2026-12-10T22:44:38Z"
-    },
-    {
-      "logid": 17229594,
-      "title": "User:EmmetZevHarrington",
-      "timestamp": "2026-12-10T22:45:19Z"
-    },
-    {
-      "logid": 17229595,
-      "title": "User:Njs73",
-      "timestamp": "2026-12-10T22:46:26Z"
-    },
-    {
-      "logid": 17229597,
-      "title": "User:~2026-64590-88",
-      "timestamp": "2026-12-10T22:47:33Z"
-    },
-    {
-      "logid": 17229601,
-      "title": "User:~2026-62604-95",
-      "timestamp": "2026-12-10T22:49:25Z"
-    },
-    {
-      "logid": 17229602,
-      "title": "User:Nora161",
-      "timestamp": "2026-12-10T22:50:25Z"
-    },
-    {
-      "logid": 17229604,
-      "title": "User:Mooruji",
-      "timestamp": "2026-12-10T22:51:24Z"
-    },
-    {
-      "logid": 17229605,
-      "title": "User:Laia52",
-      "timestamp": "2026-12-10T22:51:51Z"
-    },
-    {
-      "logid": 17229606,
-      "title": "User:Virguinsky",
-      "timestamp": "2026-12-10T22:52:56Z"
-    },
-    {
-      "logid": 17229607,
-      "title": "User:DrZmasterXM",
-      "timestamp": "2026-12-10T22:54:21Z"
-    },
-    {
-      "logid": 17229608,
-      "title": "User:Zx66531241",
-      "timestamp": "2026-12-10T22:55:06Z"
-    },
-    {
-      "logid": 17229611,
-      "title": "User:~2026-64547-44",
-      "timestamp": "2026-12-10T22:56:47Z"
-    },
-    {
-      "logid": 17229612,
-      "title": "User:Caecilius Lateus",
-      "timestamp": "2026-12-10T22:57:48Z"
-    },
-    {
-      "logid": 17229613,
-      "title": "User:Nanairoinwiki",
-      "timestamp": "2026-12-10T22:57:55Z"
-    },
-    {
-      "logid": 17229614,
-      "title": "User:Vixvisio",
-      "timestamp": "2026-12-10T22:58:02Z"
-    },
-    {
-      "logid": 17229615,
-      "title": "User:Gonzalitolindo",
-      "timestamp": "2026-12-10T23:02:04Z"
-    },
-    {
-      "logid": 17229616,
-      "title": "User:Majaloveslearning",
-      "timestamp": "2026-12-10T23:02:45Z"
-    },
-    {
-      "logid": 17229621,
-      "title": "User:Kotovsyndrom",
-      "timestamp": "2026-12-10T23:06:37Z"
-    },
-    {
-      "logid": 17229622,
-      "title": "User:~2026-64450-74",
-      "timestamp": "2026-12-10T23:07:55Z"
-    },
-    {
-      "logid": 17229623,
-      "title": "User:~2026-64458-01",
-      "timestamp": "2026-12-10T23:09:08Z"
-    },
-    {
-      "logid": 17229624,
-      "title": "User:~2026-63726-95",
-      "timestamp": "2026-12-10T23:09:24Z"
-    },
-    {
-      "logid": 17229627,
-      "title": "User:~2026-64732-23",
-      "timestamp": "2026-12-10T23:13:05Z"
-    },
-    {
-      "logid": 17229628,
-      "title": "User:OpiumTheCat",
-      "timestamp": "2026-12-10T23:16:04Z"
-    },
-    {
-      "logid": 17229629,
-      "title": "User:ShuZm",
-      "timestamp": "2026-12-10T23:16:51Z"
-    },
-    {
-      "logid": 17229630,
-      "title": "User:ZającF",
-      "timestamp": "2026-12-10T23:17:15Z"
-    },
-    {
-      "logid": 17229631,
-      "title": "User:Gholizadehfarhad",
-      "timestamp": "2026-12-10T23:17:47Z"
-    },
-    {
-      "logid": 17229632,
-      "title": "User:Maurazor44",
-      "timestamp": "2026-12-10T23:18:22Z"
-    },
-    {
-      "logid": 17229635,
-      "title": "User:Kengash",
-      "timestamp": "2026-12-10T23:21:31Z"
-    },
     {
       "logid": 17229636,
       "title": "User:Destellanova",
       "timestamp": "2026-12-10T23:23:29Z"
+    },
+    {
+      "logid": 17229637,
+      "title": "User:~2026-57743-50",
+      "timestamp": "2026-12-10T23:28:19Z"
+    },
+    {
+      "logid": 17229638,
+      "title": "User:~2026-64734-93",
+      "timestamp": "2026-12-10T23:28:27Z"
+    },
+    {
+      "logid": 17229639,
+      "title": "User:~2026-64687-75",
+      "timestamp": "2026-12-10T23:28:50Z"
+    },
+    {
+      "logid": 17229642,
+      "title": "User:~2026-64482-26",
+      "timestamp": "2026-12-10T23:30:22Z"
+    },
+    {
+      "logid": 17229643,
+      "title": "User:Zawazawa1127",
+      "timestamp": "2026-12-10T23:32:59Z"
+    },
+    {
+      "logid": 17229646,
+      "title": "User:Ignoto62",
+      "timestamp": "2026-12-10T23:34:26Z"
+    },
+    {
+      "logid": 17229647,
+      "title": "User:Bigjoe140",
+      "timestamp": "2026-12-10T23:35:23Z"
+    },
+    {
+      "logid": 17229648,
+      "title": "User:ぷっちぐみ",
+      "timestamp": "2026-12-10T23:35:27Z"
+    },
+    {
+      "logid": 17229650,
+      "title": "User:Mauro93b",
+      "timestamp": "2026-12-10T23:37:05Z"
+    },
+    {
+      "logid": 17229651,
+      "title": "User:1siavashafshar1",
+      "timestamp": "2026-12-10T23:38:16Z"
+    },
+    {
+      "logid": 17229652,
+      "title": "User:Cweißnichtp",
+      "timestamp": "2026-12-10T23:38:36Z"
+    },
+    {
+      "logid": 17229656,
+      "title": "User:DanT2416",
+      "timestamp": "2026-12-10T23:43:26Z"
+    },
+    {
+      "logid": 17229659,
+      "title": "User:Xxxx0920",
+      "timestamp": "2026-12-10T23:44:18Z"
+    },
+    {
+      "logid": 17229661,
+      "title": "User:~2026-64313-93",
+      "timestamp": "2026-12-10T23:44:57Z"
+    },
+    {
+      "logid": 17229666,
+      "title": "User:Homosexawesome",
+      "timestamp": "2026-12-10T23:49:39Z"
+    },
+    {
+      "logid": 17229667,
+      "title": "User:False Okapi",
+      "timestamp": "2026-12-10T23:50:28Z"
+    },
+    {
+      "logid": 17229669,
+      "title": "User:Konservedpeanuts",
+      "timestamp": "2026-12-10T23:51:51Z"
+    },
+    {
+      "logid": 17229670,
+      "title": "User:Nakakumo",
+      "timestamp": "2026-12-10T23:54:14Z"
+    },
+    {
+      "logid": 17229672,
+      "title": "User:Skskazaz",
+      "timestamp": "2026-12-10T23:55:52Z"
+    },
+    {
+      "logid": 17229674,
+      "title": "User:Rjkolody",
+      "timestamp": "2026-12-10T23:56:32Z"
+    },
+    {
+      "logid": 17229676,
+      "title": "User:Leomaku1",
+      "timestamp": "2026-12-10T23:57:02Z"
+    },
+    {
+      "logid": 17229678,
+      "title": "User:Sajijuan",
+      "timestamp": "2026-12-10T23:57:48Z"
+    },
+    {
+      "logid": 17229680,
+      "title": "User:Rhsavani",
+      "timestamp": "2026-12-10T23:58:18Z"
+    },
+    {
+      "logid": 17229682,
+      "title": "User:T0801268",
+      "timestamp": "2026-12-10T23:59:52Z"
+    },
+    {
+      "logid": 17229686,
+      "title": "User:Jairocbm",
+      "timestamp": "2026-12-11T00:00:29Z"
+    },
+    {
+      "logid": 17229688,
+      "title": "User:Plasukka",
+      "timestamp": "2026-12-11T00:01:06Z"
+    },
+    {
+      "logid": 17229691,
+      "title": "User:Rloren17",
+      "timestamp": "2026-12-11T00:01:38Z"
+    },
+    {
+      "logid": 17229693,
+      "title": "User:~2026-64843-28",
+      "timestamp": "2026-12-11T00:01:44Z"
+    },
+    {
+      "logid": 17229694,
+      "title": "User:Kawaytt",
+      "timestamp": "2026-12-11T00:02:15Z"
+    },
+    {
+      "logid": 17229697,
+      "title": "User:Ekariteko",
+      "timestamp": "2026-12-11T00:04:35Z"
+    },
+    {
+      "logid": 17229698,
+      "title": "User:Vspeck",
+      "timestamp": "2026-12-11T00:05:08Z"
+    },
+    {
+      "logid": 17229701,
+      "title": "User:Ghinan ladiku",
+      "timestamp": "2026-12-11T00:10:15Z"
+    },
+    {
+      "logid": 17229702,
+      "title": "User:Ivoryclouds",
+      "timestamp": "2026-12-11T00:10:35Z"
+    },
+    {
+      "logid": 17229703,
+      "title": "User:~2026-62854-14",
+      "timestamp": "2026-12-11T00:13:04Z"
+    },
+    {
+      "logid": 17229704,
+      "title": "User:~2026-64844-48",
+      "timestamp": "2026-12-11T00:13:41Z"
+    },
+    {
+      "logid": 17229706,
+      "title": "User:OOHGJGJGHG",
+      "timestamp": "2026-12-11T00:15:58Z"
+    },
+    {
+      "logid": 17229708,
+      "title": "User:KenHarima",
+      "timestamp": "2026-12-11T00:16:04Z"
+    },
+    {
+      "logid": 17229710,
+      "title": "User:James Prescott1",
+      "timestamp": "2026-12-11T00:16:39Z"
+    },
+    {
+      "logid": 17229712,
+      "title": "User:~2026-64816-47",
+      "timestamp": "2026-12-11T00:17:01Z"
+    },
+    {
+      "logid": 17229713,
+      "title": "User:Gio Usel",
+      "timestamp": "2026-12-11T00:17:03Z"
+    },
+    {
+      "logid": 17229714,
+      "title": "User:Woutermic",
+      "timestamp": "2026-12-11T00:17:46Z"
+    },
+    {
+      "logid": 17229716,
+      "title": "User:RyuXen",
+      "timestamp": "2026-12-11T00:24:33Z"
+    },
+    {
+      "logid": 17229717,
+      "title": "User:Zdbsz",
+      "timestamp": "2026-12-11T00:27:48Z"
+    },
+    {
+      "logid": 17229719,
+      "title": "User:Chaist10124",
+      "timestamp": "2026-12-11T00:27:52Z"
+    },
+    {
+      "logid": 17229721,
+      "title": "User:~2026-59126-22",
+      "timestamp": "2026-12-11T00:28:29Z"
+    },
+    {
+      "logid": 17229722,
+      "title": "User:Junnchen",
+      "timestamp": "2026-12-11T00:29:05Z"
+    },
+    {
+      "logid": 17229724,
+      "title": "User:然先生",
+      "timestamp": "2026-12-11T00:29:18Z"
+    },
+    {
+      "logid": 17229726,
+      "title": "User:Bcarasik",
+      "timestamp": "2026-12-11T00:29:51Z"
+    },
+    {
+      "logid": 17229727,
+      "title": "User:KeNzY y0",
+      "timestamp": "2026-12-11T00:30:06Z"
+    },
+    {
+      "logid": 17229733,
+      "title": "User:Thjof",
+      "timestamp": "2026-12-11T00:32:43Z"
+    },
+    {
+      "logid": 17229734,
+      "title": "User:~2026-64611-59",
+      "timestamp": "2026-12-11T00:32:44Z"
+    },
+    {
+      "logid": 17229735,
+      "title": "User:~2026-64645-01",
+      "timestamp": "2026-12-11T00:33:02Z"
+    },
+    {
+      "logid": 17229739,
+      "title": "User:Ryu2331159",
+      "timestamp": "2026-12-11T00:34:59Z"
+    },
+    {
+      "logid": 17229740,
+      "title": "User:~2026-64319-63",
+      "timestamp": "2026-12-11T00:36:41Z"
+    },
+    {
+      "logid": 17229742,
+      "title": "User:Kkkatt",
+      "timestamp": "2026-12-11T00:38:38Z"
+    },
+    {
+      "logid": 17229743,
+      "title": "User:Anderdingus567",
+      "timestamp": "2026-12-11T00:39:43Z"
+    },
+    {
+      "logid": 17229747,
+      "title": "User:Rawonkiawan",
+      "timestamp": "2026-12-11T00:43:13Z"
     }
   ],
   "alerts": {
@@ -399,10 +364,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490280+00:00",
-          "last_attempt_at": "2026-12-10T23:27:51.274944+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:22.072303+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -477,10 +442,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490307+00:00",
-          "last_attempt_at": "2026-12-10T23:27:51.910429+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:22.605943+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -555,10 +520,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490331+00:00",
-          "last_attempt_at": "2026-12-10T23:27:52.495088+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:23.195583+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -639,10 +604,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490353+00:00",
-          "last_attempt_at": "2026-12-10T23:27:53.123140+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:23.761045+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -723,10 +688,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490376+00:00",
-          "last_attempt_at": "2026-12-10T23:27:53.746817+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:24.473495+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -813,10 +778,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490399+00:00",
-          "last_attempt_at": "2026-12-10T23:27:54.391186+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:25.098344+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -909,10 +874,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490422+00:00",
-          "last_attempt_at": "2026-12-10T23:27:55.040845+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:25.660955+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -1023,10 +988,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490447+00:00",
-          "last_attempt_at": "2026-12-10T23:27:55.714405+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:26.291496+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -1131,10 +1096,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490472+00:00",
-          "last_attempt_at": "2026-12-10T23:27:56.373116+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:26.956506+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -1215,10 +1180,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490493+00:00",
-          "last_attempt_at": "2026-12-10T23:27:57.007547+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:27.498409+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -1293,10 +1258,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490514+00:00",
-          "last_attempt_at": "2026-12-10T23:27:57.656593+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:28.084851+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -1377,10 +1342,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490535+00:00",
-          "last_attempt_at": "2026-12-10T23:27:58.266499+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:28.652983+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -1479,10 +1444,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490558+00:00",
-          "last_attempt_at": "2026-12-10T23:27:58.871959+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:29.151959+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -1557,10 +1522,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490579+00:00",
-          "last_attempt_at": "2026-12-10T23:27:59.530094+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:29.741319+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -1683,10 +1648,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490605+00:00",
-          "last_attempt_at": "2026-12-10T23:28:00.135350+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:30.339683+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -1761,10 +1726,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490626+00:00",
-          "last_attempt_at": "2026-12-10T23:28:00.806872+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:31.029010+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -1857,10 +1822,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490649+00:00",
-          "last_attempt_at": "2026-12-10T23:28:01.442477+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:31.471244+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -1935,10 +1900,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490669+00:00",
-          "last_attempt_at": "2026-12-10T23:28:02.084720+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:31.911595+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -2013,10 +1978,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490689+00:00",
-          "last_attempt_at": "2026-12-10T23:28:02.794798+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:32.343613+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -2097,10 +2062,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490709+00:00",
-          "last_attempt_at": "2026-12-10T23:28:03.411247+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:32.848631+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -2181,10 +2146,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490731+00:00",
-          "last_attempt_at": "2026-12-10T23:28:04.065063+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:33.354752+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -2259,10 +2224,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490750+00:00",
-          "last_attempt_at": "2026-12-10T23:28:04.895417+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:33.827849+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -2337,10 +2302,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490771+00:00",
-          "last_attempt_at": "2026-12-10T23:28:05.536911+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:34.233762+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -2415,10 +2380,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490791+00:00",
-          "last_attempt_at": "2026-12-10T23:28:06.148567+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:34.704463+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -2493,10 +2458,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490810+00:00",
-          "last_attempt_at": "2026-12-10T23:28:06.802713+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:35.294203+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -2571,10 +2536,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490830+00:00",
-          "last_attempt_at": "2026-12-10T23:28:07.406146+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:35.735103+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -2679,10 +2644,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490861+00:00",
-          "last_attempt_at": "2026-12-10T23:28:08.065258+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:36.183840+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -2775,10 +2740,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490884+00:00",
-          "last_attempt_at": "2026-12-10T23:28:08.678868+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:36.636186+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -2859,10 +2824,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490905+00:00",
-          "last_attempt_at": "2026-12-10T23:28:09.330281+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:37.130115+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -2943,10 +2908,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490927+00:00",
-          "last_attempt_at": "2026-12-10T23:28:09.947188+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:37.639429+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -3057,10 +3022,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490953+00:00",
-          "last_attempt_at": "2026-12-10T23:28:10.644921+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:38.137506+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -3135,10 +3100,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490973+00:00",
-          "last_attempt_at": "2026-12-10T23:28:11.249410+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:38.571827+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -3213,10 +3178,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490994+00:00",
-          "last_attempt_at": "2026-12-10T23:28:11.846198+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:39.161358+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -3327,10 +3292,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.491019+00:00",
-          "last_attempt_at": "2026-12-10T23:28:12.460363+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:39.623538+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -3417,10 +3382,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.491041+00:00",
-          "last_attempt_at": "2026-12-10T23:28:13.048191+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:40.223737+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -3495,10 +3460,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.491061+00:00",
-          "last_attempt_at": "2026-12-10T23:28:13.693316+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:40.632387+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -3573,10 +3538,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.491081+00:00",
-          "last_attempt_at": "2026-12-10T23:28:14.323585+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:41.184460+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -3669,10 +3634,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.491103+00:00",
-          "last_attempt_at": "2026-12-10T23:28:15.004697+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:41.679230+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -3771,10 +3736,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.491127+00:00",
-          "last_attempt_at": "2026-12-10T23:28:15.678422+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:42.179958+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -3861,10 +3826,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.491148+00:00",
-          "last_attempt_at": "2026-12-10T23:28:16.261404+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:42.675430+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -3945,10 +3910,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.491170+00:00",
-          "last_attempt_at": "2026-12-10T23:28:16.884024+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:43.131678+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -4041,10 +4006,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.491203+00:00",
-          "last_attempt_at": "2026-12-10T23:28:17.593306+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:43.543054+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -4125,10 +4090,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.491225+00:00",
-          "last_attempt_at": "2026-12-10T23:28:18.211958+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:44.032412+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -4215,10 +4180,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.491247+00:00",
-          "last_attempt_at": "2026-12-10T23:28:18.823975+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:44.522492+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -4293,10 +4258,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.491266+00:00",
-          "last_attempt_at": "2026-12-10T23:28:19.463215+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:45.092536+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -4377,10 +4342,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.491287+00:00",
-          "last_attempt_at": "2026-12-10T23:28:20.095560+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:45.643706+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -4455,10 +4420,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.491306+00:00",
-          "last_attempt_at": "2026-12-10T23:28:20.681141+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:46.187634+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -4533,10 +4498,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.491326+00:00",
-          "last_attempt_at": "2026-12-10T23:28:21.332008+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:46.619030+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -4617,10 +4582,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.491347+00:00",
-          "last_attempt_at": "2026-12-10T23:28:21.986684+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:47.216760+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -4695,10 +4660,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.491367+00:00",
-          "last_attempt_at": "2026-12-10T23:28:22.552397+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:47.811000+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -4803,10 +4768,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.491391+00:00",
-          "last_attempt_at": "2026-12-10T23:28:23.171114+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:48.334787+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -4881,10 +4846,10 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 15,
+          "attempts": 16,
           "last_preview_at": "2026-12-10T05:42:55.490238+00:00",
-          "last_attempt_at": "2026-12-10T23:28:23.776522+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:48.905553+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -4971,9 +4936,9 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 14,
-          "last_attempt_at": "2026-12-10T23:28:24.414644+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "attempts": 15,
+          "last_attempt_at": "2026-12-11T00:43:49.413155+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -5078,9 +5043,9 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 13,
-          "last_attempt_at": "2026-12-10T23:28:25.024740+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "attempts": 14,
+          "last_attempt_at": "2026-12-11T00:43:49.926931+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -5155,9 +5120,9 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 12,
-          "last_attempt_at": "2026-12-10T23:28:25.688438+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "attempts": 13,
+          "last_attempt_at": "2026-12-11T00:43:50.440587+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -5232,9 +5197,9 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 11,
-          "last_attempt_at": "2026-12-10T23:28:26.317333+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "attempts": 12,
+          "last_attempt_at": "2026-12-11T00:43:50.945816+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -5321,9 +5286,9 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 10,
-          "last_attempt_at": "2026-12-10T23:28:26.938061+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "attempts": 11,
+          "last_attempt_at": "2026-12-11T00:43:51.387462+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -5416,9 +5381,9 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 9,
-          "last_attempt_at": "2026-12-10T23:28:27.568585+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "attempts": 10,
+          "last_attempt_at": "2026-12-11T00:43:51.860372+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -5505,9 +5470,9 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 8,
-          "last_attempt_at": "2026-12-10T23:28:28.174297+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "attempts": 9,
+          "last_attempt_at": "2026-12-11T00:43:52.392075+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -5600,9 +5565,9 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 7,
-          "last_attempt_at": "2026-12-10T23:28:28.847368+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "attempts": 8,
+          "last_attempt_at": "2026-12-11T00:43:52.869567+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -5683,9 +5648,9 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 6,
-          "last_attempt_at": "2026-12-10T23:28:29.460645+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "attempts": 7,
+          "last_attempt_at": "2026-12-11T00:43:53.372489+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -5760,9 +5725,9 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 5,
-          "last_attempt_at": "2026-12-10T23:28:30.075500+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "attempts": 6,
+          "last_attempt_at": "2026-12-11T00:43:53.798973+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -5843,9 +5808,9 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 4,
-          "last_attempt_at": "2026-12-10T23:28:30.727383+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "attempts": 5,
+          "last_attempt_at": "2026-12-11T00:43:54.340278+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -5926,9 +5891,9 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 3,
-          "last_attempt_at": "2026-12-10T23:28:31.333153+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "attempts": 4,
+          "last_attempt_at": "2026-12-11T00:43:54.776964+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -6009,9 +5974,9 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 2,
-          "last_attempt_at": "2026-12-10T23:28:31.946288+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "attempts": 3,
+          "last_attempt_at": "2026-12-11T00:43:55.285089+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     },
@@ -6092,9 +6057,86 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
+          "attempts": 2,
+          "last_attempt_at": "2026-12-11T00:43:55.796154+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+        }
+      }
+    },
+    "cf72d46e59a0bbe82f9d4059": {
+      "created_at": "2026-12-11T00:43:21.441215+00:00",
+      "event_ids": [
+        17229722,
+        17229724,
+        17229726,
+        17229727,
+        17229733,
+        17229734,
+        17229735,
+        17229739,
+        17229740,
+        17229742
+      ],
+      "event_count": 10,
+      "events": [
+        {
+          "logid": 17229722,
+          "title": "User:Junnchen",
+          "timestamp": "2026-12-11T00:29:05Z"
+        },
+        {
+          "logid": 17229724,
+          "title": "User:然先生",
+          "timestamp": "2026-12-11T00:29:18Z"
+        },
+        {
+          "logid": 17229726,
+          "title": "User:Bcarasik",
+          "timestamp": "2026-12-11T00:29:51Z"
+        },
+        {
+          "logid": 17229727,
+          "title": "User:KeNzY y0",
+          "timestamp": "2026-12-11T00:30:06Z"
+        },
+        {
+          "logid": 17229733,
+          "title": "User:Thjof",
+          "timestamp": "2026-12-11T00:32:43Z"
+        },
+        {
+          "logid": 17229734,
+          "title": "User:~2026-64611-59",
+          "timestamp": "2026-12-11T00:32:44Z"
+        },
+        {
+          "logid": 17229735,
+          "title": "User:~2026-64645-01",
+          "timestamp": "2026-12-11T00:33:02Z"
+        },
+        {
+          "logid": 17229739,
+          "title": "User:Ryu2331159",
+          "timestamp": "2026-12-11T00:34:59Z"
+        },
+        {
+          "logid": 17229740,
+          "title": "User:~2026-64319-63",
+          "timestamp": "2026-12-11T00:36:41Z"
+        },
+        {
+          "logid": 17229742,
+          "title": "User:Kkkatt",
+          "timestamp": "2026-12-11T00:38:38Z"
+        }
+      ],
+      "recipients": {
+        "就是一隻狐狸": {
+          "level": "all",
+          "status": "failed",
           "attempts": 1,
-          "last_attempt_at": "2026-12-10T23:27:50.660522+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:01 * 封鎖結束時間：2031年12月4日 (四) 03:01 您目前的IP位址為48.200.97.188。 被封鎖的位址段為48.200.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
+          "last_attempt_at": "2026-12-11T00:43:21.441263+00:00",
+          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.59.253.39。 被封鎖的位址段為20.59.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中"
         }
       }
     }
@@ -6507,6 +6549,12 @@
       "result": "alert",
       "new_events": 78,
       "retained_events": 65
+    },
+    {
+      "at": "2026-12-11T00:43:56.315357+00:00",
+      "result": "alert",
+      "new_events": 57,
+      "retained_events": 58
     }
   ],
   "legacy_v20_sent_alerts": {
