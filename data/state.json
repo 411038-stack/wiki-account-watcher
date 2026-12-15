@@ -1,157 +1,62 @@
 {
-  "last_logid": 17247212,
+  "last_logid": 17247288,
   "recent_events": [
     {
-      "logid": 17247139,
-      "title": "User:Successor of Communism",
-      "account_name": "Successor of Communism",
-      "timestamp": "2026-12-15T18:42:49Z",
+      "logid": 17247222,
+      "title": "User:Iuunu",
+      "account_name": "Iuunu",
+      "timestamp": "2026-12-15T20:08:31Z",
       "event_type": "newusers",
       "event_action": "create",
-      "log_user": "Successor of Communism"
+      "log_user": "Iuunu"
     },
     {
-      "logid": 17247170,
-      "title": "User:甘尼卡斯",
-      "account_name": "甘尼卡斯",
-      "timestamp": "2026-12-15T19:05:37Z",
+      "logid": 17247226,
+      "title": "User:Baide wang",
+      "account_name": "Baide wang",
+      "timestamp": "2026-12-15T20:09:55Z",
       "event_type": "newusers",
       "event_action": "create",
-      "log_user": "甘尼卡斯"
+      "log_user": "Baide wang"
     },
     {
-      "logid": 17247189,
-      "title": "User:葡萄庄主",
-      "account_name": "葡萄庄主",
-      "timestamp": "2026-12-15T19:19:12Z",
+      "logid": 17247230,
+      "title": "User:Emmaxstarletto",
+      "account_name": "Emmaxstarletto",
+      "timestamp": "2026-12-15T20:11:20Z",
       "event_type": "newusers",
       "event_action": "create",
-      "log_user": "葡萄庄主"
+      "log_user": "Emmaxstarletto"
     },
     {
-      "logid": 17247206,
-      "title": "User:陈遇",
-      "account_name": "陈遇",
-      "timestamp": "2026-12-15T19:41:54Z",
+      "logid": 17247245,
+      "title": "User:Huarui18",
+      "account_name": "Huarui18",
+      "timestamp": "2026-12-15T20:30:06Z",
       "event_type": "newusers",
       "event_action": "create",
-      "log_user": "陈遇"
+      "log_user": "Huarui18"
     },
     {
-      "logid": 17247212,
-      "title": "User:Ghostwinkgy",
-      "account_name": "Ghostwinkgy",
-      "timestamp": "2026-12-15T19:51:17Z",
+      "logid": 17247277,
+      "title": "User:Jilaerdui",
+      "account_name": "Jilaerdui",
+      "timestamp": "2026-12-15T21:01:07Z",
       "event_type": "newusers",
       "event_action": "create",
-      "log_user": "Ghostwinkgy"
+      "log_user": "Jilaerdui"
+    },
+    {
+      "logid": 17247288,
+      "title": "User:账户名",
+      "account_name": "账户名",
+      "timestamp": "2026-12-15T21:13:00Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "账户名"
     }
   ],
   "alerts": {
-    "657d06e0fa48709e3e949d79": {
-      "created_at": "2026-12-08T20:31:50.205542+00:00",
-      "event_ids": [
-        17220825,
-        17220827,
-        17220828,
-        17220829,
-        17220831,
-        17220833,
-        17220834,
-        17220836,
-        17220837,
-        17220838,
-        17220839,
-        17220840,
-        17220841,
-        17220844
-      ],
-      "event_count": 14,
-      "events": [
-        {
-          "logid": 17220825,
-          "title": "User:Esen.enji",
-          "timestamp": "2026-12-08T20:20:17Z"
-        },
-        {
-          "logid": 17220827,
-          "title": "User:أبو سهيل",
-          "timestamp": "2026-12-08T20:20:39Z"
-        },
-        {
-          "logid": 17220828,
-          "title": "User:Kermit1985",
-          "timestamp": "2026-12-08T20:21:27Z"
-        },
-        {
-          "logid": 17220829,
-          "title": "User:Ceshi2027",
-          "timestamp": "2026-12-08T20:21:33Z"
-        },
-        {
-          "logid": 17220831,
-          "title": "User:Mevius128",
-          "timestamp": "2026-12-08T20:21:37Z"
-        },
-        {
-          "logid": 17220833,
-          "title": "User:~2026-58805-29",
-          "timestamp": "2026-12-08T20:23:04Z"
-        },
-        {
-          "logid": 17220834,
-          "title": "User:Habit6920",
-          "timestamp": "2026-12-08T20:23:39Z"
-        },
-        {
-          "logid": 17220836,
-          "title": "User:Nikoletadab",
-          "timestamp": "2026-12-08T20:24:23Z"
-        },
-        {
-          "logid": 17220837,
-          "title": "User:Rgas",
-          "timestamp": "2026-12-08T20:24:59Z"
-        },
-        {
-          "logid": 17220838,
-          "title": "User:~2026-64092-61",
-          "timestamp": "2026-12-08T20:25:17Z"
-        },
-        {
-          "logid": 17220839,
-          "title": "User:B747A330",
-          "timestamp": "2026-12-08T20:27:53Z"
-        },
-        {
-          "logid": 17220840,
-          "title": "User:Kwodhan",
-          "timestamp": "2026-12-08T20:28:14Z"
-        },
-        {
-          "logid": 17220841,
-          "title": "User:Wang8140732",
-          "timestamp": "2026-12-08T20:28:16Z"
-        },
-        {
-          "logid": 17220844,
-          "title": "User:Rdstew11",
-          "timestamp": "2026-12-08T20:29:27Z"
-        }
-      ],
-      "recipients": {
-        "就是一隻狐狸": {
-          "level": "all",
-          "status": "previewed",
-          "attempts": 74,
-          "last_preview_at": "2026-12-10T05:42:55.491127+00:00",
-          "last_attempt_at": "2026-12-15T06:40:33.665739+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月3日 (四) 18:39 * 封鎖結束時間：2031年12月3日 (三) 18:39 您目前的IP位址為20.118.239.149。 被封鎖的位址段為20.118.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈",
-          "previewed_at": "2026-12-15T06:44:57.815837+00:00",
-          "migration_note": "Not published: legacy events were not filtered by the 2.2 criteria."
-        }
-      }
-    },
     "118e9e6d9c6991d1df6a894d": {
       "created_at": "2026-12-08T21:30:03.312832+00:00",
       "event_ids": [
@@ -7445,12 +7350,6 @@
   },
   "run_history": [
     {
-      "at": "2026-12-14T01:14:45.148092+00:00",
-      "result": "retry",
-      "new_events": 47,
-      "retained_events": 46
-    },
-    {
       "at": "2026-12-14T03:05:43.168238+00:00",
       "result": "alert",
       "new_events": 85,
@@ -7582,6 +7481,14 @@
       "eligible_events": 6,
       "filter": "newusers/create;exclude-temporary",
       "retained_events": 5
+    },
+    {
+      "at": "2026-12-15T21:15:38.975422+00:00",
+      "result": "normal",
+      "new_events": 6,
+      "eligible_events": 6,
+      "filter": "newusers/create;exclude-temporary",
+      "retained_events": 6
     }
   ],
   "legacy_v20_sent_alerts": {
