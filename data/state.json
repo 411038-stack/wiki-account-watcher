@@ -1,6 +1,61 @@
 {
-  "last_logid": 17244688,
-  "recent_events": [],
+  "last_logid": 17244733,
+  "recent_events": [
+    {
+      "logid": 17244709,
+      "title": "User:Gaoqi5200",
+      "account_name": "Gaoqi5200",
+      "timestamp": "2026-12-15T07:00:57Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Gaoqi5200"
+    },
+    {
+      "logid": 17244719,
+      "title": "User:Masoncoco",
+      "account_name": "Masoncoco",
+      "timestamp": "2026-12-15T07:08:30Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Masoncoco"
+    },
+    {
+      "logid": 17244721,
+      "title": "User:Jason9178",
+      "account_name": "Jason9178",
+      "timestamp": "2026-12-15T07:09:36Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jason9178"
+    },
+    {
+      "logid": 17244723,
+      "title": "User:Zitrone357",
+      "account_name": "Zitrone357",
+      "timestamp": "2026-12-15T07:10:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zitrone357"
+    },
+    {
+      "logid": 17244725,
+      "title": "User:Jomibook",
+      "account_name": "Jomibook",
+      "timestamp": "2026-12-15T07:10:54Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jomibook"
+    },
+    {
+      "logid": 17244733,
+      "title": "User:Linuswu5",
+      "account_name": "Linuswu5",
+      "timestamp": "2026-12-15T07:16:29Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Linuswu5"
+    }
+  ],
   "alerts": {
     "b984c5ff27cb319f8fdd1228": {
       "created_at": "2026-12-08T08:02:00.477667+00:00",
@@ -8601,12 +8656,6 @@
   },
   "run_history": [
     {
-      "at": "2026-12-13T15:35:21.586573+00:00",
-      "result": "alert",
-      "new_events": 108,
-      "retained_events": 107
-    },
-    {
       "at": "2026-12-13T16:43:28.272308+00:00",
       "result": "alert",
       "new_events": 71,
@@ -8722,6 +8771,14 @@
       "eligible_events": 0,
       "filter": "newusers/create;exclude-temporary",
       "retained_events": 0
+    },
+    {
+      "at": "2026-12-15T07:18:35.527076+00:00",
+      "result": "normal",
+      "new_events": 6,
+      "eligible_events": 6,
+      "filter": "newusers/create;exclude-temporary",
+      "retained_events": 6
     }
   ],
   "legacy_v20_sent_alerts": {
