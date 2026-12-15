@@ -18,7 +18,7 @@ import requests
 # Configuration
 # ============================================================
 
-VERSION = "2.1.3"
+VERSION = "2.1.4"
 
 API_URL = "https://zh.wikipedia.org/w/api.php"
 
