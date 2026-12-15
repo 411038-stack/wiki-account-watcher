@@ -168,15 +168,15 @@ def save_state(state):
     STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
     temporary_file = STATE_FILE.with_suffix(".tmp")
 
-    # Compact JSON greatly reduces the size of the GitHub-committed state file.
     temporary_file.write_text(
         json.dumps(
             state,
             ensure_ascii=False,
-            separators=(",", ":")
+            indent=2
         ),
         encoding="utf-8"
     )
+
     temporary_file.replace(STATE_FILE)
 
 
