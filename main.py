@@ -7,6 +7,8 @@ import json
 import os
 import re
 import sys
+import time
+from email.utils import parsedate_to_datetime
 
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -18,12 +20,12 @@ import requests
 # Configuration
 # ============================================================
 
-VERSION = "2.2.0"
+VERSION = "2.2.1"
 API_URL = "https://zh.wikipedia.org/w/api.php"
 
 USER_AGENT = os.getenv(
     "WIKI_USER_AGENT",
-    f"WikiAccountWatcher/{VERSION} (configure contact method)"
+    f"WikiAccountWatcher/{VERSION} (https://github.com/411038-stack/wiki-account-watcher)"
 )
 SUBSCRIPTION_PAGE = os.getenv(
     "WIKI_SUBSCRIPTION_PAGE",
@@ -34,6 +36,10 @@ WINDOW_MINUTES = int(os.getenv("WIKI_WINDOW_MINUTES", "10"))
 BURST_THRESHOLD = int(os.getenv("WIKI_BURST_THRESHOLD", "10"))
 RETENTION_MINUTES = int(os.getenv("WIKI_RETENTION_MINUTES", "40"))
 MAX_API_PAGES = int(os.getenv("WIKI_MAX_API_PAGES", "20"))
+MAX_API_RETRIES = max(0, int(os.getenv("WIKI_MAX_API_RETRIES", "4")))
+MAX_RETRY_WAIT_SECONDS = max(
+    5, int(os.getenv("WIKI_MAX_RETRY_WAIT_SECONDS", "120"))
+)
 
 ALERT_RETENTION_DAYS = int(os.getenv("WIKI_ALERT_RETENTION_DAYS", "7"))
 MAX_ALERTS = max(1, int(os.getenv("WIKI_MAX_ALERTS", "100")))
@@ -53,7 +59,7 @@ ALLOWED_RECIPIENTS = {"就是一隻狐狸"}
 
 # Temporary account names follow the MediaWiki pattern ~YYYY-number[-number...].
 TEMP_ACCOUNT_RE = re.compile(r"^~\d{4}-\d+(?:-\d+)*$")
-STATE_SCHEMA_VERSION = 3
+STATE_SCHEMA_VERSION = 4
 
 S = requests.Session()
 S.headers.update({"User-Agent": USER_AGENT})
@@ -82,17 +88,126 @@ def is_allowed_recipient(name):
     }
 
 
+def retry_after_seconds(value):
+    """Parse Retry-After as seconds or an HTTP date."""
+    if not value:
+        return None
+    try:
+        return max(0.0, float(value.strip()))
+    except (TypeError, ValueError):
+        try:
+            retry_at = parsedate_to_datetime(value)
+            if retry_at.tzinfo is None:
+                retry_at = retry_at.replace(tzinfo=timezone.utc)
+            return max(0.0, (retry_at - now()).total_seconds())
+        except (TypeError, ValueError, OverflowError):
+            return None
+
+
 def api(params, post=False):
-    params = {**params, "format": "json", "formatversion": "2"}
-    if post:
-        response = S.post(API_URL, data=params, timeout=40)
-    else:
-        response = S.get(API_URL, params=params, timeout=40)
-    response.raise_for_status()
-    data = response.json()
-    if "error" in data:
-        raise RuntimeError(f"MediaWiki API error: {data['error']}")
-    return data
+    """Call the MediaWiki API with conservative, rate-limit-aware retries.
+
+    API `ratelimited`/`maxlag` errors and HTTP 429 are retried. HTTP 503 is
+    retried only for GET requests; an uncertain POST is never replayed.
+    """
+    request_params = {**params, "format": "json", "formatversion": "2"}
+    request_params.setdefault("maxlag", "5")
+    action = str(request_params.get("action", "query"))
+    waited = 0.0
+
+    for attempt in range(MAX_API_RETRIES + 1):
+        try:
+            if post:
+                response = S.post(API_URL, data=request_params, timeout=40)
+            else:
+                response = S.get(API_URL, params=request_params, timeout=40)
+        except (requests.Timeout, requests.ConnectionError) as exc:
+            # A POST may have reached the server even if its response was lost.
+            if post or attempt >= MAX_API_RETRIES:
+                raise RuntimeError(
+                    f"MediaWiki API {action} request failed; "
+                    "request was not automatically replayed"
+                ) from exc
+            delay = min(5 * (2 ** attempt), 60)
+            if waited + delay > MAX_RETRY_WAIT_SECONDS:
+                raise RuntimeError(
+                    f"MediaWiki API {action} network retry budget exhausted"
+                ) from exc
+            print(
+                f"[API-RETRY] action={action}; reason=network; "
+                f"attempt={attempt + 1}/{MAX_API_RETRIES}; wait={delay:.1f}s"
+            )
+            time.sleep(delay)
+            waited += delay
+            continue
+
+        status = response.status_code
+        response_data = None
+        if status not in (429, 503):
+            try:
+                response_data = response.json()
+            except ValueError:
+                response_data = None
+
+        api_error = (
+            response_data.get("error")
+            if isinstance(response_data, dict)
+            else None
+        )
+        error_code = api_error.get("code") if isinstance(api_error, dict) else None
+
+        retryable = (
+            status == 429
+            or error_code in ("ratelimited", "maxlag")
+            or (status == 503 and not post)
+        )
+
+        if retryable:
+            if attempt >= MAX_API_RETRIES:
+                detail = error_code or f"HTTP {status}"
+                raise RuntimeError(
+                    f"MediaWiki API {action} remained rate-limited after "
+                    f"{MAX_API_RETRIES} retries ({detail}); deferred to next run"
+                )
+
+            server_delay = retry_after_seconds(
+                response.headers.get("Retry-After")
+            )
+            delay = (
+                server_delay
+                if server_delay is not None
+                else min(5 * (2 ** attempt), 60)
+            )
+            if waited + delay > MAX_RETRY_WAIT_SECONDS:
+                raise RuntimeError(
+                    f"MediaWiki API {action} asked the client to wait "
+                    f"{delay:.1f}s; retry budget is {MAX_RETRY_WAIT_SECONDS}s, "
+                    "so this request was deferred to the next scheduled run"
+                )
+            reason = error_code or f"HTTP {status}"
+            print(
+                f"[API-RETRY] action={action}; reason={reason}; "
+                f"attempt={attempt + 1}/{MAX_API_RETRIES}; wait={delay:.1f}s"
+            )
+            time.sleep(delay)
+            waited += delay
+            continue
+
+        if status >= 400:
+            response.raise_for_status()
+
+        if not isinstance(response_data, dict):
+            raise RuntimeError(
+                f"MediaWiki API {action} returned a non-JSON response "
+                f"(HTTP {status})"
+            )
+        if "error" in response_data:
+            raise RuntimeError(
+                f"MediaWiki API {action} error: {response_data['error']}"
+            )
+        return response_data
+
+    raise RuntimeError(f"MediaWiki API {action} retry loop ended unexpectedly")
 
 
 def account_name_from_title(title):
@@ -107,14 +222,9 @@ def account_name_from_title(title):
 
 
 def is_temporary_account_event(event):
-    # Special:Log's "exclude temporary account creations" filter checks
-    # the log actor name. Also inspect the target title as a defensive check.
-    actor_name = event.get("user", "")
+    """Identify a temporary account by the created account's title."""
     target_name = account_name_from_title(event.get("title", ""))
-    return (
-        bool(TEMP_ACCOUNT_RE.fullmatch(actor_name))
-        or bool(TEMP_ACCOUNT_RE.fullmatch(target_name))
-    )
+    return bool(TEMP_ACCOUNT_RE.fullmatch(target_name))
 
 
 def is_eligible_event(event):
@@ -157,6 +267,12 @@ def load_state():
         raise RuntimeError("state.json root must be a JSON object")
 
     old_schema = int(state.get("schema_version", 2))
+    if old_schema > STATE_SCHEMA_VERSION:
+        raise RuntimeError(
+            f"state.json schema {old_schema} is newer than this program "
+            f"({STATE_SCHEMA_VERSION}); refusing to downgrade it"
+        )
+
     state.setdefault("last_logid", None)
     state.setdefault("recent_events", [])
     state.setdefault("alerts", {})
@@ -177,26 +293,35 @@ def load_state():
                 f"{type(state.get(key)).__name__}"
             )
 
-    # v2.1.x stored all newusers actions. Those historical events cannot be
-    # safely reclassified, so clear only the rolling event window at upgrade.
-    if old_schema < STATE_SCHEMA_VERSION:
+    if old_schema < 3:
         old_event_count = len(state["recent_events"])
         state["recent_events"] = []
-
-        # Never auto-publish old, unfiltered alerts after this filter change.
         for alert in state["alerts"].values():
             for recipient in alert.get("recipients", {}).values():
                 if recipient.get("status") in ("pending", "failed"):
                     recipient["status"] = "previewed"
                     recipient["previewed_at"] = now().isoformat()
                     recipient["migration_note"] = (
-                        "Not published: legacy events were not filtered "
-                        "by the 2.2 criteria."
+                        "Not published: legacy events predate the 2.2 filters."
                     )
         print(
             f"[MIGRATION] state schema {old_schema} -> "
-            f"{STATE_SCHEMA_VERSION}; cleared old recent events="
+            f"{STATE_SCHEMA_VERSION}; cleared unverified recent events="
             f"{old_event_count}; legacy pending alerts disabled"
+        )
+    elif old_schema == 3:
+        # Schema 3 was written by 2.2 after filtering on the API's exact
+        # newusers/create action and the temporary-account name pattern.
+        for event in state["recent_events"]:
+            event.setdefault("event_type", "newusers")
+            event.setdefault("event_action", "create")
+            event.setdefault(
+                "account_name",
+                account_name_from_title(event.get("title", ""))
+            )
+        print(
+            "[MIGRATION] state schema 3 -> 4; retained previously "
+            "filtered recent events and added event provenance"
         )
 
     state["schema_version"] = STATE_SCHEMA_VERSION
@@ -321,20 +446,30 @@ def talk_text(name):
     return pages[0]["revisions"][0].get("slots", {}).get("main", {}).get("content", "")
 
 
-def opted_out(name):
+def opted_out_from_content(name, content):
     if not is_allowed_recipient(name):
         return True
-    content = talk_text(name)
-    templates = re.findall(r"\{\{\s*(nobots|bots)\b(.*?)\}\}", content, re.I | re.S)
+    templates = re.findall(
+        r"\{\{\s*(nobots|bots)\b(.*?)\}\}",
+        content,
+        re.I | re.S
+    )
     for template, arguments in templates:
         if template.lower() == "nobots":
             return True
         deny = re.search(r"\bdeny\s*=\s*([^|}]+)", arguments, re.I)
         if deny:
-            denied = {item.strip().lower() for item in re.split(r"[,;]", deny.group(1))}
+            denied = {
+                item.strip().lower()
+                for item in re.split(r"[,;]", deny.group(1))
+            }
             if "all" in denied or BOT_NAME in denied:
                 return True
     return False
+
+
+def opted_out(name):
+    return opted_out_from_content(name, talk_text(name))
 
 
 # ============================================================
@@ -399,13 +534,22 @@ def build_notice(events, alert_id):
 
 def post_notice(name, message, alert_id):
     if not is_allowed_recipient(name):
-        raise RuntimeError(f"Refusing to publish to non-allowlisted recipient: {name}")
+        raise RuntimeError(
+            f"Refusing to publish to non-allowlisted recipient: {name}"
+        )
+
     marker = f"<!-- WikiAccountWatcher:{alert_id} -->"
-    if opted_out(name):
+    existing_content = talk_text(name)
+    if opted_out_from_content(name, existing_content):
         return "skipped_opt_out"
-    if marker in talk_text(name):
+    if marker in existing_content:
         return "already_present"
-    token = api({"action": "query", "meta": "tokens"})["query"]["tokens"]["csrftoken"]
+
+    token = api({
+        "action": "query",
+        "meta": "tokens"
+    })["query"]["tokens"]["csrftoken"]
+
     result = api({
         "action": "edit",
         "title": f"User talk:{name}",
@@ -415,6 +559,7 @@ def post_notice(name, message, alert_id):
         "assert": "user",
         "maxlag": "5"
     }, post=True)
+
     if result.get("edit", {}).get("result") != "Success":
         raise RuntimeError(f"Edit failed: {result.get('edit')}")
     return "posted"
@@ -602,7 +747,11 @@ def main():
         state["recent_events"].extend({
             "logid": int(event["logid"]),
             "title": event.get("title", ""),
-            "timestamp": event.get("timestamp", "")
+            "account_name": account_name_from_title(event.get("title", "")),
+            "timestamp": event.get("timestamp", ""),
+            "event_type": event.get("type", ""),
+            "event_action": event.get("action", ""),
+            "log_user": event.get("user", "")
         } for event in eligible_events)
 
     prune(state)
@@ -624,7 +773,7 @@ def main():
 
     if burst or pending:
         subscribers = fetch_subscribers()
-        if subscribers and BOT_USERNAME and BOT_PASSWORD:
+        if POST_ENABLED and BOT_APPROVED and subscribers:
             login()
             print("[LOGIN] MediaWiki API login successful")
 
@@ -660,6 +809,7 @@ def main():
         "result": "alert" if burst else ("retry" if pending else "normal"),
         "new_events": len(fetched_events),
         "eligible_events": len(eligible_events),
+        "filter": "newusers/create;exclude-temporary",
         "retained_events": len(state["recent_events"])
     })
     prune(state)
