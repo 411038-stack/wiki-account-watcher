@@ -1,78 +1,6 @@
 {
-  "last_logid": 17257752,
+  "last_logid": 17257867,
   "recent_events": [
-    {
-      "logid": 17257479,
-      "title": "User:Zhouterry",
-      "account_name": "Zhouterry",
-      "timestamp": "2026-12-16T12:17:34Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zhouterry"
-    },
-    {
-      "logid": 17257504,
-      "title": "User:Zjjjjj203",
-      "account_name": "Zjjjjj203",
-      "timestamp": "2026-12-16T12:27:16Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zjjjjj203"
-    },
-    {
-      "logid": 17257509,
-      "title": "User:KakaTelnet",
-      "account_name": "KakaTelnet",
-      "timestamp": "2026-12-16T12:28:49Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "KakaTelnet"
-    },
-    {
-      "logid": 17257528,
-      "title": "User:House0521",
-      "account_name": "House0521",
-      "timestamp": "2026-12-16T12:39:44Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "House0521"
-    },
-    {
-      "logid": 17257548,
-      "title": "User:2916578500dragon",
-      "account_name": "2916578500dragon",
-      "timestamp": "2026-12-16T12:49:36Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "2916578500dragon"
-    },
-    {
-      "logid": 17257551,
-      "title": "User:RijoCho",
-      "account_name": "RijoCho",
-      "timestamp": "2026-12-16T12:49:59Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "RijoCho"
-    },
-    {
-      "logid": 17257559,
-      "title": "User:Sky20070488",
-      "account_name": "Sky20070488",
-      "timestamp": "2026-12-16T12:52:31Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Sky20070488"
-    },
-    {
-      "logid": 17257566,
-      "title": "User:Rans1m00",
-      "account_name": "Rans1m00",
-      "timestamp": "2026-12-16T12:57:39Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Rans1m00"
-    },
     {
       "logid": 17257677,
       "title": "User:我積極長大",
@@ -153,6 +81,69 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Jill dad"
+    },
+    {
+      "logid": 17257774,
+      "title": "User:Sisizdg",
+      "account_name": "Sisizdg",
+      "timestamp": "2026-12-16T13:46:47Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Sisizdg"
+    },
+    {
+      "logid": 17257805,
+      "title": "User:Lizard0305",
+      "account_name": "Lizard0305",
+      "timestamp": "2026-12-16T13:58:30Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Lizard0305"
+    },
+    {
+      "logid": 17257836,
+      "title": "User:XW193",
+      "account_name": "XW193",
+      "timestamp": "2026-12-16T14:13:16Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "XW193"
+    },
+    {
+      "logid": 17257842,
+      "title": "User:麻辣方便面",
+      "account_name": "麻辣方便面",
+      "timestamp": "2026-12-16T14:14:40Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "麻辣方便面"
+    },
+    {
+      "logid": 17257857,
+      "title": "User:謝碧雲",
+      "account_name": "謝碧雲",
+      "timestamp": "2026-12-16T14:21:48Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "謝碧雲"
+    },
+    {
+      "logid": 17257860,
+      "title": "User:Mountain climbe",
+      "account_name": "Mountain climbe",
+      "timestamp": "2026-12-16T14:22:44Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Mountain climbe"
+    },
+    {
+      "logid": 17257867,
+      "title": "User:Wangdachuidw",
+      "account_name": "Wangdachuidw",
+      "timestamp": "2026-12-16T14:27:46Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wangdachuidw"
     }
   ],
   "alerts": {
@@ -6611,22 +6602,14 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 6,
-          "last_attempt_at": "2026-12-16T13:37:25.019096+00:00",
-          "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:54 * 封鎖結束時間：2031年12月4日 (四) 02:54 您目前的IP位址為3.41.210.116。 被封鎖的位址段為3.41.210.0/24。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精"
+          "attempts": 7,
+          "last_attempt_at": "2026-12-16T14:29:53.072021+00:00",
+          "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Microsoft Datacenter * 封鎖開始時間：2026年12月3日 (四) 16:37 * 封鎖結束時間：2031年12月3日 (三) 16:37 您目前的IP位址為128.85.185.132。 被封鎖的位址段為128.85.128.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards"
         }
       }
     }
   },
   "run_history": [
-    {
-      "at": "2026-12-15T18:07:26.576378+00:00",
-      "result": "normal",
-      "new_events": 6,
-      "eligible_events": 6,
-      "filter": "newusers/create;exclude-temporary",
-      "retained_events": 6
-    },
     {
       "at": "2026-12-15T19:53:06.903232+00:00",
       "result": "normal",
@@ -6778,6 +6761,14 @@
       "eligible_events": 14,
       "filter": "newusers/create;exclude-temporary",
       "retained_events": 17
+    },
+    {
+      "at": "2026-12-16T14:29:53.441739+00:00",
+      "result": "retry",
+      "new_events": 7,
+      "eligible_events": 7,
+      "filter": "newusers/create;exclude-temporary",
+      "retained_events": 16
     }
   ],
   "legacy_v20_sent_alerts": {
