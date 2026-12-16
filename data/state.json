@@ -1,42 +1,6 @@
 {
-  "last_logid": 17257422,
+  "last_logid": 17257509,
   "recent_events": [
-    {
-      "logid": 17257033,
-      "title": "User:Thfcg",
-      "account_name": "Thfcg",
-      "timestamp": "2026-12-16T10:32:18Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Thfcg"
-    },
-    {
-      "logid": 17257057,
-      "title": "User:WangxiTajann",
-      "account_name": "WangxiTajann",
-      "timestamp": "2026-12-16T10:50:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "WangxiTajann"
-    },
-    {
-      "logid": 17257314,
-      "title": "User:AsahinaShikure",
-      "account_name": "AsahinaShikure",
-      "timestamp": "2026-12-16T11:07:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "AsahinaShikure"
-    },
-    {
-      "logid": 17257322,
-      "title": "User:張澤珣",
-      "account_name": "張澤珣",
-      "timestamp": "2026-12-16T11:09:44Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "張澤珣"
-    },
     {
       "logid": 17257339,
       "title": "User:放先生",
@@ -81,6 +45,69 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Poipit"
+    },
+    {
+      "logid": 17257441,
+      "title": "User:Qx1234",
+      "account_name": "Qx1234",
+      "timestamp": "2026-12-16T11:58:44Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Qx1234"
+    },
+    {
+      "logid": 17257452,
+      "title": "User:Cjsptv",
+      "account_name": "Cjsptv",
+      "timestamp": "2026-12-16T12:03:27Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Cjsptv"
+    },
+    {
+      "logid": 17257454,
+      "title": "User:00Rans1m",
+      "account_name": "00Rans1m",
+      "timestamp": "2026-12-16T12:03:55Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "00Rans1m"
+    },
+    {
+      "logid": 17257463,
+      "title": "User:奇襲的地正鬼",
+      "account_name": "奇襲的地正鬼",
+      "timestamp": "2026-12-16T12:07:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "奇襲的地正鬼"
+    },
+    {
+      "logid": 17257479,
+      "title": "User:Zhouterry",
+      "account_name": "Zhouterry",
+      "timestamp": "2026-12-16T12:17:34Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zhouterry"
+    },
+    {
+      "logid": 17257504,
+      "title": "User:Zjjjjj203",
+      "account_name": "Zjjjjj203",
+      "timestamp": "2026-12-16T12:27:16Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zjjjjj203"
+    },
+    {
+      "logid": 17257509,
+      "title": "User:KakaTelnet",
+      "account_name": "KakaTelnet",
+      "timestamp": "2026-12-16T12:28:49Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "KakaTelnet"
     }
   ],
   "alerts": {
@@ -6539,22 +6566,14 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 4,
-          "last_attempt_at": "2026-12-16T11:49:33.500170+00:00",
-          "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月3日 (四) 21:09 * 封鎖結束時間：2031年12月3日 (三) 21:09 您目前的IP位址為20.246.62.179。 被封鎖的位址段為20.246.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖"
+          "attempts": 5,
+          "last_attempt_at": "2026-12-16T12:34:01.191920+00:00",
+          "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月3日 (四) 18:27 * 封鎖結束時間：2031年12月3日 (三) 18:27 您目前的IP位址為172.182.195.39。 被封鎖的位址段為172.182.0.0/16。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員"
         }
       }
     }
   },
   "run_history": [
-    {
-      "at": "2026-12-15T14:56:01.439290+00:00",
-      "result": "normal",
-      "new_events": 26,
-      "eligible_events": 26,
-      "filter": "newusers/create;exclude-temporary",
-      "retained_events": 19
-    },
     {
       "at": "2026-12-15T16:41:56.146002+00:00",
       "result": "normal",
@@ -6706,6 +6725,14 @@
       "eligible_events": 7,
       "filter": "newusers/create;exclude-temporary",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-16T12:34:01.654116+00:00",
+      "result": "retry",
+      "new_events": 7,
+      "eligible_events": 7,
+      "filter": "newusers/create;exclude-temporary",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
