@@ -1,42 +1,6 @@
 {
-  "last_logid": 17258456,
+  "last_logid": 17258511,
   "recent_events": [
-    {
-      "logid": 17258380,
-      "title": "User:M280777617",
-      "account_name": "M280777617",
-      "timestamp": "2026-12-16T18:26:29Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "M280777617"
-    },
-    {
-      "logid": 17258395,
-      "title": "User:Anchen1003",
-      "account_name": "Anchen1003",
-      "timestamp": "2026-12-16T18:37:58Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Anchen1003"
-    },
-    {
-      "logid": 17258413,
-      "title": "User:Wlin1030016",
-      "account_name": "Wlin1030016",
-      "timestamp": "2026-12-16T18:53:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wlin1030016"
-    },
-    {
-      "logid": 17258419,
-      "title": "User:小宸0525",
-      "account_name": "小宸0525",
-      "timestamp": "2026-12-16T18:55:32Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "小宸0525"
-    },
     {
       "logid": 17258456,
       "title": "User:NKMSD",
@@ -45,6 +9,33 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "NKMSD"
+    },
+    {
+      "logid": 17258487,
+      "title": "User:黃禹苮",
+      "account_name": "黃禹苮",
+      "timestamp": "2026-12-16T19:55:06Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "黃禹苮"
+    },
+    {
+      "logid": 17258498,
+      "title": "User:GeYj",
+      "account_name": "GeYj",
+      "timestamp": "2026-12-16T20:03:10Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "GeYj"
+    },
+    {
+      "logid": 17258511,
+      "title": "User:Edwardtumps",
+      "account_name": "Edwardtumps",
+      "timestamp": "2026-12-16T20:12:02Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Edwardtumps"
     }
   ],
   "alerts": {
@@ -6503,22 +6494,14 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 14,
-          "last_attempt_at": "2026-12-16T19:46:13.911479+00:00",
-          "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:58 * 封鎖結束時間：2031年12月4日 (四) 02:58 您目前的IP位址為40.75.154.68。 被封鎖的位址段為40.75.128.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖"
+          "attempts": 15,
+          "last_attempt_at": "2026-12-16T20:22:35.474664+00:00",
+          "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月3日 (四) 18:27 * 封鎖結束時間：2031年12月3日 (三) 18:27 您目前的IP位址為172.200.166.201。 被封鎖的位址段為172.200.0.0/16。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管"
         }
       }
     }
   },
   "run_history": [
-    {
-      "at": "2026-12-16T03:46:02.376275+00:00",
-      "result": "normal",
-      "new_events": 8,
-      "eligible_events": 8,
-      "filter": "newusers/create;exclude-temporary",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-16T04:30:47.813645+00:00",
       "result": "normal",
@@ -6670,6 +6653,14 @@
       "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "retained_events": 5
+    },
+    {
+      "at": "2026-12-16T20:22:35.886244+00:00",
+      "result": "retry",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "retained_events": 4
     }
   ],
   "legacy_v20_sent_alerts": {
