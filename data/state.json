@@ -1,123 +1,6 @@
 {
-  "last_logid": 17256943,
+  "last_logid": 17257057,
   "recent_events": [
-    {
-      "logid": 17256489,
-      "title": "User:Chenqingzu",
-      "account_name": "Chenqingzu",
-      "timestamp": "2026-12-16T08:38:11Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Chenqingzu"
-    },
-    {
-      "logid": 17256499,
-      "title": "User:Guixiajiao88",
-      "account_name": "Guixiajiao88",
-      "timestamp": "2026-12-16T08:43:51Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Guixiajiao88"
-    },
-    {
-      "logid": 17256502,
-      "title": "User:Rans1m666",
-      "account_name": "Rans1m666",
-      "timestamp": "2026-12-16T08:44:52Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Rans1m666"
-    },
-    {
-      "logid": 17256526,
-      "title": "User:AiXiICEY",
-      "account_name": "AiXiICEY",
-      "timestamp": "2026-12-16T08:56:35Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "AiXiICEY"
-    },
-    {
-      "logid": 17256528,
-      "title": "User:李振鹏鹏鹏",
-      "account_name": "李振鹏鹏鹏",
-      "timestamp": "2026-12-16T08:56:36Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "李振鹏鹏鹏"
-    },
-    {
-      "logid": 17256530,
-      "title": "User:霹缇拓",
-      "account_name": "霹缇拓",
-      "timestamp": "2026-12-16T08:56:43Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "霹缇拓"
-    },
-    {
-      "logid": 17256533,
-      "title": "User:Lcc8978524",
-      "account_name": "Lcc8978524",
-      "timestamp": "2026-12-16T08:59:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Lcc8978524"
-    },
-    {
-      "logid": 17256543,
-      "title": "User:Yimail",
-      "account_name": "Yimail",
-      "timestamp": "2026-12-16T09:01:46Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yimail"
-    },
-    {
-      "logid": 17256568,
-      "title": "User:王貴玄",
-      "account_name": "王貴玄",
-      "timestamp": "2026-12-16T09:06:07Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "王貴玄"
-    },
-    {
-      "logid": 17256598,
-      "title": "User:坤吧",
-      "account_name": "坤吧",
-      "timestamp": "2026-12-16T09:09:47Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "坤吧"
-    },
-    {
-      "logid": 17256640,
-      "title": "User:賴闕德",
-      "account_name": "賴闕德",
-      "timestamp": "2026-12-16T09:15:27Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "賴闕德"
-    },
-    {
-      "logid": 17256727,
-      "title": "User:Wowlili",
-      "account_name": "Wowlili",
-      "timestamp": "2026-12-16T09:28:37Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wowlili"
-    },
-    {
-      "logid": 17256770,
-      "title": "User:Ken1110",
-      "account_name": "Ken1110",
-      "timestamp": "2026-12-16T09:33:47Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ken1110"
-    },
     {
       "logid": 17256779,
       "title": "User:GunnerAyri",
@@ -180,6 +63,96 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "戴小萍"
+    },
+    {
+      "logid": 17256956,
+      "title": "User:Qqcxz",
+      "account_name": "Qqcxz",
+      "timestamp": "2026-12-16T09:57:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Qqcxz"
+    },
+    {
+      "logid": 17256976,
+      "title": "User:Chloe Shao",
+      "account_name": "Chloe Shao",
+      "timestamp": "2026-12-16T10:02:08Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Chloe Shao"
+    },
+    {
+      "logid": 17256995,
+      "title": "User:PRC Press",
+      "account_name": "PRC Press",
+      "timestamp": "2026-12-16T10:08:15Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "PRC Press"
+    },
+    {
+      "logid": 17257002,
+      "title": "User:Umbra12309",
+      "account_name": "Umbra12309",
+      "timestamp": "2026-12-16T10:10:43Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Umbra12309"
+    },
+    {
+      "logid": 17257005,
+      "title": "User:Lqm090514",
+      "account_name": "Lqm090514",
+      "timestamp": "2026-12-16T10:15:02Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Lqm090514"
+    },
+    {
+      "logid": 17257011,
+      "title": "User:Vera Hong",
+      "account_name": "Vera Hong",
+      "timestamp": "2026-12-16T10:19:18Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Vera Hong"
+    },
+    {
+      "logid": 17257014,
+      "title": "User:Dobababaaa",
+      "account_name": "Dobababaaa",
+      "timestamp": "2026-12-16T10:20:14Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Dobababaaa"
+    },
+    {
+      "logid": 17257026,
+      "title": "User:Xiangyuyou",
+      "account_name": "Xiangyuyou",
+      "timestamp": "2026-12-16T10:23:47Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Xiangyuyou"
+    },
+    {
+      "logid": 17257033,
+      "title": "User:Thfcg",
+      "account_name": "Thfcg",
+      "timestamp": "2026-12-16T10:32:18Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Thfcg"
+    },
+    {
+      "logid": 17257057,
+      "title": "User:WangxiTajann",
+      "account_name": "WangxiTajann",
+      "timestamp": "2026-12-16T10:50:06Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "WangxiTajann"
     }
   ],
   "alerts": {
@@ -6638,22 +6611,14 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 2,
-          "last_attempt_at": "2026-12-16T09:55:58.959378+00:00",
-          "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月3日 (四) 17:33 * 封鎖結束時間：2031年12月3日 (三) 17:33 您目前的IP位址為145.132.100.176。 被封鎖的位址段為145.132.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管"
+          "attempts": 3,
+          "last_attempt_at": "2026-12-16T10:54:01.069757+00:00",
+          "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:54 * 封鎖結束時間：2031年12月4日 (四) 02:54 您目前的IP位址為3.42.157.173。 被封鎖的位址段為3.42.157.0/24。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精"
         }
       }
     }
   },
   "run_history": [
-    {
-      "at": "2026-12-15T11:13:33.769697+00:00",
-      "result": "normal",
-      "new_events": 10,
-      "eligible_events": 10,
-      "filter": "newusers/create;exclude-temporary",
-      "retained_events": 8
-    },
     {
       "at": "2026-12-15T12:54:39.599596+00:00",
       "result": "normal",
@@ -6805,6 +6770,14 @@
       "eligible_events": 14,
       "filter": "newusers/create;exclude-temporary",
       "retained_events": 20
+    },
+    {
+      "at": "2026-12-16T10:54:01.555287+00:00",
+      "result": "retry",
+      "new_events": 10,
+      "eligible_events": 10,
+      "filter": "newusers/create;exclude-temporary",
+      "retained_events": 17
     }
   ],
   "legacy_v20_sent_alerts": {
