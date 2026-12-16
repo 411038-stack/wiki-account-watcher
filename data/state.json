@@ -1,87 +1,6 @@
 {
-  "last_logid": 17258007,
+  "last_logid": 17258103,
   "recent_events": [
-    {
-      "logid": 17257836,
-      "title": "User:XW193",
-      "account_name": "XW193",
-      "timestamp": "2026-12-16T14:13:16Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "XW193"
-    },
-    {
-      "logid": 17257842,
-      "title": "User:麻辣方便面",
-      "account_name": "麻辣方便面",
-      "timestamp": "2026-12-16T14:14:40Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "麻辣方便面"
-    },
-    {
-      "logid": 17257857,
-      "title": "User:謝碧雲",
-      "account_name": "謝碧雲",
-      "timestamp": "2026-12-16T14:21:48Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "謝碧雲"
-    },
-    {
-      "logid": 17257860,
-      "title": "User:Mountain climbe",
-      "account_name": "Mountain climbe",
-      "timestamp": "2026-12-16T14:22:44Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Mountain climbe"
-    },
-    {
-      "logid": 17257867,
-      "title": "User:Wangdachuidw",
-      "account_name": "Wangdachuidw",
-      "timestamp": "2026-12-16T14:27:46Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wangdachuidw"
-    },
-    {
-      "logid": 17257871,
-      "title": "User:四叶4页",
-      "account_name": "四叶4页",
-      "timestamp": "2026-12-16T14:30:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "四叶4页"
-    },
-    {
-      "logid": 17257875,
-      "title": "User:孔乐乐",
-      "account_name": "孔乐乐",
-      "timestamp": "2026-12-16T14:30:41Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "孔乐乐"
-    },
-    {
-      "logid": 17257879,
-      "title": "User:Suuuuundandmoooooon",
-      "account_name": "Suuuuundandmoooooon",
-      "timestamp": "2026-12-16T14:32:29Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Suuuuundandmoooooon"
-    },
-    {
-      "logid": 17257886,
-      "title": "User:想入非飛",
-      "account_name": "想入非飛",
-      "timestamp": "2026-12-16T14:36:10Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "想入非飛"
-    },
     {
       "logid": 17257919,
       "title": "User:Belin0422",
@@ -162,6 +81,60 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Qj2531899786"
+    },
+    {
+      "logid": 17258024,
+      "title": "User:Joey9494",
+      "account_name": "Joey9494",
+      "timestamp": "2026-12-16T15:26:10Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Joey9494"
+    },
+    {
+      "logid": 17258040,
+      "title": "User:Aoilan",
+      "account_name": "Aoilan",
+      "timestamp": "2026-12-16T15:34:34Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Aoilan"
+    },
+    {
+      "logid": 17258042,
+      "title": "User:VacheronWang991028",
+      "account_name": "VacheronWang991028",
+      "timestamp": "2026-12-16T15:34:37Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "VacheronWang991028"
+    },
+    {
+      "logid": 17258055,
+      "title": "User:Uvec·",
+      "account_name": "Uvec·",
+      "timestamp": "2026-12-16T15:40:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Uvec·"
+    },
+    {
+      "logid": 17258066,
+      "title": "User:Dlhr052123",
+      "account_name": "Dlhr052123",
+      "timestamp": "2026-12-16T15:46:11Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Dlhr052123"
+    },
+    {
+      "logid": 17258103,
+      "title": "User:Zhongbingyi",
+      "account_name": "Zhongbingyi",
+      "timestamp": "2026-12-16T15:58:59Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zhongbingyi"
     }
   ],
   "alerts": {
@@ -6620,22 +6593,14 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 8,
-          "last_attempt_at": "2026-12-16T15:21:23.946196+00:00",
-          "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:54 * 封鎖結束時間：2031年12月4日 (四) 02:54 您目前的IP位址為3.42.157.192。 被封鎖的位址段為3.42.157.0/24。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精"
+          "attempts": 9,
+          "last_attempt_at": "2026-12-16T16:04:44.048769+00:00",
+          "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月3日 (四) 18:39 * 封鎖結束時間：2031年12月3日 (三) 18:39 您目前的IP位址為20.12.244.200。 被封鎖的位址段為20.12.128.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封"
         }
       }
     }
   },
   "run_history": [
-    {
-      "at": "2026-12-15T21:15:38.975422+00:00",
-      "result": "normal",
-      "new_events": 6,
-      "eligible_events": 6,
-      "filter": "newusers/create;exclude-temporary",
-      "retained_events": 6
-    },
     {
       "at": "2026-12-15T22:41:37.770306+00:00",
       "result": "normal",
@@ -6787,6 +6752,14 @@
       "eligible_events": 13,
       "filter": "newusers/create;exclude-temporary",
       "retained_events": 18
+    },
+    {
+      "at": "2026-12-16T16:04:44.389581+00:00",
+      "result": "retry",
+      "new_events": 6,
+      "eligible_events": 6,
+      "filter": "newusers/create;exclude-temporary",
+      "retained_events": 15
     }
   ],
   "legacy_v20_sent_alerts": {
