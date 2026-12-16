@@ -1,69 +1,6 @@
 {
-  "last_logid": 17247895,
+  "last_logid": 17247991,
   "recent_events": [
-    {
-      "logid": 17247795,
-      "title": "User:Hslhsl520",
-      "account_name": "Hslhsl520",
-      "timestamp": "2026-12-16T03:12:04Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Hslhsl520"
-    },
-    {
-      "logid": 17247804,
-      "title": "User:Wanghuaizhi",
-      "account_name": "Wanghuaizhi",
-      "timestamp": "2026-12-16T03:17:07Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wanghuaizhi"
-    },
-    {
-      "logid": 17247811,
-      "title": "User:Mary3083666",
-      "account_name": "Mary3083666",
-      "timestamp": "2026-12-16T03:24:28Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Mary3083666"
-    },
-    {
-      "logid": 17247830,
-      "title": "User:波士",
-      "account_name": "波士",
-      "timestamp": "2026-12-16T03:37:07Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "波士"
-    },
-    {
-      "logid": 17247839,
-      "title": "User:AuA uAu tA u tA uAA",
-      "account_name": "AuA uAu tA u tA uAA",
-      "timestamp": "2026-12-16T03:45:56Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "AuA uAu tA u tA uAA"
-    },
-    {
-      "logid": 17247842,
-      "title": "User:Sasaaa11",
-      "account_name": "Sasaaa11",
-      "timestamp": "2026-12-16T03:47:23Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Sasaaa11"
-    },
-    {
-      "logid": 17247851,
-      "title": "User:MTZ9veiS",
-      "account_name": "MTZ9veiS",
-      "timestamp": "2026-12-16T03:53:08Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "MTZ9veiS"
-    },
     {
       "logid": 17247895,
       "title": "User:Iifesize",
@@ -72,6 +9,69 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Iifesize"
+    },
+    {
+      "logid": 17247924,
+      "title": "User:Hyman Leslie",
+      "account_name": "Hyman Leslie",
+      "timestamp": "2026-12-16T04:39:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Hyman Leslie"
+    },
+    {
+      "logid": 17247928,
+      "title": "User:TankskiShieh",
+      "account_name": "TankskiShieh",
+      "timestamp": "2026-12-16T04:41:50Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "TankskiShieh"
+    },
+    {
+      "logid": 17247943,
+      "title": "User:Star0Bird",
+      "account_name": "Star0Bird",
+      "timestamp": "2026-12-16T04:54:16Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Star0Bird"
+    },
+    {
+      "logid": 17247959,
+      "title": "User:Bg1111",
+      "account_name": "Bg1111",
+      "timestamp": "2026-12-16T04:59:58Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Bg1111"
+    },
+    {
+      "logid": 17247982,
+      "title": "User:Color Shards",
+      "account_name": "Color Shards",
+      "timestamp": "2026-12-16T05:09:31Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Color Shards"
+    },
+    {
+      "logid": 17247987,
+      "title": "User:SbChatgpt",
+      "account_name": "SbChatgpt",
+      "timestamp": "2026-12-16T05:12:09Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "SbChatgpt"
+    },
+    {
+      "logid": 17247991,
+      "title": "User:GghhGas",
+      "account_name": "GghhGas",
+      "timestamp": "2026-12-16T05:16:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "GghhGas"
     }
   ],
   "alerts": {
@@ -6748,12 +6748,6 @@
   },
   "run_history": [
     {
-      "at": "2026-12-15T05:54:43.698081+00:00",
-      "result": "alert",
-      "new_events": 9,
-      "retained_events": 48
-    },
-    {
       "at": "2026-12-15T06:41:09.326262+00:00",
       "result": "alert",
       "new_events": 43,
@@ -6899,6 +6893,14 @@
       "result": "normal",
       "new_events": 3,
       "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "retained_events": 8
+    },
+    {
+      "at": "2026-12-16T05:17:45.021770+00:00",
+      "result": "normal",
+      "new_events": 7,
+      "eligible_events": 7,
       "filter": "newusers/create;exclude-temporary",
       "retained_events": 8
     }
