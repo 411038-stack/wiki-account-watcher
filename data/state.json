@@ -1,24 +1,6 @@
 {
-  "last_logid": 17258691,
+  "last_logid": 17258733,
   "recent_events": [
-    {
-      "logid": 17258636,
-      "title": "User:DickYang",
-      "account_name": "DickYang",
-      "timestamp": "2026-12-16T22:12:50Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "DickYang"
-    },
-    {
-      "logid": 17258638,
-      "title": "User:Gesgtefh",
-      "account_name": "Gesgtefh",
-      "timestamp": "2026-12-16T22:13:12Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Gesgtefh"
-    },
     {
       "logid": 17258675,
       "title": "User:Gck812",
@@ -36,6 +18,24 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Topk1d4rl"
+    },
+    {
+      "logid": 17258696,
+      "title": "User:Oxide518118",
+      "account_name": "Oxide518118",
+      "timestamp": "2026-12-16T23:20:03Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Oxide518118"
+    },
+    {
+      "logid": 17258733,
+      "title": "User:李茂招",
+      "account_name": "李茂招",
+      "timestamp": "2026-12-16T23:51:05Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "李茂招"
     }
   ],
   "alerts": {
@@ -6494,22 +6494,14 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 19,
-          "last_attempt_at": "2026-12-16T23:17:55.351134+00:00",
-          "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月3日 (四) 21:06 * 封鎖結束時間：2031年12月3日 (三) 21:06 您目前的IP位址為20.168.110.25。 被封鎖的位址段為20.168.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖"
+          "attempts": 20,
+          "last_attempt_at": "2026-12-16T23:53:11.885630+00:00",
+          "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月3日 (四) 21:09 * 封鎖結束時間：2031年12月3日 (三) 21:09 您目前的IP位址為20.246.63.247。 被封鎖的位址段為20.246.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖"
         }
       }
     }
   },
   "run_history": [
-    {
-      "at": "2026-12-16T07:59:36.438120+00:00",
-      "result": "normal",
-      "new_events": 16,
-      "eligible_events": 16,
-      "filter": "newusers/create;exclude-temporary",
-      "retained_events": 19
-    },
     {
       "at": "2026-12-16T08:58:53.502295+00:00",
       "result": "alert",
@@ -6656,6 +6648,14 @@
     },
     {
       "at": "2026-12-16T23:17:55.799560+00:00",
+      "result": "retry",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "retained_events": 4
+    },
+    {
+      "at": "2026-12-16T23:53:12.321733+00:00",
       "result": "retry",
       "new_events": 2,
       "eligible_events": 2,
