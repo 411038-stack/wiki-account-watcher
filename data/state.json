@@ -1,78 +1,6 @@
 {
-  "last_logid": 17258269,
+  "last_logid": 17258341,
   "recent_events": [
-    {
-      "logid": 17258142,
-      "title": "User:陳文940309",
-      "account_name": "陳文940309",
-      "timestamp": "2026-12-16T16:11:11Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "陳文940309"
-    },
-    {
-      "logid": 17258147,
-      "title": "User:Xuning1982",
-      "account_name": "Xuning1982",
-      "timestamp": "2026-12-16T16:11:31Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Xuning1982"
-    },
-    {
-      "logid": 17258158,
-      "title": "User:Mzdws",
-      "account_name": "Mzdws",
-      "timestamp": "2026-12-16T16:17:50Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Mzdws"
-    },
-    {
-      "logid": 17258183,
-      "title": "User:Nangongyep",
-      "account_name": "Nangongyep",
-      "timestamp": "2026-12-16T16:28:59Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Nangongyep"
-    },
-    {
-      "logid": 17258187,
-      "title": "User:Geatnrsk",
-      "account_name": "Geatnrsk",
-      "timestamp": "2026-12-16T16:29:59Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Geatnrsk"
-    },
-    {
-      "logid": 17258195,
-      "title": "User:ONSHOP",
-      "account_name": "ONSHOP",
-      "timestamp": "2026-12-16T16:33:48Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "ONSHOP"
-    },
-    {
-      "logid": 17258203,
-      "title": "User:ChanElvisChan",
-      "account_name": "ChanElvisChan",
-      "timestamp": "2026-12-16T16:39:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "ChanElvisChan"
-    },
-    {
-      "logid": 17258210,
-      "title": "User:Leonsic14",
-      "account_name": "Leonsic14",
-      "timestamp": "2026-12-16T16:41:39Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Leonsic14"
-    },
     {
       "logid": 17258234,
       "title": "User:王妍琪",
@@ -108,6 +36,51 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Barry wang1"
+    },
+    {
+      "logid": 17258286,
+      "title": "User:Guojj",
+      "account_name": "Guojj",
+      "timestamp": "2026-12-16T17:27:50Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Guojj"
+    },
+    {
+      "logid": 17258289,
+      "title": "User:SheYueGuJiu",
+      "account_name": "SheYueGuJiu",
+      "timestamp": "2026-12-16T17:29:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "SheYueGuJiu"
+    },
+    {
+      "logid": 17258324,
+      "title": "User:Bbg0926",
+      "account_name": "Bbg0926",
+      "timestamp": "2026-12-16T17:51:58Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Bbg0926"
+    },
+    {
+      "logid": 17258327,
+      "title": "User:Oliverchen5000",
+      "account_name": "Oliverchen5000",
+      "timestamp": "2026-12-16T17:52:30Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Oliverchen5000"
+    },
+    {
+      "logid": 17258341,
+      "title": "User:Kaopu1995",
+      "account_name": "Kaopu1995",
+      "timestamp": "2026-12-16T17:57:25Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Kaopu1995"
     }
   ],
   "alerts": {
@@ -6566,22 +6539,14 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 11,
-          "last_attempt_at": "2026-12-16T17:24:00.865768+00:00",
-          "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:54 * 封鎖結束時間：2031年12月4日 (四) 02:54 您目前的IP位址為3.42.157.144。 被封鎖的位址段為3.42.157.0/24。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精"
+          "attempts": 12,
+          "last_attempt_at": "2026-12-16T18:11:48.119209+00:00",
+          "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:54 * 封鎖結束時間：2031年12月4日 (四) 02:54 您目前的IP位址為3.42.157.174。 被封鎖的位址段為3.42.157.0/24。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精"
         }
       }
     }
   },
   "run_history": [
-    {
-      "at": "2026-12-16T01:17:52.417742+00:00",
-      "result": "normal",
-      "new_events": 5,
-      "eligible_events": 5,
-      "filter": "newusers/create;exclude-temporary",
-      "retained_events": 5
-    },
     {
       "at": "2026-12-16T02:14:28.072229+00:00",
       "result": "normal",
@@ -6733,6 +6698,14 @@
       "eligible_events": 4,
       "filter": "newusers/create;exclude-temporary",
       "retained_events": 12
+    },
+    {
+      "at": "2026-12-16T18:11:48.579040+00:00",
+      "result": "retry",
+      "new_events": 5,
+      "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
