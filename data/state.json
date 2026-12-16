@@ -1,42 +1,6 @@
 {
-  "last_logid": 17247753,
+  "last_logid": 17247839,
   "recent_events": [
-    {
-      "logid": 17247603,
-      "title": "User:Marco113322",
-      "account_name": "Marco113322",
-      "timestamp": "2026-12-16T01:43:58Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Marco113322"
-    },
-    {
-      "logid": 17247660,
-      "title": "User:Zxcv145679",
-      "account_name": "Zxcv145679",
-      "timestamp": "2026-12-16T02:14:29Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zxcv145679"
-    },
-    {
-      "logid": 17247698,
-      "title": "User:St4rcld",
-      "account_name": "St4rcld",
-      "timestamp": "2026-12-16T02:22:20Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "St4rcld"
-    },
-    {
-      "logid": 17247715,
-      "title": "User:GG FACB",
-      "account_name": "GG FACB",
-      "timestamp": "2026-12-16T02:25:14Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "GG FACB"
-    },
     {
       "logid": 17247721,
       "title": "User:Halfofit",
@@ -63,6 +27,78 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Shangqi0318"
+    },
+    {
+      "logid": 17247778,
+      "title": "User:Turtleswanteatgay",
+      "account_name": "Turtleswanteatgay",
+      "timestamp": "2026-12-16T03:04:39Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Turtleswanteatgay"
+    },
+    {
+      "logid": 17247785,
+      "title": "User:W2gmedia",
+      "account_name": "W2gmedia",
+      "timestamp": "2026-12-16T03:06:55Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "W2gmedia"
+    },
+    {
+      "logid": 17247789,
+      "title": "User:Anodeslime",
+      "account_name": "Anodeslime",
+      "timestamp": "2026-12-16T03:08:25Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Anodeslime"
+    },
+    {
+      "logid": 17247795,
+      "title": "User:Hslhsl520",
+      "account_name": "Hslhsl520",
+      "timestamp": "2026-12-16T03:12:04Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Hslhsl520"
+    },
+    {
+      "logid": 17247804,
+      "title": "User:Wanghuaizhi",
+      "account_name": "Wanghuaizhi",
+      "timestamp": "2026-12-16T03:17:07Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wanghuaizhi"
+    },
+    {
+      "logid": 17247811,
+      "title": "User:Mary3083666",
+      "account_name": "Mary3083666",
+      "timestamp": "2026-12-16T03:24:28Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Mary3083666"
+    },
+    {
+      "logid": 17247830,
+      "title": "User:波士",
+      "account_name": "波士",
+      "timestamp": "2026-12-16T03:37:07Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "波士"
+    },
+    {
+      "logid": 17247839,
+      "title": "User:AuA uAu tA u tA uAA",
+      "account_name": "AuA uAu tA u tA uAA",
+      "timestamp": "2026-12-16T03:45:56Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "AuA uAu tA u tA uAA"
     }
   ],
   "alerts": {
@@ -6825,12 +6861,6 @@
   },
   "run_history": [
     {
-      "at": "2026-12-15T05:36:51.237082+00:00",
-      "result": "alert",
-      "new_events": 808,
-      "retained_events": 53
-    },
-    {
       "at": "2026-12-15T05:42:25.426056+00:00",
       "result": "alert",
       "new_events": 3,
@@ -6974,6 +7004,14 @@
       "eligible_events": 6,
       "filter": "newusers/create;exclude-temporary",
       "retained_events": 7
+    },
+    {
+      "at": "2026-12-16T03:46:02.376275+00:00",
+      "result": "normal",
+      "new_events": 8,
+      "eligible_events": 8,
+      "filter": "newusers/create;exclude-temporary",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
