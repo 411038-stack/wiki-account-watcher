@@ -1,60 +1,6 @@
 {
-  "last_logid": 17247839,
+  "last_logid": 17247895,
   "recent_events": [
-    {
-      "logid": 17247721,
-      "title": "User:Halfofit",
-      "account_name": "Halfofit",
-      "timestamp": "2026-12-16T02:27:26Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Halfofit"
-    },
-    {
-      "logid": 17247740,
-      "title": "User:Sean071231",
-      "account_name": "Sean071231",
-      "timestamp": "2026-12-16T02:34:50Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Sean071231"
-    },
-    {
-      "logid": 17247753,
-      "title": "User:Shangqi0318",
-      "account_name": "Shangqi0318",
-      "timestamp": "2026-12-16T02:44:31Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Shangqi0318"
-    },
-    {
-      "logid": 17247778,
-      "title": "User:Turtleswanteatgay",
-      "account_name": "Turtleswanteatgay",
-      "timestamp": "2026-12-16T03:04:39Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Turtleswanteatgay"
-    },
-    {
-      "logid": 17247785,
-      "title": "User:W2gmedia",
-      "account_name": "W2gmedia",
-      "timestamp": "2026-12-16T03:06:55Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "W2gmedia"
-    },
-    {
-      "logid": 17247789,
-      "title": "User:Anodeslime",
-      "account_name": "Anodeslime",
-      "timestamp": "2026-12-16T03:08:25Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Anodeslime"
-    },
     {
       "logid": 17247795,
       "title": "User:Hslhsl520",
@@ -99,95 +45,36 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "AuA uAu tA u tA uAA"
+    },
+    {
+      "logid": 17247842,
+      "title": "User:Sasaaa11",
+      "account_name": "Sasaaa11",
+      "timestamp": "2026-12-16T03:47:23Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Sasaaa11"
+    },
+    {
+      "logid": 17247851,
+      "title": "User:MTZ9veiS",
+      "account_name": "MTZ9veiS",
+      "timestamp": "2026-12-16T03:53:08Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "MTZ9veiS"
+    },
+    {
+      "logid": 17247895,
+      "title": "User:Iifesize",
+      "account_name": "Iifesize",
+      "timestamp": "2026-12-16T04:25:20Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Iifesize"
     }
   ],
   "alerts": {
-    "722e9c68e4d2a23b9d0f8d1b": {
-      "created_at": "2026-12-09T04:09:53.214909+00:00",
-      "event_ids": [
-        17221485,
-        17221486,
-        17221487,
-        17221488,
-        17221489,
-        17221490,
-        17221491,
-        17221492,
-        17221493,
-        17221495,
-        17221496
-      ],
-      "event_count": 11,
-      "events": [
-        {
-          "logid": 17221485,
-          "title": "User:Nonchalantnoob",
-          "timestamp": "2026-12-09T03:43:25Z"
-        },
-        {
-          "logid": 17221486,
-          "title": "User:Kastrophony",
-          "timestamp": "2026-12-09T03:43:46Z"
-        },
-        {
-          "logid": 17221487,
-          "title": "User:Amirhossein Falahi 1389uu",
-          "timestamp": "2026-12-09T03:45:46Z"
-        },
-        {
-          "logid": 17221488,
-          "title": "User:~2026-64410-63",
-          "timestamp": "2026-12-09T03:45:51Z"
-        },
-        {
-          "logid": 17221489,
-          "title": "User:~2026-64189-71",
-          "timestamp": "2026-12-09T03:47:35Z"
-        },
-        {
-          "logid": 17221490,
-          "title": "User:Frakkman",
-          "timestamp": "2026-12-09T03:47:44Z"
-        },
-        {
-          "logid": 17221491,
-          "title": "User:~2026-64254-20",
-          "timestamp": "2026-12-09T03:49:56Z"
-        },
-        {
-          "logid": 17221492,
-          "title": "User:Hristiyan v",
-          "timestamp": "2026-12-09T03:50:05Z"
-        },
-        {
-          "logid": 17221493,
-          "title": "User:SpongeChris SquareBall",
-          "timestamp": "2026-12-09T03:51:11Z"
-        },
-        {
-          "logid": 17221495,
-          "title": "User:Lethal lava land",
-          "timestamp": "2026-12-09T03:52:10Z"
-        },
-        {
-          "logid": 17221496,
-          "title": "User:Tetelle88",
-          "timestamp": "2026-12-09T03:53:21Z"
-        }
-      ],
-      "recipients": {
-        "就是一隻狐狸": {
-          "level": "all",
-          "status": "previewed",
-          "attempts": 74,
-          "last_preview_at": "2026-12-10T05:42:55.491287+00:00",
-          "last_attempt_at": "2026-12-15T06:40:37.048386+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月3日 (四) 18:39 * 封鎖結束時間：2031年12月3日 (三) 18:39 您目前的IP位址為20.118.239.149。 被封鎖的位址段為20.118.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈",
-          "previewed_at": "2026-12-15T06:44:57.815849+00:00",
-          "migration_note": "Not published: legacy events were not filtered by the 2.2 criteria."
-        }
-      }
-    },
     "c3b54207f41f01ceae2722eb": {
       "created_at": "2026-12-09T05:40:50.613684+00:00",
       "event_ids": [
@@ -6861,12 +6748,6 @@
   },
   "run_history": [
     {
-      "at": "2026-12-15T05:42:25.426056+00:00",
-      "result": "alert",
-      "new_events": 3,
-      "retained_events": 51
-    },
-    {
       "at": "2026-12-15T05:54:43.698081+00:00",
       "result": "alert",
       "new_events": 9,
@@ -7012,6 +6893,14 @@
       "eligible_events": 8,
       "filter": "newusers/create;exclude-temporary",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-16T04:30:47.813645+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "retained_events": 8
     }
   ],
   "legacy_v20_sent_alerts": {
