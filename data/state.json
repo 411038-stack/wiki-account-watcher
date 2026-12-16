@@ -1,15 +1,6 @@
 {
-  "last_logid": 17258596,
+  "last_logid": 17258638,
   "recent_events": [
-    {
-      "logid": 17258585,
-      "title": "User:Yyq911004",
-      "account_name": "Yyq911004",
-      "timestamp": "2026-12-16T21:17:52Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yyq911004"
-    },
     {
       "logid": 17258596,
       "title": "User:陶晶瑩太糟糕了",
@@ -18,6 +9,24 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "陶晶瑩太糟糕了"
+    },
+    {
+      "logid": 17258636,
+      "title": "User:DickYang",
+      "account_name": "DickYang",
+      "timestamp": "2026-12-16T22:12:50Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "DickYang"
+    },
+    {
+      "logid": 17258638,
+      "title": "User:Gesgtefh",
+      "account_name": "Gesgtefh",
+      "timestamp": "2026-12-16T22:13:12Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Gesgtefh"
     }
   ],
   "alerts": {
@@ -6476,22 +6485,14 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 17,
-          "last_attempt_at": "2026-12-16T21:58:49.589352+00:00",
-          "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.65.227.99。 被封鎖的位址段為20.65.128.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖"
+          "attempts": 18,
+          "last_attempt_at": "2026-12-16T22:39:20.938102+00:00",
+          "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:54 * 封鎖結束時間：2031年12月4日 (四) 02:54 您目前的IP位址為3.42.157.17。 被封鎖的位址段為3.42.157.0/24。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈"
         }
       }
     }
   },
   "run_history": [
-    {
-      "at": "2026-12-16T05:59:29.878254+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "retained_events": 8
-    },
     {
       "at": "2026-12-16T06:57:18.128717+00:00",
       "result": "normal",
@@ -6643,6 +6644,14 @@
       "eligible_events": 2,
       "filter": "newusers/create;exclude-temporary",
       "retained_events": 2
+    },
+    {
+      "at": "2026-12-16T22:39:21.440413+00:00",
+      "result": "retry",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "retained_events": 3
     }
   ],
   "legacy_v20_sent_alerts": {
