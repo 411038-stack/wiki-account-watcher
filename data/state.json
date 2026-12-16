@@ -1,15 +1,6 @@
 {
-  "last_logid": 17247991,
+  "last_logid": 17247995,
   "recent_events": [
-    {
-      "logid": 17247895,
-      "title": "User:Iifesize",
-      "account_name": "Iifesize",
-      "timestamp": "2026-12-16T04:25:20Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Iifesize"
-    },
     {
       "logid": 17247924,
       "title": "User:Hyman Leslie",
@@ -72,89 +63,18 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "GghhGas"
+    },
+    {
+      "logid": 17247995,
+      "title": "User:九龍城寨輝哥",
+      "account_name": "九龍城寨輝哥",
+      "timestamp": "2026-12-16T05:19:04Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "九龍城寨輝哥"
     }
   ],
   "alerts": {
-    "c3b54207f41f01ceae2722eb": {
-      "created_at": "2026-12-09T05:40:50.613684+00:00",
-      "event_ids": [
-        17221618,
-        17221620,
-        17221622,
-        17221623,
-        17221624,
-        17221625,
-        17221626,
-        17221627,
-        17221628,
-        17221630
-      ],
-      "event_count": 10,
-      "events": [
-        {
-          "logid": 17221618,
-          "title": "User:Turkmenia8892",
-          "timestamp": "2026-12-09T05:29:58Z"
-        },
-        {
-          "logid": 17221620,
-          "title": "User:Dawnseelie",
-          "timestamp": "2026-12-09T05:30:31Z"
-        },
-        {
-          "logid": 17221622,
-          "title": "User:Kujuo",
-          "timestamp": "2026-12-09T05:31:14Z"
-        },
-        {
-          "logid": 17221623,
-          "title": "User:WhyNotDogie",
-          "timestamp": "2026-12-09T05:32:01Z"
-        },
-        {
-          "logid": 17221624,
-          "title": "User:MutnyiGlaz",
-          "timestamp": "2026-12-09T05:32:50Z"
-        },
-        {
-          "logid": 17221625,
-          "title": "User:Sopa.de.codito",
-          "timestamp": "2026-12-09T05:33:28Z"
-        },
-        {
-          "logid": 17221626,
-          "title": "User:~2026-57443-31",
-          "timestamp": "2026-12-09T05:33:54Z"
-        },
-        {
-          "logid": 17221627,
-          "title": "User:~2026-64270-27",
-          "timestamp": "2026-12-09T05:34:31Z"
-        },
-        {
-          "logid": 17221628,
-          "title": "User:知禾",
-          "timestamp": "2026-12-09T05:39:04Z"
-        },
-        {
-          "logid": 17221630,
-          "title": "User:~2026-64242-33",
-          "timestamp": "2026-12-09T05:39:08Z"
-        }
-      ],
-      "recipients": {
-        "就是一隻狐狸": {
-          "level": "all",
-          "status": "previewed",
-          "attempts": 74,
-          "last_preview_at": "2026-12-10T05:42:55.491306+00:00",
-          "last_attempt_at": "2026-12-15T06:40:37.476663+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月3日 (四) 18:39 * 封鎖結束時間：2031年12月3日 (三) 18:39 您目前的IP位址為20.118.239.149。 被封鎖的位址段為20.118.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈",
-          "previewed_at": "2026-12-15T06:44:57.815851+00:00",
-          "migration_note": "Not published: legacy events were not filtered by the 2.2 criteria."
-        }
-      }
-    },
     "972168d958aa66ca90b53594": {
       "created_at": "2026-12-09T06:45:14.269285+00:00",
       "event_ids": [
@@ -6748,12 +6668,6 @@
   },
   "run_history": [
     {
-      "at": "2026-12-15T06:41:09.326262+00:00",
-      "result": "alert",
-      "new_events": 43,
-      "retained_events": 63
-    },
-    {
       "at": "2026-12-15T06:44:58.221306+00:00",
       "result": "normal",
       "new_events": 0,
@@ -6901,6 +6815,14 @@
       "result": "normal",
       "new_events": 7,
       "eligible_events": 7,
+      "filter": "newusers/create;exclude-temporary",
+      "retained_events": 8
+    },
+    {
+      "at": "2026-12-16T05:59:29.878254+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "retained_events": 8
     }
