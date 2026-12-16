@@ -1,60 +1,6 @@
 {
-  "last_logid": 17258341,
+  "last_logid": 17258419,
   "recent_events": [
-    {
-      "logid": 17258234,
-      "title": "User:王妍琪",
-      "account_name": "王妍琪",
-      "timestamp": "2026-12-16T16:55:08Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "王妍琪"
-    },
-    {
-      "logid": 17258236,
-      "title": "User:Hklshshh",
-      "account_name": "Hklshshh",
-      "timestamp": "2026-12-16T16:57:08Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Hklshshh"
-    },
-    {
-      "logid": 17258263,
-      "title": "User:King WYZ",
-      "account_name": "King WYZ",
-      "timestamp": "2026-12-16T17:11:42Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "King WYZ"
-    },
-    {
-      "logid": 17258269,
-      "title": "User:Barry wang1",
-      "account_name": "Barry wang1",
-      "timestamp": "2026-12-16T17:17:11Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Barry wang1"
-    },
-    {
-      "logid": 17258286,
-      "title": "User:Guojj",
-      "account_name": "Guojj",
-      "timestamp": "2026-12-16T17:27:50Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Guojj"
-    },
-    {
-      "logid": 17258289,
-      "title": "User:SheYueGuJiu",
-      "account_name": "SheYueGuJiu",
-      "timestamp": "2026-12-16T17:29:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "SheYueGuJiu"
-    },
     {
       "logid": 17258324,
       "title": "User:Bbg0926",
@@ -81,6 +27,42 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Kaopu1995"
+    },
+    {
+      "logid": 17258380,
+      "title": "User:M280777617",
+      "account_name": "M280777617",
+      "timestamp": "2026-12-16T18:26:29Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "M280777617"
+    },
+    {
+      "logid": 17258395,
+      "title": "User:Anchen1003",
+      "account_name": "Anchen1003",
+      "timestamp": "2026-12-16T18:37:58Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Anchen1003"
+    },
+    {
+      "logid": 17258413,
+      "title": "User:Wlin1030016",
+      "account_name": "Wlin1030016",
+      "timestamp": "2026-12-16T18:53:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wlin1030016"
+    },
+    {
+      "logid": 17258419,
+      "title": "User:小宸0525",
+      "account_name": "小宸0525",
+      "timestamp": "2026-12-16T18:55:32Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "小宸0525"
     }
   ],
   "alerts": {
@@ -6539,22 +6521,14 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 12,
-          "last_attempt_at": "2026-12-16T18:11:48.119209+00:00",
-          "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:54 * 封鎖結束時間：2031年12月4日 (四) 02:54 您目前的IP位址為3.42.157.174。 被封鎖的位址段為3.42.157.0/24。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精"
+          "attempts": 13,
+          "last_attempt_at": "2026-12-16T19:06:41.677872+00:00",
+          "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.64.173.103。 被封鎖的位址段為20.64.128.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封"
         }
       }
     }
   },
   "run_history": [
-    {
-      "at": "2026-12-16T02:14:28.072229+00:00",
-      "result": "normal",
-      "new_events": 6,
-      "eligible_events": 6,
-      "filter": "newusers/create;exclude-temporary",
-      "retained_events": 8
-    },
     {
       "at": "2026-12-16T02:59:50.654265+00:00",
       "result": "normal",
@@ -6706,6 +6680,14 @@
       "eligible_events": 5,
       "filter": "newusers/create;exclude-temporary",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-16T19:06:42.229694+00:00",
+      "result": "retry",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "retained_events": 7
     }
   ],
   "legacy_v20_sent_alerts": {
