@@ -55,7 +55,7 @@ BOT_NAME = os.getenv(
     "WIKI_BOT_NAME_FOR_EXCLUSION", "wikiaccountwatcher"
 ).strip().lower()
 
-ALLOWED_RECIPIENTS = {"就是一隻狐狸"}
+ALLOWED_RECIPIENTS = {"就是一隻狐狸", "溿"}
 
 # Temporary account names follow the MediaWiki pattern ~YYYY-number[-number...].
 TEMP_ACCOUNT_RE = re.compile(r"^~\d{4}-\d+(?:-\d+)*$")
