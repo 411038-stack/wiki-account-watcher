@@ -1,78 +1,6 @@
 {
-  "last_logid": 17262056,
+  "last_logid": 17262878,
   "recent_events": [
-    {
-      "logid": 17260359,
-      "title": "User:梁总佰",
-      "account_name": "梁总佰",
-      "timestamp": "2026-12-17T10:09:01Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "梁总佰"
-    },
-    {
-      "logid": 17260363,
-      "title": "User:Aden567",
-      "account_name": "Aden567",
-      "timestamp": "2026-12-17T10:14:08Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Aden567"
-    },
-    {
-      "logid": 17260368,
-      "title": "User:工藤雅美",
-      "account_name": "工藤雅美",
-      "timestamp": "2026-12-17T10:15:23Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "工藤雅美"
-    },
-    {
-      "logid": 17260370,
-      "title": "User:钟迟会",
-      "account_name": "钟迟会",
-      "timestamp": "2026-12-17T10:15:30Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "钟迟会"
-    },
-    {
-      "logid": 17260372,
-      "title": "User:Pupuy.Tayaw",
-      "account_name": "Pupuy.Tayaw",
-      "timestamp": "2026-12-17T10:17:51Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Pupuy.Tayaw"
-    },
-    {
-      "logid": 17260383,
-      "title": "User:Wong kok wai",
-      "account_name": "Wong kok wai",
-      "timestamp": "2026-12-17T10:27:30Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wong kok wai"
-    },
-    {
-      "logid": 17260389,
-      "title": "User:Wangc0256",
-      "account_name": "Wangc0256",
-      "timestamp": "2026-12-17T10:30:28Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wangc0256"
-    },
-    {
-      "logid": 17260397,
-      "title": "User:宋孟澄",
-      "account_name": "宋孟澄",
-      "timestamp": "2026-12-17T10:33:10Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "宋孟澄"
-    },
     {
       "logid": 17260426,
       "title": "User:Auvrenix",
@@ -90,100 +18,36 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "培屹"
+    },
+    {
+      "logid": 17262827,
+      "title": "User:付林辉",
+      "account_name": "付林辉",
+      "timestamp": "2026-12-17T11:21:14Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "付林辉"
+    },
+    {
+      "logid": 17262844,
+      "title": "User:正義主",
+      "account_name": "正義主",
+      "timestamp": "2026-12-17T11:35:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "正義主"
+    },
+    {
+      "logid": 17262878,
+      "title": "User:Diepeople303",
+      "account_name": "Diepeople303",
+      "timestamp": "2026-12-17T11:50:41Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Diepeople303"
     }
   ],
   "alerts": {
-    "d14f41f7ff4404255fca83a3": {
-      "created_at": "2026-12-10T11:49:58.182739+00:00",
-      "event_ids": [
-        17228242,
-        17228243,
-        17228244,
-        17228247,
-        17228249,
-        17228251,
-        17228252,
-        17228259,
-        17228260,
-        17228264,
-        17228275,
-        17228285
-      ],
-      "event_count": 12,
-      "events": [
-        {
-          "logid": 17228242,
-          "title": "User:~2026-64165-22",
-          "timestamp": "2026-12-10T11:40:14Z"
-        },
-        {
-          "logid": 17228243,
-          "title": "User:Aaron Alexandrov",
-          "timestamp": "2026-12-10T11:40:28Z"
-        },
-        {
-          "logid": 17228244,
-          "title": "User:Alona849291",
-          "timestamp": "2026-12-10T11:40:33Z"
-        },
-        {
-          "logid": 17228247,
-          "title": "User:HelluvaX",
-          "timestamp": "2026-12-10T11:42:03Z"
-        },
-        {
-          "logid": 17228249,
-          "title": "User:Maarten Verbist",
-          "timestamp": "2026-12-10T11:42:08Z"
-        },
-        {
-          "logid": 17228251,
-          "title": "User:Antonie Von Leeuwenhooke",
-          "timestamp": "2026-12-10T11:42:34Z"
-        },
-        {
-          "logid": 17228252,
-          "title": "User:~2026-64391-25",
-          "timestamp": "2026-12-10T11:42:52Z"
-        },
-        {
-          "logid": 17228259,
-          "title": "User:JustALaddette",
-          "timestamp": "2026-12-10T11:45:15Z"
-        },
-        {
-          "logid": 17228260,
-          "title": "User:GeoGallus",
-          "timestamp": "2026-12-10T11:45:42Z"
-        },
-        {
-          "logid": 17228264,
-          "title": "User:LDHub",
-          "timestamp": "2026-12-10T11:46:44Z"
-        },
-        {
-          "logid": 17228275,
-          "title": "User:Keldleo",
-          "timestamp": "2026-12-10T11:48:23Z"
-        },
-        {
-          "logid": 17228285,
-          "title": "User:~2026-64393-95",
-          "timestamp": "2026-12-10T11:49:45Z"
-        }
-      ],
-      "recipients": {
-        "就是一隻狐狸": {
-          "level": "all",
-          "status": "previewed",
-          "attempts": 69,
-          "last_attempt_at": "2026-12-15T06:40:41.828500+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月3日 (四) 18:39 * 封鎖結束時間：2031年12月3日 (三) 18:39 您目前的IP位址為20.118.239.149。 被封鎖的位址段為20.118.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈",
-          "previewed_at": "2026-12-15T06:44:57.815877+00:00",
-          "migration_note": "Not published: legacy events were not filtered by the 2.2 criteria."
-        }
-      }
-    },
     "5d83a4f83719ec43209aa52f": {
       "created_at": "2026-12-10T12:10:03.948012+00:00",
       "event_ids": [
@@ -6000,29 +5864,21 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 34,
-          "last_attempt_at": "2026-12-17T11:16:21.523771+00:00",
-          "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:54 * 封鎖結束時間：2031年12月4日 (四) 02:54 您目前的IP位址為3.41.210.122。 被封鎖的位址段為3.41.210.0/24。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精"
+          "attempts": 35,
+          "last_attempt_at": "2026-12-17T11:58:18.879426+00:00",
+          "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Microsoft Datacenter * 封鎖開始時間：2026年12月3日 (四) 16:37 * 封鎖結束時間：2031年12月3日 (三) 16:37 您目前的IP位址為128.85.154.192。 被封鎖的位址段為128.85.128.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards"
         },
         "溿": {
           "level": "all",
           "status": "failed",
-          "attempts": 11,
-          "last_attempt_at": "2026-12-17T11:16:21.907036+00:00",
+          "attempts": 12,
+          "last_attempt_at": "2026-12-17T11:58:19.308565+00:00",
           "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': 'Your username or IP address has been blocked. 由[[User:Jimmy-abot|\\u202aJimmy-abot\\u202c]]封鎖。 給予原因是： [[File:Banned proxys.svg|50px|left|link=|alt=]] 您正在使用的[[IP位址|IP位址]]被判定用於代理工具，因此這一IP已經被封鎖。 為防止破壞，\\'\\'\\'[[m:Special:MyLanguage/No_open_proxies|維基媒體基金會禁止使用部分代理工具來編輯維基百科]]\\'\\'\\'。 \\'\\'\\'為什麼？\\'\\'\\' 您當前訪問維基百科使用的IP被我們判定為代理（包括[[突破網絡審查]]）工具所使用的IP。因代理工具可以隱藏使用者的真實IP，使破壞者可以以人工或程式對維基百科進行破壞，故禁止使用公共代理工具進行編輯。 \\'\\'\\'怎麼辦？\\'\\'\\' *直接訪問維基百科，不經過代理服務。 *如果您在中國大陸而必須使用代"
         }
       }
     }
   },
   "run_history": [
-    {
-      "at": "2026-12-16T20:22:35.886244+00:00",
-      "result": "retry",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-16T21:17:31.505555+00:00",
       "result": "retry",
@@ -6174,6 +6030,14 @@
       "eligible_events": 3,
       "filter": "newusers/create;exclude-temporary",
       "retained_events": 10
+    },
+    {
+      "at": "2026-12-17T11:58:19.816311+00:00",
+      "result": "retry",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "retained_events": 5
     }
   ],
   "legacy_v20_sent_alerts": {
