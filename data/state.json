@@ -2,24 +2,6 @@
   "last_logid": 17264586,
   "recent_events": [
     {
-      "logid": 17264538,
-      "title": "User:聖聖聖",
-      "account_name": "聖聖聖",
-      "timestamp": "2026-12-17T20:39:18Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "聖聖聖"
-    },
-    {
-      "logid": 17264549,
-      "title": "User:无上士",
-      "account_name": "无上士",
-      "timestamp": "2026-12-17T20:49:03Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "无上士"
-    },
-    {
       "logid": 17264559,
       "title": "User:Pluieuwu",
       "account_name": "Pluieuwu",
@@ -39,91 +21,6 @@
     }
   ],
   "alerts": {
-    "4ebefa260b303aab3fbda559": {
-      "created_at": "2026-12-10T21:56:09.878814+00:00",
-      "event_ids": [
-        17229513,
-        17229514,
-        17229515,
-        17229516,
-        17229517,
-        17229519,
-        17229520,
-        17229521,
-        17229522,
-        17229523,
-        17229525
-      ],
-      "event_count": 11,
-      "events": [
-        {
-          "logid": 17229513,
-          "title": "User:Owusu Lugard Yeboah",
-          "timestamp": "2026-12-10T21:33:17Z"
-        },
-        {
-          "logid": 17229514,
-          "title": "User:Bluskksk",
-          "timestamp": "2026-12-10T21:34:04Z"
-        },
-        {
-          "logid": 17229515,
-          "title": "User:MineDasher64",
-          "timestamp": "2026-12-10T21:34:07Z"
-        },
-        {
-          "logid": 17229516,
-          "title": "User:~2026-64296-83",
-          "timestamp": "2026-12-10T21:35:43Z"
-        },
-        {
-          "logid": 17229517,
-          "title": "User:柔兆九紫",
-          "timestamp": "2026-12-10T21:35:57Z"
-        },
-        {
-          "logid": 17229519,
-          "title": "User:~2026-64472-85",
-          "timestamp": "2026-12-10T21:37:25Z"
-        },
-        {
-          "logid": 17229520,
-          "title": "User:Grapemilk420",
-          "timestamp": "2026-12-10T21:37:33Z"
-        },
-        {
-          "logid": 17229521,
-          "title": "User:Lana Ceranić",
-          "timestamp": "2026-12-10T21:40:32Z"
-        },
-        {
-          "logid": 17229522,
-          "title": "User:GoldenIIGirl",
-          "timestamp": "2026-12-10T21:40:32Z"
-        },
-        {
-          "logid": 17229523,
-          "title": "User:~2026-64829-18",
-          "timestamp": "2026-12-10T21:42:11Z"
-        },
-        {
-          "logid": 17229525,
-          "title": "User:Ana chofi",
-          "timestamp": "2026-12-10T21:43:13Z"
-        }
-      ],
-      "recipients": {
-        "就是一隻狐狸": {
-          "level": "all",
-          "status": "previewed",
-          "attempts": 61,
-          "last_attempt_at": "2026-12-15T06:40:45.191523+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月3日 (四) 18:39 * 封鎖結束時間：2031年12月3日 (三) 18:39 您目前的IP位址為20.118.239.149。 被封鎖的位址段為20.118.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈",
-          "previewed_at": "2026-12-15T06:44:57.815891+00:00",
-          "migration_note": "Not published: legacy events were not filtered by the 2.2 criteria."
-        }
-      }
-    },
     "2e7f25ebcc69286253c7d6fe": {
       "created_at": "2026-12-10T23:27:50.660483+00:00",
       "event_ids": [
@@ -5236,29 +5133,21 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 47,
-          "last_attempt_at": "2026-12-17T21:42:37.422817+00:00",
-          "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:57 * 封鎖結束時間：2031年12月4日 (四) 02:57 您目前的IP位址為52.241.24.208。 被封鎖的位址段為52.241.0.0/16。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖"
+          "attempts": 48,
+          "last_attempt_at": "2026-12-17T22:20:15.168995+00:00",
+          "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月3日 (四) 18:39 * 封鎖結束時間：2031年12月3日 (三) 18:39 您目前的IP位址為18.214.123.177。 被封鎖的位址段為18.214.123.177/32。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|"
         },
         "溿": {
           "level": "all",
           "status": "failed",
-          "attempts": 24,
-          "last_attempt_at": "2026-12-17T21:42:38.101100+00:00",
+          "attempts": 25,
+          "last_attempt_at": "2026-12-17T22:20:15.790833+00:00",
           "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': 'Your username or IP address has been blocked. 由[[User:Jimmy-abot|\\u202aJimmy-abot\\u202c]]封鎖。 給予原因是： [[File:Banned proxys.svg|50px|left|link=|alt=]] 您正在使用的[[IP位址|IP位址]]被判定用於代理工具，因此這一IP已經被封鎖。 為防止破壞，\\'\\'\\'[[m:Special:MyLanguage/No_open_proxies|維基媒體基金會禁止使用部分代理工具來編輯維基百科]]\\'\\'\\'。 \\'\\'\\'為什麼？\\'\\'\\' 您當前訪問維基百科使用的IP被我們判定為代理（包括[[突破網絡審查]]）工具所使用的IP。因代理工具可以隱藏使用者的真實IP，使破壞者可以以人工或程式對維基百科進行破壞，故禁止使用公共代理工具進行編輯。 \\'\\'\\'怎麼辦？\\'\\'\\' *直接訪問維基百科，不經過代理服務。 *如果您在中國大陸而必須使用代"
         }
       }
     }
   },
   "run_history": [
-    {
-      "at": "2026-12-17T06:00:25.356593+00:00",
-      "result": "retry",
-      "new_events": 12,
-      "eligible_events": 12,
-      "filter": "newusers/create;exclude-temporary",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-17T06:58:57.701410+00:00",
       "result": "retry",
@@ -5410,6 +5299,14 @@
       "eligible_events": 2,
       "filter": "newusers/create;exclude-temporary",
       "retained_events": 4
+    },
+    {
+      "at": "2026-12-17T22:20:16.462222+00:00",
+      "result": "retry",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "retained_events": 2
     }
   ],
   "legacy_v20_sent_alerts": {
