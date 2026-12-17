@@ -2,15 +2,6 @@
   "last_logid": 17259008,
   "recent_events": [
     {
-      "logid": 17258826,
-      "title": "User:ReLiuli",
-      "account_name": "ReLiuli",
-      "timestamp": "2026-12-17T00:34:35Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "ReLiuli"
-    },
-    {
       "logid": 17258858,
       "title": "User:灵活的生菜",
       "account_name": "灵活的生菜",
@@ -6548,22 +6539,14 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 22,
-          "last_attempt_at": "2026-12-17T01:51:21.026323+00:00",
-          "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 03:08 * 封鎖結束時間：2031年12月4日 (四) 03:08 您目前的IP位址為52.165.213.176。 被封鎖的位址段為52.165.128.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管"
+          "attempts": 23,
+          "last_attempt_at": "2026-12-17T01:55:25.992063+00:00",
+          "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月3日 (四) 18:39 * 封鎖結束時間：2031年12月3日 (三) 18:39 您目前的IP位址為20.120.223.8。 被封鎖的位址段為20.120.128.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封"
         }
       }
     }
   },
   "run_history": [
-    {
-      "at": "2026-12-16T10:54:01.555287+00:00",
-      "result": "retry",
-      "new_events": 10,
-      "eligible_events": 10,
-      "filter": "newusers/create;exclude-temporary",
-      "retained_events": 17
-    },
     {
       "at": "2026-12-16T11:49:33.896235+00:00",
       "result": "retry",
@@ -6715,6 +6698,14 @@
       "eligible_events": 8,
       "filter": "newusers/create;exclude-temporary",
       "retained_events": 10
+    },
+    {
+      "at": "2026-12-17T01:55:26.466128+00:00",
+      "result": "retry",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
