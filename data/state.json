@@ -1,5 +1,5 @@
 {
-  "last_logid": 17265971,
+  "last_logid": 17266010,
   "recent_events": [
     {
       "logid": 17265884,
@@ -63,88 +63,18 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Hoffnungslosistdasleben"
+    },
+    {
+      "logid": 17266010,
+      "title": "User:Pipe00782",
+      "account_name": "Pipe00782",
+      "timestamp": "2026-12-18T09:40:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Pipe00782"
     }
   ],
   "alerts": {
-    "c01a172bdfb4baa1a85b9fbf": {
-      "created_at": "2026-12-11T09:54:11.745792+00:00",
-      "event_ids": [
-        17231006,
-        17231007,
-        17231010,
-        17231014,
-        17231017,
-        17231018,
-        17231019,
-        17231021,
-        17231022,
-        17231028
-      ],
-      "event_count": 10,
-      "events": [
-        {
-          "logid": 17231006,
-          "title": "User:Gubblebuppies",
-          "timestamp": "2026-12-11T09:36:49Z"
-        },
-        {
-          "logid": 17231007,
-          "title": "User:Хаф",
-          "timestamp": "2026-12-11T09:36:51Z"
-        },
-        {
-          "logid": 17231010,
-          "title": "User:FluffyElephant",
-          "timestamp": "2026-12-11T09:37:56Z"
-        },
-        {
-          "logid": 17231014,
-          "title": "User:~2026-64612-40",
-          "timestamp": "2026-12-11T09:40:27Z"
-        },
-        {
-          "logid": 17231017,
-          "title": "User:~2026-64493-27",
-          "timestamp": "2026-12-11T09:42:45Z"
-        },
-        {
-          "logid": 17231018,
-          "title": "User:LifeLongLearningLover",
-          "timestamp": "2026-12-11T09:42:58Z"
-        },
-        {
-          "logid": 17231019,
-          "title": "User:Miguel Ángel Lacha",
-          "timestamp": "2026-12-11T09:43:13Z"
-        },
-        {
-          "logid": 17231021,
-          "title": "User:~2026-64646-84",
-          "timestamp": "2026-12-11T09:43:21Z"
-        },
-        {
-          "logid": 17231022,
-          "title": "User:Cialoherbata",
-          "timestamp": "2026-12-11T09:43:55Z"
-        },
-        {
-          "logid": 17231028,
-          "title": "User:Keirafressiaa14",
-          "timestamp": "2026-12-11T09:45:32Z"
-        }
-      ],
-      "recipients": {
-        "就是一隻狐狸": {
-          "level": "all",
-          "status": "previewed",
-          "attempts": 54,
-          "last_attempt_at": "2026-12-15T06:40:48.386228+00:00",
-          "last_error": "MediaWiki API error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月3日 (四) 18:39 * 封鎖結束時間：2031年12月3日 (三) 18:39 您目前的IP位址為20.118.239.149。 被封鎖的位址段為20.118.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈",
-          "previewed_at": "2026-12-15T06:44:57.815901+00:00",
-          "migration_note": "Not published: legacy events were not filtered by the 2.2 criteria."
-        }
-      }
-    },
     "1749ba89d7751f051248b85e": {
       "created_at": "2026-12-11T11:39:20.804646+00:00",
       "event_ids": [
@@ -4644,29 +4574,21 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 81,
-          "last_attempt_at": "2026-12-18T09:39:45.406966+00:00",
-          "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Microsoft Datacenter * 封鎖開始時間：2026年12月3日 (四) 16:54 * 封鎖結束時間：2031年12月3日 (三) 16:54 您目前的IP位址為134.33.81.226。 被封鎖的位址段為134.33.0.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wi"
+          "attempts": 82,
+          "last_attempt_at": "2026-12-18T09:54:44.960616+00:00",
+          "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月3日 (四) 21:09 * 封鎖結束時間：2031年12月3日 (三) 21:09 您目前的IP位址為20.220.118.9。 被封鎖的位址段為20.220.64.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖"
         },
         "溿": {
           "level": "all",
           "status": "failed",
-          "attempts": 58,
-          "last_attempt_at": "2026-12-18T09:39:46.073108+00:00",
+          "attempts": 59,
+          "last_attempt_at": "2026-12-18T09:54:45.573131+00:00",
           "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': 'Your username or IP address has been blocked. 由[[User:Jimmy-abot|\\u202aJimmy-abot\\u202c]]封鎖。 給予原因是： [[File:Banned proxys.svg|50px|left|link=|alt=]] 您正在使用的[[IP位址|IP位址]]被判定用於代理工具，因此這一IP已經被封鎖。 為防止破壞，\\'\\'\\'[[m:Special:MyLanguage/No_open_proxies|維基媒體基金會禁止使用部分代理工具來編輯維基百科]]\\'\\'\\'。 \\'\\'\\'為什麼？\\'\\'\\' 您當前訪問維基百科使用的IP被我們判定為代理（包括[[突破網絡審查]]）工具所使用的IP。因代理工具可以隱藏使用者的真實IP，使破壞者可以以人工或程式對維基百科進行破壞，故禁止使用公共代理工具進行編輯。 \\'\\'\\'怎麼辦？\\'\\'\\' *直接訪問維基百科，不經過代理服務。 *如果您在中國大陸而必須使用代"
         }
       }
     }
   },
   "run_history": [
-    {
-      "at": "2026-12-18T04:55:05.168120+00:00",
-      "result": "retry",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "retained_events": 7
-    },
     {
       "at": "2026-12-18T05:09:45.412040+00:00",
       "result": "retry",
@@ -4818,6 +4740,14 @@
       "eligible_events": 0,
       "filter": "newusers/create;exclude-temporary",
       "retained_events": 7
+    },
+    {
+      "at": "2026-12-18T09:54:46.357198+00:00",
+      "result": "retry",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "retained_events": 8
     }
   ],
   "legacy_v20_sent_alerts": {
