@@ -1,42 +1,6 @@
 {
-  "last_logid": 17279532,
+  "last_logid": 17279600,
   "recent_events": [
-    {
-      "logid": 17279133,
-      "title": "User:EastSan999",
-      "account_name": "EastSan999",
-      "timestamp": "2026-12-19T10:05:07Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "EastSan999"
-    },
-    {
-      "logid": 17279137,
-      "title": "User:Zwh198809",
-      "account_name": "Zwh198809",
-      "timestamp": "2026-12-19T10:08:08Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zwh198809"
-    },
-    {
-      "logid": 17279144,
-      "title": "User:櫻花美雪",
-      "account_name": "櫻花美雪",
-      "timestamp": "2026-12-19T10:16:45Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "櫻花美雪"
-    },
-    {
-      "logid": 17279146,
-      "title": "User:Tongchinginging",
-      "account_name": "Tongchinginging",
-      "timestamp": "2026-12-19T10:18:56Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Tongchinginging"
-    },
     {
       "logid": 17279154,
       "title": "User:王浩开",
@@ -90,6 +54,42 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Qinggchun"
+    },
+    {
+      "logid": 17279591,
+      "title": "User:CallmeGeorgia",
+      "account_name": "CallmeGeorgia",
+      "timestamp": "2026-12-19T11:29:32Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "CallmeGeorgia"
+    },
+    {
+      "logid": 17279595,
+      "title": "User:周怡君君君",
+      "account_name": "周怡君君君",
+      "timestamp": "2026-12-19T11:32:31Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "周怡君君君"
+    },
+    {
+      "logid": 17279597,
+      "title": "User:Johnnyzhuzhu",
+      "account_name": "Johnnyzhuzhu",
+      "timestamp": "2026-12-19T11:32:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Johnnyzhuzhu"
+    },
+    {
+      "logid": 17279600,
+      "title": "User:MimiMi miMi mMiM",
+      "account_name": "MimiMi miMi mMiM",
+      "timestamp": "2026-12-19T11:33:28Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "MimiMi miMi mMiM"
     }
   ],
   "alerts": {
@@ -3184,29 +3184,21 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 184,
-          "last_attempt_at": "2026-12-19T11:25:00.286595+00:00",
-          "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:54 * 封鎖結束時間：2031年12月4日 (四) 02:54 您目前的IP位址為3.42.157.174。 被封鎖的位址段為3.42.157.0/24。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精"
+          "attempts": 185,
+          "last_attempt_at": "2026-12-19T11:39:45.000020+00:00",
+          "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:53 * 封鎖結束時間：2031年12月4日 (四) 02:53 您目前的IP位址為20.62.204.21。 被封鎖的位址段為20.62.128.0/17。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖"
         },
         "溿": {
           "level": "all",
           "status": "failed",
-          "attempts": 161,
-          "last_attempt_at": "2026-12-19T11:25:00.800795+00:00",
+          "attempts": 162,
+          "last_attempt_at": "2026-12-19T11:39:45.454040+00:00",
           "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': 'Your username or IP address has been blocked. 由[[User:Jimmy-abot|\\u202aJimmy-abot\\u202c]]封鎖。 給予原因是： [[File:Banned proxys.svg|50px|left|link=|alt=]] 您正在使用的[[IP位址|IP位址]]被判定用於代理工具，因此這一IP已經被封鎖。 為防止破壞，\\'\\'\\'[[m:Special:MyLanguage/No_open_proxies|維基媒體基金會禁止使用部分代理工具來編輯維基百科]]\\'\\'\\'。 \\'\\'\\'為什麼？\\'\\'\\' 您當前訪問維基百科使用的IP被我們判定為代理（包括[[突破網絡審查]]）工具所使用的IP。因代理工具可以隱藏使用者的真實IP，使破壞者可以以人工或程式對維基百科進行破壞，故禁止使用公共代理工具進行編輯。 \\'\\'\\'怎麼辦？\\'\\'\\' *直接訪問維基百科，不經過代理服務。 *如果您在中國大陸而必須使用代"
         }
       }
     }
   },
   "run_history": [
-    {
-      "at": "2026-12-19T06:39:43.255594+00:00",
-      "result": "retry",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "retained_events": 10
-    },
     {
       "at": "2026-12-19T06:54:59.219970+00:00",
       "result": "retry",
@@ -3356,6 +3348,14 @@
       "result": "retry",
       "new_events": 0,
       "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "retained_events": 10
+    },
+    {
+      "at": "2026-12-19T11:39:46.007596+00:00",
+      "result": "retry",
+      "new_events": 4,
+      "eligible_events": 4,
       "filter": "newusers/create;exclude-temporary",
       "retained_events": 10
     }
