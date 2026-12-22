@@ -1,33 +1,6 @@
 {
-  "last_logid": 17289504,
+  "last_logid": 17289567,
   "recent_events": [
-    {
-      "logid": 17289332,
-      "title": "User:LCWing94",
-      "account_name": "LCWing94",
-      "timestamp": "2026-12-22T14:22:59Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "LCWing94"
-    },
-    {
-      "logid": 17289335,
-      "title": "User:孟婉荣",
-      "account_name": "孟婉荣",
-      "timestamp": "2026-12-22T14:23:25Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "孟婉荣"
-    },
-    {
-      "logid": 17289351,
-      "title": "User:Kary888",
-      "account_name": "Kary888",
-      "timestamp": "2026-12-22T14:28:54Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Kary888"
-    },
     {
       "logid": 17289383,
       "title": "User:Yongdj",
@@ -117,6 +90,33 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "EddieLuo1990"
+    },
+    {
+      "logid": 17289544,
+      "title": "User:Chnome",
+      "account_name": "Chnome",
+      "timestamp": "2026-12-22T15:45:16Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Chnome"
+    },
+    {
+      "logid": 17289565,
+      "title": "User:Duskhumi",
+      "account_name": "Duskhumi",
+      "timestamp": "2026-12-22T15:51:28Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Duskhumi"
+    },
+    {
+      "logid": 17289567,
+      "title": "User:VermouthC864",
+      "account_name": "VermouthC864",
+      "timestamp": "2026-12-22T15:51:59Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "VermouthC864"
     }
   ],
   "alerts": {
@@ -231,29 +231,21 @@
         "就是一隻狐狸": {
           "level": "all",
           "status": "failed",
-          "attempts": 485,
-          "last_attempt_at": "2026-12-22T15:39:46.790294+00:00",
-          "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月3日 (四) 21:06 * 封鎖結束時間：2031年12月3日 (三) 21:06 您目前的IP位址為20.171.193.249。 被封鎖的位址段為20.171.0.0/16。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封"
+          "attempts": 486,
+          "last_attempt_at": "2026-12-22T15:54:48.182375+00:00",
+          "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': \"'''您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。''' 由[[User:Xaosflux|\\u202aXaosflux\\u202c]]封鎖。 給予原因是： [[m:Special:MyLanguage/NOP|Open proxy/Webhost]]: See the [[m:Special:MyLanguage/WM:OP/H|help page]] if you are affected: Datacenter * 封鎖開始時間：2026年12月4日 (五) 02:57 * 封鎖結束時間：2031年12月4日 (四) 02:57 您目前的IP位址為52.250.245.22。 被封鎖的位址段為52.250.192.0/18。 請您在詢問時附註以上詳細資料。 如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員"
         },
         "溿": {
           "level": "all",
           "status": "failed",
-          "attempts": 462,
-          "last_attempt_at": "2026-12-22T15:39:47.406738+00:00",
+          "attempts": 463,
+          "last_attempt_at": "2026-12-22T15:54:48.779478+00:00",
           "last_error": "MediaWiki API edit error: {'code': 'blocked', 'info': 'Your username or IP address has been blocked. 由[[User:Jimmy-abot|\\u202aJimmy-abot\\u202c]]封鎖。 給予原因是： [[File:Banned proxys.svg|50px|left|link=|alt=]] 您正在使用的[[IP位址|IP位址]]被判定用於代理工具，因此這一IP已經被封鎖。 為防止破壞，\\'\\'\\'[[m:Special:MyLanguage/No_open_proxies|維基媒體基金會禁止使用部分代理工具來編輯維基百科]]\\'\\'\\'。 \\'\\'\\'為什麼？\\'\\'\\' 您當前訪問維基百科使用的IP被我們判定為代理（包括[[突破網絡審查]]）工具所使用的IP。因代理工具可以隱藏使用者的真實IP，使破壞者可以以人工或程式對維基百科進行破壞，故禁止使用公共代理工具進行編輯。 \\'\\'\\'怎麼辦？\\'\\'\\' *直接訪問維基百科，不經過代理服務。 *如果您在中國大陸而必須使用代"
         }
       }
     }
   },
   "run_history": [
-    {
-      "at": "2026-12-22T10:55:08.687306+00:00",
-      "result": "retry",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-22T11:09:46.793334+00:00",
       "result": "retry",
@@ -403,6 +395,14 @@
       "result": "retry",
       "new_events": 2,
       "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "retained_events": 13
+    },
+    {
+      "at": "2026-12-22T15:54:49.352661+00:00",
+      "result": "retry",
+      "new_events": 3,
+      "eligible_events": 3,
       "filter": "newusers/create;exclude-temporary",
       "retained_events": 13
     }
