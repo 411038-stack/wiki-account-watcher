@@ -1,33 +1,6 @@
 {
-  "last_logid": 17291669,
+  "last_logid": 17291697,
   "recent_events": [
-    {
-      "logid": 17291485,
-      "title": "User:亮晶晶薄荷糖",
-      "account_name": "亮晶晶薄荷糖",
-      "timestamp": "2026-12-23T07:50:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "亮晶晶薄荷糖"
-    },
-    {
-      "logid": 17291492,
-      "title": "User:Wky2026",
-      "account_name": "Wky2026",
-      "timestamp": "2026-12-23T07:51:26Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wky2026"
-    },
-    {
-      "logid": 17291512,
-      "title": "User:Cl424425701",
-      "account_name": "Cl424425701",
-      "timestamp": "2026-12-23T08:04:18Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Cl424425701"
-    },
     {
       "logid": 17291543,
       "title": "User:Zheng1974",
@@ -126,18 +99,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Namingday"
+    },
+    {
+      "logid": 17291697,
+      "title": "User:Zheng250604",
+      "account_name": "Zheng250604",
+      "timestamp": "2026-12-23T09:13:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zheng250604"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T05:09:47.119094+00:00",
-      "result": "retry",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-23T05:24:49.062089+00:00",
       "result": "retry",
@@ -303,6 +277,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 14
+    },
+    {
+      "at": "2026-12-23T09:24:46.359434+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
