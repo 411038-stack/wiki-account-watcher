@@ -1,24 +1,6 @@
 {
-  "last_logid": 17291697,
+  "last_logid": 17291737,
   "recent_events": [
-    {
-      "logid": 17291543,
-      "title": "User:Zheng1974",
-      "account_name": "Zheng1974",
-      "timestamp": "2026-12-23T08:14:00Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zheng1974"
-    },
-    {
-      "logid": 17291561,
-      "title": "User:ELMS ju",
-      "account_name": "ELMS ju",
-      "timestamp": "2026-12-23T08:16:35Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "ELMS ju"
-    },
     {
       "logid": 17291582,
       "title": "User:Wiki.jny",
@@ -108,18 +90,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Zheng250604"
+    },
+    {
+      "logid": 17291725,
+      "title": "User:Bskndhxnnn",
+      "account_name": "Bskndhxnnn",
+      "timestamp": "2026-12-23T09:30:10Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Bskndhxnnn"
+    },
+    {
+      "logid": 17291737,
+      "title": "User:Wtr2007",
+      "account_name": "Wtr2007",
+      "timestamp": "2026-12-23T09:37:17Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wtr2007"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T05:24:49.062089+00:00",
-      "result": "retry",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-23T05:39:49.665457+00:00",
       "result": "retry",
@@ -283,6 +275,15 @@
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 12
+    },
+    {
+      "at": "2026-12-23T09:39:44.769100+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 12
