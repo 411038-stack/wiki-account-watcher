@@ -1,15 +1,6 @@
 {
-  "last_logid": 17291829,
+  "last_logid": 17291863,
   "recent_events": [
-    {
-      "logid": 17291697,
-      "title": "User:Zheng250604",
-      "account_name": "Zheng250604",
-      "timestamp": "2026-12-23T09:13:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zheng250604"
-    },
     {
       "logid": 17291725,
       "title": "User:Bskndhxnnn",
@@ -90,18 +81,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Zyjchen"
+    },
+    {
+      "logid": 17291836,
+      "title": "User:13537430140zjt",
+      "account_name": "13537430140zjt",
+      "timestamp": "2026-12-23T10:26:29Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "13537430140zjt"
+    },
+    {
+      "logid": 17291845,
+      "title": "User:Aerospace0420",
+      "account_name": "Aerospace0420",
+      "timestamp": "2026-12-23T10:34:05Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Aerospace0420"
+    },
+    {
+      "logid": 17291863,
+      "title": "User:提刪主義者",
+      "account_name": "提刪主義者",
+      "timestamp": "2026-12-23T10:39:35Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "提刪主義者"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T06:25:04.911697+00:00",
-      "result": "retry",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-23T06:28:19.493162+00:00",
       "result": "retry",
@@ -272,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 10
+    },
+    {
+      "at": "2026-12-23T10:39:46.926611+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
