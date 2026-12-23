@@ -1,15 +1,6 @@
 {
-  "last_logid": 17293335,
+  "last_logid": 17293362,
   "recent_events": [
-    {
-      "logid": 17293156,
-      "title": "User:天天开心朝太阳",
-      "account_name": "天天开心朝太阳",
-      "timestamp": "2026-12-23T14:53:34Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "天天开心朝太阳"
-    },
     {
       "logid": 17293179,
       "title": "User:JAY2002aaa",
@@ -225,19 +216,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Everyyi"
+    },
+    {
+      "logid": 17293341,
+      "title": "User:Luanshigod",
+      "account_name": "Luanshigod",
+      "timestamp": "2026-12-23T16:11:24Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Luanshigod"
+    },
+    {
+      "logid": 17293356,
+      "title": "User:Gengris",
+      "account_name": "Gengris",
+      "timestamp": "2026-12-23T16:22:50Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Gengris"
+    },
+    {
+      "logid": 17293362,
+      "title": "User:Sei8po",
+      "account_name": "Sei8po",
+      "timestamp": "2026-12-23T16:24:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Sei8po"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T11:24:44.344675+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-23T11:40:04.249949+00:00",
       "result": "normal",
@@ -408,6 +417,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 25
+    },
+    {
+      "at": "2026-12-23T16:25:02.247421+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 27
     }
   ],
   "legacy_v20_sent_alerts": {
