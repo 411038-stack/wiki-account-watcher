@@ -1,33 +1,6 @@
 {
-  "last_logid": 17291786,
+  "last_logid": 17291829,
   "recent_events": [
-    {
-      "logid": 17291651,
-      "title": "User:SouthernPine",
-      "account_name": "SouthernPine",
-      "timestamp": "2026-12-23T08:54:45Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "SouthernPine"
-    },
-    {
-      "logid": 17291665,
-      "title": "User:宋时",
-      "account_name": "宋时",
-      "timestamp": "2026-12-23T09:01:00Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "宋时"
-    },
-    {
-      "logid": 17291669,
-      "title": "User:Namingday",
-      "account_name": "Namingday",
-      "timestamp": "2026-12-23T09:02:56Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Namingday"
-    },
     {
       "logid": 17291697,
       "title": "User:Zheng250604",
@@ -81,18 +54,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Shihaif"
+    },
+    {
+      "logid": 17291804,
+      "title": "User:Haprandy",
+      "account_name": "Haprandy",
+      "timestamp": "2026-12-23T10:16:44Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Haprandy"
+    },
+    {
+      "logid": 17291814,
+      "title": "User:Lrano",
+      "account_name": "Lrano",
+      "timestamp": "2026-12-23T10:19:30Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Lrano"
+    },
+    {
+      "logid": 17291823,
+      "title": "User:PT994132",
+      "account_name": "PT994132",
+      "timestamp": "2026-12-23T10:22:24Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "PT994132"
+    },
+    {
+      "logid": 17291829,
+      "title": "User:Zyjchen",
+      "account_name": "Zyjchen",
+      "timestamp": "2026-12-23T10:24:06Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zyjchen"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T06:09:49.470448+00:00",
-      "result": "retry",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-23T06:25:04.911697+00:00",
       "result": "retry",
@@ -262,6 +263,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-23T10:24:45.970018+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 10
     }
   ],
   "legacy_v20_sent_alerts": {
