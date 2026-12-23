@@ -2,15 +2,6 @@
   "last_logid": 17293809,
   "recent_events": [
     {
-      "logid": 17293697,
-      "title": "User:Potato1314520",
-      "account_name": "Potato1314520",
-      "timestamp": "2026-12-23T19:57:38Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Potato1314520"
-    },
-    {
       "logid": 17293731,
       "title": "User:江純韻",
       "account_name": "江純韻",
@@ -40,15 +31,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T16:25:02.247421+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 27
-    },
     {
       "at": "2026-12-23T16:39:44.010003+00:00",
       "result": "normal",
@@ -219,6 +201,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 4
+    },
+    {
+      "at": "2026-12-23T21:24:47.580410+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "no_new_eligible_events",
+      "retained_events": 3
     }
   ],
   "legacy_v20_sent_alerts": {
