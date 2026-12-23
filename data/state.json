@@ -1,51 +1,6 @@
 {
-  "last_logid": 17292709,
+  "last_logid": 17292736,
   "recent_events": [
-    {
-      "logid": 17292565,
-      "title": "User:Cornlu555",
-      "account_name": "Cornlu555",
-      "timestamp": "2026-12-23T11:05:24Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Cornlu555"
-    },
-    {
-      "logid": 17292570,
-      "title": "User:Fwsz",
-      "account_name": "Fwsz",
-      "timestamp": "2026-12-23T11:08:19Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Fwsz"
-    },
-    {
-      "logid": 17292574,
-      "title": "User:Coinsong",
-      "account_name": "Coinsong",
-      "timestamp": "2026-12-23T11:11:20Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Coinsong"
-    },
-    {
-      "logid": 17292582,
-      "title": "User:YLTMORGAN",
-      "account_name": "YLTMORGAN",
-      "timestamp": "2026-12-23T11:15:27Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "YLTMORGAN"
-    },
-    {
-      "logid": 17292585,
-      "title": "User:Tg12123",
-      "account_name": "Tg12123",
-      "timestamp": "2026-12-23T11:16:59Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Tg12123"
-    },
     {
       "logid": 17292597,
       "title": "User:Qawss",
@@ -144,19 +99,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "VesperOvO"
+    },
+    {
+      "logid": 17292714,
+      "title": "User:AntiOblivionis",
+      "account_name": "AntiOblivionis",
+      "timestamp": "2026-12-23T12:25:33Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "AntiOblivionis"
+    },
+    {
+      "logid": 17292716,
+      "title": "User:白又白",
+      "account_name": "白又白",
+      "timestamp": "2026-12-23T12:25:36Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "白又白"
+    },
+    {
+      "logid": 17292719,
+      "title": "User:仙梦聊宇宙",
+      "account_name": "仙梦聊宇宙",
+      "timestamp": "2026-12-23T12:27:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "仙梦聊宇宙"
+    },
+    {
+      "logid": 17292734,
+      "title": "User:Zhjarvi",
+      "account_name": "Zhjarvi",
+      "timestamp": "2026-12-23T12:37:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zhjarvi"
+    },
+    {
+      "logid": 17292736,
+      "title": "User:Sunshine225",
+      "account_name": "Sunshine225",
+      "timestamp": "2026-12-23T12:38:11Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Sunshine225"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T07:39:45.371959+00:00",
-      "result": "retry",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "no_new_eligible_events",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-23T07:54:46.038648+00:00",
       "result": "retry",
@@ -324,6 +315,15 @@
       "result": "normal",
       "new_events": 4,
       "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 16
+    },
+    {
+      "at": "2026-12-23T12:39:45.552713+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 16
