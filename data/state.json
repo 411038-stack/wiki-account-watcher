@@ -1,15 +1,6 @@
 {
-  "last_logid": 17293731,
+  "last_logid": 17293748,
   "recent_events": [
-    {
-      "logid": 17293670,
-      "title": "User:橙黄橘绿",
-      "account_name": "橙黄橘绿",
-      "timestamp": "2026-12-23T19:33:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "橙黄橘绿"
-    },
     {
       "logid": 17293697,
       "title": "User:Potato1314520",
@@ -27,19 +18,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "江純韻"
+    },
+    {
+      "logid": 17293748,
+      "title": "User:抹茶1127",
+      "account_name": "抹茶1127",
+      "timestamp": "2026-12-23T20:47:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "抹茶1127"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T15:54:46.603018+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 20
-    },
     {
       "at": "2026-12-23T16:09:44.634586+00:00",
       "result": "normal",
@@ -204,6 +195,15 @@
     },
     {
       "at": "2026-12-23T20:39:44.729513+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 3
+    },
+    {
+      "at": "2026-12-23T20:54:47.620514+00:00",
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
