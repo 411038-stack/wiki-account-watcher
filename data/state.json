@@ -1,5 +1,5 @@
 {
-  "last_logid": 17293920,
+  "last_logid": 17293968,
   "recent_events": [
     {
       "logid": 17293893,
@@ -27,19 +27,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "落子无悔"
+    },
+    {
+      "logid": 17293968,
+      "title": "User:Wiejibaike",
+      "account_name": "Wiejibaike",
+      "timestamp": "2026-12-23T23:34:38Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wiejibaike"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T18:39:44.732528+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 8
-    },
     {
       "at": "2026-12-23T18:54:44.217648+00:00",
       "result": "normal",
@@ -210,6 +210,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "no_new_eligible_events",
       "retained_events": 3
+    },
+    {
+      "at": "2026-12-23T23:39:47.568028+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 4
     }
   ],
   "legacy_v20_sent_alerts": {
