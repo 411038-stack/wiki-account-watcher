@@ -1,42 +1,6 @@
 {
-  "last_logid": 17293501,
+  "last_logid": 17293533,
   "recent_events": [
-    {
-      "logid": 17293356,
-      "title": "User:Gengris",
-      "account_name": "Gengris",
-      "timestamp": "2026-12-23T16:22:50Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Gengris"
-    },
-    {
-      "logid": 17293362,
-      "title": "User:Sei8po",
-      "account_name": "Sei8po",
-      "timestamp": "2026-12-23T16:24:53Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Sei8po"
-    },
-    {
-      "logid": 17293368,
-      "title": "User:SuShangYing",
-      "account_name": "SuShangYing",
-      "timestamp": "2026-12-23T16:27:49Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "SuShangYing"
-    },
-    {
-      "logid": 17293371,
-      "title": "User:MClubArchive",
-      "account_name": "MClubArchive",
-      "timestamp": "2026-12-23T16:29:08Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "MClubArchive"
-    },
     {
       "logid": 17293439,
       "title": "User:陈叨叨",
@@ -81,19 +45,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "ZuanTou2580"
+    },
+    {
+      "logid": 17293533,
+      "title": "User:Likecha",
+      "account_name": "Likecha",
+      "timestamp": "2026-12-23T17:49:36Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Likecha"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T12:54:44.527510+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 16
-    },
     {
       "at": "2026-12-23T13:09:45.145320+00:00",
       "result": "normal",
@@ -264,6 +228,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-23T17:54:44.587678+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 6
     }
   ],
   "legacy_v20_sent_alerts": {
