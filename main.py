@@ -9,18 +9,16 @@ import re
 import sys
 import time
 from email.utils import parsedate_to_datetime
-
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
 
-
 # ============================================================
 # Configuration
 # ============================================================
 
-VERSION = "2.2.1"
+VERSION = "2.2.1-name-filter"
 API_URL = "https://zh.wikipedia.org/w/api.php"
 
 USER_AGENT = os.getenv(
@@ -28,8 +26,7 @@ USER_AGENT = os.getenv(
     f"WikiAccountWatcher/{VERSION} (https://github.com/411038-stack/wiki-account-watcher)"
 )
 SUBSCRIPTION_PAGE = os.getenv(
-    "WIKI_SUBSCRIPTION_PAGE",
-    "User:Foxy.bot/訂閱"
+    "WIKI_SUBSCRIPTION_PAGE", "User:Foxy.bot/訂閱"
 )
 
 WINDOW_MINUTES = int(os.getenv("WIKI_WINDOW_MINUTES", "10"))
@@ -46,7 +43,6 @@ MAX_ALERTS = max(1, int(os.getenv("WIKI_MAX_ALERTS", "100")))
 MAX_RUN_HISTORY = max(1, int(os.getenv("WIKI_MAX_RUN_HISTORY", "20")))
 STATE_FILE = Path(os.getenv("WIKI_STATE_FILE", "data/state.json"))
 
-# Keep both switches at 0 until the Wikimedia global IP block issue is resolved.
 POST_ENABLED = os.getenv("WIKI_POST_ENABLED", "0") == "1"
 BOT_APPROVED = os.getenv("WIKI_BOT_APPROVED", "0") == "1"
 BOT_USERNAME = os.getenv("WIKI_BOT_USERNAME", "").strip()
@@ -56,13 +52,23 @@ BOT_NAME = os.getenv(
 ).strip().lower()
 
 ALLOWED_RECIPIENTS = {"就是一隻狐狸", "溿"}
-
-# Temporary account names follow the MediaWiki pattern ~YYYY-number[-number...].
 TEMP_ACCOUNT_RE = re.compile(r"^~\d{4}-\d+(?:-\d+)*$")
 STATE_SCHEMA_VERSION = 4
 
 S = requests.Session()
 S.headers.update({"User-Agent": USER_AGENT})
+
+# Name filter is optional: its failure must not stop the original monitor.
+try:
+    import name_filter
+    NAME_FILTER_AVAILABLE = True
+except Exception as exc:
+    name_filter = None
+    NAME_FILTER_AVAILABLE = False
+    print(
+        f"[NAME-FILTER-WARN] module unavailable: {exc}",
+        file=sys.stderr
+    )
 
 
 # ============================================================
@@ -89,7 +95,6 @@ def is_allowed_recipient(name):
 
 
 def retry_after_seconds(value):
-    """Parse Retry-After as seconds or an HTTP date."""
     if not value:
         return None
     try:
@@ -105,11 +110,7 @@ def retry_after_seconds(value):
 
 
 def api(params, post=False):
-    """Call the MediaWiki API with conservative, rate-limit-aware retries.
-
-    API `ratelimited`/`maxlag` errors and HTTP 429 are retried. HTTP 503 is
-    retried only for GET requests; an uncertain POST is never replayed.
-    """
+    """Rate-limit-aware MediaWiki API wrapper; uncertain POSTs are not replayed."""
     request_params = {**params, "format": "json", "formatversion": "2"}
     request_params.setdefault("maxlag", "5")
     action = str(request_params.get("action", "query"))
@@ -122,7 +123,6 @@ def api(params, post=False):
             else:
                 response = S.get(API_URL, params=request_params, timeout=40)
         except (requests.Timeout, requests.ConnectionError) as exc:
-            # A POST may have reached the server even if its response was lost.
             if post or attempt >= MAX_API_RETRIES:
                 raise RuntimeError(
                     f"MediaWiki API {action} request failed; "
@@ -151,8 +151,7 @@ def api(params, post=False):
 
         api_error = (
             response_data.get("error")
-            if isinstance(response_data, dict)
-            else None
+            if isinstance(response_data, dict) else None
         )
         error_code = api_error.get("code") if isinstance(api_error, dict) else None
 
@@ -169,20 +168,18 @@ def api(params, post=False):
                     f"MediaWiki API {action} remained rate-limited after "
                     f"{MAX_API_RETRIES} retries ({detail}); deferred to next run"
                 )
-
             server_delay = retry_after_seconds(
                 response.headers.get("Retry-After")
             )
             delay = (
-                server_delay
-                if server_delay is not None
+                server_delay if server_delay is not None
                 else min(5 * (2 ** attempt), 60)
             )
             if waited + delay > MAX_RETRY_WAIT_SECONDS:
                 raise RuntimeError(
                     f"MediaWiki API {action} asked the client to wait "
-                    f"{delay:.1f}s; retry budget is {MAX_RETRY_WAIT_SECONDS}s, "
-                    "so this request was deferred to the next scheduled run"
+                    f"{delay:.1f}s; retry budget is {MAX_RETRY_WAIT_SECONDS}s; "
+                    "request deferred to next run"
                 )
             reason = error_code or f"HTTP {status}"
             print(
@@ -195,10 +192,9 @@ def api(params, post=False):
 
         if status >= 400:
             response.raise_for_status()
-
         if not isinstance(response_data, dict):
             raise RuntimeError(
-                f"MediaWiki API {action} returned a non-JSON response "
+                f"MediaWiki API {action} returned non-JSON response "
                 f"(HTTP {status})"
             )
         if "error" in response_data:
@@ -211,7 +207,6 @@ def api(params, post=False):
 
 
 def account_name_from_title(title):
-    """Return the username part of a User: title."""
     if not isinstance(title, str):
         return ""
     if ":" in title:
@@ -222,13 +217,11 @@ def account_name_from_title(title):
 
 
 def is_temporary_account_event(event):
-    """Identify a temporary account by the created account's title."""
     target_name = account_name_from_title(event.get("title", ""))
     return bool(TEMP_ACCOUNT_RE.fullmatch(target_name))
 
 
 def is_eligible_event(event):
-    """Only anonymous self-registration, excluding temporary accounts."""
     return (
         event.get("type") == "newusers"
         and event.get("action") == "create"
@@ -259,8 +252,8 @@ def load_state():
         state = json.loads(STATE_FILE.read_text(encoding="utf-8"))
     except json.JSONDecodeError as exc:
         raise RuntimeError(
-            f"state.json is not valid JSON (line {exc.lineno}, "
-            f"column {exc.colno}); original file was not overwritten"
+            f"state.json invalid JSON (line {exc.lineno}, column {exc.colno}); "
+            "original file was not overwritten"
         ) from exc
 
     if not isinstance(state, dict):
@@ -289,8 +282,7 @@ def load_state():
         if not isinstance(state.get(key), expected_type):
             raise RuntimeError(
                 f"Invalid state.json field '{key}': expected "
-                f"{expected_type.__name__}, got "
-                f"{type(state.get(key)).__name__}"
+                f"{expected_type.__name__}, got {type(state.get(key)).__name__}"
             )
 
     if old_schema < 3:
@@ -310,18 +302,15 @@ def load_state():
             f"{old_event_count}; legacy pending alerts disabled"
         )
     elif old_schema == 3:
-        # Schema 3 was written by 2.2 after filtering on the API's exact
-        # newusers/create action and the temporary-account name pattern.
         for event in state["recent_events"]:
             event.setdefault("event_type", "newusers")
             event.setdefault("event_action", "create")
             event.setdefault(
-                "account_name",
-                account_name_from_title(event.get("title", ""))
+                "account_name", account_name_from_title(event.get("title", ""))
             )
         print(
-            "[MIGRATION] state schema 3 -> 4; retained previously "
-            "filtered recent events and added event provenance"
+            "[MIGRATION] state schema 3 -> 4; retained filtered events "
+            "and added event provenance"
         )
 
     state["schema_version"] = STATE_SCHEMA_VERSION
@@ -332,8 +321,7 @@ def save_state(state):
     STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
     temporary_file = STATE_FILE.with_suffix(".tmp")
     temporary_file.write_text(
-        json.dumps(state, ensure_ascii=False, indent=2),
-        encoding="utf-8"
+        json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8"
     )
     temporary_file.replace(STATE_FILE)
 
@@ -343,8 +331,6 @@ def save_state(state):
 # ============================================================
 
 def get_events(last_logid):
-    # leaction overrides letype. newusers/create means an anonymous user
-    # creates an account for themself; create2/autocreate/byemail are excluded.
     base = {
         "action": "query",
         "list": "logevents",
@@ -353,7 +339,6 @@ def get_events(last_logid):
         "lelimit": "max",
         "ledir": "older"
     }
-
     continuation = {}
     result = []
     reached = last_logid is None
@@ -363,28 +348,20 @@ def get_events(last_logid):
         events = data.get("query", {}).get("logevents", [])
         if not events:
             break
-
         for event in events:
-            if (
-                last_logid is not None
-                and int(event["logid"]) <= int(last_logid)
-            ):
+            if last_logid is not None and int(event["logid"]) <= int(last_logid):
                 reached = True
                 break
             result.append(event)
-
         if reached:
             break
-
         continuation = data.get("continue")
         if not continuation:
             break
     else:
         raise RuntimeError(
-            "API pagination safety limit reached; "
-            "checkpoint was not advanced"
+            "API pagination safety limit reached; checkpoint was not advanced"
         )
-
     return sorted(result, key=lambda event: int(event["logid"]))
 
 
@@ -450,9 +427,7 @@ def opted_out_from_content(name, content):
     if not is_allowed_recipient(name):
         return True
     templates = re.findall(
-        r"\{\{\s*(nobots|bots)\b(.*?)\}\}",
-        content,
-        re.I | re.S
+        r"\{\{\s*(nobots|bots)\b(.*?)\}\}", content, re.I | re.S
     )
     for template, arguments in templates:
         if template.lower() == "nobots":
@@ -460,8 +435,7 @@ def opted_out_from_content(name, content):
         deny = re.search(r"\bdeny\s*=\s*([^|}]+)", arguments, re.I)
         if deny:
             denied = {
-                item.strip().lower()
-                for item in re.split(r"[,;]", deny.group(1))
+                item.strip().lower() for item in re.split(r"[,;]", deny.group(1))
             }
             if "all" in denied or BOT_NAME in denied:
                 return True
@@ -546,15 +520,14 @@ def post_notice(name, message, alert_id):
         return "already_present"
 
     token = api({
-        "action": "query",
-        "meta": "tokens"
+        "action": "query", "meta": "tokens"
     })["query"]["tokens"]["csrftoken"]
 
     result = api({
         "action": "edit",
         "title": f"User talk:{name}",
         "appendtext": "\n\n" + message + "\n" + marker + "\n",
-        "summary": "Wiki Account Watcher：匿名建立一般帳號活動提醒",
+        "summary": "Wiki Account Watcher：自動通知",
         "token": token,
         "assert": "user",
         "maxlag": "5"
@@ -673,7 +646,10 @@ def prune(state):
 
     for alert in state["alerts"].values():
         for recipient in alert.get("recipients", {}).values():
-            if recipient.get("status") == "pending" and recipient.get("last_preview_at"):
+            if (
+                recipient.get("status") == "pending"
+                and recipient.get("last_preview_at")
+            ):
                 recipient["status"] = "previewed"
                 recipient["previewed_at"] = recipient["last_preview_at"]
 
@@ -712,7 +688,9 @@ def prune(state):
 
 def main():
     if POST_ENABLED and not BOT_APPROVED:
-        raise SystemExit("Safety stop: publishing requires explicit bot approval")
+        raise SystemExit(
+            "Safety stop: publishing requires explicit bot approval"
+        )
 
     state = load_state()
 
@@ -734,15 +712,15 @@ def main():
         )
         return
 
-    # API query already limits events to newusers/create. Advance the
-    # checkpoint using every returned event, even if a temp account is skipped.
     fetched_events = get_events(state["last_logid"])
     if fetched_events:
         state["last_logid"] = max(
             int(event["logid"]) for event in fetched_events
         )
 
-    eligible_events = [event for event in fetched_events if is_eligible_event(event)]
+    eligible_events = [
+        event for event in fetched_events if is_eligible_event(event)
+    ]
     if eligible_events:
         state["recent_events"].extend({
             "logid": int(event["logid"]),
@@ -769,13 +747,24 @@ def main():
             for recipient in alert.get("recipients", {}).values()
         )
     ]
+
+    # Shared login guard. It is defined regardless of whether a burst exists,
+    # because the name filter can run independently of burst detection.
+    login_state = {"done": False}
+
+    def ensure_login():
+        if not login_state["done"]:
+            login()
+            login_state["done"] = True
+            print("[LOGIN] MediaWiki API login successful")
+
+    subscribers = None
     processed_key = None
 
     if burst or pending:
         subscribers = fetch_subscribers()
         if POST_ENABLED and BOT_APPROVED and subscribers:
-            login()
-            print("[LOGIN] MediaWiki API login successful")
+            ensure_login()
 
         if burst:
             print(
@@ -804,12 +793,48 @@ def main():
     else:
         print("[INFO] no qualifying burst or pending notifications")
 
+    # Name filter runs independently; it only receives newly fetched eligible
+    # self-created, non-temporary account events.
+    name_filter_result = "unavailable"
+    if NAME_FILTER_AVAILABLE and eligible_events:
+        name_filter_events = [
+            {
+                "account_name": account_name_from_title(
+                    event.get("title", "")
+                ),
+                "timestamp": event.get("timestamp", "")
+            }
+            for event in eligible_events
+        ]
+        try:
+            name_filter.run(
+                events=name_filter_events,
+                api_call=api,
+                fetch_subscribers=fetch_subscribers,
+                login=ensure_login,
+                post_notice=post_notice,
+                post_enabled=POST_ENABLED and BOT_APPROVED
+            )
+            name_filter_result = "executed"
+        except Exception as exc:
+            name_filter_result = "error"
+            print(
+                f"[NAME-FILTER-ERROR] execution failed: {exc}",
+                file=sys.stderr
+            )
+    elif NAME_FILTER_AVAILABLE:
+        name_filter_result = "no_new_eligible_events"
+        print("[NAME-FILTER] no new eligible events; skipped")
+    else:
+        print("[NAME-FILTER-PAUSED] module unavailable")
+
     state["run_history"].append({
         "at": now().isoformat(),
         "result": "alert" if burst else ("retry" if pending else "normal"),
         "new_events": len(fetched_events),
         "eligible_events": len(eligible_events),
         "filter": "newusers/create;exclude-temporary",
+        "name_filter": name_filter_result,
         "retained_events": len(state["recent_events"])
     })
     prune(state)
