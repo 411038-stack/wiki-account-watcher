@@ -1,4 +1,4 @@
-#2.2.1
+#3.0.0
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
@@ -18,7 +18,7 @@ import requests
 # Configuration
 # ============================================================
 
-VERSION = "2.2.1-name-filter"
+VERSION = "3.0.0-name-filter"
 API_URL = "https://zh.wikipedia.org/w/api.php"
 
 USER_AGENT = os.getenv(
