@@ -1,15 +1,6 @@
 {
-  "last_logid": 17293855,
+  "last_logid": 17293895,
   "recent_events": [
-    {
-      "logid": 17293809,
-      "title": "User:Yu410",
-      "account_name": "Yu410",
-      "timestamp": "2026-12-23T21:06:09Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yu410"
-    },
     {
       "logid": 17293855,
       "title": "User:Salperusa",
@@ -18,19 +9,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Salperusa"
+    },
+    {
+      "logid": 17293893,
+      "title": "User:Lionhillbylake",
+      "account_name": "Lionhillbylake",
+      "timestamp": "2026-12-23T22:31:07Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Lionhillbylake"
+    },
+    {
+      "logid": 17293895,
+      "title": "User:Wasuwn",
+      "account_name": "Wasuwn",
+      "timestamp": "2026-12-23T22:34:12Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wasuwn"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T17:40:01.656102+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-23T17:54:44.587678+00:00",
       "result": "normal",
@@ -201,6 +201,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "no_new_eligible_events",
       "retained_events": 2
+    },
+    {
+      "at": "2026-12-23T22:40:00.071433+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 3
     }
   ],
   "legacy_v20_sent_alerts": {
