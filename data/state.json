@@ -1,51 +1,6 @@
 {
-  "last_logid": 17292901,
+  "last_logid": 17292994,
   "recent_events": [
-    {
-      "logid": 17292734,
-      "title": "User:Zhjarvi",
-      "account_name": "Zhjarvi",
-      "timestamp": "2026-12-23T12:37:53Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zhjarvi"
-    },
-    {
-      "logid": 17292736,
-      "title": "User:Sunshine225",
-      "account_name": "Sunshine225",
-      "timestamp": "2026-12-23T12:38:11Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Sunshine225"
-    },
-    {
-      "logid": 17292742,
-      "title": "User:Reizoko8401",
-      "account_name": "Reizoko8401",
-      "timestamp": "2026-12-23T12:40:11Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Reizoko8401"
-    },
-    {
-      "logid": 17292746,
-      "title": "User:卡等王",
-      "account_name": "卡等王",
-      "timestamp": "2026-12-23T12:40:39Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "卡等王"
-    },
-    {
-      "logid": 17292760,
-      "title": "User:Cbj307",
-      "account_name": "Cbj307",
-      "timestamp": "2026-12-23T12:47:20Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Cbj307"
-    },
     {
       "logid": 17292792,
       "title": "User:黟川",
@@ -171,19 +126,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "鐘子棠"
+    },
+    {
+      "logid": 17292927,
+      "title": "User:Piecesofyu",
+      "account_name": "Piecesofyu",
+      "timestamp": "2026-12-23T13:56:33Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Piecesofyu"
+    },
+    {
+      "logid": 17292937,
+      "title": "User:Mine6677",
+      "account_name": "Mine6677",
+      "timestamp": "2026-12-23T13:58:47Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Mine6677"
+    },
+    {
+      "logid": 17292994,
+      "title": "User:Superdongxb",
+      "account_name": "Superdongxb",
+      "timestamp": "2026-12-23T14:09:03Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Superdongxb"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T09:09:48.577411+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-23T09:24:46.359434+00:00",
       "result": "normal",
@@ -354,6 +327,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 19
+    },
+    {
+      "at": "2026-12-23T14:10:05.861304+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 17
     }
   ],
   "legacy_v20_sent_alerts": {
