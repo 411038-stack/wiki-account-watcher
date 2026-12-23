@@ -1,15 +1,6 @@
 {
-  "last_logid": 17292649,
+  "last_logid": 17292673,
   "recent_events": [
-    {
-      "logid": 17291863,
-      "title": "User:提刪主義者",
-      "account_name": "提刪主義者",
-      "timestamp": "2026-12-23T10:39:35Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "提刪主義者"
-    },
     {
       "logid": 17292565,
       "title": "User:Cornlu555",
@@ -90,19 +81,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Dldjgbgvy"
+    },
+    {
+      "logid": 17292657,
+      "title": "User:Ygfhirf",
+      "account_name": "Ygfhirf",
+      "timestamp": "2026-12-23T11:57:39Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ygfhirf"
+    },
+    {
+      "logid": 17292663,
+      "title": "User:XiMengou",
+      "account_name": "XiMengou",
+      "timestamp": "2026-12-23T12:01:26Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "XiMengou"
+    },
+    {
+      "logid": 17292673,
+      "title": "User:SniferX",
+      "account_name": "SniferX",
+      "timestamp": "2026-12-23T12:06:11Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "SniferX"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T07:09:45.999164+00:00",
-      "result": "retry",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-23T07:24:45.779242+00:00",
       "result": "retry",
@@ -273,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 10
+    },
+    {
+      "at": "2026-12-23T12:09:46.572203+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
