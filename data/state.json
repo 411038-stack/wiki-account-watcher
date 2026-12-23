@@ -1,5 +1,5 @@
 {
-  "last_logid": 17293809,
+  "last_logid": 17293855,
   "recent_events": [
     {
       "logid": 17293731,
@@ -27,19 +27,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Yu410"
+    },
+    {
+      "logid": 17293855,
+      "title": "User:Salperusa",
+      "account_name": "Salperusa",
+      "timestamp": "2026-12-23T21:39:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Salperusa"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T16:39:44.010003+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 24
-    },
     {
       "at": "2026-12-23T16:54:43.178575+00:00",
       "result": "normal",
@@ -210,6 +210,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "no_new_eligible_events",
       "retained_events": 3
+    },
+    {
+      "at": "2026-12-23T21:39:44.666975+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 4
     }
   ],
   "legacy_v20_sent_alerts": {
