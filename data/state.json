@@ -1,5 +1,5 @@
 {
-  "last_logid": 17292760,
+  "last_logid": 17292798,
   "recent_events": [
     {
       "logid": 17292649,
@@ -144,19 +144,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Cbj307"
+    },
+    {
+      "logid": 17292792,
+      "title": "User:黟川",
+      "account_name": "黟川",
+      "timestamp": "2026-12-23T13:02:09Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "黟川"
+    },
+    {
+      "logid": 17292798,
+      "title": "User:HIfish0320",
+      "account_name": "HIfish0320",
+      "timestamp": "2026-12-23T13:05:17Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "HIfish0320"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T08:09:47.285731+00:00",
-      "result": "retry",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 7
-    },
     {
       "at": "2026-12-23T08:24:45.376186+00:00",
       "result": "retry",
@@ -327,6 +336,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 16
+    },
+    {
+      "at": "2026-12-23T13:09:45.145320+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 18
     }
   ],
   "legacy_v20_sent_alerts": {
