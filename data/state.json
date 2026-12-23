@@ -1,42 +1,6 @@
 {
-  "last_logid": 17293274,
+  "last_logid": 17293301,
   "recent_events": [
-    {
-      "logid": 17293050,
-      "title": "User:Liken1305",
-      "account_name": "Liken1305",
-      "timestamp": "2026-12-23T14:21:50Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Liken1305"
-    },
-    {
-      "logid": 17293068,
-      "title": "User:Xianmenzsf",
-      "account_name": "Xianmenzsf",
-      "timestamp": "2026-12-23T14:28:04Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Xianmenzsf"
-    },
-    {
-      "logid": 17293078,
-      "title": "User:Yang Zoe",
-      "account_name": "Yang Zoe",
-      "timestamp": "2026-12-23T14:31:15Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yang Zoe"
-    },
-    {
-      "logid": 17293083,
-      "title": "User:QianSiqi",
-      "account_name": "QianSiqi",
-      "timestamp": "2026-12-23T14:33:21Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "QianSiqi"
-    },
     {
       "logid": 17293129,
       "title": "User:Laoyinhu123",
@@ -180,19 +144,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "宇芝"
+    },
+    {
+      "logid": 17293284,
+      "title": "User:佑月十八",
+      "account_name": "佑月十八",
+      "timestamp": "2026-12-23T15:44:30Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "佑月十八"
+    },
+    {
+      "logid": 17293296,
+      "title": "User:Tom LI527",
+      "account_name": "Tom LI527",
+      "timestamp": "2026-12-23T15:51:25Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Tom LI527"
+    },
+    {
+      "logid": 17293299,
+      "title": "User:Dlshad learn",
+      "account_name": "Dlshad learn",
+      "timestamp": "2026-12-23T15:53:09Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Dlshad learn"
+    },
+    {
+      "logid": 17293301,
+      "title": "User:钮钴禄",
+      "account_name": "钮钴禄",
+      "timestamp": "2026-12-23T15:53:30Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "钮钴禄"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T10:54:44.788564+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "no_new_eligible_events",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-23T11:09:43.674684+00:00",
       "result": "normal",
@@ -360,6 +351,15 @@
       "result": "normal",
       "new_events": 7,
       "eligible_events": 7,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 20
+    },
+    {
+      "at": "2026-12-23T15:54:46.603018+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 20
