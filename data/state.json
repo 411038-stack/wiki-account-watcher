@@ -1,15 +1,6 @@
 {
-  "last_logid": 17292994,
+  "last_logid": 17293050,
   "recent_events": [
-    {
-      "logid": 17292792,
-      "title": "User:黟川",
-      "account_name": "黟川",
-      "timestamp": "2026-12-23T13:02:09Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "黟川"
-    },
     {
       "logid": 17292798,
       "title": "User:HIfish0320",
@@ -153,19 +144,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Superdongxb"
+    },
+    {
+      "logid": 17293023,
+      "title": "User:三島234",
+      "account_name": "三島234",
+      "timestamp": "2026-12-23T14:16:06Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "三島234"
+    },
+    {
+      "logid": 17293028,
+      "title": "User:Ekalsrevol",
+      "account_name": "Ekalsrevol",
+      "timestamp": "2026-12-23T14:18:57Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ekalsrevol"
+    },
+    {
+      "logid": 17293050,
+      "title": "User:Liken1305",
+      "account_name": "Liken1305",
+      "timestamp": "2026-12-23T14:21:50Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Liken1305"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T09:24:46.359434+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-23T09:39:44.769100+00:00",
       "result": "normal",
@@ -336,6 +345,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 17
+    },
+    {
+      "at": "2026-12-23T14:24:49.726238+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 19
     }
   ],
   "legacy_v20_sent_alerts": {
