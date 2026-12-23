@@ -1,15 +1,6 @@
 {
-  "last_logid": 17293301,
+  "last_logid": 17293335,
   "recent_events": [
-    {
-      "logid": 17293129,
-      "title": "User:Laoyinhu123",
-      "account_name": "Laoyinhu123",
-      "timestamp": "2026-12-23T14:44:57Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Laoyinhu123"
-    },
     {
       "logid": 17293156,
       "title": "User:天天开心朝太阳",
@@ -180,19 +171,64 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "钮钴禄"
+    },
+    {
+      "logid": 17293306,
+      "title": "User:Tiandiqingya",
+      "account_name": "Tiandiqingya",
+      "timestamp": "2026-12-23T15:55:54Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Tiandiqingya"
+    },
+    {
+      "logid": 17293311,
+      "title": "User:Alin&Ian",
+      "account_name": "Alin&Ian",
+      "timestamp": "2026-12-23T15:57:28Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Alin&Ian"
+    },
+    {
+      "logid": 17293313,
+      "title": "User:陳沛鈞",
+      "account_name": "陳沛鈞",
+      "timestamp": "2026-12-23T15:57:31Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "陳沛鈞"
+    },
+    {
+      "logid": 17293319,
+      "title": "User:灿的",
+      "account_name": "灿的",
+      "timestamp": "2026-12-23T15:59:36Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "灿的"
+    },
+    {
+      "logid": 17293321,
+      "title": "User:Hj66589",
+      "account_name": "Hj66589",
+      "timestamp": "2026-12-23T16:00:20Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Hj66589"
+    },
+    {
+      "logid": 17293335,
+      "title": "User:Everyyi",
+      "account_name": "Everyyi",
+      "timestamp": "2026-12-23T16:08:21Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Everyyi"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T11:09:43.674684+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-23T11:24:44.344675+00:00",
       "result": "normal",
@@ -363,6 +399,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 20
+    },
+    {
+      "at": "2026-12-23T16:09:44.634586+00:00",
+      "result": "normal",
+      "new_events": 6,
+      "eligible_events": 6,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 25
     }
   ],
   "legacy_v20_sent_alerts": {
