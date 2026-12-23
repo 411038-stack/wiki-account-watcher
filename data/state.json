@@ -1,42 +1,6 @@
 {
-  "last_logid": 17291737,
+  "last_logid": 17291745,
   "recent_events": [
-    {
-      "logid": 17291582,
-      "title": "User:Wiki.jny",
-      "account_name": "Wiki.jny",
-      "timestamp": "2026-12-23T08:21:26Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wiki.jny"
-    },
-    {
-      "logid": 17291584,
-      "title": "User:Yl28131",
-      "account_name": "Yl28131",
-      "timestamp": "2026-12-23T08:21:37Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yl28131"
-    },
-    {
-      "logid": 17291593,
-      "title": "User:Yuanshaopeng",
-      "account_name": "Yuanshaopeng",
-      "timestamp": "2026-12-23T08:24:21Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yuanshaopeng"
-    },
-    {
-      "logid": 17291596,
-      "title": "User:Mycomfymh",
-      "account_name": "Mycomfymh",
-      "timestamp": "2026-12-23T08:24:35Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Mycomfymh"
-    },
     {
       "logid": 17291626,
       "title": "User:七柒㺭",
@@ -108,18 +72,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Wtr2007"
+    },
+    {
+      "logid": 17291745,
+      "title": "User:小後龍",
+      "account_name": "小後龍",
+      "timestamp": "2026-12-23T09:43:33Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "小後龍"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T05:39:49.665457+00:00",
-      "result": "retry",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "retained_events": 10
-    },
     {
       "at": "2026-12-23T05:54:59.260889+00:00",
       "result": "retry",
@@ -287,6 +252,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 12
+    },
+    {
+      "at": "2026-12-23T09:54:44.913136+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
