@@ -1,24 +1,6 @@
 {
-  "last_logid": 17292820,
+  "last_logid": 17292871,
   "recent_events": [
-    {
-      "logid": 17292673,
-      "title": "User:SniferX",
-      "account_name": "SniferX",
-      "timestamp": "2026-12-23T12:06:11Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "SniferX"
-    },
-    {
-      "logid": 17292681,
-      "title": "User:袁总",
-      "account_name": "袁总",
-      "timestamp": "2026-12-23T12:16:56Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "袁总"
-    },
     {
       "logid": 17292689,
       "title": "User:Bcgjbcc",
@@ -162,19 +144,64 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "孙钰涛"
+    },
+    {
+      "logid": 17292833,
+      "title": "User:一闪一闪",
+      "account_name": "一闪一闪",
+      "timestamp": "2026-12-23T13:24:58Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "一闪一闪"
+    },
+    {
+      "logid": 17292844,
+      "title": "User:王皓燃",
+      "account_name": "王皓燃",
+      "timestamp": "2026-12-23T13:29:59Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "王皓燃"
+    },
+    {
+      "logid": 17292853,
+      "title": "User:JayZhqo",
+      "account_name": "JayZhqo",
+      "timestamp": "2026-12-23T13:31:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "JayZhqo"
+    },
+    {
+      "logid": 17292857,
+      "title": "User:原仙森",
+      "account_name": "原仙森",
+      "timestamp": "2026-12-23T13:32:56Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "原仙森"
+    },
+    {
+      "logid": 17292859,
+      "title": "User:林佑昇",
+      "account_name": "林佑昇",
+      "timestamp": "2026-12-23T13:33:17Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "林佑昇"
+    },
+    {
+      "logid": 17292871,
+      "title": "User:Ceshi00168",
+      "account_name": "Ceshi00168",
+      "timestamp": "2026-12-23T13:39:34Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ceshi00168"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T08:40:07.898891+00:00",
-      "result": "retry",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "no_new_eligible_events",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-23T08:54:45.346961+00:00",
       "result": "retry",
@@ -345,6 +372,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 18
+    },
+    {
+      "at": "2026-12-23T13:40:00.172309+00:00",
+      "result": "normal",
+      "new_events": 6,
+      "eligible_events": 6,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 22
     }
   ],
   "legacy_v20_sent_alerts": {
