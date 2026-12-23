@@ -1,51 +1,6 @@
 {
-  "last_logid": 17293362,
+  "last_logid": 17293371,
   "recent_events": [
-    {
-      "logid": 17293179,
-      "title": "User:JAY2002aaa",
-      "account_name": "JAY2002aaa",
-      "timestamp": "2026-12-23T15:05:21Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "JAY2002aaa"
-    },
-    {
-      "logid": 17293184,
-      "title": "User:Yu880118",
-      "account_name": "Yu880118",
-      "timestamp": "2026-12-23T15:07:16Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yu880118"
-    },
-    {
-      "logid": 17293187,
-      "title": "User:Longyuan07",
-      "account_name": "Longyuan07",
-      "timestamp": "2026-12-23T15:08:41Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Longyuan07"
-    },
-    {
-      "logid": 17293195,
-      "title": "User:1ser7ne",
-      "account_name": "1ser7ne",
-      "timestamp": "2026-12-23T15:11:46Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "1ser7ne"
-    },
-    {
-      "logid": 17293200,
-      "title": "User:Aerbris69",
-      "account_name": "Aerbris69",
-      "timestamp": "2026-12-23T15:14:00Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Aerbris69"
-    },
     {
       "logid": 17293224,
       "title": "User:Wangwei8469",
@@ -243,19 +198,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Sei8po"
+    },
+    {
+      "logid": 17293368,
+      "title": "User:SuShangYing",
+      "account_name": "SuShangYing",
+      "timestamp": "2026-12-23T16:27:49Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "SuShangYing"
+    },
+    {
+      "logid": 17293371,
+      "title": "User:MClubArchive",
+      "account_name": "MClubArchive",
+      "timestamp": "2026-12-23T16:29:08Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "MClubArchive"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T11:40:04.249949+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-23T11:54:47.163904+00:00",
       "result": "normal",
@@ -426,6 +390,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 27
+    },
+    {
+      "at": "2026-12-23T16:39:44.010003+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 24
     }
   ],
   "legacy_v20_sent_alerts": {
