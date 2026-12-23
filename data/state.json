@@ -1,15 +1,6 @@
 {
-  "last_logid": 17293618,
+  "last_logid": 17293670,
   "recent_events": [
-    {
-      "logid": 17293563,
-      "title": "User:麦炫蛋",
-      "account_name": "麦炫蛋",
-      "timestamp": "2026-12-23T18:15:04Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "麦炫蛋"
-    },
     {
       "logid": 17293583,
       "title": "User:Composed2",
@@ -36,19 +27,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Jhycjt"
+    },
+    {
+      "logid": 17293670,
+      "title": "User:橙黄橘绿",
+      "account_name": "橙黄橘绿",
+      "timestamp": "2026-12-23T19:33:06Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "橙黄橘绿"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T14:39:49.259902+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 18
-    },
     {
       "at": "2026-12-23T14:54:45.287741+00:00",
       "result": "normal",
@@ -218,6 +209,15 @@
       "eligible_events": 0,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "no_new_eligible_events",
+      "retained_events": 4
+    },
+    {
+      "at": "2026-12-23T19:39:47.083197+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
       "retained_events": 4
     }
   ],
