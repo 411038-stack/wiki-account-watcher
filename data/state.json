@@ -1,51 +1,6 @@
 {
-  "last_logid": 17293083,
+  "last_logid": 17293156,
   "recent_events": [
-    {
-      "logid": 17292833,
-      "title": "User:一闪一闪",
-      "account_name": "一闪一闪",
-      "timestamp": "2026-12-23T13:24:58Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "一闪一闪"
-    },
-    {
-      "logid": 17292844,
-      "title": "User:王皓燃",
-      "account_name": "王皓燃",
-      "timestamp": "2026-12-23T13:29:59Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "王皓燃"
-    },
-    {
-      "logid": 17292853,
-      "title": "User:JayZhqo",
-      "account_name": "JayZhqo",
-      "timestamp": "2026-12-23T13:31:42Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "JayZhqo"
-    },
-    {
-      "logid": 17292857,
-      "title": "User:原仙森",
-      "account_name": "原仙森",
-      "timestamp": "2026-12-23T13:32:56Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "原仙森"
-    },
-    {
-      "logid": 17292859,
-      "title": "User:林佑昇",
-      "account_name": "林佑昇",
-      "timestamp": "2026-12-23T13:33:17Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "林佑昇"
-    },
     {
       "logid": 17292871,
       "title": "User:Ceshi00168",
@@ -162,19 +117,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "QianSiqi"
+    },
+    {
+      "logid": 17293129,
+      "title": "User:Laoyinhu123",
+      "account_name": "Laoyinhu123",
+      "timestamp": "2026-12-23T14:44:57Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Laoyinhu123"
+    },
+    {
+      "logid": 17293156,
+      "title": "User:天天开心朝太阳",
+      "account_name": "天天开心朝太阳",
+      "timestamp": "2026-12-23T14:53:34Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "天天开心朝太阳"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T09:54:44.913136+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-23T10:09:57.156758+00:00",
       "result": "normal",
@@ -345,6 +309,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 18
+    },
+    {
+      "at": "2026-12-23T14:54:45.287741+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 15
     }
   ],
   "legacy_v20_sent_alerts": {
