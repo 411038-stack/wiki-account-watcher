@@ -1,78 +1,6 @@
 {
-  "last_logid": 17293439,
+  "last_logid": 17293485,
   "recent_events": [
-    {
-      "logid": 17293296,
-      "title": "User:Tom LI527",
-      "account_name": "Tom LI527",
-      "timestamp": "2026-12-23T15:51:25Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Tom LI527"
-    },
-    {
-      "logid": 17293299,
-      "title": "User:Dlshad learn",
-      "account_name": "Dlshad learn",
-      "timestamp": "2026-12-23T15:53:09Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Dlshad learn"
-    },
-    {
-      "logid": 17293301,
-      "title": "User:钮钴禄",
-      "account_name": "钮钴禄",
-      "timestamp": "2026-12-23T15:53:30Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "钮钴禄"
-    },
-    {
-      "logid": 17293306,
-      "title": "User:Tiandiqingya",
-      "account_name": "Tiandiqingya",
-      "timestamp": "2026-12-23T15:55:54Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Tiandiqingya"
-    },
-    {
-      "logid": 17293311,
-      "title": "User:Alin&Ian",
-      "account_name": "Alin&Ian",
-      "timestamp": "2026-12-23T15:57:28Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Alin&Ian"
-    },
-    {
-      "logid": 17293313,
-      "title": "User:陳沛鈞",
-      "account_name": "陳沛鈞",
-      "timestamp": "2026-12-23T15:57:31Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "陳沛鈞"
-    },
-    {
-      "logid": 17293319,
-      "title": "User:灿的",
-      "account_name": "灿的",
-      "timestamp": "2026-12-23T15:59:36Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "灿的"
-    },
-    {
-      "logid": 17293321,
-      "title": "User:Hj66589",
-      "account_name": "Hj66589",
-      "timestamp": "2026-12-23T16:00:20Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Hj66589"
-    },
     {
       "logid": 17293335,
       "title": "User:Everyyi",
@@ -135,19 +63,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "陈叨叨"
+    },
+    {
+      "logid": 17293480,
+      "title": "User:YiXi1966",
+      "account_name": "YiXi1966",
+      "timestamp": "2026-12-23T17:20:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "YiXi1966"
+    },
+    {
+      "logid": 17293485,
+      "title": "User:Ddjdkdkxkx",
+      "account_name": "Ddjdkdkxkx",
+      "timestamp": "2026-12-23T17:23:21Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ddjdkdkxkx"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T12:24:45.562147+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 16
-    },
     {
       "at": "2026-12-23T12:39:45.552713+00:00",
       "result": "normal",
@@ -318,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 15
+    },
+    {
+      "at": "2026-12-23T17:24:43.347869+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
