@@ -1,5 +1,5 @@
 {
-  "last_logid": 17292673,
+  "last_logid": 17292709,
   "recent_events": [
     {
       "logid": 17292565,
@@ -108,19 +108,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "SniferX"
+    },
+    {
+      "logid": 17292681,
+      "title": "User:袁总",
+      "account_name": "袁总",
+      "timestamp": "2026-12-23T12:16:56Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "袁总"
+    },
+    {
+      "logid": 17292689,
+      "title": "User:Bcgjbcc",
+      "account_name": "Bcgjbcc",
+      "timestamp": "2026-12-23T12:20:01Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Bcgjbcc"
+    },
+    {
+      "logid": 17292692,
+      "title": "User:Tranks6",
+      "account_name": "Tranks6",
+      "timestamp": "2026-12-23T12:20:03Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Tranks6"
+    },
+    {
+      "logid": 17292709,
+      "title": "User:VesperOvO",
+      "account_name": "VesperOvO",
+      "timestamp": "2026-12-23T12:24:41Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "VesperOvO"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T07:24:45.779242+00:00",
-      "result": "retry",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-23T07:39:45.371959+00:00",
       "result": "retry",
@@ -291,6 +318,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 12
+    },
+    {
+      "at": "2026-12-23T12:24:45.562147+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 16
     }
   ],
   "legacy_v20_sent_alerts": {
