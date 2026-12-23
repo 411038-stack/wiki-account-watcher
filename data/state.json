@@ -2,24 +2,6 @@
   "last_logid": 17293670,
   "recent_events": [
     {
-      "logid": 17293583,
-      "title": "User:Composed2",
-      "account_name": "Composed2",
-      "timestamp": "2026-12-23T18:27:53Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Composed2"
-    },
-    {
-      "logid": 17293590,
-      "title": "User:Mark Jiangjiang",
-      "account_name": "Mark Jiangjiang",
-      "timestamp": "2026-12-23T18:30:36Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Mark Jiangjiang"
-    },
-    {
       "logid": 17293618,
       "title": "User:Jhycjt",
       "account_name": "Jhycjt",
@@ -40,15 +22,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T14:54:45.287741+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 15
-    },
     {
       "at": "2026-12-23T15:09:47.352546+00:00",
       "result": "normal",
@@ -219,6 +192,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 4
+    },
+    {
+      "at": "2026-12-23T19:54:44.983415+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "no_new_eligible_events",
+      "retained_events": 2
     }
   ],
   "legacy_v20_sent_alerts": {
