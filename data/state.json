@@ -1,24 +1,6 @@
 {
-  "last_logid": 17293485,
+  "last_logid": 17293501,
   "recent_events": [
-    {
-      "logid": 17293335,
-      "title": "User:Everyyi",
-      "account_name": "Everyyi",
-      "timestamp": "2026-12-23T16:08:21Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Everyyi"
-    },
-    {
-      "logid": 17293341,
-      "title": "User:Luanshigod",
-      "account_name": "Luanshigod",
-      "timestamp": "2026-12-23T16:11:24Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Luanshigod"
-    },
     {
       "logid": 17293356,
       "title": "User:Gengris",
@@ -81,19 +63,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Ddjdkdkxkx"
+    },
+    {
+      "logid": 17293496,
+      "title": "User:幽奈酱",
+      "account_name": "幽奈酱",
+      "timestamp": "2026-12-23T17:31:56Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "幽奈酱"
+    },
+    {
+      "logid": 17293501,
+      "title": "User:ZuanTou2580",
+      "account_name": "ZuanTou2580",
+      "timestamp": "2026-12-23T17:34:55Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "ZuanTou2580"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T12:39:45.552713+00:00",
-      "result": "normal",
-      "new_events": 5,
-      "eligible_events": 5,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 16
-    },
     {
       "at": "2026-12-23T12:54:44.527510+00:00",
       "result": "normal",
@@ -258,6 +249,15 @@
     },
     {
       "at": "2026-12-23T17:24:43.347869+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 9
+    },
+    {
+      "at": "2026-12-23T17:40:01.656102+00:00",
       "result": "normal",
       "new_events": 2,
       "eligible_events": 2,
