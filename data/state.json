@@ -1,15 +1,6 @@
 {
-  "last_logid": 17294745,
+  "last_logid": 17294777,
   "recent_events": [
-    {
-      "logid": 17294658,
-      "title": "User:Verify email security settings",
-      "account_name": "Verify email security settings",
-      "timestamp": "2026-12-24T04:16:32Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Verify email security settings"
-    },
     {
       "logid": 17294667,
       "title": "User:Xjpbxl",
@@ -117,19 +108,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Wong ho kei calvin"
+    },
+    {
+      "logid": 17294767,
+      "title": "User:JoeCole77",
+      "account_name": "JoeCole77",
+      "timestamp": "2026-12-24T05:24:52Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "JoeCole77"
+    },
+    {
+      "logid": 17294777,
+      "title": "User:Chouyu88888",
+      "account_name": "Chouyu88888",
+      "timestamp": "2026-12-24T05:31:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Chouyu88888"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T00:40:04.995545+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 2
-    },
     {
       "at": "2026-12-24T00:54:43.695834+00:00",
       "result": "normal",
@@ -300,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-24T05:39:47.036881+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
