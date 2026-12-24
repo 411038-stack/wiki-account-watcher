@@ -1,24 +1,6 @@
 {
-  "last_logid": 17294739,
+  "last_logid": 17294745,
   "recent_events": [
-    {
-      "logid": 17294592,
-      "title": "User:Rallypmgqv",
-      "account_name": "Rallypmgqv",
-      "timestamp": "2026-12-24T03:54:58Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Rallypmgqv"
-    },
-    {
-      "logid": 17294603,
-      "title": "User:Dbsbea j f",
-      "account_name": "Dbsbea j f",
-      "timestamp": "2026-12-24T04:00:16Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Dbsbea j f"
-    },
     {
       "logid": 17294658,
       "title": "User:Verify email security settings",
@@ -126,19 +108,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Gph168"
+    },
+    {
+      "logid": 17294745,
+      "title": "User:Wong ho kei calvin",
+      "account_name": "Wong ho kei calvin",
+      "timestamp": "2026-12-24T05:12:04Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wong ho kei calvin"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T00:24:44.613423+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "no_new_eligible_events",
-      "retained_events": 1
-    },
     {
       "at": "2026-12-24T00:40:04.995545+00:00",
       "result": "normal",
@@ -309,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 14
+    },
+    {
+      "at": "2026-12-24T05:24:46.055547+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
