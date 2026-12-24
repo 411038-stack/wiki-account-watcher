@@ -1,51 +1,6 @@
 {
-  "last_logid": 17295069,
+  "last_logid": 17295136,
   "recent_events": [
-    {
-      "logid": 17294941,
-      "title": "User:Jackyu66",
-      "account_name": "Jackyu66",
-      "timestamp": "2026-12-24T06:52:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jackyu66"
-    },
-    {
-      "logid": 17294945,
-      "title": "User:三桑",
-      "account_name": "三桑",
-      "timestamp": "2026-12-24T06:55:02Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "三桑"
-    },
-    {
-      "logid": 17294952,
-      "title": "User:River6442",
-      "account_name": "River6442",
-      "timestamp": "2026-12-24T06:59:38Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "River6442"
-    },
-    {
-      "logid": 17294957,
-      "title": "User:Xxll52019",
-      "account_name": "Xxll52019",
-      "timestamp": "2026-12-24T07:01:16Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Xxll52019"
-    },
-    {
-      "logid": 17294969,
-      "title": "User:Zhangxi110o",
-      "account_name": "Zhangxi110o",
-      "timestamp": "2026-12-24T07:04:25Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zhangxi110o"
-    },
     {
       "logid": 17295022,
       "title": "User:Coco miniY",
@@ -108,19 +63,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Caozhonghua"
+    },
+    {
+      "logid": 17295118,
+      "title": "User:Foamlone",
+      "account_name": "Foamlone",
+      "timestamp": "2026-12-24T08:17:17Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Foamlone"
+    },
+    {
+      "logid": 17295133,
+      "title": "User:Hoo Hop",
+      "account_name": "Hoo Hop",
+      "timestamp": "2026-12-24T08:22:30Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Hoo Hop"
+    },
+    {
+      "logid": 17295136,
+      "title": "User:Tuitor",
+      "account_name": "Tuitor",
+      "timestamp": "2026-12-24T08:23:24Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Tuitor"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T03:25:02.688221+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-24T03:39:58.527734+00:00",
       "result": "normal",
@@ -291,6 +264,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "no_new_eligible_events",
       "retained_events": 12
+    },
+    {
+      "at": "2026-12-24T08:24:44.754395+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 10
     }
   ],
   "legacy_v20_sent_alerts": {
