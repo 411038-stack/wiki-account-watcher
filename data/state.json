@@ -1,15 +1,6 @@
 {
-  "last_logid": 17296678,
+  "last_logid": 17296721,
   "recent_events": [
-    {
-      "logid": 17296568,
-      "title": "User:酵种",
-      "account_name": "酵种",
-      "timestamp": "2026-12-24T11:59:18Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "酵种"
-    },
     {
       "logid": 17296586,
       "title": "User:羊羊羊駝",
@@ -72,19 +63,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "123wwrww"
+    },
+    {
+      "logid": 17296708,
+      "title": "User:Jwu2004",
+      "account_name": "Jwu2004",
+      "timestamp": "2026-12-24T13:14:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jwu2004"
+    },
+    {
+      "logid": 17296719,
+      "title": "User:Chengcheng750216",
+      "account_name": "Chengcheng750216",
+      "timestamp": "2026-12-24T13:21:34Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Chengcheng750216"
+    },
+    {
+      "logid": 17296721,
+      "title": "User:Surfsharkvpn",
+      "account_name": "Surfsharkvpn",
+      "timestamp": "2026-12-24T13:21:48Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Surfsharkvpn"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T08:24:44.754395+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 10
-    },
     {
       "at": "2026-12-24T08:39:44.380595+00:00",
       "result": "normal",
@@ -255,6 +264,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 8
+    },
+    {
+      "at": "2026-12-24T13:24:44.419520+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 10
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -376,6 +394,18 @@
     "17296678": {
       "title": "User:123wwrww",
       "timestamp": "2026-12-24T13:04:06Z"
+    },
+    "17296708": {
+      "title": "User:Jwu2004",
+      "timestamp": "2026-12-24T13:14:42Z"
+    },
+    "17296719": {
+      "title": "User:Chengcheng750216",
+      "timestamp": "2026-12-24T13:21:34Z"
+    },
+    "17296721": {
+      "title": "User:Surfsharkvpn",
+      "timestamp": "2026-12-24T13:21:48Z"
     }
   }
 }
