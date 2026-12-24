@@ -1,15 +1,6 @@
 {
-  "last_logid": 17296638,
+  "last_logid": 17296678,
   "recent_events": [
-    {
-      "logid": 17296543,
-      "title": "User:Diangun otto",
-      "account_name": "Diangun otto",
-      "timestamp": "2026-12-24T11:45:17Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Diangun otto"
-    },
     {
       "logid": 17296568,
       "title": "User:酵种",
@@ -54,19 +45,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Kevinyue1009"
+    },
+    {
+      "logid": 17296666,
+      "title": "User:Wenopp",
+      "account_name": "Wenopp",
+      "timestamp": "2026-12-24T12:58:16Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wenopp"
+    },
+    {
+      "logid": 17296671,
+      "title": "User:Yottasuku",
+      "account_name": "Yottasuku",
+      "timestamp": "2026-12-24T13:01:54Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yottasuku"
+    },
+    {
+      "logid": 17296678,
+      "title": "User:123wwrww",
+      "account_name": "123wwrww",
+      "timestamp": "2026-12-24T13:04:06Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "123wwrww"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T08:09:44.246189+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "no_new_eligible_events",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-24T08:24:44.754395+00:00",
       "result": "normal",
@@ -237,6 +246,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 6
+    },
+    {
+      "at": "2026-12-24T13:09:46.786137+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 8
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -346,6 +364,18 @@
     "17296638": {
       "title": "User:Kevinyue1009",
       "timestamp": "2026-12-24T12:46:45Z"
+    },
+    "17296666": {
+      "title": "User:Wenopp",
+      "timestamp": "2026-12-24T12:58:16Z"
+    },
+    "17296671": {
+      "title": "User:Yottasuku",
+      "timestamp": "2026-12-24T13:01:54Z"
+    },
+    "17296678": {
+      "title": "User:123wwrww",
+      "timestamp": "2026-12-24T13:04:06Z"
     }
   }
 }
