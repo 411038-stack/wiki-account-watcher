@@ -1,24 +1,6 @@
 {
-  "last_logid": 17294853,
+  "last_logid": 17294869,
   "recent_events": [
-    {
-      "logid": 17294716,
-      "title": "User:Ainuoainor",
-      "account_name": "Ainuoainor",
-      "timestamp": "2026-12-24T04:51:58Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ainuoainor"
-    },
-    {
-      "logid": 17294719,
-      "title": "User:香草诺灵",
-      "account_name": "香草诺灵",
-      "timestamp": "2026-12-24T04:53:51Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "香草诺灵"
-    },
     {
       "logid": 17294733,
       "title": "User:陳坤輝",
@@ -126,19 +108,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "梦1031"
+    },
+    {
+      "logid": 17294869,
+      "title": "User:Chenxifeng2026",
+      "account_name": "Chenxifeng2026",
+      "timestamp": "2026-12-24T06:16:46Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Chenxifeng2026"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T01:24:45.594581+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 3
-    },
     {
       "at": "2026-12-24T01:39:44.206566+00:00",
       "result": "normal",
@@ -309,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 14
+    },
+    {
+      "at": "2026-12-24T06:24:45.271678+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
