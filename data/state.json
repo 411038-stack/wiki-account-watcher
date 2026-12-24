@@ -1,5 +1,5 @@
 {
-  "last_logid": 17297096,
+  "last_logid": 17297118,
   "recent_events": [
     {
       "logid": 17296945,
@@ -81,19 +81,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "戀愛的條件"
+    },
+    {
+      "logid": 17297110,
+      "title": "User:Wangxuchun5418",
+      "account_name": "Wangxuchun5418",
+      "timestamp": "2026-12-24T16:15:41Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wangxuchun5418"
+    },
+    {
+      "logid": 17297114,
+      "title": "User:Yyhovid916",
+      "account_name": "Yyhovid916",
+      "timestamp": "2026-12-24T16:18:34Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yyhovid916"
+    },
+    {
+      "logid": 17297118,
+      "title": "User:GLevanderTW",
+      "account_name": "GLevanderTW",
+      "timestamp": "2026-12-24T16:19:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "GLevanderTW"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T11:24:56.906227+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-24T11:39:45.551682+00:00",
       "result": "normal",
@@ -264,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-24T16:24:43.715972+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -493,6 +520,18 @@
     "17297096": {
       "title": "User:戀愛的條件",
       "timestamp": "2026-12-24T16:08:25Z"
+    },
+    "17297110": {
+      "title": "User:Wangxuchun5418",
+      "timestamp": "2026-12-24T16:15:41Z"
+    },
+    "17297114": {
+      "title": "User:Yyhovid916",
+      "timestamp": "2026-12-24T16:18:34Z"
+    },
+    "17297118": {
+      "title": "User:GLevanderTW",
+      "timestamp": "2026-12-24T16:19:22Z"
     }
   }
 }
