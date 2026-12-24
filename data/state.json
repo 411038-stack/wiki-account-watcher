@@ -1,15 +1,6 @@
 {
-  "last_logid": 17295392,
+  "last_logid": 17295719,
   "recent_events": [
-    {
-      "logid": 17295308,
-      "title": "User:Eveef",
-      "account_name": "Eveef",
-      "timestamp": "2026-12-24T09:42:50Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Eveef"
-    },
     {
       "logid": 17295327,
       "title": "User:Sybsy",
@@ -117,19 +108,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Xiaoru030403"
+    },
+    {
+      "logid": 17295719,
+      "title": "User:愛知縣",
+      "account_name": "愛知縣",
+      "timestamp": "2026-12-24T11:00:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "愛知縣"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T06:09:44.334774+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-24T06:24:45.271678+00:00",
       "result": "normal",
@@ -300,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-24T11:10:01.713666+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -373,6 +373,10 @@
     "17295392": {
       "title": "User:Xiaoru030403",
       "timestamp": "2026-12-24T10:38:28Z"
+    },
+    "17295719": {
+      "title": "User:愛知縣",
+      "timestamp": "2026-12-24T11:00:22Z"
     }
   }
 }
