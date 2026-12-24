@@ -1,51 +1,6 @@
 {
-  "last_logid": 17296958,
+  "last_logid": 17297010,
   "recent_events": [
-    {
-      "logid": 17296809,
-      "title": "User:TOM99HY",
-      "account_name": "TOM99HY",
-      "timestamp": "2026-12-24T14:04:55Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "TOM99HY"
-    },
-    {
-      "logid": 17296811,
-      "title": "User:Doritos0601",
-      "account_name": "Doritos0601",
-      "timestamp": "2026-12-24T14:06:29Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Doritos0601"
-    },
-    {
-      "logid": 17296817,
-      "title": "User:67Fox",
-      "account_name": "67Fox",
-      "timestamp": "2026-12-24T14:11:10Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "67Fox"
-    },
-    {
-      "logid": 17296827,
-      "title": "User:Herbo22333",
-      "account_name": "Herbo22333",
-      "timestamp": "2026-12-24T14:14:57Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Herbo22333"
-    },
-    {
-      "logid": 17296844,
-      "title": "User:SuperMingXiao",
-      "account_name": "SuperMingXiao",
-      "timestamp": "2026-12-24T14:19:40Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "SuperMingXiao"
-    },
     {
       "logid": 17296851,
       "title": "User:Tokeiwww",
@@ -126,19 +81,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Shanzhan"
+    },
+    {
+      "logid": 17296993,
+      "title": "User:Xiaopangbao",
+      "account_name": "Xiaopangbao",
+      "timestamp": "2026-12-24T15:28:50Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Xiaopangbao"
+    },
+    {
+      "logid": 17296995,
+      "title": "User:Zxy6312",
+      "account_name": "Zxy6312",
+      "timestamp": "2026-12-24T15:29:41Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zxy6312"
+    },
+    {
+      "logid": 17297010,
+      "title": "User:Nizhidaoadaima",
+      "account_name": "Nizhidaoadaima",
+      "timestamp": "2026-12-24T15:35:31Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Nizhidaoadaima"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T10:39:49.113364+00:00",
-      "result": "normal",
-      "new_events": 5,
-      "eligible_events": 5,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-24T10:54:46.747656+00:00",
       "result": "normal",
@@ -309,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 14
+    },
+    {
+      "at": "2026-12-24T15:39:53.824704+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -510,6 +492,18 @@
     "17296958": {
       "title": "User:Shanzhan",
       "timestamp": "2026-12-24T15:18:32Z"
+    },
+    "17296993": {
+      "title": "User:Xiaopangbao",
+      "timestamp": "2026-12-24T15:28:50Z"
+    },
+    "17296995": {
+      "title": "User:Zxy6312",
+      "timestamp": "2026-12-24T15:29:41Z"
+    },
+    "17297010": {
+      "title": "User:Nizhidaoadaima",
+      "timestamp": "2026-12-24T15:35:31Z"
     }
   }
 }
