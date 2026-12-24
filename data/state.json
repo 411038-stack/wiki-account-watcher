@@ -2,15 +2,6 @@
   "last_logid": 17296898,
   "recent_events": [
     {
-      "logid": 17296776,
-      "title": "User:王嘉腾",
-      "account_name": "王嘉腾",
-      "timestamp": "2026-12-24T13:46:36Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "王嘉腾"
-    },
-    {
       "logid": 17296809,
       "title": "User:TOM99HY",
       "account_name": "TOM99HY",
@@ -121,15 +112,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T10:09:43.488655+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 8
-    },
     {
       "at": "2026-12-24T10:24:47.159025+00:00",
       "result": "normal",
@@ -300,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-24T15:09:44.308887+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
