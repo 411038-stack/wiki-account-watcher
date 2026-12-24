@@ -1,42 +1,6 @@
 {
-  "last_logid": 17294681,
+  "last_logid": 17294719,
   "recent_events": [
-    {
-      "logid": 17294492,
-      "title": "User:Ricky956",
-      "account_name": "Ricky956",
-      "timestamp": "2026-12-24T03:21:59Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ricky956"
-    },
-    {
-      "logid": 17294501,
-      "title": "User:WhatNameGD",
-      "account_name": "WhatNameGD",
-      "timestamp": "2026-12-24T03:24:59Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "WhatNameGD"
-    },
-    {
-      "logid": 17294507,
-      "title": "User:牧民000",
-      "account_name": "牧民000",
-      "timestamp": "2026-12-24T03:31:00Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "牧民000"
-    },
-    {
-      "logid": 17294510,
-      "title": "User:环境模拟实验室",
-      "account_name": "环境模拟实验室",
-      "timestamp": "2026-12-24T03:31:59Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "环境模拟实验室"
-    },
     {
       "logid": 17294530,
       "title": "User:Lijunyangdaniel",
@@ -126,19 +90,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Tempus Ventorum"
+    },
+    {
+      "logid": 17294695,
+      "title": "User:Xuxiaoguo0110",
+      "account_name": "Xuxiaoguo0110",
+      "timestamp": "2026-12-24T04:42:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Xuxiaoguo0110"
+    },
+    {
+      "logid": 17294697,
+      "title": "User:Larryzuo",
+      "account_name": "Larryzuo",
+      "timestamp": "2026-12-24T04:42:41Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Larryzuo"
+    },
+    {
+      "logid": 17294707,
+      "title": "User:L3ing8713",
+      "account_name": "L3ing8713",
+      "timestamp": "2026-12-24T04:45:30Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "L3ing8713"
+    },
+    {
+      "logid": 17294716,
+      "title": "User:Ainuoainor",
+      "account_name": "Ainuoainor",
+      "timestamp": "2026-12-24T04:51:58Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ainuoainor"
+    },
+    {
+      "logid": 17294719,
+      "title": "User:香草诺灵",
+      "account_name": "香草诺灵",
+      "timestamp": "2026-12-24T04:53:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "香草诺灵"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T23:54:53.382580+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "no_new_eligible_events",
-      "retained_events": 2
-    },
     {
       "at": "2026-12-24T00:09:55.361690+00:00",
       "result": "normal",
@@ -309,6 +309,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 14
+    },
+    {
+      "at": "2026-12-24T04:54:44.478632+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 15
     }
   ],
   "legacy_v20_sent_alerts": {
