@@ -1,24 +1,6 @@
 {
-  "last_logid": 17296776,
+  "last_logid": 17296811,
   "recent_events": [
-    {
-      "logid": 17296620,
-      "title": "User:Isuoil",
-      "account_name": "Isuoil",
-      "timestamp": "2026-12-24T12:39:43Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Isuoil"
-    },
-    {
-      "logid": 17296638,
-      "title": "User:Kevinyue1009",
-      "account_name": "Kevinyue1009",
-      "timestamp": "2026-12-24T12:46:45Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Kevinyue1009"
-    },
     {
       "logid": 17296666,
       "title": "User:Wenopp",
@@ -99,19 +81,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "王嘉腾"
+    },
+    {
+      "logid": 17296809,
+      "title": "User:TOM99HY",
+      "account_name": "TOM99HY",
+      "timestamp": "2026-12-24T14:04:55Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "TOM99HY"
+    },
+    {
+      "logid": 17296811,
+      "title": "User:Doritos0601",
+      "account_name": "Doritos0601",
+      "timestamp": "2026-12-24T14:06:29Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Doritos0601"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T09:09:47.971616+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-24T09:25:04.115294+00:00",
       "result": "normal",
@@ -282,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-24T14:09:48.337874+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -427,6 +427,14 @@
     "17296776": {
       "title": "User:王嘉腾",
       "timestamp": "2026-12-24T13:46:36Z"
+    },
+    "17296809": {
+      "title": "User:TOM99HY",
+      "timestamp": "2026-12-24T14:04:55Z"
+    },
+    "17296811": {
+      "title": "User:Doritos0601",
+      "timestamp": "2026-12-24T14:06:29Z"
     }
   }
 }
