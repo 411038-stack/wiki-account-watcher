@@ -1,15 +1,6 @@
 {
-  "last_logid": 17296844,
+  "last_logid": 17296883,
   "recent_events": [
-    {
-      "logid": 17296708,
-      "title": "User:Jwu2004",
-      "account_name": "Jwu2004",
-      "timestamp": "2026-12-24T13:14:42Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jwu2004"
-    },
     {
       "logid": 17296719,
       "title": "User:Chengcheng750216",
@@ -99,19 +90,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "SuperMingXiao"
+    },
+    {
+      "logid": 17296851,
+      "title": "User:Tokeiwww",
+      "account_name": "Tokeiwww",
+      "timestamp": "2026-12-24T14:25:57Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Tokeiwww"
+    },
+    {
+      "logid": 17296853,
+      "title": "User:SanmTen",
+      "account_name": "SanmTen",
+      "timestamp": "2026-12-24T14:26:33Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "SanmTen"
+    },
+    {
+      "logid": 17296862,
+      "title": "User:Want to kwon everything",
+      "account_name": "Want to kwon everything",
+      "timestamp": "2026-12-24T14:34:02Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Want to kwon everything"
+    },
+    {
+      "logid": 17296869,
+      "title": "User:Jsjja",
+      "account_name": "Jsjja",
+      "timestamp": "2026-12-24T14:34:36Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jsjja"
+    },
+    {
+      "logid": 17296883,
+      "title": "User:67Fox-1",
+      "account_name": "67Fox-1",
+      "timestamp": "2026-12-24T14:39:24Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "67Fox-1"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T09:39:46.141339+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-24T09:54:46.598453+00:00",
       "result": "normal",
@@ -282,6 +309,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-24T14:39:53.504123+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 15
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -447,6 +483,26 @@
     "17296844": {
       "title": "User:SuperMingXiao",
       "timestamp": "2026-12-24T14:19:40Z"
+    },
+    "17296851": {
+      "title": "User:Tokeiwww",
+      "timestamp": "2026-12-24T14:25:57Z"
+    },
+    "17296853": {
+      "title": "User:SanmTen",
+      "timestamp": "2026-12-24T14:26:33Z"
+    },
+    "17296862": {
+      "title": "User:Want to kwon everything",
+      "timestamp": "2026-12-24T14:34:02Z"
+    },
+    "17296869": {
+      "title": "User:Jsjja",
+      "timestamp": "2026-12-24T14:34:36Z"
+    },
+    "17296883": {
+      "title": "User:67Fox-1",
+      "timestamp": "2026-12-24T14:39:24Z"
     }
   }
 }
