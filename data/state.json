@@ -1,24 +1,6 @@
 {
-  "last_logid": 17294501,
+  "last_logid": 17294552,
   "recent_events": [
-    {
-      "logid": 17294238,
-      "title": "User:歐君佩",
-      "account_name": "歐君佩",
-      "timestamp": "2026-12-24T02:11:28Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "歐君佩"
-    },
-    {
-      "logid": 17294264,
-      "title": "User:冷貓遊戲",
-      "account_name": "冷貓遊戲",
-      "timestamp": "2026-12-24T02:19:26Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "冷貓遊戲"
-    },
     {
       "logid": 17294268,
       "title": "User:Liyi L",
@@ -117,19 +99,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "WhatNameGD"
+    },
+    {
+      "logid": 17294507,
+      "title": "User:牧民000",
+      "account_name": "牧民000",
+      "timestamp": "2026-12-24T03:31:00Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "牧民000"
+    },
+    {
+      "logid": 17294510,
+      "title": "User:环境模拟实验室",
+      "account_name": "环境模拟实验室",
+      "timestamp": "2026-12-24T03:31:59Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "环境模拟实验室"
+    },
+    {
+      "logid": 17294530,
+      "title": "User:Lijunyangdaniel",
+      "account_name": "Lijunyangdaniel",
+      "timestamp": "2026-12-24T03:35:07Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Lijunyangdaniel"
+    },
+    {
+      "logid": 17294533,
+      "title": "User:Renyunbusbar",
+      "account_name": "Renyunbusbar",
+      "timestamp": "2026-12-24T03:35:54Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Renyunbusbar"
+    },
+    {
+      "logid": 17294552,
+      "title": "User:Zmz861213",
+      "account_name": "Zmz861213",
+      "timestamp": "2026-12-24T03:38:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zmz861213"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T22:40:00.071433+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 3
-    },
     {
       "at": "2026-12-23T22:54:47.408083+00:00",
       "result": "normal",
@@ -300,6 +318,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-24T03:39:58.527734+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 16
     }
   ],
   "legacy_v20_sent_alerts": {
