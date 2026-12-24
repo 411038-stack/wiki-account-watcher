@@ -1,42 +1,6 @@
 {
-  "last_logid": 17297214,
+  "last_logid": 17297248,
   "recent_events": [
-    {
-      "logid": 17297096,
-      "title": "User:戀愛的條件",
-      "account_name": "戀愛的條件",
-      "timestamp": "2026-12-24T16:08:25Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "戀愛的條件"
-    },
-    {
-      "logid": 17297110,
-      "title": "User:Wangxuchun5418",
-      "account_name": "Wangxuchun5418",
-      "timestamp": "2026-12-24T16:15:41Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wangxuchun5418"
-    },
-    {
-      "logid": 17297114,
-      "title": "User:Yyhovid916",
-      "account_name": "Yyhovid916",
-      "timestamp": "2026-12-24T16:18:34Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yyhovid916"
-    },
-    {
-      "logid": 17297118,
-      "title": "User:GLevanderTW",
-      "account_name": "GLevanderTW",
-      "timestamp": "2026-12-24T16:19:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "GLevanderTW"
-    },
     {
       "logid": 17297153,
       "title": "User:Shining.guoguang",
@@ -99,19 +63,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Goodweng"
+    },
+    {
+      "logid": 17297243,
+      "title": "User:TENRAY001",
+      "account_name": "TENRAY001",
+      "timestamp": "2026-12-24T17:25:58Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "TENRAY001"
+    },
+    {
+      "logid": 17297246,
+      "title": "User:Jugear",
+      "account_name": "Jugear",
+      "timestamp": "2026-12-24T17:28:54Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jugear"
+    },
+    {
+      "logid": 17297248,
+      "title": "User:Zzk3ll",
+      "account_name": "Zzk3ll",
+      "timestamp": "2026-12-24T17:29:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zzk3ll"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T12:39:45.007225+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 6
-    },
     {
       "at": "2026-12-24T12:54:45.698622+00:00",
       "result": "normal",
@@ -282,6 +264,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-24T17:39:46.481837+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 10
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -551,6 +542,18 @@
     "17297214": {
       "title": "User:Goodweng",
       "timestamp": "2026-12-24T17:08:44Z"
+    },
+    "17297243": {
+      "title": "User:TENRAY001",
+      "timestamp": "2026-12-24T17:25:58Z"
+    },
+    "17297246": {
+      "title": "User:Jugear",
+      "timestamp": "2026-12-24T17:28:54Z"
+    },
+    "17297248": {
+      "title": "User:Zzk3ll",
+      "timestamp": "2026-12-24T17:29:13Z"
     }
   }
 }
