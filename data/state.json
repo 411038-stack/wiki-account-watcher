@@ -2,15 +2,6 @@
   "last_logid": 17297765,
   "recent_events": [
     {
-      "logid": 17297722,
-      "title": "User:ZZrg t",
-      "account_name": "ZZrg t",
-      "timestamp": "2026-12-24T22:24:53Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "ZZrg t"
-    },
-    {
       "logid": 17297756,
       "title": "User:Doctordai2000",
       "account_name": "Doctordai2000",
@@ -31,15 +22,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T18:54:47.428287+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 6
-    },
     {
       "at": "2026-12-24T19:09:45.092052+00:00",
       "result": "normal",
@@ -210,6 +192,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 3
+    },
+    {
+      "at": "2026-12-24T23:54:43.525851+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 2
     }
   ],
   "legacy_v20_sent_alerts": {
