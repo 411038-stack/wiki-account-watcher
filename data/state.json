@@ -1,33 +1,6 @@
 {
-  "last_logid": 17295276,
+  "last_logid": 17295308,
   "recent_events": [
-    {
-      "logid": 17295133,
-      "title": "User:Hoo Hop",
-      "account_name": "Hoo Hop",
-      "timestamp": "2026-12-24T08:22:30Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Hoo Hop"
-    },
-    {
-      "logid": 17295136,
-      "title": "User:Tuitor",
-      "account_name": "Tuitor",
-      "timestamp": "2026-12-24T08:23:24Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Tuitor"
-    },
-    {
-      "logid": 17295140,
-      "title": "User:傑黎",
-      "account_name": "傑黎",
-      "timestamp": "2026-12-24T08:25:02Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "傑黎"
-    },
     {
       "logid": 17295194,
       "title": "User:Rosailin rose",
@@ -81,19 +54,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Xysca"
+    },
+    {
+      "logid": 17295308,
+      "title": "User:Eveef",
+      "account_name": "Eveef",
+      "timestamp": "2026-12-24T09:42:50Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Eveef"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T04:54:44.478632+00:00",
-      "result": "normal",
-      "new_events": 5,
-      "eligible_events": 5,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 15
-    },
     {
       "at": "2026-12-24T05:09:41.863140+00:00",
       "result": "normal",
@@ -264,6 +237,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-24T09:54:46.598453+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 7
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -285,6 +267,10 @@
     "17295276": {
       "title": "User:Xysca",
       "timestamp": "2026-12-24T09:17:25Z"
+    },
+    "17295308": {
+      "title": "User:Eveef",
+      "timestamp": "2026-12-24T09:42:50Z"
     }
   }
 }
