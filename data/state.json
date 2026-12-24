@@ -1,15 +1,6 @@
 {
-  "last_logid": 17297641,
+  "last_logid": 17297657,
   "recent_events": [
-    {
-      "logid": 17297546,
-      "title": "User:Mdancawch",
-      "account_name": "Mdancawch",
-      "timestamp": "2026-12-24T20:41:17Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Mdancawch"
-    },
     {
       "logid": 17297603,
       "title": "User:Falconpainter",
@@ -36,19 +27,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "賴皮熊"
+    },
+    {
+      "logid": 17297657,
+      "title": "User:LeiLeL",
+      "account_name": "LeiLeL",
+      "timestamp": "2026-12-24T21:59:55Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "LeiLeL"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T17:09:43.758725+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-24T17:24:45.588682+00:00",
       "result": "normal",
@@ -213,6 +204,15 @@
     },
     {
       "at": "2026-12-24T21:54:47.943472+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 4
+    },
+    {
+      "at": "2026-12-24T22:09:43.736705+00:00",
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
@@ -552,6 +552,10 @@
     "17297641": {
       "title": "User:賴皮熊",
       "timestamp": "2026-12-24T21:44:08Z"
+    },
+    "17297657": {
+      "title": "User:LeiLeL",
+      "timestamp": "2026-12-24T21:59:55Z"
     }
   }
 }
