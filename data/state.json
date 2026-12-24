@@ -1,5 +1,5 @@
 {
-  "last_logid": 17294407,
+  "last_logid": 17294471,
   "recent_events": [
     {
       "logid": 17294160,
@@ -81,19 +81,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Sakurai Lee"
+    },
+    {
+      "logid": 17294441,
+      "title": "User:Mingshu77",
+      "account_name": "Mingshu77",
+      "timestamp": "2026-12-24T02:56:06Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Mingshu77"
+    },
+    {
+      "logid": 17294448,
+      "title": "User:W369818",
+      "account_name": "W369818",
+      "timestamp": "2026-12-24T02:57:10Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "W369818"
+    },
+    {
+      "logid": 17294471,
+      "title": "User:HaNa 0469",
+      "account_name": "HaNa 0469",
+      "timestamp": "2026-12-24T03:07:14Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "HaNa 0469"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T22:09:45.708654+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "no_new_eligible_events",
-      "retained_events": 2
-    },
     {
       "at": "2026-12-23T22:24:46.292466+00:00",
       "result": "normal",
@@ -264,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-24T03:09:44.449950+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
