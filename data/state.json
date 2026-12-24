@@ -1,15 +1,6 @@
 {
-  "last_logid": 17296721,
+  "last_logid": 17296736,
   "recent_events": [
-    {
-      "logid": 17296586,
-      "title": "User:羊羊羊駝",
-      "account_name": "羊羊羊駝",
-      "timestamp": "2026-12-24T12:12:30Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "羊羊羊駝"
-    },
     {
       "logid": 17296595,
       "title": "User:Zmsyyds",
@@ -90,19 +81,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Surfsharkvpn"
+    },
+    {
+      "logid": 17296734,
+      "title": "User:Maojinjiang",
+      "account_name": "Maojinjiang",
+      "timestamp": "2026-12-24T13:30:46Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Maojinjiang"
+    },
+    {
+      "logid": 17296736,
+      "title": "User:Hajcklll",
+      "account_name": "Hajcklll",
+      "timestamp": "2026-12-24T13:31:00Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Hajcklll"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T08:39:44.380595+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-24T08:54:44.818896+00:00",
       "result": "normal",
@@ -273,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2026-12-24T13:39:46.982302+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -406,6 +415,14 @@
     "17296721": {
       "title": "User:Surfsharkvpn",
       "timestamp": "2026-12-24T13:21:48Z"
+    },
+    "17296734": {
+      "title": "User:Maojinjiang",
+      "timestamp": "2026-12-24T13:30:46Z"
+    },
+    "17296736": {
+      "title": "User:Hajcklll",
+      "timestamp": "2026-12-24T13:31:00Z"
     }
   }
 }
