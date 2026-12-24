@@ -1,42 +1,6 @@
 {
-  "last_logid": 17296543,
+  "last_logid": 17296568,
   "recent_events": [
-    {
-      "logid": 17295384,
-      "title": "User:Wanghuangyihao",
-      "account_name": "Wanghuangyihao",
-      "timestamp": "2026-12-24T10:35:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wanghuangyihao"
-    },
-    {
-      "logid": 17295386,
-      "title": "User:Chenrd258",
-      "account_name": "Chenrd258",
-      "timestamp": "2026-12-24T10:35:31Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Chenrd258"
-    },
-    {
-      "logid": 17295388,
-      "title": "User:Sanshaoy",
-      "account_name": "Sanshaoy",
-      "timestamp": "2026-12-24T10:36:11Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Sanshaoy"
-    },
-    {
-      "logid": 17295392,
-      "title": "User:Xiaoru030403",
-      "account_name": "Xiaoru030403",
-      "timestamp": "2026-12-24T10:38:28Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Xiaoru030403"
-    },
     {
       "logid": 17295719,
       "title": "User:愛知縣",
@@ -72,19 +36,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Diangun otto"
+    },
+    {
+      "logid": 17296568,
+      "title": "User:酵种",
+      "account_name": "酵种",
+      "timestamp": "2026-12-24T11:59:18Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "酵种"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T07:09:43.867208+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-24T07:24:58.619898+00:00",
       "result": "normal",
@@ -255,6 +219,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 8
+    },
+    {
+      "at": "2026-12-24T12:09:45.719762+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 5
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -344,6 +317,10 @@
     "17296543": {
       "title": "User:Diangun otto",
       "timestamp": "2026-12-24T11:45:17Z"
+    },
+    "17296568": {
+      "title": "User:酵种",
+      "timestamp": "2026-12-24T11:59:18Z"
     }
   }
 }
