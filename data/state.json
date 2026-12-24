@@ -1,33 +1,6 @@
 {
-  "last_logid": 17296811,
+  "last_logid": 17296844,
   "recent_events": [
-    {
-      "logid": 17296666,
-      "title": "User:Wenopp",
-      "account_name": "Wenopp",
-      "timestamp": "2026-12-24T12:58:16Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wenopp"
-    },
-    {
-      "logid": 17296671,
-      "title": "User:Yottasuku",
-      "account_name": "Yottasuku",
-      "timestamp": "2026-12-24T13:01:54Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yottasuku"
-    },
-    {
-      "logid": 17296678,
-      "title": "User:123wwrww",
-      "account_name": "123wwrww",
-      "timestamp": "2026-12-24T13:04:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "123wwrww"
-    },
     {
       "logid": 17296708,
       "title": "User:Jwu2004",
@@ -99,19 +72,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Doritos0601"
+    },
+    {
+      "logid": 17296817,
+      "title": "User:67Fox",
+      "account_name": "67Fox",
+      "timestamp": "2026-12-24T14:11:10Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "67Fox"
+    },
+    {
+      "logid": 17296827,
+      "title": "User:Herbo22333",
+      "account_name": "Herbo22333",
+      "timestamp": "2026-12-24T14:14:57Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Herbo22333"
+    },
+    {
+      "logid": 17296844,
+      "title": "User:SuperMingXiao",
+      "account_name": "SuperMingXiao",
+      "timestamp": "2026-12-24T14:19:40Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "SuperMingXiao"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T09:25:04.115294+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 10
-    },
     {
       "at": "2026-12-24T09:39:46.141339+00:00",
       "result": "normal",
@@ -282,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-24T14:24:43.626630+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -435,6 +435,18 @@
     "17296811": {
       "title": "User:Doritos0601",
       "timestamp": "2026-12-24T14:06:29Z"
+    },
+    "17296817": {
+      "title": "User:67Fox",
+      "timestamp": "2026-12-24T14:11:10Z"
+    },
+    "17296827": {
+      "title": "User:Herbo22333",
+      "timestamp": "2026-12-24T14:14:57Z"
+    },
+    "17296844": {
+      "title": "User:SuperMingXiao",
+      "timestamp": "2026-12-24T14:19:40Z"
     }
   }
 }
