@@ -1,15 +1,6 @@
 {
-  "last_logid": 17296595,
+  "last_logid": 17296620,
   "recent_events": [
-    {
-      "logid": 17296256,
-      "title": "User:何瑋筑",
-      "account_name": "何瑋筑",
-      "timestamp": "2026-12-24T11:17:10Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "何瑋筑"
-    },
     {
       "logid": 17296283,
       "title": "User:Chenxinyuan",
@@ -54,19 +45,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Zmsyyds"
+    },
+    {
+      "logid": 17296620,
+      "title": "User:Isuoil",
+      "account_name": "Isuoil",
+      "timestamp": "2026-12-24T12:39:43Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Isuoil"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T07:40:00.045945+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-24T07:55:02.784712+00:00",
       "result": "normal",
@@ -237,6 +228,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 6
+    },
+    {
+      "at": "2026-12-24T12:39:45.007225+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 6
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -338,6 +338,10 @@
     "17296595": {
       "title": "User:Zmsyyds",
       "timestamp": "2026-12-24T12:20:26Z"
+    },
+    "17296620": {
+      "title": "User:Isuoil",
+      "timestamp": "2026-12-24T12:39:43Z"
     }
   }
 }
