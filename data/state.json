@@ -1,24 +1,6 @@
 {
-  "last_logid": 17295308,
+  "last_logid": 17295335,
   "recent_events": [
-    {
-      "logid": 17295194,
-      "title": "User:Rosailin rose",
-      "account_name": "Rosailin rose",
-      "timestamp": "2026-12-24T08:48:25Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Rosailin rose"
-    },
-    {
-      "logid": 17295197,
-      "title": "User:左中堂",
-      "account_name": "左中堂",
-      "timestamp": "2026-12-24T08:49:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "左中堂"
-    },
     {
       "logid": 17295205,
       "title": "User:Sebastian12306",
@@ -63,19 +45,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Eveef"
+    },
+    {
+      "logid": 17295327,
+      "title": "User:Sybsy",
+      "account_name": "Sybsy",
+      "timestamp": "2026-12-24T10:00:35Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Sybsy"
+    },
+    {
+      "logid": 17295331,
+      "title": "User:翔翔3030",
+      "account_name": "翔翔3030",
+      "timestamp": "2026-12-24T10:03:31Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "翔翔3030"
+    },
+    {
+      "logid": 17295335,
+      "title": "User:Hwkdesky",
+      "account_name": "Hwkdesky",
+      "timestamp": "2026-12-24T10:05:16Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Hwkdesky"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T05:09:41.863140+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-24T05:24:46.055547+00:00",
       "result": "normal",
@@ -246,6 +246,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 7
+    },
+    {
+      "at": "2026-12-24T10:09:43.488655+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 8
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -271,6 +280,18 @@
     "17295308": {
       "title": "User:Eveef",
       "timestamp": "2026-12-24T09:42:50Z"
+    },
+    "17295327": {
+      "title": "User:Sybsy",
+      "timestamp": "2026-12-24T10:00:35Z"
+    },
+    "17295331": {
+      "title": "User:翔翔3030",
+      "timestamp": "2026-12-24T10:03:31Z"
+    },
+    "17295335": {
+      "title": "User:Hwkdesky",
+      "timestamp": "2026-12-24T10:05:16Z"
     }
   }
 }
