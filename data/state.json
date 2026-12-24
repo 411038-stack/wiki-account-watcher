@@ -1,33 +1,6 @@
 {
-  "last_logid": 17297044,
+  "last_logid": 17297096,
   "recent_events": [
-    {
-      "logid": 17296883,
-      "title": "User:67Fox-1",
-      "account_name": "67Fox-1",
-      "timestamp": "2026-12-24T14:39:24Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "67Fox-1"
-    },
-    {
-      "logid": 17296894,
-      "title": "User:AmazonRefund",
-      "account_name": "AmazonRefund",
-      "timestamp": "2026-12-24T14:48:16Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "AmazonRefund"
-    },
-    {
-      "logid": 17296898,
-      "title": "User:Its 08",
-      "account_name": "Its 08",
-      "timestamp": "2026-12-24T14:48:48Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Its 08"
-    },
     {
       "logid": 17296945,
       "title": "User:King92849476488",
@@ -81,19 +54,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Luck2039"
+    },
+    {
+      "logid": 17297066,
+      "title": "User:Haihuan03",
+      "account_name": "Haihuan03",
+      "timestamp": "2026-12-24T15:56:24Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Haihuan03"
+    },
+    {
+      "logid": 17297077,
+      "title": "User:Whenever67",
+      "account_name": "Whenever67",
+      "timestamp": "2026-12-24T16:02:20Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Whenever67"
+    },
+    {
+      "logid": 17297096,
+      "title": "User:戀愛的條件",
+      "account_name": "戀愛的條件",
+      "timestamp": "2026-12-24T16:08:25Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "戀愛的條件"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T11:10:01.713666+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-24T11:24:56.906227+00:00",
       "result": "normal",
@@ -261,6 +252,15 @@
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
+    },
+    {
+      "at": "2026-12-24T16:09:43.900889+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
@@ -481,6 +481,18 @@
     "17297044": {
       "title": "User:Luck2039",
       "timestamp": "2026-12-24T15:47:30Z"
+    },
+    "17297066": {
+      "title": "User:Haihuan03",
+      "timestamp": "2026-12-24T15:56:24Z"
+    },
+    "17297077": {
+      "title": "User:Whenever67",
+      "timestamp": "2026-12-24T16:02:20Z"
+    },
+    "17297096": {
+      "title": "User:戀愛的條件",
+      "timestamp": "2026-12-24T16:08:25Z"
     }
   }
 }
