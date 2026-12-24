@@ -1,42 +1,6 @@
 {
-  "last_logid": 17296256,
+  "last_logid": 17296283,
   "recent_events": [
-    {
-      "logid": 17295335,
-      "title": "User:Hwkdesky",
-      "account_name": "Hwkdesky",
-      "timestamp": "2026-12-24T10:05:16Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Hwkdesky"
-    },
-    {
-      "logid": 17295352,
-      "title": "User:Yun-Chiech",
-      "account_name": "Yun-Chiech",
-      "timestamp": "2026-12-24T10:16:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yun-Chiech"
-    },
-    {
-      "logid": 17295356,
-      "title": "User:Lmc20220134",
-      "account_name": "Lmc20220134",
-      "timestamp": "2026-12-24T10:18:17Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Lmc20220134"
-    },
-    {
-      "logid": 17295360,
-      "title": "User:以羨",
-      "account_name": "以羨",
-      "timestamp": "2026-12-24T10:18:55Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "以羨"
-    },
     {
       "logid": 17295364,
       "title": "User:LFFWZ",
@@ -108,19 +72,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "何瑋筑"
+    },
+    {
+      "logid": 17296283,
+      "title": "User:Chenxinyuan",
+      "account_name": "Chenxinyuan",
+      "timestamp": "2026-12-24T11:31:19Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Chenxinyuan"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T06:39:46.903834+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 10
-    },
     {
       "at": "2026-12-24T06:54:48.369292+00:00",
       "result": "normal",
@@ -291,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
+    },
+    {
+      "at": "2026-12-24T11:39:45.551682+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -372,6 +345,10 @@
     "17296256": {
       "title": "User:何瑋筑",
       "timestamp": "2026-12-24T11:17:10Z"
+    },
+    "17296283": {
+      "title": "User:Chenxinyuan",
+      "timestamp": "2026-12-24T11:31:19Z"
     }
   }
 }
