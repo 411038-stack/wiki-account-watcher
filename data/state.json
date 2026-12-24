@@ -1,33 +1,6 @@
 {
-  "last_logid": 17295205,
+  "last_logid": 17295246,
   "recent_events": [
-    {
-      "logid": 17295062,
-      "title": "User:Ro07122007",
-      "account_name": "Ro07122007",
-      "timestamp": "2026-12-24T07:36:19Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ro07122007"
-    },
-    {
-      "logid": 17295068,
-      "title": "User:Gongren89",
-      "account_name": "Gongren89",
-      "timestamp": "2026-12-24T07:38:18Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Gongren89"
-    },
-    {
-      "logid": 17295069,
-      "title": "User:Caozhonghua",
-      "account_name": "Caozhonghua",
-      "timestamp": "2026-12-24T07:38:29Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Caozhonghua"
-    },
     {
       "logid": 17295118,
       "title": "User:Foamlone",
@@ -90,19 +63,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Sebastian12306"
+    },
+    {
+      "logid": 17295223,
+      "title": "User:Wczfuture",
+      "account_name": "Wczfuture",
+      "timestamp": "2026-12-24T08:56:45Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wczfuture"
+    },
+    {
+      "logid": 17295246,
+      "title": "User:台南一中李宸瑋",
+      "account_name": "台南一中李宸瑋",
+      "timestamp": "2026-12-24T09:08:52Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "台南一中李宸瑋"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T04:09:56.717939+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 15
-    },
     {
       "at": "2026-12-24T04:24:44.489699+00:00",
       "result": "normal",
@@ -273,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 10
+    },
+    {
+      "at": "2026-12-24T09:09:47.971616+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -286,5 +277,10 @@
     }
   },
   "schema_version": 4,
-  "name_filter_pending": {}
+  "name_filter_pending": {
+    "17295246": {
+      "title": "User:台南一中李宸瑋",
+      "timestamp": "2026-12-24T09:08:52Z"
+    }
+  }
 }
