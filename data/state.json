@@ -1,15 +1,6 @@
 {
-  "last_logid": 17297657,
+  "last_logid": 17297690,
   "recent_events": [
-    {
-      "logid": 17297603,
-      "title": "User:Falconpainter",
-      "account_name": "Falconpainter",
-      "timestamp": "2026-12-24T21:01:41Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Falconpainter"
-    },
     {
       "logid": 17297609,
       "title": "User:Penguinshuai",
@@ -36,19 +27,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "LeiLeL"
+    },
+    {
+      "logid": 17297690,
+      "title": "User:Wang2022",
+      "account_name": "Wang2022",
+      "timestamp": "2026-12-24T22:18:55Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wang2022"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T17:24:45.588682+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-24T17:39:46.481837+00:00",
       "result": "normal",
@@ -213,6 +204,15 @@
     },
     {
       "at": "2026-12-24T22:09:43.736705+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 4
+    },
+    {
+      "at": "2026-12-24T22:24:42.927398+00:00",
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
@@ -556,6 +556,10 @@
     "17297657": {
       "title": "User:LeiLeL",
       "timestamp": "2026-12-24T21:59:55Z"
+    },
+    "17297690": {
+      "title": "User:Wang2022",
+      "timestamp": "2026-12-24T22:18:55Z"
     }
   }
 }
