@@ -1,24 +1,6 @@
 {
-  "last_logid": 17294603,
+  "last_logid": 17294667,
   "recent_events": [
-    {
-      "logid": 17294441,
-      "title": "User:Mingshu77",
-      "account_name": "Mingshu77",
-      "timestamp": "2026-12-24T02:56:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Mingshu77"
-    },
-    {
-      "logid": 17294448,
-      "title": "User:W369818",
-      "account_name": "W369818",
-      "timestamp": "2026-12-24T02:57:10Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "W369818"
-    },
     {
       "logid": 17294471,
       "title": "User:HaNa 0469",
@@ -135,19 +117,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Dbsbea j f"
+    },
+    {
+      "logid": 17294658,
+      "title": "User:Verify email security settings",
+      "account_name": "Verify email security settings",
+      "timestamp": "2026-12-24T04:16:32Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Verify email security settings"
+    },
+    {
+      "logid": 17294667,
+      "title": "User:Xjpbxl",
+      "account_name": "Xjpbxl",
+      "timestamp": "2026-12-24T04:24:39Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Xjpbxl"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T23:24:43.965196+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "no_new_eligible_events",
-      "retained_events": 3
-    },
     {
       "at": "2026-12-23T23:39:47.568028+00:00",
       "result": "normal",
@@ -312,6 +303,15 @@
     },
     {
       "at": "2026-12-24T04:09:56.717939+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 15
+    },
+    {
+      "at": "2026-12-24T04:24:44.489699+00:00",
       "result": "normal",
       "new_events": 2,
       "eligible_events": 2,
