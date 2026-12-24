@@ -1,24 +1,6 @@
 {
-  "last_logid": 17297118,
+  "last_logid": 17297164,
   "recent_events": [
-    {
-      "logid": 17296945,
-      "title": "User:King92849476488",
-      "account_name": "King92849476488",
-      "timestamp": "2026-12-24T15:15:19Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "King92849476488"
-    },
-    {
-      "logid": 17296958,
-      "title": "User:Shanzhan",
-      "account_name": "Shanzhan",
-      "timestamp": "2026-12-24T15:18:32Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Shanzhan"
-    },
     {
       "logid": 17296993,
       "title": "User:Xiaopangbao",
@@ -108,19 +90,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "GLevanderTW"
+    },
+    {
+      "logid": 17297153,
+      "title": "User:Shining.guoguang",
+      "account_name": "Shining.guoguang",
+      "timestamp": "2026-12-24T16:33:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Shining.guoguang"
+    },
+    {
+      "logid": 17297164,
+      "title": "User:Moliminor",
+      "account_name": "Moliminor",
+      "timestamp": "2026-12-24T16:39:14Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Moliminor"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T11:39:45.551682+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-24T11:54:45.529273+00:00",
       "result": "normal",
@@ -288,6 +279,15 @@
       "result": "normal",
       "new_events": 3,
       "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
+    },
+    {
+      "at": "2026-12-24T16:39:47.484258+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
@@ -532,6 +532,14 @@
     "17297118": {
       "title": "User:GLevanderTW",
       "timestamp": "2026-12-24T16:19:22Z"
+    },
+    "17297153": {
+      "title": "User:Shining.guoguang",
+      "timestamp": "2026-12-24T16:33:51Z"
+    },
+    "17297164": {
+      "title": "User:Moliminor",
+      "timestamp": "2026-12-24T16:39:14Z"
     }
   }
 }
