@@ -1,33 +1,6 @@
 {
-  "last_logid": 17294667,
+  "last_logid": 17294681,
   "recent_events": [
-    {
-      "logid": 17294471,
-      "title": "User:HaNa 0469",
-      "account_name": "HaNa 0469",
-      "timestamp": "2026-12-24T03:07:14Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "HaNa 0469"
-    },
-    {
-      "logid": 17294479,
-      "title": "User:がらはど铩你全家",
-      "account_name": "がらはど铩你全家",
-      "timestamp": "2026-12-24T03:13:28Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "がらはど铩你全家"
-    },
-    {
-      "logid": 17294485,
-      "title": "User:Study hard8",
-      "account_name": "Study hard8",
-      "timestamp": "2026-12-24T03:15:27Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Study hard8"
-    },
     {
       "logid": 17294492,
       "title": "User:Ricky956",
@@ -135,19 +108,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Xjpbxl"
+    },
+    {
+      "logid": 17294671,
+      "title": "User:Starrysky183",
+      "account_name": "Starrysky183",
+      "timestamp": "2026-12-24T04:29:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Starrysky183"
+    },
+    {
+      "logid": 17294681,
+      "title": "User:Tempus Ventorum",
+      "account_name": "Tempus Ventorum",
+      "timestamp": "2026-12-24T04:34:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Tempus Ventorum"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T23:39:47.568028+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-23T23:54:53.382580+00:00",
       "result": "normal",
@@ -318,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 15
+    },
+    {
+      "at": "2026-12-24T04:39:45.087334+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
