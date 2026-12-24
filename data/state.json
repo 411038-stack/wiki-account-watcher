@@ -1,15 +1,6 @@
 {
-  "last_logid": 17296568,
+  "last_logid": 17296595,
   "recent_events": [
-    {
-      "logid": 17295719,
-      "title": "User:愛知縣",
-      "account_name": "愛知縣",
-      "timestamp": "2026-12-24T11:00:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "愛知縣"
-    },
     {
       "logid": 17296256,
       "title": "User:何瑋筑",
@@ -45,19 +36,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "酵种"
+    },
+    {
+      "logid": 17296586,
+      "title": "User:羊羊羊駝",
+      "account_name": "羊羊羊駝",
+      "timestamp": "2026-12-24T12:12:30Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "羊羊羊駝"
+    },
+    {
+      "logid": 17296595,
+      "title": "User:Zmsyyds",
+      "account_name": "Zmsyyds",
+      "timestamp": "2026-12-24T12:20:26Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zmsyyds"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T07:24:58.619898+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-24T07:40:00.045945+00:00",
       "result": "normal",
@@ -228,6 +228,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 5
+    },
+    {
+      "at": "2026-12-24T12:24:44.529940+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 6
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -321,6 +330,14 @@
     "17296568": {
       "title": "User:酵种",
       "timestamp": "2026-12-24T11:59:18Z"
+    },
+    "17296586": {
+      "title": "User:羊羊羊駝",
+      "timestamp": "2026-12-24T12:12:30Z"
+    },
+    "17296595": {
+      "title": "User:Zmsyyds",
+      "timestamp": "2026-12-24T12:20:26Z"
     }
   }
 }
