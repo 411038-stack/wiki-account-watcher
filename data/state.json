@@ -1,5 +1,5 @@
 {
-  "last_logid": 17297360,
+  "last_logid": 17297394,
   "recent_events": [
     {
       "logid": 17297307,
@@ -54,19 +54,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Jian.h1983"
+    },
+    {
+      "logid": 17297394,
+      "title": "User:Lteeee",
+      "account_name": "Lteeee",
+      "timestamp": "2026-12-24T18:58:09Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Lteeee"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T14:09:48.337874+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-24T14:24:43.626630+00:00",
       "result": "normal",
@@ -237,6 +237,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 6
+    },
+    {
+      "at": "2026-12-24T19:09:45.092052+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 7
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -542,6 +551,10 @@
     "17297360": {
       "title": "User:Jian.h1983",
       "timestamp": "2026-12-24T18:39:05Z"
+    },
+    "17297394": {
+      "title": "User:Lteeee",
+      "timestamp": "2026-12-24T18:58:09Z"
     }
   }
 }
