@@ -1,15 +1,6 @@
 {
-  "last_logid": 17294576,
+  "last_logid": 17294603,
   "recent_events": [
-    {
-      "logid": 17294407,
-      "title": "User:Sakurai Lee",
-      "account_name": "Sakurai Lee",
-      "timestamp": "2026-12-24T02:45:23Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Sakurai Lee"
-    },
     {
       "logid": 17294441,
       "title": "User:Mingshu77",
@@ -126,19 +117,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Livesyard-Mina"
+    },
+    {
+      "logid": 17294592,
+      "title": "User:Rallypmgqv",
+      "account_name": "Rallypmgqv",
+      "timestamp": "2026-12-24T03:54:58Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Rallypmgqv"
+    },
+    {
+      "logid": 17294603,
+      "title": "User:Dbsbea j f",
+      "account_name": "Dbsbea j f",
+      "timestamp": "2026-12-24T04:00:16Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Dbsbea j f"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T23:09:46.697612+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "no_new_eligible_events",
-      "retained_events": 3
-    },
     {
       "at": "2026-12-23T23:24:43.965196+00:00",
       "result": "normal",
@@ -309,6 +309,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 14
+    },
+    {
+      "at": "2026-12-24T04:09:56.717939+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 15
     }
   ],
   "legacy_v20_sent_alerts": {
