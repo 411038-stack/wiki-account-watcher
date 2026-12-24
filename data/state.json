@@ -1,15 +1,6 @@
 {
-  "last_logid": 17294023,
+  "last_logid": 17294026,
   "recent_events": [
-    {
-      "logid": 17293968,
-      "title": "User:Wiejibaike",
-      "account_name": "Wiejibaike",
-      "timestamp": "2026-12-23T23:34:38Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wiejibaike"
-    },
     {
       "logid": 17294023,
       "title": "User:Once0713",
@@ -18,19 +9,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Once0713"
+    },
+    {
+      "logid": 17294026,
+      "title": "User:Trance000",
+      "account_name": "Trance000",
+      "timestamp": "2026-12-24T00:41:21Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Trance000"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T19:54:44.983415+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "no_new_eligible_events",
-      "retained_events": 2
-    },
     {
       "at": "2026-12-23T20:09:43.807418+00:00",
       "result": "normal",
@@ -195,6 +186,15 @@
     },
     {
       "at": "2026-12-24T00:40:04.995545+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 2
+    },
+    {
+      "at": "2026-12-24T00:54:43.695834+00:00",
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
