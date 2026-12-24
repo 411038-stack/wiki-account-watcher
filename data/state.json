@@ -1,24 +1,6 @@
 {
-  "last_logid": 17294160,
+  "last_logid": 17294192,
   "recent_events": [
-    {
-      "logid": 17294023,
-      "title": "User:Once0713",
-      "account_name": "Once0713",
-      "timestamp": "2026-12-24T00:39:18Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Once0713"
-    },
-    {
-      "logid": 17294026,
-      "title": "User:Trance000",
-      "account_name": "Trance000",
-      "timestamp": "2026-12-24T00:41:21Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Trance000"
-    },
     {
       "logid": 17294099,
       "title": "User:Wangyukang666",
@@ -54,19 +36,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Sparrow175"
+    },
+    {
+      "logid": 17294188,
+      "title": "User:Dot1000110",
+      "account_name": "Dot1000110",
+      "timestamp": "2026-12-24T02:02:39Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Dot1000110"
+    },
+    {
+      "logid": 17294192,
+      "title": "User:A253023979",
+      "account_name": "A253023979",
+      "timestamp": "2026-12-24T02:02:57Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "A253023979"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T21:09:43.640814+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-23T21:24:47.580410+00:00",
       "result": "normal",
@@ -234,6 +225,15 @@
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 6
+    },
+    {
+      "at": "2026-12-24T02:09:47.284338+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 6
