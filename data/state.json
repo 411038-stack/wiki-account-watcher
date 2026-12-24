@@ -1,5 +1,5 @@
 {
-  "last_logid": 17294192,
+  "last_logid": 17294268,
   "recent_events": [
     {
       "logid": 17294099,
@@ -54,19 +54,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "A253023979"
+    },
+    {
+      "logid": 17294238,
+      "title": "User:歐君佩",
+      "account_name": "歐君佩",
+      "timestamp": "2026-12-24T02:11:28Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "歐君佩"
+    },
+    {
+      "logid": 17294264,
+      "title": "User:冷貓遊戲",
+      "account_name": "冷貓遊戲",
+      "timestamp": "2026-12-24T02:19:26Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "冷貓遊戲"
+    },
+    {
+      "logid": 17294268,
+      "title": "User:Liyi L",
+      "account_name": "Liyi L",
+      "timestamp": "2026-12-24T02:23:03Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Liyi L"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-23T21:24:47.580410+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "no_new_eligible_events",
-      "retained_events": 3
-    },
     {
       "at": "2026-12-23T21:39:44.666975+00:00",
       "result": "normal",
@@ -237,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 6
+    },
+    {
+      "at": "2026-12-24T02:24:43.283856+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
