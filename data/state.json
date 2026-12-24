@@ -2,15 +2,6 @@
   "last_logid": 17295069,
   "recent_events": [
     {
-      "logid": 17294929,
-      "title": "User:Suisui8894",
-      "account_name": "Suisui8894",
-      "timestamp": "2026-12-24T06:47:31Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Suisui8894"
-    },
-    {
       "logid": 17294941,
       "title": "User:Jackyu66",
       "account_name": "Jackyu66",
@@ -121,15 +112,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T03:09:44.449950+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-24T03:25:02.688221+00:00",
       "result": "normal",
@@ -300,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "no_new_eligible_events",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-24T08:09:44.246189+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "no_new_eligible_events",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
