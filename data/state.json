@@ -1,24 +1,6 @@
 {
-  "last_logid": 17294941,
+  "last_logid": 17294969,
   "recent_events": [
-    {
-      "logid": 17294798,
-      "title": "User:DongBei1219",
-      "account_name": "DongBei1219",
-      "timestamp": "2026-12-24T05:44:41Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "DongBei1219"
-    },
-    {
-      "logid": 17294804,
-      "title": "User:TungYanting",
-      "account_name": "TungYanting",
-      "timestamp": "2026-12-24T05:46:58Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "TungYanting"
-    },
     {
       "logid": 17294817,
       "title": "User:呂阿諺",
@@ -90,19 +72,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Jackyu66"
+    },
+    {
+      "logid": 17294945,
+      "title": "User:三桑",
+      "account_name": "三桑",
+      "timestamp": "2026-12-24T06:55:02Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "三桑"
+    },
+    {
+      "logid": 17294952,
+      "title": "User:River6442",
+      "account_name": "River6442",
+      "timestamp": "2026-12-24T06:59:38Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "River6442"
+    },
+    {
+      "logid": 17294957,
+      "title": "User:Xxll52019",
+      "account_name": "Xxll52019",
+      "timestamp": "2026-12-24T07:01:16Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Xxll52019"
+    },
+    {
+      "logid": 17294969,
+      "title": "User:Zhangxi110o",
+      "account_name": "Zhangxi110o",
+      "timestamp": "2026-12-24T07:04:25Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zhangxi110o"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T02:09:47.284338+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 6
-    },
     {
       "at": "2026-12-24T02:24:43.283856+00:00",
       "result": "normal",
@@ -273,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "executed",
       "retained_events": 10
+    },
+    {
+      "at": "2026-12-24T07:09:43.867208+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "executed",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
