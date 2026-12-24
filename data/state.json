@@ -1,5 +1,5 @@
 {
-  "last_logid": 17297722,
+  "last_logid": 17297765,
   "recent_events": [
     {
       "logid": 17297641,
@@ -36,19 +36,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "ZZrg t"
+    },
+    {
+      "logid": 17297756,
+      "title": "User:Doctordai2000",
+      "account_name": "Doctordai2000",
+      "timestamp": "2026-12-24T22:44:33Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Doctordai2000"
+    },
+    {
+      "logid": 17297765,
+      "title": "User:Neo.Wu Ning",
+      "account_name": "Neo.Wu Ning",
+      "timestamp": "2026-12-24T22:53:39Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Neo.Wu Ning"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T17:54:52.861289+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-24T18:09:57.996425+00:00",
       "result": "normal",
@@ -219,6 +228,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 4
+    },
+    {
+      "at": "2026-12-24T22:54:46.481104+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 6
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -564,6 +582,14 @@
     "17297722": {
       "title": "User:ZZrg t",
       "timestamp": "2026-12-24T22:24:53Z"
+    },
+    "17297756": {
+      "title": "User:Doctordai2000",
+      "timestamp": "2026-12-24T22:44:33Z"
+    },
+    "17297765": {
+      "title": "User:Neo.Wu Ning",
+      "timestamp": "2026-12-24T22:53:39Z"
     }
   }
 }
