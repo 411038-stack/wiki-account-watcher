@@ -2,15 +2,6 @@
   "last_logid": 17297765,
   "recent_events": [
     {
-      "logid": 17297657,
-      "title": "User:LeiLeL",
-      "account_name": "LeiLeL",
-      "timestamp": "2026-12-24T21:59:55Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "LeiLeL"
-    },
-    {
       "logid": 17297690,
       "title": "User:Wang2022",
       "account_name": "Wang2022",
@@ -49,15 +40,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T18:24:47.139864+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 7
-    },
     {
       "at": "2026-12-24T18:39:46.109464+00:00",
       "result": "normal",
@@ -228,6 +210,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 5
+    },
+    {
+      "at": "2026-12-24T23:25:04.978438+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 4
     }
   ],
   "legacy_v20_sent_alerts": {
