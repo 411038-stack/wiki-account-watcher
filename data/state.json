@@ -2,15 +2,6 @@
   "last_logid": 17297765,
   "recent_events": [
     {
-      "logid": 17297690,
-      "title": "User:Wang2022",
-      "account_name": "Wang2022",
-      "timestamp": "2026-12-24T22:18:55Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wang2022"
-    },
-    {
       "logid": 17297722,
       "title": "User:ZZrg t",
       "account_name": "ZZrg t",
@@ -40,15 +31,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T18:39:46.109464+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-24T18:54:47.428287+00:00",
       "result": "normal",
@@ -219,6 +201,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 4
+    },
+    {
+      "at": "2026-12-24T23:39:47.135984+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 3
     }
   ],
   "legacy_v20_sent_alerts": {
