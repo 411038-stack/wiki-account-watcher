@@ -2,15 +2,6 @@
   "last_logid": 17295276,
   "recent_events": [
     {
-      "logid": 17295118,
-      "title": "User:Foamlone",
-      "account_name": "Foamlone",
-      "timestamp": "2026-12-24T08:17:17Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Foamlone"
-    },
-    {
       "logid": 17295133,
       "title": "User:Hoo Hop",
       "account_name": "Hoo Hop",
@@ -94,15 +85,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T04:39:45.087334+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "executed",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-24T04:54:44.478632+00:00",
       "result": "normal",
@@ -273,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2026-12-24T09:39:46.141339+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
