@@ -2,15 +2,6 @@
   "last_logid": 17297248,
   "recent_events": [
     {
-      "logid": 17297153,
-      "title": "User:Shining.guoguang",
-      "account_name": "Shining.guoguang",
-      "timestamp": "2026-12-24T16:33:51Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Shining.guoguang"
-    },
-    {
       "logid": 17297164,
       "title": "User:Moliminor",
       "account_name": "Moliminor",
@@ -94,15 +85,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T12:54:45.698622+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 6
-    },
     {
       "at": "2026-12-24T13:09:46.786137+00:00",
       "result": "normal",
@@ -273,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2026-12-24T17:54:52.861289+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
