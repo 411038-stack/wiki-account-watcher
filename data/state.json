@@ -1,15 +1,6 @@
 {
-  "last_logid": 17297507,
+  "last_logid": 17297546,
   "recent_events": [
-    {
-      "logid": 17297447,
-      "title": "User:DominicJang",
-      "account_name": "DominicJang",
-      "timestamp": "2026-12-24T19:34:14Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "DominicJang"
-    },
     {
       "logid": 17297507,
       "title": "User:Cube179",
@@ -18,19 +9,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Cube179"
+    },
+    {
+      "logid": 17297546,
+      "title": "User:Mdancawch",
+      "account_name": "Mdancawch",
+      "timestamp": "2026-12-24T20:41:17Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Mdancawch"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T15:54:43.098371+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-24T16:09:43.900889+00:00",
       "result": "normal",
@@ -195,6 +186,15 @@
     },
     {
       "at": "2026-12-24T20:39:43.205223+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 2
+    },
+    {
+      "at": "2026-12-24T20:54:46.018233+00:00",
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
@@ -518,6 +518,10 @@
     "17297507": {
       "title": "User:Cube179",
       "timestamp": "2026-12-24T20:28:54Z"
+    },
+    "17297546": {
+      "title": "User:Mdancawch",
+      "timestamp": "2026-12-24T20:41:17Z"
     }
   }
 }
