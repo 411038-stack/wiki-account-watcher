@@ -1,42 +1,6 @@
 {
-  "last_logid": 17297010,
+  "last_logid": 17297044,
   "recent_events": [
-    {
-      "logid": 17296851,
-      "title": "User:Tokeiwww",
-      "account_name": "Tokeiwww",
-      "timestamp": "2026-12-24T14:25:57Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Tokeiwww"
-    },
-    {
-      "logid": 17296853,
-      "title": "User:SanmTen",
-      "account_name": "SanmTen",
-      "timestamp": "2026-12-24T14:26:33Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "SanmTen"
-    },
-    {
-      "logid": 17296862,
-      "title": "User:Want to kwon everything",
-      "account_name": "Want to kwon everything",
-      "timestamp": "2026-12-24T14:34:02Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Want to kwon everything"
-    },
-    {
-      "logid": 17296869,
-      "title": "User:Jsjja",
-      "account_name": "Jsjja",
-      "timestamp": "2026-12-24T14:34:36Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jsjja"
-    },
     {
       "logid": 17296883,
       "title": "User:67Fox-1",
@@ -108,19 +72,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Nizhidaoadaima"
+    },
+    {
+      "logid": 17297044,
+      "title": "User:Luck2039",
+      "account_name": "Luck2039",
+      "timestamp": "2026-12-24T15:47:30Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Luck2039"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T10:54:46.747656+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-24T11:10:01.713666+00:00",
       "result": "normal",
@@ -291,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
+    },
+    {
+      "at": "2026-12-24T15:54:43.098371+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -504,6 +477,10 @@
     "17297010": {
       "title": "User:Nizhidaoadaima",
       "timestamp": "2026-12-24T15:35:31Z"
+    },
+    "17297044": {
+      "title": "User:Luck2039",
+      "timestamp": "2026-12-24T15:47:30Z"
     }
   }
 }
