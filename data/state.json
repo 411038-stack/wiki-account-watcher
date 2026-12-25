@@ -1,5 +1,5 @@
 {
-  "last_logid": 17300693,
+  "last_logid": 17300719,
   "recent_events": [
     {
       "logid": 17300641,
@@ -36,19 +36,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "賴勇志"
+    },
+    {
+      "logid": 17300713,
+      "title": "User:Zone6197",
+      "account_name": "Zone6197",
+      "timestamp": "2026-12-25T21:55:12Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zone6197"
+    },
+    {
+      "logid": 17300719,
+      "title": "User:Y271727uy",
+      "account_name": "Y271727uy",
+      "timestamp": "2026-12-25T22:02:07Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Y271727uy"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T17:09:44.980395+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 18
-    },
     {
       "at": "2026-12-25T17:25:05.007999+00:00",
       "result": "normal",
@@ -219,6 +228,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 4
+    },
+    {
+      "at": "2026-12-25T22:09:44.319665+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 6
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1300,6 +1318,14 @@
     "17300693": {
       "title": "User:賴勇志",
       "timestamp": "2026-12-25T21:38:08Z"
+    },
+    "17300713": {
+      "title": "User:Zone6197",
+      "timestamp": "2026-12-25T21:55:12Z"
+    },
+    "17300719": {
+      "title": "User:Y271727uy",
+      "timestamp": "2026-12-25T22:02:07Z"
     }
   }
 }
