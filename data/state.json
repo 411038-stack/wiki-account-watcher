@@ -2,15 +2,6 @@
   "last_logid": 17300610,
   "recent_events": [
     {
-      "logid": 17300499,
-      "title": "User:Luominghui",
-      "account_name": "Luominghui",
-      "timestamp": "2026-12-25T19:06:48Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Luominghui"
-    },
-    {
       "logid": 17300583,
       "title": "User:Lrrfe",
       "account_name": "Lrrfe",
@@ -76,15 +67,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T15:39:47.170606+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-25T15:54:45.032618+00:00",
       "result": "normal",
@@ -255,6 +237,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 8
+    },
+    {
+      "at": "2026-12-25T20:40:00.837775+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 7
     }
   ],
   "legacy_v20_sent_alerts": {
