@@ -1,33 +1,6 @@
 {
-  "last_logid": 17298389,
+  "last_logid": 17298407,
   "recent_events": [
-    {
-      "logid": 17298262,
-      "title": "User:Blueplay58596",
-      "account_name": "Blueplay58596",
-      "timestamp": "2026-12-25T04:21:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Blueplay58596"
-    },
-    {
-      "logid": 17298277,
-      "title": "User:Ethan zhou008",
-      "account_name": "Ethan zhou008",
-      "timestamp": "2026-12-25T04:27:26Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ethan zhou008"
-    },
-    {
-      "logid": 17298281,
-      "title": "User:Marjory123",
-      "account_name": "Marjory123",
-      "timestamp": "2026-12-25T04:32:21Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Marjory123"
-    },
     {
       "logid": 17298298,
       "title": "User:Snianing",
@@ -144,19 +117,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Kaite388"
+    },
+    {
+      "logid": 17298407,
+      "title": "User:Sunpenglai",
+      "account_name": "Sunpenglai",
+      "timestamp": "2026-12-25T05:45:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Sunpenglai"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T00:39:44.862276+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-25T00:54:45.032373+00:00",
       "result": "normal",
@@ -327,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 16
+    },
+    {
+      "at": "2026-12-25T05:54:46.800018+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -916,6 +898,10 @@
     "17298389": {
       "title": "User:Kaite388",
       "timestamp": "2026-12-25T05:34:34Z"
+    },
+    "17298407": {
+      "title": "User:Sunpenglai",
+      "timestamp": "2026-12-25T05:45:13Z"
     }
   }
 }
