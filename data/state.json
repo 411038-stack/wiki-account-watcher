@@ -1,5 +1,5 @@
 {
-  "last_logid": 17300610,
+  "last_logid": 17300641,
   "recent_events": [
     {
       "logid": 17300583,
@@ -63,19 +63,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "James1234567it"
+    },
+    {
+      "logid": 17300641,
+      "title": "User:Sieyes1453",
+      "account_name": "Sieyes1453",
+      "timestamp": "2026-12-25T20:49:57Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Sieyes1453"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T15:54:45.032618+00:00",
-      "result": "normal",
-      "new_events": 5,
-      "eligible_events": 5,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-25T16:09:59.888414+00:00",
       "result": "normal",
@@ -246,6 +246,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 7
+    },
+    {
+      "at": "2026-12-25T20:55:02.635852+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 8
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1311,6 +1320,10 @@
     "17300610": {
       "title": "User:James1234567it",
       "timestamp": "2026-12-25T20:22:37Z"
+    },
+    "17300641": {
+      "title": "User:Sieyes1453",
+      "timestamp": "2026-12-25T20:49:57Z"
     }
   }
 }
