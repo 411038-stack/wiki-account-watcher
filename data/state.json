@@ -2,24 +2,6 @@
   "last_logid": 17298181,
   "recent_events": [
     {
-      "logid": 17298055,
-      "title": "User:Jiale1027",
-      "account_name": "Jiale1027",
-      "timestamp": "2026-12-25T02:27:49Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jiale1027"
-    },
-    {
-      "logid": 17298074,
-      "title": "User:Dariusdzy",
-      "account_name": "Dariusdzy",
-      "timestamp": "2026-12-25T02:34:25Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Dariusdzy"
-    },
-    {
       "logid": 17298077,
       "title": "User:Go199406",
       "account_name": "Go199406",
@@ -139,15 +121,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T22:54:46.481104+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 6
-    },
     {
       "at": "2026-12-24T23:09:55.877218+00:00",
       "result": "normal",
@@ -318,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 15
+    },
+    {
+      "at": "2026-12-25T03:54:46.032933+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
