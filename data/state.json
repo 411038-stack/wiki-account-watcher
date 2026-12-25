@@ -1,51 +1,6 @@
 {
-  "last_logid": 17298371,
+  "last_logid": 17298389,
   "recent_events": [
-    {
-      "logid": 17298236,
-      "title": "User:Sybttkxsyb",
-      "account_name": "Sybttkxsyb",
-      "timestamp": "2026-12-25T04:13:43Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Sybttkxsyb"
-    },
-    {
-      "logid": 17298241,
-      "title": "User:Ly040430",
-      "account_name": "Ly040430",
-      "timestamp": "2026-12-25T04:15:29Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ly040430"
-    },
-    {
-      "logid": 17298246,
-      "title": "User:ИЧкеЭкем",
-      "account_name": "ИЧкеЭкем",
-      "timestamp": "2026-12-25T04:16:21Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "ИЧкеЭкем"
-    },
-    {
-      "logid": 17298254,
-      "title": "User:Ggdekfod",
-      "account_name": "Ggdekfod",
-      "timestamp": "2026-12-25T04:19:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ggdekfod"
-    },
-    {
-      "logid": 17298259,
-      "title": "User:Trupo-X",
-      "account_name": "Trupo-X",
-      "timestamp": "2026-12-25T04:19:39Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Trupo-X"
-    },
     {
       "logid": 17298262,
       "title": "User:Blueplay58596",
@@ -162,19 +117,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Fffcvfisos"
+    },
+    {
+      "logid": 17298374,
+      "title": "User:KONE081",
+      "account_name": "KONE081",
+      "timestamp": "2026-12-25T05:26:25Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "KONE081"
+    },
+    {
+      "logid": 17298379,
+      "title": "User:Q20015183",
+      "account_name": "Q20015183",
+      "timestamp": "2026-12-25T05:27:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Q20015183"
+    },
+    {
+      "logid": 17298389,
+      "title": "User:Kaite388",
+      "account_name": "Kaite388",
+      "timestamp": "2026-12-25T05:34:34Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Kaite388"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T00:24:47.435947+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 6
-    },
     {
       "at": "2026-12-25T00:39:44.862276+00:00",
       "result": "normal",
@@ -345,6 +318,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 18
+    },
+    {
+      "at": "2026-12-25T05:39:44.981436+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 16
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -922,6 +904,18 @@
     "17298371": {
       "title": "User:Fffcvfisos",
       "timestamp": "2026-12-25T05:24:41Z"
+    },
+    "17298374": {
+      "title": "User:KONE081",
+      "timestamp": "2026-12-25T05:26:25Z"
+    },
+    "17298379": {
+      "title": "User:Q20015183",
+      "timestamp": "2026-12-25T05:27:53Z"
+    },
+    "17298389": {
+      "title": "User:Kaite388",
+      "timestamp": "2026-12-25T05:34:34Z"
     }
   }
 }
