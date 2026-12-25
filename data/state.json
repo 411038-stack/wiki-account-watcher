@@ -1,69 +1,6 @@
 {
-  "last_logid": 17298219,
+  "last_logid": 17298281,
   "recent_events": [
-    {
-      "logid": 17298102,
-      "title": "User:HaoruiLi",
-      "account_name": "HaoruiLi",
-      "timestamp": "2026-12-25T02:51:16Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "HaoruiLi"
-    },
-    {
-      "logid": 17298119,
-      "title": "User:覃生",
-      "account_name": "覃生",
-      "timestamp": "2026-12-25T03:03:30Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "覃生"
-    },
-    {
-      "logid": 17298126,
-      "title": "User:Zzlghust",
-      "account_name": "Zzlghust",
-      "timestamp": "2026-12-25T03:04:43Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zzlghust"
-    },
-    {
-      "logid": 17298129,
-      "title": "User:Setfan59",
-      "account_name": "Setfan59",
-      "timestamp": "2026-12-25T03:06:21Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Setfan59"
-    },
-    {
-      "logid": 17298140,
-      "title": "User:Uwilldie54088",
-      "account_name": "Uwilldie54088",
-      "timestamp": "2026-12-25T03:10:57Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Uwilldie54088"
-    },
-    {
-      "logid": 17298153,
-      "title": "User:CHRISTINACTY9",
-      "account_name": "CHRISTINACTY9",
-      "timestamp": "2026-12-25T03:18:40Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "CHRISTINACTY9"
-    },
-    {
-      "logid": 17298155,
-      "title": "User:Asaumi",
-      "account_name": "Asaumi",
-      "timestamp": "2026-12-25T03:18:47Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Asaumi"
-    },
     {
       "logid": 17298166,
       "title": "User:Jgchy",
@@ -126,19 +63,82 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "劉牙齒"
+    },
+    {
+      "logid": 17298236,
+      "title": "User:Sybttkxsyb",
+      "account_name": "Sybttkxsyb",
+      "timestamp": "2026-12-25T04:13:43Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Sybttkxsyb"
+    },
+    {
+      "logid": 17298241,
+      "title": "User:Ly040430",
+      "account_name": "Ly040430",
+      "timestamp": "2026-12-25T04:15:29Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ly040430"
+    },
+    {
+      "logid": 17298246,
+      "title": "User:ИЧкеЭкем",
+      "account_name": "ИЧкеЭкем",
+      "timestamp": "2026-12-25T04:16:21Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "ИЧкеЭкем"
+    },
+    {
+      "logid": 17298254,
+      "title": "User:Ggdekfod",
+      "account_name": "Ggdekfod",
+      "timestamp": "2026-12-25T04:19:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ggdekfod"
+    },
+    {
+      "logid": 17298259,
+      "title": "User:Trupo-X",
+      "account_name": "Trupo-X",
+      "timestamp": "2026-12-25T04:19:39Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Trupo-X"
+    },
+    {
+      "logid": 17298262,
+      "title": "User:Blueplay58596",
+      "account_name": "Blueplay58596",
+      "timestamp": "2026-12-25T04:21:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Blueplay58596"
+    },
+    {
+      "logid": 17298277,
+      "title": "User:Ethan zhou008",
+      "account_name": "Ethan zhou008",
+      "timestamp": "2026-12-25T04:27:26Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ethan zhou008"
+    },
+    {
+      "logid": 17298281,
+      "title": "User:Marjory123",
+      "account_name": "Marjory123",
+      "timestamp": "2026-12-25T04:32:21Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Marjory123"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T23:25:04.978438+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-24T23:39:47.135984+00:00",
       "result": "normal",
@@ -309,6 +309,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 14
+    },
+    {
+      "at": "2026-12-25T04:39:45.793538+00:00",
+      "result": "normal",
+      "new_events": 8,
+      "eligible_events": 8,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 15
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -814,6 +823,38 @@
     "17298219": {
       "title": "User:劉牙齒",
       "timestamp": "2026-12-25T04:02:24Z"
+    },
+    "17298236": {
+      "title": "User:Sybttkxsyb",
+      "timestamp": "2026-12-25T04:13:43Z"
+    },
+    "17298241": {
+      "title": "User:Ly040430",
+      "timestamp": "2026-12-25T04:15:29Z"
+    },
+    "17298246": {
+      "title": "User:ИЧкеЭкем",
+      "timestamp": "2026-12-25T04:16:21Z"
+    },
+    "17298254": {
+      "title": "User:Ggdekfod",
+      "timestamp": "2026-12-25T04:19:13Z"
+    },
+    "17298259": {
+      "title": "User:Trupo-X",
+      "timestamp": "2026-12-25T04:19:39Z"
+    },
+    "17298262": {
+      "title": "User:Blueplay58596",
+      "timestamp": "2026-12-25T04:21:13Z"
+    },
+    "17298277": {
+      "title": "User:Ethan zhou008",
+      "timestamp": "2026-12-25T04:27:26Z"
+    },
+    "17298281": {
+      "title": "User:Marjory123",
+      "timestamp": "2026-12-25T04:32:21Z"
     }
   }
 }
