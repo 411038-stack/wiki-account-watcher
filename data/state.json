@@ -1,5 +1,5 @@
 {
-  "last_logid": 17299606,
+  "last_logid": 17299658,
   "recent_events": [
     {
       "logid": 17299479,
@@ -108,19 +108,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Cool Boiler"
+    },
+    {
+      "logid": 17299643,
+      "title": "User:David83333",
+      "account_name": "David83333",
+      "timestamp": "2026-12-25T13:16:06Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "David83333"
+    },
+    {
+      "logid": 17299658,
+      "title": "User:Yymmbb6688",
+      "account_name": "Yymmbb6688",
+      "timestamp": "2026-12-25T13:23:41Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yymmbb6688"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T08:24:45.644017+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-25T08:39:46.157786+00:00",
       "result": "normal",
@@ -291,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
+    },
+    {
+      "at": "2026-12-25T13:24:45.437678+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1108,6 +1126,14 @@
     "17299606": {
       "title": "User:Cool Boiler",
       "timestamp": "2026-12-25T12:56:11Z"
+    },
+    "17299643": {
+      "title": "User:David83333",
+      "timestamp": "2026-12-25T13:16:06Z"
+    },
+    "17299658": {
+      "title": "User:Yymmbb6688",
+      "timestamp": "2026-12-25T13:23:41Z"
     }
   }
 }
