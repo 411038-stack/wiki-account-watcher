@@ -2,15 +2,6 @@
   "last_logid": 17299358,
   "recent_events": [
     {
-      "logid": 17298860,
-      "title": "User:Kklmdf",
-      "account_name": "Kklmdf",
-      "timestamp": "2026-12-25T09:57:49Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Kklmdf"
-    },
-    {
       "logid": 17298902,
       "title": "User:Nice 999177",
       "account_name": "Nice 999177",
@@ -58,15 +49,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T06:24:50.658611+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-25T06:39:47.802560+00:00",
       "result": "normal",
@@ -237,6 +219,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 6
+    },
+    {
+      "at": "2026-12-25T11:24:49.019252+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 5
     }
   ],
   "legacy_v20_sent_alerts": {
