@@ -1,24 +1,6 @@
 {
-  "last_logid": 17298536,
+  "last_logid": 17298558,
   "recent_events": [
-    {
-      "logid": 17298422,
-      "title": "User:Carryzou",
-      "account_name": "Carryzou",
-      "timestamp": "2026-12-25T05:57:17Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Carryzou"
-    },
-    {
-      "logid": 17298426,
-      "title": "User:Jyun1",
-      "account_name": "Jyun1",
-      "timestamp": "2026-12-25T05:59:49Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jyun1"
-    },
     {
       "logid": 17298445,
       "title": "User:Lanferk6",
@@ -81,19 +63,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Kazamayuujin1984"
+    },
+    {
+      "logid": 17298542,
+      "title": "User:Ljx917867",
+      "account_name": "Ljx917867",
+      "timestamp": "2026-12-25T07:10:21Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ljx917867"
+    },
+    {
+      "logid": 17298545,
+      "title": "User:Lshzh",
+      "account_name": "Lshzh",
+      "timestamp": "2026-12-25T07:15:09Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Lshzh"
+    },
+    {
+      "logid": 17298558,
+      "title": "User:DbaHaven",
+      "account_name": "DbaHaven",
+      "timestamp": "2026-12-25T07:24:21Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "DbaHaven"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T02:09:47.075536+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 6
-    },
     {
       "at": "2026-12-25T02:24:47.096337+00:00",
       "result": "normal",
@@ -264,6 +264,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-25T07:24:46.341045+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 10
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -893,6 +902,18 @@
     "17298536": {
       "title": "User:Kazamayuujin1984",
       "timestamp": "2026-12-25T07:07:17Z"
+    },
+    "17298542": {
+      "title": "User:Ljx917867",
+      "timestamp": "2026-12-25T07:10:21Z"
+    },
+    "17298545": {
+      "title": "User:Lshzh",
+      "timestamp": "2026-12-25T07:15:09Z"
+    },
+    "17298558": {
+      "title": "User:DbaHaven",
+      "timestamp": "2026-12-25T07:24:21Z"
     }
   }
 }
