@@ -2,24 +2,6 @@
   "last_logid": 17298902,
   "recent_events": [
     {
-      "logid": 17298708,
-      "title": "User:Emily taiyi",
-      "account_name": "Emily taiyi",
-      "timestamp": "2026-12-25T08:55:12Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Emily taiyi"
-    },
-    {
-      "logid": 17298719,
-      "title": "User:Li85625822",
-      "account_name": "Li85625822",
-      "timestamp": "2026-12-25T09:00:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Li85625822"
-    },
-    {
       "logid": 17298752,
       "title": "User:Zhrm575",
       "account_name": "Zhrm575",
@@ -112,15 +94,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T05:24:45.001624+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 18
-    },
     {
       "at": "2026-12-25T05:39:44.981436+00:00",
       "result": "normal",
@@ -291,6 +264,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
+    },
+    {
+      "at": "2026-12-25T10:24:45.386659+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 10
     }
   ],
   "legacy_v20_sent_alerts": {
