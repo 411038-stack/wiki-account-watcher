@@ -1,33 +1,6 @@
 {
-  "last_logid": 17300409,
+  "last_logid": 17300425,
   "recent_events": [
-    {
-      "logid": 17300170,
-      "title": "User:緣投ㄟ歐吉桑",
-      "account_name": "緣投ㄟ歐吉桑",
-      "timestamp": "2026-12-25T16:49:58Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "緣投ㄟ歐吉桑"
-    },
-    {
-      "logid": 17300190,
-      "title": "User:Onedeuk1209",
-      "account_name": "Onedeuk1209",
-      "timestamp": "2026-12-25T16:50:40Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Onedeuk1209"
-    },
-    {
-      "logid": 17300209,
-      "title": "User:Karthik+2047",
-      "account_name": "Karthik+2047",
-      "timestamp": "2026-12-25T17:01:47Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Karthik+2047"
-    },
     {
       "logid": 17300231,
       "title": "User:Kuchiachi",
@@ -99,19 +72,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Steven.li0233"
+    },
+    {
+      "logid": 17300425,
+      "title": "User:Samuel13901991493",
+      "account_name": "Samuel13901991493",
+      "timestamp": "2026-12-25T18:16:08Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Samuel13901991493"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T13:24:45.437678+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-25T13:39:48.787504+00:00",
       "result": "normal",
@@ -282,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-25T18:25:01.449026+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1311,6 +1293,10 @@
     "17300409": {
       "title": "User:Steven.li0233",
       "timestamp": "2026-12-25T18:09:34Z"
+    },
+    "17300425": {
+      "title": "User:Samuel13901991493",
+      "timestamp": "2026-12-25T18:16:08Z"
     }
   }
 }
