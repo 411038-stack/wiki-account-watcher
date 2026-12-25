@@ -1,42 +1,6 @@
 {
-  "last_logid": 17298155,
+  "last_logid": 17298181,
   "recent_events": [
-    {
-      "logid": 17298014,
-      "title": "User:Jlsoo18",
-      "account_name": "Jlsoo18",
-      "timestamp": "2026-12-25T02:09:19Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jlsoo18"
-    },
-    {
-      "logid": 17298016,
-      "title": "User:Tuwlek",
-      "account_name": "Tuwlek",
-      "timestamp": "2026-12-25T02:10:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Tuwlek"
-    },
-    {
-      "logid": 17298025,
-      "title": "User:Lixixin",
-      "account_name": "Lixixin",
-      "timestamp": "2026-12-25T02:12:21Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Lixixin"
-    },
-    {
-      "logid": 17298028,
-      "title": "User:Sherarakadavis",
-      "account_name": "Sherarakadavis",
-      "timestamp": "2026-12-25T02:12:30Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Sherarakadavis"
-    },
     {
       "logid": 17298055,
       "title": "User:Jiale1027",
@@ -135,19 +99,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Asaumi"
+    },
+    {
+      "logid": 17298166,
+      "title": "User:Jgchy",
+      "account_name": "Jgchy",
+      "timestamp": "2026-12-25T03:25:49Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jgchy"
+    },
+    {
+      "logid": 17298173,
+      "title": "User:Yanxue818",
+      "account_name": "Yanxue818",
+      "timestamp": "2026-12-25T03:31:26Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yanxue818"
+    },
+    {
+      "logid": 17298178,
+      "title": "User:老吃家",
+      "account_name": "老吃家",
+      "timestamp": "2026-12-25T03:37:57Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "老吃家"
+    },
+    {
+      "logid": 17298181,
+      "title": "User:叶转风清",
+      "account_name": "叶转风清",
+      "timestamp": "2026-12-25T03:38:33Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "叶转风清"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T22:39:45.972231+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-24T22:54:46.481104+00:00",
       "result": "normal",
@@ -315,6 +306,15 @@
       "result": "normal",
       "new_events": 3,
       "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 15
+    },
+    {
+      "at": "2026-12-25T03:39:49.204398+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 15
@@ -795,6 +795,22 @@
     "17298155": {
       "title": "User:Asaumi",
       "timestamp": "2026-12-25T03:18:47Z"
+    },
+    "17298166": {
+      "title": "User:Jgchy",
+      "timestamp": "2026-12-25T03:25:49Z"
+    },
+    "17298173": {
+      "title": "User:Yanxue818",
+      "timestamp": "2026-12-25T03:31:26Z"
+    },
+    "17298178": {
+      "title": "User:老吃家",
+      "timestamp": "2026-12-25T03:37:57Z"
+    },
+    "17298181": {
+      "title": "User:叶转风清",
+      "timestamp": "2026-12-25T03:38:33Z"
     }
   }
 }
