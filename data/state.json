@@ -1,15 +1,6 @@
 {
-  "last_logid": 17300043,
+  "last_logid": 17300084,
   "recent_events": [
-    {
-      "logid": 17299864,
-      "title": "User:Bean37653561",
-      "account_name": "Bean37653561",
-      "timestamp": "2026-12-25T14:52:10Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Bean37653561"
-    },
     {
       "logid": 17299895,
       "title": "User:Ahalichen",
@@ -144,19 +135,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Jueduanjd"
+    },
+    {
+      "logid": 17300054,
+      "title": "User:金棟",
+      "account_name": "金棟",
+      "timestamp": "2026-12-25T16:11:04Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "金棟"
+    },
+    {
+      "logid": 17300061,
+      "title": "User:Kamrongarcia63",
+      "account_name": "Kamrongarcia63",
+      "timestamp": "2026-12-25T16:14:09Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Kamrongarcia63"
+    },
+    {
+      "logid": 17300068,
+      "title": "User:Ningkezhao6",
+      "account_name": "Ningkezhao6",
+      "timestamp": "2026-12-25T16:16:32Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ningkezhao6"
+    },
+    {
+      "logid": 17300084,
+      "title": "User:Cherish. Freedom",
+      "account_name": "Cherish. Freedom",
+      "timestamp": "2026-12-25T16:20:54Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Cherish. Freedom"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T11:24:49.019252+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 5
-    },
     {
       "at": "2026-12-25T11:40:02.160285+00:00",
       "result": "normal",
@@ -327,6 +345,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 16
+    },
+    {
+      "at": "2026-12-25T16:24:44.777321+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 19
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1272,6 +1299,22 @@
     "17300043": {
       "title": "User:Jueduanjd",
       "timestamp": "2026-12-25T16:02:23Z"
+    },
+    "17300054": {
+      "title": "User:金棟",
+      "timestamp": "2026-12-25T16:11:04Z"
+    },
+    "17300061": {
+      "title": "User:Kamrongarcia63",
+      "timestamp": "2026-12-25T16:14:09Z"
+    },
+    "17300068": {
+      "title": "User:Ningkezhao6",
+      "timestamp": "2026-12-25T16:16:32Z"
+    },
+    "17300084": {
+      "title": "User:Cherish. Freedom",
+      "timestamp": "2026-12-25T16:20:54Z"
     }
   }
 }
