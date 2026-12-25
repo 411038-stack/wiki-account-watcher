@@ -1,33 +1,6 @@
 {
-  "last_logid": 17300253,
+  "last_logid": 17300327,
   "recent_events": [
-    {
-      "logid": 17300030,
-      "title": "User:Surperman",
-      "account_name": "Surperman",
-      "timestamp": "2026-12-25T15:56:38Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Surperman"
-    },
-    {
-      "logid": 17300037,
-      "title": "User:Hallucinogenum",
-      "account_name": "Hallucinogenum",
-      "timestamp": "2026-12-25T15:59:28Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Hallucinogenum"
-    },
-    {
-      "logid": 17300043,
-      "title": "User:Jueduanjd",
-      "account_name": "Jueduanjd",
-      "timestamp": "2026-12-25T16:02:23Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jueduanjd"
-    },
     {
       "logid": 17300054,
       "title": "User:金棟",
@@ -162,19 +135,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "ChenChen0920"
+    },
+    {
+      "logid": 17300270,
+      "title": "User:林清雪",
+      "account_name": "林清雪",
+      "timestamp": "2026-12-25T17:15:43Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "林清雪"
+    },
+    {
+      "logid": 17300273,
+      "title": "User:S aSaSSaass",
+      "account_name": "S aSaSSaass",
+      "timestamp": "2026-12-25T17:17:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "S aSaSSaass"
+    },
+    {
+      "logid": 17300327,
+      "title": "User:Juneju445",
+      "account_name": "Juneju445",
+      "timestamp": "2026-12-25T17:24:36Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Juneju445"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T12:24:44.390328+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 3
-    },
     {
       "at": "2026-12-25T12:39:54.933325+00:00",
       "result": "normal",
@@ -339,6 +330,15 @@
     },
     {
       "at": "2026-12-25T17:09:44.980395+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 18
+    },
+    {
+      "at": "2026-12-25T17:25:05.007999+00:00",
       "result": "normal",
       "new_events": 3,
       "eligible_events": 3,
@@ -1350,6 +1350,18 @@
     "17300253": {
       "title": "User:ChenChen0920",
       "timestamp": "2026-12-25T17:08:06Z"
+    },
+    "17300270": {
+      "title": "User:林清雪",
+      "timestamp": "2026-12-25T17:15:43Z"
+    },
+    "17300273": {
+      "title": "User:S aSaSSaass",
+      "timestamp": "2026-12-25T17:17:42Z"
+    },
+    "17300327": {
+      "title": "User:Juneju445",
+      "timestamp": "2026-12-25T17:24:36Z"
     }
   }
 }
