@@ -1,24 +1,6 @@
 {
-  "last_logid": 17299821,
+  "last_logid": 17299864,
   "recent_events": [
-    {
-      "logid": 17299658,
-      "title": "User:Yymmbb6688",
-      "account_name": "Yymmbb6688",
-      "timestamp": "2026-12-25T13:23:41Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yymmbb6688"
-    },
-    {
-      "logid": 17299661,
-      "title": "User:愛迪生公爵",
-      "account_name": "愛迪生公爵",
-      "timestamp": "2026-12-25T13:26:10Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "愛迪生公爵"
-    },
     {
       "logid": 17299683,
       "title": "User:9293newlife",
@@ -126,19 +108,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "暗田"
+    },
+    {
+      "logid": 17299838,
+      "title": "User:谅全",
+      "account_name": "谅全",
+      "timestamp": "2026-12-25T14:45:07Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "谅全"
+    },
+    {
+      "logid": 17299864,
+      "title": "User:Bean37653561",
+      "account_name": "Bean37653561",
+      "timestamp": "2026-12-25T14:52:10Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Bean37653561"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T09:54:44.941278+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-25T10:09:46.911032+00:00",
       "result": "normal",
@@ -303,6 +294,15 @@
     },
     {
       "at": "2026-12-25T14:39:42.709192+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
+    },
+    {
+      "at": "2026-12-25T14:54:45.863992+00:00",
       "result": "normal",
       "new_events": 2,
       "eligible_events": 2,
@@ -1186,6 +1186,14 @@
     "17299821": {
       "title": "User:暗田",
       "timestamp": "2026-12-25T14:32:50Z"
+    },
+    "17299838": {
+      "title": "User:谅全",
+      "timestamp": "2026-12-25T14:45:07Z"
+    },
+    "17299864": {
+      "title": "User:Bean37653561",
+      "timestamp": "2026-12-25T14:52:10Z"
     }
   }
 }
