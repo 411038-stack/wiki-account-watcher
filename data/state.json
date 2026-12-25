@@ -2,33 +2,6 @@
   "last_logid": 17300327,
   "recent_events": [
     {
-      "logid": 17300054,
-      "title": "User:金棟",
-      "account_name": "金棟",
-      "timestamp": "2026-12-25T16:11:04Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "金棟"
-    },
-    {
-      "logid": 17300061,
-      "title": "User:Kamrongarcia63",
-      "account_name": "Kamrongarcia63",
-      "timestamp": "2026-12-25T16:14:09Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Kamrongarcia63"
-    },
-    {
-      "logid": 17300068,
-      "title": "User:Ningkezhao6",
-      "account_name": "Ningkezhao6",
-      "timestamp": "2026-12-25T16:16:32Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ningkezhao6"
-    },
-    {
       "logid": 17300084,
       "title": "User:Cherish. Freedom",
       "account_name": "Cherish. Freedom",
@@ -166,15 +139,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T12:39:54.933325+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 7
-    },
     {
       "at": "2026-12-25T12:54:43.030007+00:00",
       "result": "normal",
@@ -345,6 +309,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 18
+    },
+    {
+      "at": "2026-12-25T17:39:44.940781+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 15
     }
   ],
   "legacy_v20_sent_alerts": {
