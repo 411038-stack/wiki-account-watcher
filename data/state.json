@@ -1,15 +1,6 @@
 {
-  "last_logid": 17298902,
+  "last_logid": 17298959,
   "recent_events": [
-    {
-      "logid": 17298752,
-      "title": "User:Zhrm575",
-      "account_name": "Zhrm575",
-      "timestamp": "2026-12-25T09:19:07Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zhrm575"
-    },
     {
       "logid": 17298768,
       "title": "User:HniuniuH",
@@ -90,19 +81,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Nice 999177"
+    },
+    {
+      "logid": 17298959,
+      "title": "User:Sgcylee",
+      "account_name": "Sgcylee",
+      "timestamp": "2026-12-25T10:25:27Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Sgcylee"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T05:39:44.981436+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 16
-    },
     {
       "at": "2026-12-25T05:54:46.800018+00:00",
       "result": "normal",
@@ -270,6 +261,15 @@
       "result": "normal",
       "new_events": 0,
       "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 10
+    },
+    {
+      "at": "2026-12-25T10:39:42.371349+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
@@ -1022,6 +1022,10 @@
     "17298902": {
       "title": "User:Nice 999177",
       "timestamp": "2026-12-25T10:06:30Z"
+    },
+    "17298959": {
+      "title": "User:Sgcylee",
+      "timestamp": "2026-12-25T10:25:27Z"
     }
   }
 }
