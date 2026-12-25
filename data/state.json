@@ -1,42 +1,6 @@
 {
-  "last_logid": 17300327,
+  "last_logid": 17300371,
   "recent_events": [
-    {
-      "logid": 17300084,
-      "title": "User:Cherish. Freedom",
-      "account_name": "Cherish. Freedom",
-      "timestamp": "2026-12-25T16:20:54Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Cherish. Freedom"
-    },
-    {
-      "logid": 17300096,
-      "title": "User:Rresitozheng",
-      "account_name": "Rresitozheng",
-      "timestamp": "2026-12-25T16:27:36Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Rresitozheng"
-    },
-    {
-      "logid": 17300099,
-      "title": "User:Likuo007",
-      "account_name": "Likuo007",
-      "timestamp": "2026-12-25T16:30:08Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Likuo007"
-    },
-    {
-      "logid": 17300104,
-      "title": "User:Berlininfifthyears",
-      "account_name": "Berlininfifthyears",
-      "timestamp": "2026-12-25T16:32:51Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Berlininfifthyears"
-    },
     {
       "logid": 17300110,
       "title": "User:Ineedmoremoney",
@@ -135,19 +99,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Juneju445"
+    },
+    {
+      "logid": 17300371,
+      "title": "User:YuShiQin",
+      "account_name": "YuShiQin",
+      "timestamp": "2026-12-25T17:43:54Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "YuShiQin"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T12:54:43.030007+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-25T13:09:45.587159+00:00",
       "result": "normal",
@@ -318,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 15
+    },
+    {
+      "at": "2026-12-25T17:54:47.208370+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1335,6 +1308,10 @@
     "17300327": {
       "title": "User:Juneju445",
       "timestamp": "2026-12-25T17:24:36Z"
+    },
+    "17300371": {
+      "title": "User:YuShiQin",
+      "timestamp": "2026-12-25T17:43:54Z"
     }
   }
 }
