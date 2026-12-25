@@ -1,24 +1,6 @@
 {
-  "last_logid": 17298181,
+  "last_logid": 17298219,
   "recent_events": [
-    {
-      "logid": 17298077,
-      "title": "User:Go199406",
-      "account_name": "Go199406",
-      "timestamp": "2026-12-25T02:37:15Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Go199406"
-    },
-    {
-      "logid": 17298079,
-      "title": "User:Wxmafk",
-      "account_name": "Wxmafk",
-      "timestamp": "2026-12-25T02:38:01Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wxmafk"
-    },
     {
       "logid": 17298102,
       "title": "User:HaoruiLi",
@@ -117,19 +99,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "叶转风清"
+    },
+    {
+      "logid": 17298208,
+      "title": "User:Duhb0309",
+      "account_name": "Duhb0309",
+      "timestamp": "2026-12-25T03:56:23Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Duhb0309"
+    },
+    {
+      "logid": 17298217,
+      "title": "User:Wikigoglesame",
+      "account_name": "Wikigoglesame",
+      "timestamp": "2026-12-25T04:00:44Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wikigoglesame"
+    },
+    {
+      "logid": 17298219,
+      "title": "User:劉牙齒",
+      "account_name": "劉牙齒",
+      "timestamp": "2026-12-25T04:02:24Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "劉牙齒"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T23:09:55.877218+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 5
-    },
     {
       "at": "2026-12-24T23:25:04.978438+00:00",
       "result": "normal",
@@ -300,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-25T04:09:46.758559+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -793,6 +802,18 @@
     "17298181": {
       "title": "User:叶转风清",
       "timestamp": "2026-12-25T03:38:33Z"
+    },
+    "17298208": {
+      "title": "User:Duhb0309",
+      "timestamp": "2026-12-25T03:56:23Z"
+    },
+    "17298217": {
+      "title": "User:Wikigoglesame",
+      "timestamp": "2026-12-25T04:00:44Z"
+    },
+    "17298219": {
+      "title": "User:劉牙齒",
+      "timestamp": "2026-12-25T04:02:24Z"
     }
   }
 }
