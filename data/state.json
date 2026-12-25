@@ -2,15 +2,6 @@
   "last_logid": 17300425,
   "recent_events": [
     {
-      "logid": 17300327,
-      "title": "User:Juneju445",
-      "account_name": "Juneju445",
-      "timestamp": "2026-12-25T17:24:36Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Juneju445"
-    },
-    {
       "logid": 17300371,
       "title": "User:YuShiQin",
       "account_name": "YuShiQin",
@@ -49,15 +40,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T13:56:10.850468+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 16
-    },
     {
       "at": "2026-12-25T14:09:43.553989+00:00",
       "result": "normal",
@@ -228,6 +210,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 5
+    },
+    {
+      "at": "2026-12-25T18:54:59.732554+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 4
     }
   ],
   "legacy_v20_sent_alerts": {
