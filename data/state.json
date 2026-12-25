@@ -1,15 +1,6 @@
 {
-  "last_logid": 17298719,
+  "last_logid": 17298770,
   "recent_events": [
-    {
-      "logid": 17298604,
-      "title": "User:Martin.C.H.W",
-      "account_name": "Martin.C.H.W",
-      "timestamp": "2026-12-25T07:54:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Martin.C.H.W"
-    },
     {
       "logid": 17298625,
       "title": "User:Futurist-2100",
@@ -99,19 +90,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Li85625822"
+    },
+    {
+      "logid": 17298752,
+      "title": "User:Zhrm575",
+      "account_name": "Zhrm575",
+      "timestamp": "2026-12-25T09:19:07Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zhrm575"
+    },
+    {
+      "logid": 17298768,
+      "title": "User:HniuniuH",
+      "account_name": "HniuniuH",
+      "timestamp": "2026-12-25T09:22:36Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "HniuniuH"
+    },
+    {
+      "logid": 17298770,
+      "title": "User:GTng",
+      "account_name": "GTng",
+      "timestamp": "2026-12-25T09:22:37Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "GTng"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T04:09:46.758559+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-25T04:39:45.793538+00:00",
       "result": "normal",
@@ -282,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-25T09:24:43.198246+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -991,6 +1009,18 @@
     "17298719": {
       "title": "User:Li85625822",
       "timestamp": "2026-12-25T09:00:13Z"
+    },
+    "17298752": {
+      "title": "User:Zhrm575",
+      "timestamp": "2026-12-25T09:19:07Z"
+    },
+    "17298768": {
+      "title": "User:HniuniuH",
+      "timestamp": "2026-12-25T09:22:36Z"
+    },
+    "17298770": {
+      "title": "User:GTng",
+      "timestamp": "2026-12-25T09:22:37Z"
     }
   }
 }
