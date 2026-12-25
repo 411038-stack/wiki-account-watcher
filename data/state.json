@@ -1,15 +1,6 @@
 {
-  "last_logid": 17299797,
+  "last_logid": 17299821,
   "recent_events": [
-    {
-      "logid": 17299643,
-      "title": "User:David83333",
-      "account_name": "David83333",
-      "timestamp": "2026-12-25T13:16:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "David83333"
-    },
     {
       "logid": 17299658,
       "title": "User:Yymmbb6688",
@@ -117,19 +108,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "RayOw04"
+    },
+    {
+      "logid": 17299818,
+      "title": "User:Mengmengmengmeng",
+      "account_name": "Mengmengmengmeng",
+      "timestamp": "2026-12-25T14:31:07Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Mengmengmengmeng"
+    },
+    {
+      "logid": 17299821,
+      "title": "User:暗田",
+      "account_name": "暗田",
+      "timestamp": "2026-12-25T14:32:50Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "暗田"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T09:39:47.609450+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-25T09:54:44.941278+00:00",
       "result": "normal",
@@ -300,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-25T14:39:42.709192+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1169,6 +1178,14 @@
     "17299797": {
       "title": "User:RayOw04",
       "timestamp": "2026-12-25T14:19:58Z"
+    },
+    "17299818": {
+      "title": "User:Mengmengmengmeng",
+      "timestamp": "2026-12-25T14:31:07Z"
+    },
+    "17299821": {
+      "title": "User:暗田",
+      "timestamp": "2026-12-25T14:32:50Z"
     }
   }
 }
