@@ -1,33 +1,6 @@
 {
-  "last_logid": 17298637,
+  "last_logid": 17298671,
   "recent_events": [
-    {
-      "logid": 17298536,
-      "title": "User:Kazamayuujin1984",
-      "account_name": "Kazamayuujin1984",
-      "timestamp": "2026-12-25T07:07:17Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Kazamayuujin1984"
-    },
-    {
-      "logid": 17298542,
-      "title": "User:Ljx917867",
-      "account_name": "Ljx917867",
-      "timestamp": "2026-12-25T07:10:21Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ljx917867"
-    },
-    {
-      "logid": 17298545,
-      "title": "User:Lshzh",
-      "account_name": "Lshzh",
-      "timestamp": "2026-12-25T07:15:09Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Lshzh"
-    },
     {
       "logid": 17298558,
       "title": "User:DbaHaven",
@@ -126,19 +99,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Tuoxiaohu"
+    },
+    {
+      "logid": 17298656,
+      "title": "User:HkCy18qug3",
+      "account_name": "HkCy18qug3",
+      "timestamp": "2026-12-25T08:33:08Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "HkCy18qug3"
+    },
+    {
+      "logid": 17298659,
+      "title": "User:Mars7532",
+      "account_name": "Mars7532",
+      "timestamp": "2026-12-25T08:33:58Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Mars7532"
+    },
+    {
+      "logid": 17298671,
+      "title": "User:Lufei799",
+      "account_name": "Lufei799",
+      "timestamp": "2026-12-25T08:38:00Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Lufei799"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T03:24:43.032469+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2026-12-25T03:39:49.204398+00:00",
       "result": "normal",
@@ -303,6 +294,15 @@
     },
     {
       "at": "2026-12-25T08:24:45.644017+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
+    },
+    {
+      "at": "2026-12-25T08:39:46.157786+00:00",
       "result": "normal",
       "new_events": 3,
       "eligible_events": 3,
@@ -990,6 +990,18 @@
     "17298637": {
       "title": "User:Tuoxiaohu",
       "timestamp": "2026-12-25T08:19:20Z"
+    },
+    "17298656": {
+      "title": "User:HkCy18qug3",
+      "timestamp": "2026-12-25T08:33:08Z"
+    },
+    "17298659": {
+      "title": "User:Mars7532",
+      "timestamp": "2026-12-25T08:33:58Z"
+    },
+    "17298671": {
+      "title": "User:Lufei799",
+      "timestamp": "2026-12-25T08:38:00Z"
     }
   }
 }
