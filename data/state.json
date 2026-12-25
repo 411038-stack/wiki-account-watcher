@@ -1,24 +1,6 @@
 {
-  "last_logid": 17298129,
+  "last_logid": 17298155,
   "recent_events": [
-    {
-      "logid": 17297986,
-      "title": "User:1amru.z06",
-      "account_name": "1amru.z06",
-      "timestamp": "2026-12-25T01:55:20Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "1amru.z06"
-    },
-    {
-      "logid": 17297994,
-      "title": "User:哲毅",
-      "account_name": "哲毅",
-      "timestamp": "2026-12-25T01:59:07Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "哲毅"
-    },
     {
       "logid": 17298014,
       "title": "User:Jlsoo18",
@@ -126,19 +108,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Setfan59"
+    },
+    {
+      "logid": 17298140,
+      "title": "User:Uwilldie54088",
+      "account_name": "Uwilldie54088",
+      "timestamp": "2026-12-25T03:10:57Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Uwilldie54088"
+    },
+    {
+      "logid": 17298153,
+      "title": "User:CHRISTINACTY9",
+      "account_name": "CHRISTINACTY9",
+      "timestamp": "2026-12-25T03:18:40Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "CHRISTINACTY9"
+    },
+    {
+      "logid": 17298155,
+      "title": "User:Asaumi",
+      "account_name": "Asaumi",
+      "timestamp": "2026-12-25T03:18:47Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Asaumi"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T22:24:42.927398+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-24T22:39:45.972231+00:00",
       "result": "normal",
@@ -309,6 +309,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 14
+    },
+    {
+      "at": "2026-12-25T03:24:43.032469+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 15
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -774,6 +783,18 @@
     "17298129": {
       "title": "User:Setfan59",
       "timestamp": "2026-12-25T03:06:21Z"
+    },
+    "17298140": {
+      "title": "User:Uwilldie54088",
+      "timestamp": "2026-12-25T03:10:57Z"
+    },
+    "17298153": {
+      "title": "User:CHRISTINACTY9",
+      "timestamp": "2026-12-25T03:18:40Z"
+    },
+    "17298155": {
+      "title": "User:Asaumi",
+      "timestamp": "2026-12-25T03:18:47Z"
     }
   }
 }
