@@ -1,15 +1,6 @@
 {
-  "last_logid": 17298519,
+  "last_logid": 17298536,
   "recent_events": [
-    {
-      "logid": 17298407,
-      "title": "User:Sunpenglai",
-      "account_name": "Sunpenglai",
-      "timestamp": "2026-12-25T05:45:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Sunpenglai"
-    },
     {
       "logid": 17298422,
       "title": "User:Carryzou",
@@ -81,19 +72,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Fengerxiaozhuang"
+    },
+    {
+      "logid": 17298536,
+      "title": "User:Kazamayuujin1984",
+      "account_name": "Kazamayuujin1984",
+      "timestamp": "2026-12-25T07:07:17Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Kazamayuujin1984"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T01:54:45.939161+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 7
-    },
     {
       "at": "2026-12-25T02:09:47.075536+00:00",
       "result": "normal",
@@ -261,6 +252,15 @@
       "result": "normal",
       "new_events": 3,
       "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
+    },
+    {
+      "at": "2026-12-25T07:09:42.859121+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
@@ -889,6 +889,10 @@
     "17298519": {
       "title": "User:Fengerxiaozhuang",
       "timestamp": "2026-12-25T06:53:21Z"
+    },
+    "17298536": {
+      "title": "User:Kazamayuujin1984",
+      "timestamp": "2026-12-25T07:07:17Z"
     }
   }
 }
