@@ -1,33 +1,6 @@
 {
-  "last_logid": 17299683,
+  "last_logid": 17299716,
   "recent_events": [
-    {
-      "logid": 17299503,
-      "title": "User:喀擦",
-      "account_name": "喀擦",
-      "timestamp": "2026-12-25T12:23:59Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "喀擦"
-    },
-    {
-      "logid": 17299519,
-      "title": "User:Clover659",
-      "account_name": "Clover659",
-      "timestamp": "2026-12-25T12:31:39Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Clover659"
-    },
-    {
-      "logid": 17299528,
-      "title": "User:Kiwi0000",
-      "account_name": "Kiwi0000",
-      "timestamp": "2026-12-25T12:33:30Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Kiwi0000"
-    },
     {
       "logid": 17299538,
       "title": "User:AAn011726",
@@ -135,19 +108,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "9293newlife"
+    },
+    {
+      "logid": 17299694,
+      "title": "User:疇",
+      "account_name": "疇",
+      "timestamp": "2026-12-25T13:41:14Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "疇"
+    },
+    {
+      "logid": 17299699,
+      "title": "User:Tomaobo",
+      "account_name": "Tomaobo",
+      "timestamp": "2026-12-25T13:42:05Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Tomaobo"
+    },
+    {
+      "logid": 17299707,
+      "title": "User:風神二零五",
+      "account_name": "風神二零五",
+      "timestamp": "2026-12-25T13:47:37Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "風神二零五"
+    },
+    {
+      "logid": 17299716,
+      "title": "User:Gyjy",
+      "account_name": "Gyjy",
+      "timestamp": "2026-12-25T13:50:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Gyjy"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T08:54:47.686057+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-25T09:09:50.583172+00:00",
       "result": "normal",
@@ -318,6 +318,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 15
+    },
+    {
+      "at": "2026-12-25T13:56:10.850468+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 16
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1151,6 +1160,22 @@
     "17299683": {
       "title": "User:9293newlife",
       "timestamp": "2026-12-25T13:36:05Z"
+    },
+    "17299694": {
+      "title": "User:疇",
+      "timestamp": "2026-12-25T13:41:14Z"
+    },
+    "17299699": {
+      "title": "User:Tomaobo",
+      "timestamp": "2026-12-25T13:42:05Z"
+    },
+    "17299707": {
+      "title": "User:風神二零五",
+      "timestamp": "2026-12-25T13:47:37Z"
+    },
+    "17299716": {
+      "title": "User:Gyjy",
+      "timestamp": "2026-12-25T13:50:13Z"
     }
   }
 }
