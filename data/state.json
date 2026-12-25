@@ -1,15 +1,6 @@
 {
-  "last_logid": 17299895,
+  "last_logid": 17299939,
   "recent_events": [
-    {
-      "logid": 17299716,
-      "title": "User:Gyjy",
-      "account_name": "Gyjy",
-      "timestamp": "2026-12-25T13:50:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Gyjy"
-    },
     {
       "logid": 17299757,
       "title": "User:Shw20040901",
@@ -99,19 +90,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Ahalichen"
+    },
+    {
+      "logid": 17299907,
+      "title": "User:Marc learning",
+      "account_name": "Marc learning",
+      "timestamp": "2026-12-25T15:13:34Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Marc learning"
+    },
+    {
+      "logid": 17299909,
+      "title": "User:Jasony853",
+      "account_name": "Jasony853",
+      "timestamp": "2026-12-25T15:13:38Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jasony853"
+    },
+    {
+      "logid": 17299929,
+      "title": "User:忘记那片海",
+      "account_name": "忘记那片海",
+      "timestamp": "2026-12-25T15:20:40Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "忘记那片海"
+    },
+    {
+      "logid": 17299939,
+      "title": "User:Wjwwbcokok",
+      "account_name": "Wjwwbcokok",
+      "timestamp": "2026-12-25T15:24:23Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wjwwbcokok"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T10:24:45.386659+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 10
-    },
     {
       "at": "2026-12-25T10:39:42.371349+00:00",
       "result": "normal",
@@ -282,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-25T15:25:04.396733+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1171,6 +1198,22 @@
     "17299895": {
       "title": "User:Ahalichen",
       "timestamp": "2026-12-25T15:08:09Z"
+    },
+    "17299907": {
+      "title": "User:Marc learning",
+      "timestamp": "2026-12-25T15:13:34Z"
+    },
+    "17299909": {
+      "title": "User:Jasony853",
+      "timestamp": "2026-12-25T15:13:38Z"
+    },
+    "17299929": {
+      "title": "User:忘记那片海",
+      "timestamp": "2026-12-25T15:20:40Z"
+    },
+    "17299939": {
+      "title": "User:Wjwwbcokok",
+      "timestamp": "2026-12-25T15:24:23Z"
     }
   }
 }
