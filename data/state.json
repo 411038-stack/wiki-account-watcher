@@ -1,42 +1,6 @@
 {
-  "last_logid": 17299864,
+  "last_logid": 17299895,
   "recent_events": [
-    {
-      "logid": 17299683,
-      "title": "User:9293newlife",
-      "account_name": "9293newlife",
-      "timestamp": "2026-12-25T13:36:05Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "9293newlife"
-    },
-    {
-      "logid": 17299694,
-      "title": "User:疇",
-      "account_name": "疇",
-      "timestamp": "2026-12-25T13:41:14Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "疇"
-    },
-    {
-      "logid": 17299699,
-      "title": "User:Tomaobo",
-      "account_name": "Tomaobo",
-      "timestamp": "2026-12-25T13:42:05Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Tomaobo"
-    },
-    {
-      "logid": 17299707,
-      "title": "User:風神二零五",
-      "account_name": "風神二零五",
-      "timestamp": "2026-12-25T13:47:37Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "風神二零五"
-    },
     {
       "logid": 17299716,
       "title": "User:Gyjy",
@@ -126,19 +90,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Bean37653561"
+    },
+    {
+      "logid": 17299895,
+      "title": "User:Ahalichen",
+      "account_name": "Ahalichen",
+      "timestamp": "2026-12-25T15:08:09Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ahalichen"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T10:09:46.911032+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-25T10:24:45.386659+00:00",
       "result": "normal",
@@ -309,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 14
+    },
+    {
+      "at": "2026-12-25T15:09:45.552467+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1194,6 +1167,10 @@
     "17299864": {
       "title": "User:Bean37653561",
       "timestamp": "2026-12-25T14:52:10Z"
+    },
+    "17299895": {
+      "title": "User:Ahalichen",
+      "timestamp": "2026-12-25T15:08:09Z"
     }
   }
 }
