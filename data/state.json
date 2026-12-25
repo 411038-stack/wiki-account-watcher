@@ -1,15 +1,6 @@
 {
-  "last_logid": 17297876,
+  "last_logid": 17297921,
   "recent_events": [
-    {
-      "logid": 17297833,
-      "title": "User:Xx3248932489",
-      "account_name": "Xx3248932489",
-      "timestamp": "2026-12-25T00:03:25Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Xx3248932489"
-    },
     {
       "logid": 17297835,
       "title": "User:Wwjjska",
@@ -99,19 +90,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "A3ync"
+    },
+    {
+      "logid": 17297910,
+      "title": "User:Zheng Muse",
+      "account_name": "Zheng Muse",
+      "timestamp": "2026-12-25T01:10:29Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zheng Muse"
+    },
+    {
+      "logid": 17297921,
+      "title": "User:Linjunbiao",
+      "account_name": "Linjunbiao",
+      "timestamp": "2026-12-25T01:16:27Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Linjunbiao"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T20:24:46.653747+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 1
-    },
     {
       "at": "2026-12-24T20:39:43.205223+00:00",
       "result": "normal",
@@ -282,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-25T01:24:42.447617+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -679,6 +688,14 @@
     "17297876": {
       "title": "User:A3ync",
       "timestamp": "2026-12-25T00:45:06Z"
+    },
+    "17297910": {
+      "title": "User:Zheng Muse",
+      "timestamp": "2026-12-25T01:10:29Z"
+    },
+    "17297921": {
+      "title": "User:Linjunbiao",
+      "timestamp": "2026-12-25T01:16:27Z"
     }
   }
 }
