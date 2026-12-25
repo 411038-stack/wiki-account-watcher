@@ -1,15 +1,6 @@
 {
-  "last_logid": 17300012,
+  "last_logid": 17300043,
   "recent_events": [
-    {
-      "logid": 17299838,
-      "title": "User:谅全",
-      "account_name": "谅全",
-      "timestamp": "2026-12-25T14:45:07Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "谅全"
-    },
     {
       "logid": 17299864,
       "title": "User:Bean37653561",
@@ -126,19 +117,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Lusefer87"
+    },
+    {
+      "logid": 17300030,
+      "title": "User:Surperman",
+      "account_name": "Surperman",
+      "timestamp": "2026-12-25T15:56:38Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Surperman"
+    },
+    {
+      "logid": 17300037,
+      "title": "User:Hallucinogenum",
+      "account_name": "Hallucinogenum",
+      "timestamp": "2026-12-25T15:59:28Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Hallucinogenum"
+    },
+    {
+      "logid": 17300043,
+      "title": "User:Jueduanjd",
+      "account_name": "Jueduanjd",
+      "timestamp": "2026-12-25T16:02:23Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jueduanjd"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T11:09:50.049176+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 6
-    },
     {
       "at": "2026-12-25T11:24:49.019252+00:00",
       "result": "normal",
@@ -309,6 +318,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 14
+    },
+    {
+      "at": "2026-12-25T16:09:59.888414+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 16
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1242,6 +1260,18 @@
     "17300012": {
       "title": "User:Lusefer87",
       "timestamp": "2026-12-25T15:47:59Z"
+    },
+    "17300030": {
+      "title": "User:Surperman",
+      "timestamp": "2026-12-25T15:56:38Z"
+    },
+    "17300037": {
+      "title": "User:Hallucinogenum",
+      "timestamp": "2026-12-25T15:59:28Z"
+    },
+    "17300043": {
+      "title": "User:Jueduanjd",
+      "timestamp": "2026-12-25T16:02:23Z"
     }
   }
 }
