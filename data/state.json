@@ -1,24 +1,6 @@
 {
-  "last_logid": 17298314,
+  "last_logid": 17298318,
   "recent_events": [
-    {
-      "logid": 17298178,
-      "title": "User:老吃家",
-      "account_name": "老吃家",
-      "timestamp": "2026-12-25T03:37:57Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "老吃家"
-    },
-    {
-      "logid": 17298181,
-      "title": "User:叶转风清",
-      "account_name": "叶转风清",
-      "timestamp": "2026-12-25T03:38:33Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "叶转风清"
-    },
     {
       "logid": 17298208,
       "title": "User:Duhb0309",
@@ -162,19 +144,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Hongfeng Yi"
+    },
+    {
+      "logid": 17298318,
+      "title": "User:Antinhsia",
+      "account_name": "Antinhsia",
+      "timestamp": "2026-12-25T04:55:09Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Antinhsia"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T23:54:43.525851+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 2
-    },
     {
       "at": "2026-12-25T00:09:45.836804+00:00",
       "result": "normal",
@@ -345,6 +327,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 18
+    },
+    {
+      "at": "2026-12-25T05:09:48.758693+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 17
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -902,6 +893,10 @@
     "17298314": {
       "title": "User:Hongfeng Yi",
       "timestamp": "2026-12-25T04:54:12Z"
+    },
+    "17298318": {
+      "title": "User:Antinhsia",
+      "timestamp": "2026-12-25T04:55:09Z"
     }
   }
 }
