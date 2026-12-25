@@ -1,5 +1,5 @@
 {
-  "last_logid": 17300499,
+  "last_logid": 17300599,
   "recent_events": [
     {
       "logid": 17300499,
@@ -9,19 +9,64 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Luominghui"
+    },
+    {
+      "logid": 17300583,
+      "title": "User:Lrrfe",
+      "account_name": "Lrrfe",
+      "timestamp": "2026-12-25T19:58:47Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Lrrfe"
+    },
+    {
+      "logid": 17300587,
+      "title": "User:爱意满满",
+      "account_name": "爱意满满",
+      "timestamp": "2026-12-25T20:05:49Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "爱意满满"
+    },
+    {
+      "logid": 17300590,
+      "title": "User:Swhswsjwsd",
+      "account_name": "Swhswsjwsd",
+      "timestamp": "2026-12-25T20:07:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Swhswsjwsd"
+    },
+    {
+      "logid": 17300592,
+      "title": "User:Mj,are;ofir",
+      "account_name": "Mj,are;ofir",
+      "timestamp": "2026-12-25T20:07:39Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Mj,are;ofir"
+    },
+    {
+      "logid": 17300597,
+      "title": "User:Your dad's dad's dad",
+      "account_name": "Your dad's dad's dad",
+      "timestamp": "2026-12-25T20:09:16Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Your dad's dad's dad"
+    },
+    {
+      "logid": 17300599,
+      "title": "User:Kldf;pe",
+      "account_name": "Kldf;pe",
+      "timestamp": "2026-12-25T20:09:38Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Kldf;pe"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T15:09:45.552467+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-25T15:25:04.396733+00:00",
       "result": "normal",
@@ -192,6 +237,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 1
+    },
+    {
+      "at": "2026-12-25T20:09:45.779304+00:00",
+      "result": "normal",
+      "new_events": 6,
+      "eligible_events": 6,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 7
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1229,6 +1283,30 @@
     "17300499": {
       "title": "User:Luominghui",
       "timestamp": "2026-12-25T19:06:48Z"
+    },
+    "17300583": {
+      "title": "User:Lrrfe",
+      "timestamp": "2026-12-25T19:58:47Z"
+    },
+    "17300587": {
+      "title": "User:爱意满满",
+      "timestamp": "2026-12-25T20:05:49Z"
+    },
+    "17300590": {
+      "title": "User:Swhswsjwsd",
+      "timestamp": "2026-12-25T20:07:13Z"
+    },
+    "17300592": {
+      "title": "User:Mj,are;ofir",
+      "timestamp": "2026-12-25T20:07:39Z"
+    },
+    "17300597": {
+      "title": "User:Your dad's dad's dad",
+      "timestamp": "2026-12-25T20:09:16Z"
+    },
+    "17300599": {
+      "title": "User:Kldf;pe",
+      "timestamp": "2026-12-25T20:09:38Z"
     }
   }
 }
