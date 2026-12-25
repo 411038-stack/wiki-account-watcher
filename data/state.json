@@ -1,24 +1,6 @@
 {
-  "last_logid": 17298802,
+  "last_logid": 17298837,
   "recent_events": [
-    {
-      "logid": 17298656,
-      "title": "User:HkCy18qug3",
-      "account_name": "HkCy18qug3",
-      "timestamp": "2026-12-25T08:33:08Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "HkCy18qug3"
-    },
-    {
-      "logid": 17298659,
-      "title": "User:Mars7532",
-      "account_name": "Mars7532",
-      "timestamp": "2026-12-25T08:33:58Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Mars7532"
-    },
     {
       "logid": 17298671,
       "title": "User:Lufei799",
@@ -117,19 +99,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Bigsong98"
+    },
+    {
+      "logid": 17298814,
+      "title": "User:Mdpdtony",
+      "account_name": "Mdpdtony",
+      "timestamp": "2026-12-25T09:45:23Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Mdpdtony"
+    },
+    {
+      "logid": 17298837,
+      "title": "User:Hnhjhffyg",
+      "account_name": "Hnhjhffyg",
+      "timestamp": "2026-12-25T09:49:26Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Hnhjhffyg"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T04:54:43.895488+00:00",
-      "result": "normal",
-      "new_events": 5,
-      "eligible_events": 5,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 18
-    },
     {
       "at": "2026-12-25T05:09:48.758693+00:00",
       "result": "normal",
@@ -297,6 +288,15 @@
       "result": "normal",
       "new_events": 3,
       "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
+    },
+    {
+      "at": "2026-12-25T09:54:44.941278+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
@@ -1033,6 +1033,14 @@
     "17298802": {
       "title": "User:Bigsong98",
       "timestamp": "2026-12-25T09:38:54Z"
+    },
+    "17298814": {
+      "title": "User:Mdpdtony",
+      "timestamp": "2026-12-25T09:45:23Z"
+    },
+    "17298837": {
+      "title": "User:Hnhjhffyg",
+      "timestamp": "2026-12-25T09:49:26Z"
     }
   }
 }
