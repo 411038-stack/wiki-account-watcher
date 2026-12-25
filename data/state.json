@@ -1,33 +1,6 @@
 {
-  "last_logid": 17298959,
+  "last_logid": 17298985,
   "recent_events": [
-    {
-      "logid": 17298768,
-      "title": "User:HniuniuH",
-      "account_name": "HniuniuH",
-      "timestamp": "2026-12-25T09:22:36Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "HniuniuH"
-    },
-    {
-      "logid": 17298770,
-      "title": "User:GTng",
-      "account_name": "GTng",
-      "timestamp": "2026-12-25T09:22:37Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "GTng"
-    },
-    {
-      "logid": 17298786,
-      "title": "User:Gangjiangao",
-      "account_name": "Gangjiangao",
-      "timestamp": "2026-12-25T09:32:55Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Gangjiangao"
-    },
     {
       "logid": 17298799,
       "title": "User:AVAcloud",
@@ -90,19 +63,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Sgcylee"
+    },
+    {
+      "logid": 17298985,
+      "title": "User:Colinjiangshuai",
+      "account_name": "Colinjiangshuai",
+      "timestamp": "2026-12-25T10:41:56Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Colinjiangshuai"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T05:54:46.800018+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-25T06:09:44.903424+00:00",
       "result": "normal",
@@ -273,6 +246,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2026-12-25T10:54:46.062436+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 8
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1026,6 +1008,10 @@
     "17298959": {
       "title": "User:Sgcylee",
       "timestamp": "2026-12-25T10:25:27Z"
+    },
+    "17298985": {
+      "title": "User:Colinjiangshuai",
+      "timestamp": "2026-12-25T10:41:56Z"
     }
   }
 }
