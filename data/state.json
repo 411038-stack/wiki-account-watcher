@@ -2,42 +2,6 @@
   "last_logid": 17299716,
   "recent_events": [
     {
-      "logid": 17299538,
-      "title": "User:AAn011726",
-      "account_name": "AAn011726",
-      "timestamp": "2026-12-25T12:36:45Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "AAn011726"
-    },
-    {
-      "logid": 17299545,
-      "title": "User:賈斯汀鄙薄",
-      "account_name": "賈斯汀鄙薄",
-      "timestamp": "2026-12-25T12:38:52Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "賈斯汀鄙薄"
-    },
-    {
-      "logid": 17299560,
-      "title": "User:Jerry Neon",
-      "account_name": "Jerry Neon",
-      "timestamp": "2026-12-25T12:42:51Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jerry Neon"
-    },
-    {
-      "logid": 17299579,
-      "title": "User:陳維塏",
-      "account_name": "陳維塏",
-      "timestamp": "2026-12-25T12:45:55Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "陳維塏"
-    },
-    {
       "logid": 17299595,
       "title": "User:133zyy",
       "account_name": "133zyy",
@@ -148,15 +112,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T09:09:50.583172+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-25T09:24:43.198246+00:00",
       "result": "normal",
@@ -327,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 16
+    },
+    {
+      "at": "2026-12-25T14:09:43.553989+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
