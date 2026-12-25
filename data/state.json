@@ -1,33 +1,6 @@
 {
-  "last_logid": 17299977,
+  "last_logid": 17300012,
   "recent_events": [
-    {
-      "logid": 17299797,
-      "title": "User:RayOw04",
-      "account_name": "RayOw04",
-      "timestamp": "2026-12-25T14:19:58Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "RayOw04"
-    },
-    {
-      "logid": 17299818,
-      "title": "User:Mengmengmengmeng",
-      "account_name": "Mengmengmengmeng",
-      "timestamp": "2026-12-25T14:31:07Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Mengmengmengmeng"
-    },
-    {
-      "logid": 17299821,
-      "title": "User:暗田",
-      "account_name": "暗田",
-      "timestamp": "2026-12-25T14:32:50Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "暗田"
-    },
     {
       "logid": 17299838,
       "title": "User:谅全",
@@ -108,19 +81,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "MZHABCD"
+    },
+    {
+      "logid": 17299990,
+      "title": "User:Yswn2004",
+      "account_name": "Yswn2004",
+      "timestamp": "2026-12-25T15:40:20Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yswn2004"
+    },
+    {
+      "logid": 17299991,
+      "title": "User:SHAQKENTBALL",
+      "account_name": "SHAQKENTBALL",
+      "timestamp": "2026-12-25T15:40:21Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "SHAQKENTBALL"
+    },
+    {
+      "logid": 17300000,
+      "title": "User:Zxxzl",
+      "account_name": "Zxxzl",
+      "timestamp": "2026-12-25T15:42:16Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zxxzl"
+    },
+    {
+      "logid": 17300010,
+      "title": "User:小处大帝",
+      "account_name": "小处大帝",
+      "timestamp": "2026-12-25T15:47:21Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "小处大帝"
+    },
+    {
+      "logid": 17300012,
+      "title": "User:Lusefer87",
+      "account_name": "Lusefer87",
+      "timestamp": "2026-12-25T15:47:59Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Lusefer87"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T10:54:46.062436+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 8
-    },
     {
       "at": "2026-12-25T11:09:50.049176+00:00",
       "result": "normal",
@@ -291,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
+    },
+    {
+      "at": "2026-12-25T15:54:45.032618+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1204,6 +1222,26 @@
     "17299977": {
       "title": "User:MZHABCD",
       "timestamp": "2026-12-25T15:34:23Z"
+    },
+    "17299990": {
+      "title": "User:Yswn2004",
+      "timestamp": "2026-12-25T15:40:20Z"
+    },
+    "17299991": {
+      "title": "User:SHAQKENTBALL",
+      "timestamp": "2026-12-25T15:40:21Z"
+    },
+    "17300000": {
+      "title": "User:Zxxzl",
+      "timestamp": "2026-12-25T15:42:16Z"
+    },
+    "17300010": {
+      "title": "User:小处大帝",
+      "timestamp": "2026-12-25T15:47:21Z"
+    },
+    "17300012": {
+      "title": "User:Lusefer87",
+      "timestamp": "2026-12-25T15:47:59Z"
     }
   }
 }
