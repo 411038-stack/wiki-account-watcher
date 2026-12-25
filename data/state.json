@@ -1,33 +1,6 @@
 {
-  "last_logid": 17298578,
+  "last_logid": 17298604,
   "recent_events": [
-    {
-      "logid": 17298445,
-      "title": "User:Lanferk6",
-      "account_name": "Lanferk6",
-      "timestamp": "2026-12-25T06:20:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Lanferk6"
-    },
-    {
-      "logid": 17298447,
-      "title": "User:Samualchan",
-      "account_name": "Samualchan",
-      "timestamp": "2026-12-25T06:21:30Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Samualchan"
-    },
-    {
-      "logid": 17298461,
-      "title": "User:Sjcyhw",
-      "account_name": "Sjcyhw",
-      "timestamp": "2026-12-25T06:28:01Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Sjcyhw"
-    },
     {
       "logid": 17298501,
       "title": "User:Umin04",
@@ -117,19 +90,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Guys104"
+    },
+    {
+      "logid": 17298585,
+      "title": "User:RY.Sheep",
+      "account_name": "RY.Sheep",
+      "timestamp": "2026-12-25T07:45:24Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "RY.Sheep"
+    },
+    {
+      "logid": 17298590,
+      "title": "User:Clay Cheng",
+      "account_name": "Clay Cheng",
+      "timestamp": "2026-12-25T07:46:08Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Clay Cheng"
+    },
+    {
+      "logid": 17298592,
+      "title": "User:Sai si niex`",
+      "account_name": "Sai si niex`",
+      "timestamp": "2026-12-25T07:46:54Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Sai si niex`"
+    },
+    {
+      "logid": 17298604,
+      "title": "User:Martin.C.H.W",
+      "account_name": "Martin.C.H.W",
+      "timestamp": "2026-12-25T07:54:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Martin.C.H.W"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T02:39:44.607791+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-25T02:54:43.526678+00:00",
       "result": "normal",
@@ -300,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-25T07:54:45.900764+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -953,6 +962,22 @@
     "17298578": {
       "title": "User:Guys104",
       "timestamp": "2026-12-25T07:38:39Z"
+    },
+    "17298585": {
+      "title": "User:RY.Sheep",
+      "timestamp": "2026-12-25T07:45:24Z"
+    },
+    "17298590": {
+      "title": "User:Clay Cheng",
+      "timestamp": "2026-12-25T07:46:08Z"
+    },
+    "17298592": {
+      "title": "User:Sai si niex`",
+      "timestamp": "2026-12-25T07:46:54Z"
+    },
+    "17298604": {
+      "title": "User:Martin.C.H.W",
+      "timestamp": "2026-12-25T07:54:22Z"
     }
   }
 }
