@@ -1,33 +1,6 @@
 {
-  "last_logid": 17298318,
+  "last_logid": 17298371,
   "recent_events": [
-    {
-      "logid": 17298208,
-      "title": "User:Duhb0309",
-      "account_name": "Duhb0309",
-      "timestamp": "2026-12-25T03:56:23Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Duhb0309"
-    },
-    {
-      "logid": 17298217,
-      "title": "User:Wikigoglesame",
-      "account_name": "Wikigoglesame",
-      "timestamp": "2026-12-25T04:00:44Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wikigoglesame"
-    },
-    {
-      "logid": 17298219,
-      "title": "User:劉牙齒",
-      "account_name": "劉牙齒",
-      "timestamp": "2026-12-25T04:02:24Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "劉牙齒"
-    },
     {
       "logid": 17298236,
       "title": "User:Sybttkxsyb",
@@ -153,19 +126,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Antinhsia"
+    },
+    {
+      "logid": 17298344,
+      "title": "User:Yutsuki714",
+      "account_name": "Yutsuki714",
+      "timestamp": "2026-12-25T05:11:10Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yutsuki714"
+    },
+    {
+      "logid": 17298355,
+      "title": "User:Kone08",
+      "account_name": "Kone08",
+      "timestamp": "2026-12-25T05:18:38Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Kone08"
+    },
+    {
+      "logid": 17298357,
+      "title": "User:Im89iu64",
+      "account_name": "Im89iu64",
+      "timestamp": "2026-12-25T05:18:59Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Im89iu64"
+    },
+    {
+      "logid": 17298371,
+      "title": "User:Fffcvfisos",
+      "account_name": "Fffcvfisos",
+      "timestamp": "2026-12-25T05:24:41Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Fffcvfisos"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T00:09:45.836804+00:00",
-      "result": "normal",
-      "new_events": 5,
-      "eligible_events": 5,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 6
-    },
     {
       "at": "2026-12-25T00:24:47.435947+00:00",
       "result": "normal",
@@ -336,6 +336,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 17
+    },
+    {
+      "at": "2026-12-25T05:24:45.001624+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 18
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -897,6 +906,22 @@
     "17298318": {
       "title": "User:Antinhsia",
       "timestamp": "2026-12-25T04:55:09Z"
+    },
+    "17298344": {
+      "title": "User:Yutsuki714",
+      "timestamp": "2026-12-25T05:11:10Z"
+    },
+    "17298355": {
+      "title": "User:Kone08",
+      "timestamp": "2026-12-25T05:18:38Z"
+    },
+    "17298357": {
+      "title": "User:Im89iu64",
+      "timestamp": "2026-12-25T05:18:59Z"
+    },
+    "17298371": {
+      "title": "User:Fffcvfisos",
+      "timestamp": "2026-12-25T05:24:41Z"
     }
   }
 }
