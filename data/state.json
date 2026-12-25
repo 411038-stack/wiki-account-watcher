@@ -1,5 +1,5 @@
 {
-  "last_logid": 17300641,
+  "last_logid": 17300650,
   "recent_events": [
     {
       "logid": 17300583,
@@ -72,19 +72,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Sieyes1453"
+    },
+    {
+      "logid": 17300650,
+      "title": "User:柯思思",
+      "account_name": "柯思思",
+      "timestamp": "2026-12-25T21:02:02Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "柯思思"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T16:09:59.888414+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 16
-    },
     {
       "at": "2026-12-25T16:24:44.777321+00:00",
       "result": "normal",
@@ -255,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 8
+    },
+    {
+      "at": "2026-12-25T21:09:46.650325+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1324,6 +1333,10 @@
     "17300641": {
       "title": "User:Sieyes1453",
       "timestamp": "2026-12-25T20:49:57Z"
+    },
+    "17300650": {
+      "title": "User:柯思思",
+      "timestamp": "2026-12-25T21:02:02Z"
     }
   }
 }
