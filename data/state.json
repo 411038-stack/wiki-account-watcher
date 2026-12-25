@@ -1,33 +1,6 @@
 {
-  "last_logid": 17298671,
+  "last_logid": 17298682,
   "recent_events": [
-    {
-      "logid": 17298558,
-      "title": "User:DbaHaven",
-      "account_name": "DbaHaven",
-      "timestamp": "2026-12-25T07:24:21Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "DbaHaven"
-    },
-    {
-      "logid": 17298560,
-      "title": "User:Icccceleno",
-      "account_name": "Icccceleno",
-      "timestamp": "2026-12-25T07:25:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Icccceleno"
-    },
-    {
-      "logid": 17298568,
-      "title": "User:U9113034",
-      "account_name": "U9113034",
-      "timestamp": "2026-12-25T07:31:19Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "U9113034"
-    },
     {
       "logid": 17298578,
       "title": "User:Guys104",
@@ -126,19 +99,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Lufei799"
+    },
+    {
+      "logid": 17298675,
+      "title": "User:結崎志奈",
+      "account_name": "結崎志奈",
+      "timestamp": "2026-12-25T08:40:08Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "結崎志奈"
+    },
+    {
+      "logid": 17298682,
+      "title": "User:Aruykeinuo",
+      "account_name": "Aruykeinuo",
+      "timestamp": "2026-12-25T08:41:43Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Aruykeinuo"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T03:39:49.204398+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2026-12-25T03:54:46.032933+00:00",
       "result": "normal",
@@ -309,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 14
+    },
+    {
+      "at": "2026-12-25T08:54:47.686057+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1002,6 +993,14 @@
     "17298671": {
       "title": "User:Lufei799",
       "timestamp": "2026-12-25T08:38:00Z"
+    },
+    "17298675": {
+      "title": "User:結崎志奈",
+      "timestamp": "2026-12-25T08:40:08Z"
+    },
+    "17298682": {
+      "title": "User:Aruykeinuo",
+      "timestamp": "2026-12-25T08:41:43Z"
     }
   }
 }
