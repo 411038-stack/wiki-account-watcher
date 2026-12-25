@@ -1,15 +1,6 @@
 {
-  "last_logid": 17298604,
+  "last_logid": 17298637,
   "recent_events": [
-    {
-      "logid": 17298519,
-      "title": "User:Fengerxiaozhuang",
-      "account_name": "Fengerxiaozhuang",
-      "timestamp": "2026-12-25T06:53:21Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Fengerxiaozhuang"
-    },
     {
       "logid": 17298536,
       "title": "User:Kazamayuujin1984",
@@ -108,19 +99,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Martin.C.H.W"
+    },
+    {
+      "logid": 17298625,
+      "title": "User:Futurist-2100",
+      "account_name": "Futurist-2100",
+      "timestamp": "2026-12-25T08:10:15Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Futurist-2100"
+    },
+    {
+      "logid": 17298629,
+      "title": "User:Yes-kkc",
+      "account_name": "Yes-kkc",
+      "timestamp": "2026-12-25T08:15:06Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yes-kkc"
+    },
+    {
+      "logid": 17298637,
+      "title": "User:Tuoxiaohu",
+      "account_name": "Tuoxiaohu",
+      "timestamp": "2026-12-25T08:19:20Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Tuoxiaohu"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T03:09:47.341559+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-25T03:24:43.032469+00:00",
       "result": "normal",
@@ -291,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
+    },
+    {
+      "at": "2026-12-25T08:24:45.644017+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -960,6 +978,18 @@
     "17298604": {
       "title": "User:Martin.C.H.W",
       "timestamp": "2026-12-25T07:54:22Z"
+    },
+    "17298625": {
+      "title": "User:Futurist-2100",
+      "timestamp": "2026-12-25T08:10:15Z"
+    },
+    "17298629": {
+      "title": "User:Yes-kkc",
+      "timestamp": "2026-12-25T08:15:06Z"
+    },
+    "17298637": {
+      "title": "User:Tuoxiaohu",
+      "timestamp": "2026-12-25T08:19:20Z"
     }
   }
 }
