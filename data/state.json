@@ -1,5 +1,5 @@
 {
-  "last_logid": 17298102,
+  "last_logid": 17298129,
   "recent_events": [
     {
       "logid": 17297986,
@@ -99,19 +99,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "HaoruiLi"
+    },
+    {
+      "logid": 17298119,
+      "title": "User:覃生",
+      "account_name": "覃生",
+      "timestamp": "2026-12-25T03:03:30Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "覃生"
+    },
+    {
+      "logid": 17298126,
+      "title": "User:Zzlghust",
+      "account_name": "Zzlghust",
+      "timestamp": "2026-12-25T03:04:43Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zzlghust"
+    },
+    {
+      "logid": 17298129,
+      "title": "User:Setfan59",
+      "account_name": "Setfan59",
+      "timestamp": "2026-12-25T03:06:21Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Setfan59"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T22:09:43.736705+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-24T22:24:42.927398+00:00",
       "result": "normal",
@@ -282,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-25T03:09:47.341559+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -735,6 +762,18 @@
     "17298102": {
       "title": "User:HaoruiLi",
       "timestamp": "2026-12-25T02:51:16Z"
+    },
+    "17298119": {
+      "title": "User:覃生",
+      "timestamp": "2026-12-25T03:03:30Z"
+    },
+    "17298126": {
+      "title": "User:Zzlghust",
+      "timestamp": "2026-12-25T03:04:43Z"
+    },
+    "17298129": {
+      "title": "User:Setfan59",
+      "timestamp": "2026-12-25T03:06:21Z"
     }
   }
 }
