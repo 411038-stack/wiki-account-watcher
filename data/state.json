@@ -1,42 +1,6 @@
 {
-  "last_logid": 17297921,
+  "last_logid": 17297933,
   "recent_events": [
-    {
-      "logid": 17297835,
-      "title": "User:Wwjjska",
-      "account_name": "Wwjjska",
-      "timestamp": "2026-12-25T00:04:44Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wwjjska"
-    },
-    {
-      "logid": 17297839,
-      "title": "User:Sjkz",
-      "account_name": "Sjkz",
-      "timestamp": "2026-12-25T00:05:44Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Sjkz"
-    },
-    {
-      "logid": 17297841,
-      "title": "User:Jf,bsvf",
-      "account_name": "Jf,bsvf",
-      "timestamp": "2026-12-25T00:06:07Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jf,bsvf"
-    },
-    {
-      "logid": 17297844,
-      "title": "User:Swwl shw",
-      "account_name": "Swwl shw",
-      "timestamp": "2026-12-25T00:06:31Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Swwl shw"
-    },
     {
       "logid": 17297854,
       "title": "User:Samantha r361",
@@ -108,19 +72,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Linjunbiao"
+    },
+    {
+      "logid": 17297933,
+      "title": "User:Dragon30124",
+      "account_name": "Dragon30124",
+      "timestamp": "2026-12-25T01:24:59Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Dragon30124"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T20:39:43.205223+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 2
-    },
     {
       "at": "2026-12-24T20:54:46.018233+00:00",
       "result": "normal",
@@ -291,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
+    },
+    {
+      "at": "2026-12-25T01:39:43.798976+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -696,6 +669,10 @@
     "17297921": {
       "title": "User:Linjunbiao",
       "timestamp": "2026-12-25T01:16:27Z"
+    },
+    "17297933": {
+      "title": "User:Dragon30124",
+      "timestamp": "2026-12-25T01:24:59Z"
     }
   }
 }
