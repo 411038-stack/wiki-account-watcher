@@ -1,15 +1,6 @@
 {
-  "last_logid": 17299545,
+  "last_logid": 17299595,
   "recent_events": [
-    {
-      "logid": 17299419,
-      "title": "User:Wangshq",
-      "account_name": "Wangshq",
-      "timestamp": "2026-12-25T11:34:42Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wangshq"
-    },
     {
       "logid": 17299479,
       "title": "User:李龍陪",
@@ -63,19 +54,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "賈斯汀鄙薄"
+    },
+    {
+      "logid": 17299560,
+      "title": "User:Jerry Neon",
+      "account_name": "Jerry Neon",
+      "timestamp": "2026-12-25T12:42:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jerry Neon"
+    },
+    {
+      "logid": 17299579,
+      "title": "User:陳維塏",
+      "account_name": "陳維塏",
+      "timestamp": "2026-12-25T12:45:55Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "陳維塏"
+    },
+    {
+      "logid": 17299595,
+      "title": "User:133zyy",
+      "account_name": "133zyy",
+      "timestamp": "2026-12-25T12:52:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "133zyy"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T07:54:45.900764+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-25T08:09:44.679407+00:00",
       "result": "normal",
@@ -246,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 7
+    },
+    {
+      "at": "2026-12-25T12:54:43.030007+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1039,6 +1057,18 @@
     "17299545": {
       "title": "User:賈斯汀鄙薄",
       "timestamp": "2026-12-25T12:38:52Z"
+    },
+    "17299560": {
+      "title": "User:Jerry Neon",
+      "timestamp": "2026-12-25T12:42:51Z"
+    },
+    "17299579": {
+      "title": "User:陳維塏",
+      "timestamp": "2026-12-25T12:45:55Z"
+    },
+    "17299595": {
+      "title": "User:133zyy",
+      "timestamp": "2026-12-25T12:52:42Z"
     }
   }
 }
