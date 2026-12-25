@@ -1,5 +1,5 @@
 {
-  "last_logid": 17297854,
+  "last_logid": 17297871,
   "recent_events": [
     {
       "logid": 17297833,
@@ -54,19 +54,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Samantha r361"
+    },
+    {
+      "logid": 17297856,
+      "title": "User:折毛0",
+      "account_name": "折毛0",
+      "timestamp": "2026-12-25T00:27:10Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "折毛0"
+    },
+    {
+      "logid": 17297869,
+      "title": "User:Justinyoo1988",
+      "account_name": "Justinyoo1988",
+      "timestamp": "2026-12-25T00:38:01Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Justinyoo1988"
+    },
+    {
+      "logid": 17297871,
+      "title": "User:Wjbklll",
+      "account_name": "Wjbklll",
+      "timestamp": "2026-12-25T00:38:08Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wjbklll"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T19:39:45.914112+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 7
-    },
     {
       "at": "2026-12-24T19:54:46.695736+00:00",
       "result": "normal",
@@ -237,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 6
+    },
+    {
+      "at": "2026-12-25T00:39:44.862276+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -614,6 +641,18 @@
     "17297854": {
       "title": "User:Samantha r361",
       "timestamp": "2026-12-25T00:23:50Z"
+    },
+    "17297856": {
+      "title": "User:折毛0",
+      "timestamp": "2026-12-25T00:27:10Z"
+    },
+    "17297869": {
+      "title": "User:Justinyoo1988",
+      "timestamp": "2026-12-25T00:38:01Z"
+    },
+    "17297871": {
+      "title": "User:Wjbklll",
+      "timestamp": "2026-12-25T00:38:08Z"
     }
   }
 }
