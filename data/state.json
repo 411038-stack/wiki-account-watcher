@@ -1,42 +1,6 @@
 {
-  "last_logid": 17299716,
+  "last_logid": 17299797,
   "recent_events": [
-    {
-      "logid": 17299595,
-      "title": "User:133zyy",
-      "account_name": "133zyy",
-      "timestamp": "2026-12-25T12:52:42Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "133zyy"
-    },
-    {
-      "logid": 17299600,
-      "title": "User:BurenD01",
-      "account_name": "BurenD01",
-      "timestamp": "2026-12-25T12:55:04Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "BurenD01"
-    },
-    {
-      "logid": 17299603,
-      "title": "User:Shizijuzi",
-      "account_name": "Shizijuzi",
-      "timestamp": "2026-12-25T12:55:46Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Shizijuzi"
-    },
-    {
-      "logid": 17299606,
-      "title": "User:Cool Boiler",
-      "account_name": "Cool Boiler",
-      "timestamp": "2026-12-25T12:56:11Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Cool Boiler"
-    },
     {
       "logid": 17299643,
       "title": "User:David83333",
@@ -108,19 +72,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Gyjy"
+    },
+    {
+      "logid": 17299757,
+      "title": "User:Shw20040901",
+      "account_name": "Shw20040901",
+      "timestamp": "2026-12-25T14:11:31Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Shw20040901"
+    },
+    {
+      "logid": 17299759,
+      "title": "User:Houm908",
+      "account_name": "Houm908",
+      "timestamp": "2026-12-25T14:12:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Houm908"
+    },
+    {
+      "logid": 17299765,
+      "title": "User:漫天飞雪再见",
+      "account_name": "漫天飞雪再见",
+      "timestamp": "2026-12-25T14:14:12Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "漫天飞雪再见"
+    },
+    {
+      "logid": 17299768,
+      "title": "User:張小鋐",
+      "account_name": "張小鋐",
+      "timestamp": "2026-12-25T14:15:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "張小鋐"
+    },
+    {
+      "logid": 17299797,
+      "title": "User:RayOw04",
+      "account_name": "RayOw04",
+      "timestamp": "2026-12-25T14:19:58Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "RayOw04"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T09:24:43.198246+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-25T09:39:47.609450+00:00",
       "result": "normal",
@@ -291,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
+    },
+    {
+      "at": "2026-12-25T14:24:49.289299+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1140,6 +1149,26 @@
     "17299716": {
       "title": "User:Gyjy",
       "timestamp": "2026-12-25T13:50:13Z"
+    },
+    "17299757": {
+      "title": "User:Shw20040901",
+      "timestamp": "2026-12-25T14:11:31Z"
+    },
+    "17299759": {
+      "title": "User:Houm908",
+      "timestamp": "2026-12-25T14:12:13Z"
+    },
+    "17299765": {
+      "title": "User:漫天飞雪再见",
+      "timestamp": "2026-12-25T14:14:12Z"
+    },
+    "17299768": {
+      "title": "User:張小鋐",
+      "timestamp": "2026-12-25T14:15:22Z"
+    },
+    "17299797": {
+      "title": "User:RayOw04",
+      "timestamp": "2026-12-25T14:19:58Z"
     }
   }
 }
