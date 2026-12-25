@@ -1,42 +1,6 @@
 {
-  "last_logid": 17298985,
+  "last_logid": 17299358,
   "recent_events": [
-    {
-      "logid": 17298799,
-      "title": "User:AVAcloud",
-      "account_name": "AVAcloud",
-      "timestamp": "2026-12-25T09:37:59Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "AVAcloud"
-    },
-    {
-      "logid": 17298802,
-      "title": "User:Bigsong98",
-      "account_name": "Bigsong98",
-      "timestamp": "2026-12-25T09:38:54Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Bigsong98"
-    },
-    {
-      "logid": 17298814,
-      "title": "User:Mdpdtony",
-      "account_name": "Mdpdtony",
-      "timestamp": "2026-12-25T09:45:23Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Mdpdtony"
-    },
-    {
-      "logid": 17298837,
-      "title": "User:Hnhjhffyg",
-      "account_name": "Hnhjhffyg",
-      "timestamp": "2026-12-25T09:49:26Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Hnhjhffyg"
-    },
     {
       "logid": 17298860,
       "title": "User:Kklmdf",
@@ -72,19 +36,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Colinjiangshuai"
+    },
+    {
+      "logid": 17299356,
+      "title": "User:WarmMeadow364",
+      "account_name": "WarmMeadow364",
+      "timestamp": "2026-12-25T10:56:31Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "WarmMeadow364"
+    },
+    {
+      "logid": 17299358,
+      "title": "User:Oyumomoyu",
+      "account_name": "Oyumomoyu",
+      "timestamp": "2026-12-25T10:56:57Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Oyumomoyu"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T06:09:44.903424+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-25T06:24:50.658611+00:00",
       "result": "normal",
@@ -255,6 +228,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 8
+    },
+    {
+      "at": "2026-12-25T11:09:50.049176+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 6
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1012,6 +994,14 @@
     "17298985": {
       "title": "User:Colinjiangshuai",
       "timestamp": "2026-12-25T10:41:56Z"
+    },
+    "17299356": {
+      "title": "User:WarmMeadow364",
+      "timestamp": "2026-12-25T10:56:31Z"
+    },
+    "17299358": {
+      "title": "User:Oyumomoyu",
+      "timestamp": "2026-12-25T10:56:57Z"
     }
   }
 }
