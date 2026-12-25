@@ -1,33 +1,6 @@
 {
-  "last_logid": 17298770,
+  "last_logid": 17298802,
   "recent_events": [
-    {
-      "logid": 17298625,
-      "title": "User:Futurist-2100",
-      "account_name": "Futurist-2100",
-      "timestamp": "2026-12-25T08:10:15Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Futurist-2100"
-    },
-    {
-      "logid": 17298629,
-      "title": "User:Yes-kkc",
-      "account_name": "Yes-kkc",
-      "timestamp": "2026-12-25T08:15:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yes-kkc"
-    },
-    {
-      "logid": 17298637,
-      "title": "User:Tuoxiaohu",
-      "account_name": "Tuoxiaohu",
-      "timestamp": "2026-12-25T08:19:20Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Tuoxiaohu"
-    },
     {
       "logid": 17298656,
       "title": "User:HkCy18qug3",
@@ -117,19 +90,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "GTng"
+    },
+    {
+      "logid": 17298786,
+      "title": "User:Gangjiangao",
+      "account_name": "Gangjiangao",
+      "timestamp": "2026-12-25T09:32:55Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Gangjiangao"
+    },
+    {
+      "logid": 17298799,
+      "title": "User:AVAcloud",
+      "account_name": "AVAcloud",
+      "timestamp": "2026-12-25T09:37:59Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "AVAcloud"
+    },
+    {
+      "logid": 17298802,
+      "title": "User:Bigsong98",
+      "account_name": "Bigsong98",
+      "timestamp": "2026-12-25T09:38:54Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Bigsong98"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T04:39:45.793538+00:00",
-      "result": "normal",
-      "new_events": 8,
-      "eligible_events": 8,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2026-12-25T04:54:43.895488+00:00",
       "result": "normal",
@@ -294,6 +285,15 @@
     },
     {
       "at": "2026-12-25T09:24:43.198246+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
+    },
+    {
+      "at": "2026-12-25T09:39:47.609450+00:00",
       "result": "normal",
       "new_events": 3,
       "eligible_events": 3,
@@ -1021,6 +1021,18 @@
     "17298770": {
       "title": "User:GTng",
       "timestamp": "2026-12-25T09:22:37Z"
+    },
+    "17298786": {
+      "title": "User:Gangjiangao",
+      "timestamp": "2026-12-25T09:32:55Z"
+    },
+    "17298799": {
+      "title": "User:AVAcloud",
+      "timestamp": "2026-12-25T09:37:59Z"
+    },
+    "17298802": {
+      "title": "User:Bigsong98",
+      "timestamp": "2026-12-25T09:38:54Z"
     }
   }
 }
