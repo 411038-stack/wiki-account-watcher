@@ -1,42 +1,6 @@
 {
-  "last_logid": 17300110,
+  "last_logid": 17300190,
   "recent_events": [
-    {
-      "logid": 17299929,
-      "title": "User:忘记那片海",
-      "account_name": "忘记那片海",
-      "timestamp": "2026-12-25T15:20:40Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "忘记那片海"
-    },
-    {
-      "logid": 17299939,
-      "title": "User:Wjwwbcokok",
-      "account_name": "Wjwwbcokok",
-      "timestamp": "2026-12-25T15:24:23Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wjwwbcokok"
-    },
-    {
-      "logid": 17299955,
-      "title": "User:蘇衍同",
-      "account_name": "蘇衍同",
-      "timestamp": "2026-12-25T15:26:53Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "蘇衍同"
-    },
-    {
-      "logid": 17299977,
-      "title": "User:MZHABCD",
-      "account_name": "MZHABCD",
-      "timestamp": "2026-12-25T15:34:23Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "MZHABCD"
-    },
     {
       "logid": 17299990,
       "title": "User:Yswn2004",
@@ -180,19 +144,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Ineedmoremoney"
+    },
+    {
+      "logid": 17300125,
+      "title": "User:苏博士",
+      "account_name": "苏博士",
+      "timestamp": "2026-12-25T16:42:49Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "苏博士"
+    },
+    {
+      "logid": 17300148,
+      "title": "User:Wikiedito68",
+      "account_name": "Wikiedito68",
+      "timestamp": "2026-12-25T16:48:23Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wikiedito68"
+    },
+    {
+      "logid": 17300170,
+      "title": "User:緣投ㄟ歐吉桑",
+      "account_name": "緣投ㄟ歐吉桑",
+      "timestamp": "2026-12-25T16:49:58Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "緣投ㄟ歐吉桑"
+    },
+    {
+      "logid": 17300190,
+      "title": "User:Onedeuk1209",
+      "account_name": "Onedeuk1209",
+      "timestamp": "2026-12-25T16:50:40Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Onedeuk1209"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T11:54:45.039426+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-25T12:09:44.265593+00:00",
       "result": "normal",
@@ -357,6 +348,15 @@
     },
     {
       "at": "2026-12-25T16:39:44.844976+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 20
+    },
+    {
+      "at": "2026-12-25T16:54:44.742730+00:00",
       "result": "normal",
       "new_events": 4,
       "eligible_events": 4,
@@ -1340,6 +1340,22 @@
     "17300110": {
       "title": "User:Ineedmoremoney",
       "timestamp": "2026-12-25T16:35:49Z"
+    },
+    "17300125": {
+      "title": "User:苏博士",
+      "timestamp": "2026-12-25T16:42:49Z"
+    },
+    "17300148": {
+      "title": "User:Wikiedito68",
+      "timestamp": "2026-12-25T16:48:23Z"
+    },
+    "17300170": {
+      "title": "User:緣投ㄟ歐吉桑",
+      "timestamp": "2026-12-25T16:49:58Z"
+    },
+    "17300190": {
+      "title": "User:Onedeuk1209",
+      "timestamp": "2026-12-25T16:50:40Z"
     }
   }
 }
