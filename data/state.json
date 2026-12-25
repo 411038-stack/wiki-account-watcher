@@ -1,24 +1,6 @@
 {
-  "last_logid": 17298407,
+  "last_logid": 17298426,
   "recent_events": [
-    {
-      "logid": 17298298,
-      "title": "User:Snianing",
-      "account_name": "Snianing",
-      "timestamp": "2026-12-25T04:43:17Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Snianing"
-    },
-    {
-      "logid": 17298303,
-      "title": "User:Yunkai2026",
-      "account_name": "Yunkai2026",
-      "timestamp": "2026-12-25T04:47:03Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yunkai2026"
-    },
     {
       "logid": 17298310,
       "title": "User:祥祥哥",
@@ -126,19 +108,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Sunpenglai"
+    },
+    {
+      "logid": 17298422,
+      "title": "User:Carryzou",
+      "account_name": "Carryzou",
+      "timestamp": "2026-12-25T05:57:17Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Carryzou"
+    },
+    {
+      "logid": 17298426,
+      "title": "User:Jyun1",
+      "account_name": "Jyun1",
+      "timestamp": "2026-12-25T05:59:49Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jyun1"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T00:54:45.032373+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-25T01:09:43.903597+00:00",
       "result": "normal",
@@ -306,6 +297,15 @@
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
+    },
+    {
+      "at": "2026-12-25T06:09:44.903424+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 14
@@ -902,6 +902,14 @@
     "17298407": {
       "title": "User:Sunpenglai",
       "timestamp": "2026-12-25T05:45:13Z"
+    },
+    "17298422": {
+      "title": "User:Carryzou",
+      "timestamp": "2026-12-25T05:57:17Z"
+    },
+    "17298426": {
+      "title": "User:Jyun1",
+      "timestamp": "2026-12-25T05:59:49Z"
     }
   }
 }
