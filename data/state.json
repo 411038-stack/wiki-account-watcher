@@ -1,33 +1,6 @@
 {
-  "last_logid": 17300084,
+  "last_logid": 17300110,
   "recent_events": [
-    {
-      "logid": 17299895,
-      "title": "User:Ahalichen",
-      "account_name": "Ahalichen",
-      "timestamp": "2026-12-25T15:08:09Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ahalichen"
-    },
-    {
-      "logid": 17299907,
-      "title": "User:Marc learning",
-      "account_name": "Marc learning",
-      "timestamp": "2026-12-25T15:13:34Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Marc learning"
-    },
-    {
-      "logid": 17299909,
-      "title": "User:Jasony853",
-      "account_name": "Jasony853",
-      "timestamp": "2026-12-25T15:13:38Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jasony853"
-    },
     {
       "logid": 17299929,
       "title": "User:忘记那片海",
@@ -171,19 +144,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Cherish. Freedom"
+    },
+    {
+      "logid": 17300096,
+      "title": "User:Rresitozheng",
+      "account_name": "Rresitozheng",
+      "timestamp": "2026-12-25T16:27:36Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Rresitozheng"
+    },
+    {
+      "logid": 17300099,
+      "title": "User:Likuo007",
+      "account_name": "Likuo007",
+      "timestamp": "2026-12-25T16:30:08Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Likuo007"
+    },
+    {
+      "logid": 17300104,
+      "title": "User:Berlininfifthyears",
+      "account_name": "Berlininfifthyears",
+      "timestamp": "2026-12-25T16:32:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Berlininfifthyears"
+    },
+    {
+      "logid": 17300110,
+      "title": "User:Ineedmoremoney",
+      "account_name": "Ineedmoremoney",
+      "timestamp": "2026-12-25T16:35:49Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ineedmoremoney"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T11:40:02.160285+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 5
-    },
     {
       "at": "2026-12-25T11:54:45.039426+00:00",
       "result": "normal",
@@ -354,6 +354,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 19
+    },
+    {
+      "at": "2026-12-25T16:39:44.844976+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 20
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1315,6 +1324,22 @@
     "17300084": {
       "title": "User:Cherish. Freedom",
       "timestamp": "2026-12-25T16:20:54Z"
+    },
+    "17300096": {
+      "title": "User:Rresitozheng",
+      "timestamp": "2026-12-25T16:27:36Z"
+    },
+    "17300099": {
+      "title": "User:Likuo007",
+      "timestamp": "2026-12-25T16:30:08Z"
+    },
+    "17300104": {
+      "title": "User:Berlininfifthyears",
+      "timestamp": "2026-12-25T16:32:51Z"
+    },
+    "17300110": {
+      "title": "User:Ineedmoremoney",
+      "timestamp": "2026-12-25T16:35:49Z"
     }
   }
 }
