@@ -1,42 +1,6 @@
 {
-  "last_logid": 17298461,
+  "last_logid": 17298519,
   "recent_events": [
-    {
-      "logid": 17298371,
-      "title": "User:Fffcvfisos",
-      "account_name": "Fffcvfisos",
-      "timestamp": "2026-12-25T05:24:41Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Fffcvfisos"
-    },
-    {
-      "logid": 17298374,
-      "title": "User:KONE081",
-      "account_name": "KONE081",
-      "timestamp": "2026-12-25T05:26:25Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "KONE081"
-    },
-    {
-      "logid": 17298379,
-      "title": "User:Q20015183",
-      "account_name": "Q20015183",
-      "timestamp": "2026-12-25T05:27:53Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Q20015183"
-    },
-    {
-      "logid": 17298389,
-      "title": "User:Kaite388",
-      "account_name": "Kaite388",
-      "timestamp": "2026-12-25T05:34:34Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Kaite388"
-    },
     {
       "logid": 17298407,
       "title": "User:Sunpenglai",
@@ -90,19 +54,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Sjcyhw"
+    },
+    {
+      "logid": 17298501,
+      "title": "User:Umin04",
+      "account_name": "Umin04",
+      "timestamp": "2026-12-25T06:41:38Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Umin04"
+    },
+    {
+      "logid": 17298503,
+      "title": "User:TAOLIYAO",
+      "account_name": "TAOLIYAO",
+      "timestamp": "2026-12-25T06:41:47Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "TAOLIYAO"
+    },
+    {
+      "logid": 17298519,
+      "title": "User:Fengerxiaozhuang",
+      "account_name": "Fengerxiaozhuang",
+      "timestamp": "2026-12-25T06:53:21Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Fengerxiaozhuang"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T01:39:43.798976+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-25T01:54:45.939161+00:00",
       "result": "normal",
@@ -273,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2026-12-25T06:54:46.889790+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -886,6 +877,18 @@
     "17298461": {
       "title": "User:Sjcyhw",
       "timestamp": "2026-12-25T06:28:01Z"
+    },
+    "17298501": {
+      "title": "User:Umin04",
+      "timestamp": "2026-12-25T06:41:38Z"
+    },
+    "17298503": {
+      "title": "User:TAOLIYAO",
+      "timestamp": "2026-12-25T06:41:47Z"
+    },
+    "17298519": {
+      "title": "User:Fengerxiaozhuang",
+      "timestamp": "2026-12-25T06:53:21Z"
     }
   }
 }
