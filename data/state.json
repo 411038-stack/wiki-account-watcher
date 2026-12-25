@@ -2,24 +2,6 @@
   "last_logid": 17300499,
   "recent_events": [
     {
-      "logid": 17300409,
-      "title": "User:Steven.li0233",
-      "account_name": "Steven.li0233",
-      "timestamp": "2026-12-25T18:09:34Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Steven.li0233"
-    },
-    {
-      "logid": 17300425,
-      "title": "User:Samuel13901991493",
-      "account_name": "Samuel13901991493",
-      "timestamp": "2026-12-25T18:16:08Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Samuel13901991493"
-    },
-    {
       "logid": 17300499,
       "title": "User:Luominghui",
       "account_name": "Luominghui",
@@ -31,15 +13,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T14:39:42.709192+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-25T14:54:45.863992+00:00",
       "result": "normal",
@@ -210,6 +183,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 3
+    },
+    {
+      "at": "2026-12-25T19:39:49.544863+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 1
     }
   ],
   "legacy_v20_sent_alerts": {
