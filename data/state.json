@@ -1,24 +1,6 @@
 {
-  "last_logid": 17298281,
+  "last_logid": 17298314,
   "recent_events": [
-    {
-      "logid": 17298166,
-      "title": "User:Jgchy",
-      "account_name": "Jgchy",
-      "timestamp": "2026-12-25T03:25:49Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jgchy"
-    },
-    {
-      "logid": 17298173,
-      "title": "User:Yanxue818",
-      "account_name": "Yanxue818",
-      "timestamp": "2026-12-25T03:31:26Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yanxue818"
-    },
     {
       "logid": 17298178,
       "title": "User:老吃家",
@@ -135,19 +117,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Marjory123"
+    },
+    {
+      "logid": 17298298,
+      "title": "User:Snianing",
+      "account_name": "Snianing",
+      "timestamp": "2026-12-25T04:43:17Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Snianing"
+    },
+    {
+      "logid": 17298303,
+      "title": "User:Yunkai2026",
+      "account_name": "Yunkai2026",
+      "timestamp": "2026-12-25T04:47:03Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yunkai2026"
+    },
+    {
+      "logid": 17298310,
+      "title": "User:祥祥哥",
+      "account_name": "祥祥哥",
+      "timestamp": "2026-12-25T04:51:27Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "祥祥哥"
+    },
+    {
+      "logid": 17298312,
+      "title": "User:Yuanz1009",
+      "account_name": "Yuanz1009",
+      "timestamp": "2026-12-25T04:51:47Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yuanz1009"
+    },
+    {
+      "logid": 17298314,
+      "title": "User:Hongfeng Yi",
+      "account_name": "Hongfeng Yi",
+      "timestamp": "2026-12-25T04:54:12Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Hongfeng Yi"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T23:39:47.135984+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 3
-    },
     {
       "at": "2026-12-24T23:54:43.525851+00:00",
       "result": "normal",
@@ -318,6 +336,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 15
+    },
+    {
+      "at": "2026-12-25T04:54:43.895488+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 18
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -855,6 +882,26 @@
     "17298281": {
       "title": "User:Marjory123",
       "timestamp": "2026-12-25T04:32:21Z"
+    },
+    "17298298": {
+      "title": "User:Snianing",
+      "timestamp": "2026-12-25T04:43:17Z"
+    },
+    "17298303": {
+      "title": "User:Yunkai2026",
+      "timestamp": "2026-12-25T04:47:03Z"
+    },
+    "17298310": {
+      "title": "User:祥祥哥",
+      "timestamp": "2026-12-25T04:51:27Z"
+    },
+    "17298312": {
+      "title": "User:Yuanz1009",
+      "timestamp": "2026-12-25T04:51:47Z"
+    },
+    "17298314": {
+      "title": "User:Hongfeng Yi",
+      "timestamp": "2026-12-25T04:54:12Z"
     }
   }
 }
