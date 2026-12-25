@@ -2,24 +2,6 @@
   "last_logid": 17297933,
   "recent_events": [
     {
-      "logid": 17297854,
-      "title": "User:Samantha r361",
-      "account_name": "Samantha r361",
-      "timestamp": "2026-12-25T00:23:50Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Samantha r361"
-    },
-    {
-      "logid": 17297856,
-      "title": "User:折毛0",
-      "account_name": "折毛0",
-      "timestamp": "2026-12-25T00:27:10Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "折毛0"
-    },
-    {
       "logid": 17297869,
       "title": "User:Justinyoo1988",
       "account_name": "Justinyoo1988",
@@ -85,15 +67,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-24T20:54:46.018233+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 2
-    },
     {
       "at": "2026-12-24T21:09:48.408052+00:00",
       "result": "normal",
@@ -264,6 +237,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-25T01:54:45.939161+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 7
     }
   ],
   "legacy_v20_sent_alerts": {
