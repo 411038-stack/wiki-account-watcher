@@ -1,33 +1,6 @@
 {
-  "last_logid": 17298837,
+  "last_logid": 17298902,
   "recent_events": [
-    {
-      "logid": 17298671,
-      "title": "User:Lufei799",
-      "account_name": "Lufei799",
-      "timestamp": "2026-12-25T08:38:00Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Lufei799"
-    },
-    {
-      "logid": 17298675,
-      "title": "User:結崎志奈",
-      "account_name": "結崎志奈",
-      "timestamp": "2026-12-25T08:40:08Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "結崎志奈"
-    },
-    {
-      "logid": 17298682,
-      "title": "User:Aruykeinuo",
-      "account_name": "Aruykeinuo",
-      "timestamp": "2026-12-25T08:41:43Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Aruykeinuo"
-    },
     {
       "logid": 17298708,
       "title": "User:Emily taiyi",
@@ -117,19 +90,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Hnhjhffyg"
+    },
+    {
+      "logid": 17298860,
+      "title": "User:Kklmdf",
+      "account_name": "Kklmdf",
+      "timestamp": "2026-12-25T09:57:49Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Kklmdf"
+    },
+    {
+      "logid": 17298902,
+      "title": "User:Nice 999177",
+      "account_name": "Nice 999177",
+      "timestamp": "2026-12-25T10:06:30Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Nice 999177"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T05:09:48.758693+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 17
-    },
     {
       "at": "2026-12-25T05:24:45.001624+00:00",
       "result": "normal",
@@ -300,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-25T10:09:46.911032+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1041,6 +1032,14 @@
     "17298837": {
       "title": "User:Hnhjhffyg",
       "timestamp": "2026-12-25T09:49:26Z"
+    },
+    "17298860": {
+      "title": "User:Kklmdf",
+      "timestamp": "2026-12-25T09:57:49Z"
+    },
+    "17298902": {
+      "title": "User:Nice 999177",
+      "timestamp": "2026-12-25T10:06:30Z"
     }
   }
 }
