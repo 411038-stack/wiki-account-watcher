@@ -2,42 +2,6 @@
   "last_logid": 17300425,
   "recent_events": [
     {
-      "logid": 17300231,
-      "title": "User:Kuchiachi",
-      "account_name": "Kuchiachi",
-      "timestamp": "2026-12-25T17:06:12Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Kuchiachi"
-    },
-    {
-      "logid": 17300253,
-      "title": "User:ChenChen0920",
-      "account_name": "ChenChen0920",
-      "timestamp": "2026-12-25T17:08:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "ChenChen0920"
-    },
-    {
-      "logid": 17300270,
-      "title": "User:林清雪",
-      "account_name": "林清雪",
-      "timestamp": "2026-12-25T17:15:43Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "林清雪"
-    },
-    {
-      "logid": 17300273,
-      "title": "User:S aSaSSaass",
-      "account_name": "S aSaSSaass",
-      "timestamp": "2026-12-25T17:17:42Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "S aSaSSaass"
-    },
-    {
       "logid": 17300327,
       "title": "User:Juneju445",
       "account_name": "Juneju445",
@@ -85,15 +49,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T13:39:48.787504+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2026-12-25T13:56:10.850468+00:00",
       "result": "normal",
@@ -264,6 +219,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-25T18:39:45.671763+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 5
     }
   ],
   "legacy_v20_sent_alerts": {
