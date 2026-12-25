@@ -2,15 +2,6 @@
   "last_logid": 17300499,
   "recent_events": [
     {
-      "logid": 17300400,
-      "title": "User:LawrenceMawaru",
-      "account_name": "LawrenceMawaru",
-      "timestamp": "2026-12-25T18:03:59Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "LawrenceMawaru"
-    },
-    {
       "logid": 17300409,
       "title": "User:Steven.li0233",
       "account_name": "Steven.li0233",
@@ -40,15 +31,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T14:24:49.289299+00:00",
-      "result": "normal",
-      "new_events": 5,
-      "eligible_events": 5,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-25T14:39:42.709192+00:00",
       "result": "normal",
@@ -219,6 +201,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 4
+    },
+    {
+      "at": "2026-12-25T19:24:43.391532+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 3
     }
   ],
   "legacy_v20_sent_alerts": {
