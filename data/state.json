@@ -1,15 +1,6 @@
 {
-  "last_logid": 17302095,
+  "last_logid": 17302126,
   "recent_events": [
-    {
-      "logid": 17301922,
-      "title": "User:Wong seng wye",
-      "account_name": "Wong seng wye",
-      "timestamp": "2026-12-26T08:30:17Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wong seng wye"
-    },
     {
       "logid": 17301960,
       "title": "User:Wiwsjjs",
@@ -144,19 +135,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "我野"
+    },
+    {
+      "logid": 17302122,
+      "title": "User:Xjiyu-",
+      "account_name": "Xjiyu-",
+      "timestamp": "2026-12-26T09:47:30Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Xjiyu-"
+    },
+    {
+      "logid": 17302126,
+      "title": "User:Floraserein",
+      "account_name": "Floraserein",
+      "timestamp": "2026-12-26T09:49:31Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Floraserein"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T04:54:58.320527+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-26T05:09:43.948808+00:00",
       "result": "normal",
@@ -327,6 +327,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 16
+    },
+    {
+      "at": "2026-12-26T09:54:44.872070+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 17
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1784,6 +1793,14 @@
     "17302095": {
       "title": "User:我野",
       "timestamp": "2026-12-26T09:32:28Z"
+    },
+    "17302122": {
+      "title": "User:Xjiyu-",
+      "timestamp": "2026-12-26T09:47:30Z"
+    },
+    "17302126": {
+      "title": "User:Floraserein",
+      "timestamp": "2026-12-26T09:49:31Z"
     }
   }
 }
