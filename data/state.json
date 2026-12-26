@@ -1,42 +1,6 @@
 {
-  "last_logid": 17302842,
+  "last_logid": 17302868,
   "recent_events": [
-    {
-      "logid": 17302681,
-      "title": "User:Longzuluguo",
-      "account_name": "Longzuluguo",
-      "timestamp": "2026-12-26T12:52:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Longzuluguo"
-    },
-    {
-      "logid": 17302683,
-      "title": "User:言星",
-      "account_name": "言星",
-      "timestamp": "2026-12-26T12:53:00Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "言星"
-    },
-    {
-      "logid": 17302694,
-      "title": "User:HachimanFrog",
-      "account_name": "HachimanFrog",
-      "timestamp": "2026-12-26T13:01:15Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "HachimanFrog"
-    },
-    {
-      "logid": 17302699,
-      "title": "User:123asdzz5",
-      "account_name": "123asdzz5",
-      "timestamp": "2026-12-26T13:03:01Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "123asdzz5"
-    },
     {
       "logid": 17302734,
       "title": "User:Wjdhsidjnf",
@@ -189,19 +153,64 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "鎣余"
+    },
+    {
+      "logid": 17302851,
+      "title": "User:許晨荺",
+      "account_name": "許晨荺",
+      "timestamp": "2026-12-26T14:10:08Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "許晨荺"
+    },
+    {
+      "logid": 17302854,
+      "title": "User:WWJJYY",
+      "account_name": "WWJJYY",
+      "timestamp": "2026-12-26T14:10:29Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "WWJJYY"
+    },
+    {
+      "logid": 17302857,
+      "title": "User:Hackerxsl76",
+      "account_name": "Hackerxsl76",
+      "timestamp": "2026-12-26T14:10:55Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Hackerxsl76"
+    },
+    {
+      "logid": 17302859,
+      "title": "User:Cycchen 1",
+      "account_name": "Cycchen 1",
+      "timestamp": "2026-12-26T14:10:57Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Cycchen 1"
+    },
+    {
+      "logid": 17302861,
+      "title": "User:Justinlai wiki",
+      "account_name": "Justinlai wiki",
+      "timestamp": "2026-12-26T14:11:09Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Justinlai wiki"
+    },
+    {
+      "logid": 17302868,
+      "title": "User:ZenithEgg",
+      "account_name": "ZenithEgg",
+      "timestamp": "2026-12-26T14:13:44Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "ZenithEgg"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T09:24:44.914558+00:00",
-      "result": "normal",
-      "new_events": 5,
-      "eligible_events": 5,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-26T09:39:54.000590+00:00",
       "result": "normal",
@@ -372,6 +381,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 21
+    },
+    {
+      "at": "2026-12-26T14:24:42.340643+00:00",
+      "result": "normal",
+      "new_events": 6,
+      "eligible_events": 6,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 23
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2069,6 +2087,30 @@
     "17302842": {
       "title": "User:鎣余",
       "timestamp": "2026-12-26T14:04:06Z"
+    },
+    "17302851": {
+      "title": "User:許晨荺",
+      "timestamp": "2026-12-26T14:10:08Z"
+    },
+    "17302854": {
+      "title": "User:WWJJYY",
+      "timestamp": "2026-12-26T14:10:29Z"
+    },
+    "17302857": {
+      "title": "User:Hackerxsl76",
+      "timestamp": "2026-12-26T14:10:55Z"
+    },
+    "17302859": {
+      "title": "User:Cycchen 1",
+      "timestamp": "2026-12-26T14:10:57Z"
+    },
+    "17302861": {
+      "title": "User:Justinlai wiki",
+      "timestamp": "2026-12-26T14:11:09Z"
+    },
+    "17302868": {
+      "title": "User:ZenithEgg",
+      "timestamp": "2026-12-26T14:13:44Z"
     }
   }
 }
