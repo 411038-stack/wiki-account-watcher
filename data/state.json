@@ -1,15 +1,6 @@
 {
-  "last_logid": 17303402,
+  "last_logid": 17303451,
   "recent_events": [
-    {
-      "logid": 17303316,
-      "title": "User:Xuxu is yueyue",
-      "account_name": "Xuxu is yueyue",
-      "timestamp": "2026-12-26T17:29:35Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Xuxu is yueyue"
-    },
     {
       "logid": 17303344,
       "title": "User:Byb1788",
@@ -72,19 +63,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Rio2351"
+    },
+    {
+      "logid": 17303451,
+      "title": "User:CQW 888",
+      "account_name": "CQW 888",
+      "timestamp": "2026-12-26T18:41:06Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "CQW 888"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T13:54:43.996007+00:00",
-      "result": "normal",
-      "new_events": 5,
-      "eligible_events": 5,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 20
-    },
     {
       "at": "2026-12-26T14:09:45.627614+00:00",
       "result": "normal",
@@ -252,6 +243,15 @@
       "result": "normal",
       "new_events": 0,
       "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 8
+    },
+    {
+      "at": "2026-12-26T18:54:49.282320+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 8
@@ -2204,6 +2204,10 @@
     "17303402": {
       "title": "User:Rio2351",
       "timestamp": "2026-12-26T18:06:14Z"
+    },
+    "17303451": {
+      "title": "User:CQW 888",
+      "timestamp": "2026-12-26T18:41:06Z"
     }
   }
 }
