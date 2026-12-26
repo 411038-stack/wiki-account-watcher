@@ -1,5 +1,5 @@
 {
-  "last_logid": 17300967,
+  "last_logid": 17300972,
   "recent_events": [
     {
       "logid": 17300891,
@@ -90,19 +90,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Kz712300369"
+    },
+    {
+      "logid": 17300972,
+      "title": "User:Owentang8964",
+      "account_name": "Owentang8964",
+      "timestamp": "2026-12-26T01:10:19Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Owentang8964"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T20:25:01.965170+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 8
-    },
     {
       "at": "2026-12-25T20:40:00.837775+00:00",
       "result": "normal",
@@ -273,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2026-12-26T01:24:43.615009+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1410,6 +1419,10 @@
     "17300967": {
       "title": "User:Kz712300369",
       "timestamp": "2026-12-26T01:06:59Z"
+    },
+    "17300972": {
+      "title": "User:Owentang8964",
+      "timestamp": "2026-12-26T01:10:19Z"
     }
   }
 }
