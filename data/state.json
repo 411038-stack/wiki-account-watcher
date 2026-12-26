@@ -1,24 +1,6 @@
 {
-  "last_logid": 17302483,
+  "last_logid": 17302502,
   "recent_events": [
-    {
-      "logid": 17302251,
-      "title": "User:Liyichen0904855",
-      "account_name": "Liyichen0904855",
-      "timestamp": "2026-12-26T10:35:08Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Liyichen0904855"
-    },
-    {
-      "logid": 17302253,
-      "title": "User:Dawn z larkin",
-      "account_name": "Dawn z larkin",
-      "timestamp": "2026-12-26T10:35:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Dawn z larkin"
-    },
     {
       "logid": 17302390,
       "title": "User:Yep 0811",
@@ -126,19 +108,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Tp65p"
+    },
+    {
+      "logid": 17302497,
+      "title": "User:Tuba39",
+      "account_name": "Tuba39",
+      "timestamp": "2026-12-26T12:00:08Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Tuba39"
+    },
+    {
+      "logid": 17302499,
+      "title": "User:Bander SATI ALBURAIDI",
+      "account_name": "Bander SATI ALBURAIDI",
+      "timestamp": "2026-12-26T12:00:45Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Bander SATI ALBURAIDI"
+    },
+    {
+      "logid": 17302502,
+      "title": "User:五台山人",
+      "account_name": "五台山人",
+      "timestamp": "2026-12-26T12:01:34Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "五台山人"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T07:09:46.218346+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 16
-    },
     {
       "at": "2026-12-26T07:24:43.402777+00:00",
       "result": "normal",
@@ -309,6 +309,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 14
+    },
+    {
+      "at": "2026-12-26T12:09:43.514909+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 15
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1866,6 +1875,18 @@
     "17302483": {
       "title": "User:Tp65p",
       "timestamp": "2026-12-26T11:53:27Z"
+    },
+    "17302497": {
+      "title": "User:Tuba39",
+      "timestamp": "2026-12-26T12:00:08Z"
+    },
+    "17302499": {
+      "title": "User:Bander SATI ALBURAIDI",
+      "timestamp": "2026-12-26T12:00:45Z"
+    },
+    "17302502": {
+      "title": "User:五台山人",
+      "timestamp": "2026-12-26T12:01:34Z"
     }
   }
 }
