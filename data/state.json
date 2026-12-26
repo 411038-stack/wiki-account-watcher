@@ -1,42 +1,6 @@
 {
-  "last_logid": 17301307,
+  "last_logid": 17301335,
   "recent_events": [
-    {
-      "logid": 17301151,
-      "title": "User:Rarat dddf",
-      "account_name": "Rarat dddf",
-      "timestamp": "2026-12-26T02:36:45Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Rarat dddf"
-    },
-    {
-      "logid": 17301187,
-      "title": "User:Zyj419999",
-      "account_name": "Zyj419999",
-      "timestamp": "2026-12-26T02:43:48Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zyj419999"
-    },
-    {
-      "logid": 17301189,
-      "title": "User:Jasonxyz998877",
-      "account_name": "Jasonxyz998877",
-      "timestamp": "2026-12-26T02:44:05Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jasonxyz998877"
-    },
-    {
-      "logid": 17301192,
-      "title": "User:Mylordpleasebe",
-      "account_name": "Mylordpleasebe",
-      "timestamp": "2026-12-26T02:46:01Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Mylordpleasebe"
-    },
     {
       "logid": 17301222,
       "title": "User:黄宜楠",
@@ -99,19 +63,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Erichuohuoyu"
+    },
+    {
+      "logid": 17301332,
+      "title": "User:Asfryy",
+      "account_name": "Asfryy",
+      "timestamp": "2026-12-26T04:03:57Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Asfryy"
+    },
+    {
+      "logid": 17301335,
+      "title": "User:Spbird1015",
+      "account_name": "Spbird1015",
+      "timestamp": "2026-12-26T04:04:15Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Spbird1015"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T23:09:45.393727+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 3
-    },
     {
       "at": "2026-12-25T23:24:45.050446+00:00",
       "result": "normal",
@@ -282,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-26T04:09:44.927727+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1499,6 +1481,14 @@
     "17301307": {
       "title": "User:Erichuohuoyu",
       "timestamp": "2026-12-26T03:38:34Z"
+    },
+    "17301332": {
+      "title": "User:Asfryy",
+      "timestamp": "2026-12-26T04:03:57Z"
+    },
+    "17301335": {
+      "title": "User:Spbird1015",
+      "timestamp": "2026-12-26T04:04:15Z"
     }
   }
 }
