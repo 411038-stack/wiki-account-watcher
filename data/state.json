@@ -2,33 +2,6 @@
   "last_logid": 17301307,
   "recent_events": [
     {
-      "logid": 17301097,
-      "title": "User:Olona03",
-      "account_name": "Olona03",
-      "timestamp": "2026-12-26T02:25:21Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Olona03"
-    },
-    {
-      "logid": 17301127,
-      "title": "User:栀柠兮雨",
-      "account_name": "栀柠兮雨",
-      "timestamp": "2026-12-26T02:31:29Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "栀柠兮雨"
-    },
-    {
-      "logid": 17301131,
-      "title": "User:Vll0 86",
-      "account_name": "Vll0 86",
-      "timestamp": "2026-12-26T02:33:54Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Vll0 86"
-    },
-    {
       "logid": 17301151,
       "title": "User:Rarat dddf",
       "account_name": "Rarat dddf",
@@ -130,15 +103,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T22:54:58.854731+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-25T23:09:45.393727+00:00",
       "result": "normal",
@@ -309,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 14
+    },
+    {
+      "at": "2026-12-26T03:54:48.172886+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
