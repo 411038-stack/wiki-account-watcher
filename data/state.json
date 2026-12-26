@@ -1,33 +1,6 @@
 {
-  "last_logid": 17301346,
+  "last_logid": 17301453,
   "recent_events": [
-    {
-      "logid": 17301237,
-      "title": "User:呂尚軒",
-      "account_name": "呂尚軒",
-      "timestamp": "2026-12-26T03:07:12Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "呂尚軒"
-    },
-    {
-      "logid": 17301241,
-      "title": "User:Dawson Hua",
-      "account_name": "Dawson Hua",
-      "timestamp": "2026-12-26T03:11:29Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Dawson Hua"
-    },
-    {
-      "logid": 17301244,
-      "title": "User:Owne1144",
-      "account_name": "Owne1144",
-      "timestamp": "2026-12-26T03:13:50Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Owne1144"
-    },
     {
       "logid": 17301279,
       "title": "User:疏離",
@@ -90,19 +63,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Josoning"
+    },
+    {
+      "logid": 17301449,
+      "title": "User:Ciake",
+      "account_name": "Ciake",
+      "timestamp": "2026-12-26T04:34:36Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ciake"
+    },
+    {
+      "logid": 17301453,
+      "title": "User:松風有信",
+      "account_name": "松風有信",
+      "timestamp": "2026-12-26T04:35:59Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "松風有信"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T23:39:43.883283+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 1
-    },
     {
       "at": "2026-12-25T23:54:45.287287+00:00",
       "result": "normal",
@@ -273,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2026-12-26T04:39:45.897936+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1506,6 +1497,14 @@
     "17301346": {
       "title": "User:Josoning",
       "timestamp": "2026-12-26T04:14:05Z"
+    },
+    "17301449": {
+      "title": "User:Ciake",
+      "timestamp": "2026-12-26T04:34:36Z"
+    },
+    "17301453": {
+      "title": "User:松風有信",
+      "timestamp": "2026-12-26T04:35:59Z"
     }
   }
 }
