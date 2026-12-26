@@ -1,33 +1,6 @@
 {
-  "last_logid": 17301043,
+  "last_logid": 17301058,
   "recent_events": [
-    {
-      "logid": 17300935,
-      "title": "User:お前やりますねぇスギィ",
-      "account_name": "お前やりますねぇスギィ",
-      "timestamp": "2026-12-26T00:36:29Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "お前やりますねぇスギィ"
-    },
-    {
-      "logid": 17300937,
-      "title": "User:Zhaojiusheng",
-      "account_name": "Zhaojiusheng",
-      "timestamp": "2026-12-26T00:36:35Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zhaojiusheng"
-    },
-    {
-      "logid": 17300941,
-      "title": "User:Y1ting.0110",
-      "account_name": "Y1ting.0110",
-      "timestamp": "2026-12-26T00:45:40Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Y1ting.0110"
-    },
     {
       "logid": 17300960,
       "title": "User:Andy1517",
@@ -90,19 +63,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "小米曽雪菜"
+    },
+    {
+      "logid": 17301058,
+      "title": "User:Joycetang0222",
+      "account_name": "Joycetang0222",
+      "timestamp": "2026-12-26T02:00:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Joycetang0222"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T21:09:46.650325+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-25T21:24:46.939223+00:00",
       "result": "normal",
@@ -273,6 +246,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2026-12-26T02:09:56.461383+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 8
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1430,6 +1412,10 @@
     "17301043": {
       "title": "User:小米曽雪菜",
       "timestamp": "2026-12-26T01:51:53Z"
+    },
+    "17301058": {
+      "title": "User:Joycetang0222",
+      "timestamp": "2026-12-26T02:00:22Z"
     }
   }
 }
