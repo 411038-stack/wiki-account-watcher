@@ -1,51 +1,6 @@
 {
-  "last_logid": 17302699,
+  "last_logid": 17302761,
   "recent_events": [
-    {
-      "logid": 17302481,
-      "title": "User:Zhangguilong",
-      "account_name": "Zhangguilong",
-      "timestamp": "2026-12-26T11:52:38Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zhangguilong"
-    },
-    {
-      "logid": 17302483,
-      "title": "User:Tp65p",
-      "account_name": "Tp65p",
-      "timestamp": "2026-12-26T11:53:27Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Tp65p"
-    },
-    {
-      "logid": 17302497,
-      "title": "User:Tuba39",
-      "account_name": "Tuba39",
-      "timestamp": "2026-12-26T12:00:08Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Tuba39"
-    },
-    {
-      "logid": 17302499,
-      "title": "User:Bander SATI ALBURAIDI",
-      "account_name": "Bander SATI ALBURAIDI",
-      "timestamp": "2026-12-26T12:00:45Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Bander SATI ALBURAIDI"
-    },
-    {
-      "logid": 17302502,
-      "title": "User:五台山人",
-      "account_name": "五台山人",
-      "timestamp": "2026-12-26T12:01:34Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "五台山人"
-    },
     {
       "logid": 17302536,
       "title": "User:Lan1419080",
@@ -180,19 +135,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "123asdzz5"
+    },
+    {
+      "logid": 17302734,
+      "title": "User:Wjdhsidjnf",
+      "account_name": "Wjdhsidjnf",
+      "timestamp": "2026-12-26T13:13:39Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wjdhsidjnf"
+    },
+    {
+      "logid": 17302741,
+      "title": "User:蚀宪",
+      "account_name": "蚀宪",
+      "timestamp": "2026-12-26T13:18:37Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "蚀宪"
+    },
+    {
+      "logid": 17302753,
+      "title": "User:Ling HK",
+      "account_name": "Ling HK",
+      "timestamp": "2026-12-26T13:21:11Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ling HK"
+    },
+    {
+      "logid": 17302756,
+      "title": "User:Amp10011",
+      "account_name": "Amp10011",
+      "timestamp": "2026-12-26T13:21:55Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Amp10011"
+    },
+    {
+      "logid": 17302761,
+      "title": "User:I love AN 94",
+      "account_name": "I love AN 94",
+      "timestamp": "2026-12-26T13:22:52Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "I love AN 94"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T08:24:46.807449+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 10
-    },
     {
       "at": "2026-12-26T08:39:42.629300+00:00",
       "result": "normal",
@@ -360,6 +351,15 @@
       "result": "normal",
       "new_events": 2,
       "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 20
+    },
+    {
+      "at": "2026-12-26T13:24:43.913924+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 20
@@ -1992,6 +1992,26 @@
     "17302699": {
       "title": "User:123asdzz5",
       "timestamp": "2026-12-26T13:03:01Z"
+    },
+    "17302734": {
+      "title": "User:Wjdhsidjnf",
+      "timestamp": "2026-12-26T13:13:39Z"
+    },
+    "17302741": {
+      "title": "User:蚀宪",
+      "timestamp": "2026-12-26T13:18:37Z"
+    },
+    "17302753": {
+      "title": "User:Ling HK",
+      "timestamp": "2026-12-26T13:21:11Z"
+    },
+    "17302756": {
+      "title": "User:Amp10011",
+      "timestamp": "2026-12-26T13:21:55Z"
+    },
+    "17302761": {
+      "title": "User:I love AN 94",
+      "timestamp": "2026-12-26T13:22:52Z"
     }
   }
 }
