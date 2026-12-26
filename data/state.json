@@ -1,24 +1,6 @@
 {
-  "last_logid": 17303451,
+  "last_logid": 17303477,
   "recent_events": [
-    {
-      "logid": 17303344,
-      "title": "User:Byb1788",
-      "account_name": "Byb1788",
-      "timestamp": "2026-12-26T17:36:07Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Byb1788"
-    },
-    {
-      "logid": 17303349,
-      "title": "User:阴散人",
-      "account_name": "阴散人",
-      "timestamp": "2026-12-26T17:37:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "阴散人"
-    },
     {
       "logid": 17303378,
       "title": "User:王西早",
@@ -72,19 +54,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "CQW 888"
+    },
+    {
+      "logid": 17303472,
+      "title": "User:Wazyq",
+      "account_name": "Wazyq",
+      "timestamp": "2026-12-26T18:56:14Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wazyq"
+    },
+    {
+      "logid": 17303477,
+      "title": "User:Raven su",
+      "account_name": "Raven su",
+      "timestamp": "2026-12-26T18:58:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Raven su"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T14:09:45.627614+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 21
-    },
     {
       "at": "2026-12-26T14:24:42.340643+00:00",
       "result": "normal",
@@ -252,6 +243,15 @@
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 8
+    },
+    {
+      "at": "2026-12-26T19:09:47.978890+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 8
@@ -2208,6 +2208,14 @@
     "17303451": {
       "title": "User:CQW 888",
       "timestamp": "2026-12-26T18:41:06Z"
+    },
+    "17303472": {
+      "title": "User:Wazyq",
+      "timestamp": "2026-12-26T18:56:14Z"
+    },
+    "17303477": {
+      "title": "User:Raven su",
+      "timestamp": "2026-12-26T18:58:51Z"
     }
   }
 }
