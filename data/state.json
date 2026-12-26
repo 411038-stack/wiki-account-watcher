@@ -1,24 +1,6 @@
 {
-  "last_logid": 17303220,
+  "last_logid": 17303289,
   "recent_events": [
-    {
-      "logid": 17303103,
-      "title": "User:故国三千",
-      "account_name": "故国三千",
-      "timestamp": "2026-12-26T15:57:26Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "故国三千"
-    },
-    {
-      "logid": 17303113,
-      "title": "User:Inki39",
-      "account_name": "Inki39",
-      "timestamp": "2026-12-26T16:02:12Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Inki39"
-    },
     {
       "logid": 17303124,
       "title": "User:晋兰人",
@@ -117,19 +99,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "QGZGM"
+    },
+    {
+      "logid": 17303277,
+      "title": "User:Kkjjnj",
+      "account_name": "Kkjjnj",
+      "timestamp": "2026-12-26T17:12:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Kkjjnj"
+    },
+    {
+      "logid": 17303279,
+      "title": "User:M8889365046",
+      "account_name": "M8889365046",
+      "timestamp": "2026-12-26T17:13:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "M8889365046"
+    },
+    {
+      "logid": 17303283,
+      "title": "User:Lucasisme333",
+      "account_name": "Lucasisme333",
+      "timestamp": "2026-12-26T17:16:44Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Lucasisme333"
+    },
+    {
+      "logid": 17303287,
+      "title": "User:Micelina",
+      "account_name": "Micelina",
+      "timestamp": "2026-12-26T17:18:00Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Micelina"
+    },
+    {
+      "logid": 17303289,
+      "title": "User:Thisisketone",
+      "account_name": "Thisisketone",
+      "timestamp": "2026-12-26T17:18:30Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Thisisketone"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T12:24:46.763416+00:00",
-      "result": "normal",
-      "new_events": 7,
-      "eligible_events": 7,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 19
-    },
     {
       "at": "2026-12-26T12:39:52.572649+00:00",
       "result": "normal",
@@ -300,6 +318,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-26T17:24:44.972036+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 16
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2197,6 +2224,26 @@
     "17303220": {
       "title": "User:QGZGM",
       "timestamp": "2026-12-26T16:48:22Z"
+    },
+    "17303277": {
+      "title": "User:Kkjjnj",
+      "timestamp": "2026-12-26T17:12:42Z"
+    },
+    "17303279": {
+      "title": "User:M8889365046",
+      "timestamp": "2026-12-26T17:13:22Z"
+    },
+    "17303283": {
+      "title": "User:Lucasisme333",
+      "timestamp": "2026-12-26T17:16:44Z"
+    },
+    "17303287": {
+      "title": "User:Micelina",
+      "timestamp": "2026-12-26T17:18:00Z"
+    },
+    "17303289": {
+      "title": "User:Thisisketone",
+      "timestamp": "2026-12-26T17:18:30Z"
     }
   }
 }
