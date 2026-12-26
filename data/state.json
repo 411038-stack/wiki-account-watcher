@@ -1,15 +1,6 @@
 {
-  "last_logid": 17301192,
+  "last_logid": 17301237,
   "recent_events": [
-    {
-      "logid": 17301013,
-      "title": "User:王習同志",
-      "account_name": "王習同志",
-      "timestamp": "2026-12-26T01:41:03Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "王習同志"
-    },
     {
       "logid": 17301038,
       "title": "User:溯雪",
@@ -99,19 +90,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Mylordpleasebe"
+    },
+    {
+      "logid": 17301222,
+      "title": "User:黄宜楠",
+      "account_name": "黄宜楠",
+      "timestamp": "2026-12-26T02:58:36Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "黄宜楠"
+    },
+    {
+      "logid": 17301237,
+      "title": "User:呂尚軒",
+      "account_name": "呂尚軒",
+      "timestamp": "2026-12-26T03:07:12Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "呂尚軒"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T22:09:44.319665+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 6
-    },
     {
       "at": "2026-12-25T22:24:44.525949+00:00",
       "result": "normal",
@@ -282,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-26T03:09:48.114614+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1471,6 +1480,14 @@
     "17301192": {
       "title": "User:Mylordpleasebe",
       "timestamp": "2026-12-26T02:46:01Z"
+    },
+    "17301222": {
+      "title": "User:黄宜楠",
+      "timestamp": "2026-12-26T02:58:36Z"
+    },
+    "17301237": {
+      "title": "User:呂尚軒",
+      "timestamp": "2026-12-26T03:07:12Z"
     }
   }
 }
