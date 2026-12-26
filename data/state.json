@@ -1,33 +1,6 @@
 {
-  "last_logid": 17302782,
+  "last_logid": 17302827,
   "recent_events": [
-    {
-      "logid": 17302589,
-      "title": "User:Oranje65",
-      "account_name": "Oranje65",
-      "timestamp": "2026-12-26T12:22:23Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Oranje65"
-    },
-    {
-      "logid": 17302600,
-      "title": "User:DipsyLI",
-      "account_name": "DipsyLI",
-      "timestamp": "2026-12-26T12:24:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "DipsyLI"
-    },
-    {
-      "logid": 17302619,
-      "title": "User:Zjr12345678",
-      "account_name": "Zjr12345678",
-      "timestamp": "2026-12-26T12:33:47Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zjr12345678"
-    },
     {
       "logid": 17302633,
       "title": "User:Razgriz931206",
@@ -162,19 +135,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Winston2005"
+    },
+    {
+      "logid": 17302805,
+      "title": "User:Fghhhhhffd",
+      "account_name": "Fghhhhhffd",
+      "timestamp": "2026-12-26T13:43:24Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Fghhhhhffd"
+    },
+    {
+      "logid": 17302816,
+      "title": "User:阮瑋祥",
+      "account_name": "阮瑋祥",
+      "timestamp": "2026-12-26T13:48:59Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "阮瑋祥"
+    },
+    {
+      "logid": 17302818,
+      "title": "User:Samanthazhang0121tsutsu",
+      "account_name": "Samanthazhang0121tsutsu",
+      "timestamp": "2026-12-26T13:50:46Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Samanthazhang0121tsutsu"
+    },
+    {
+      "logid": 17302822,
+      "title": "User:难说",
+      "account_name": "难说",
+      "timestamp": "2026-12-26T13:52:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "难说"
+    },
+    {
+      "logid": 17302827,
+      "title": "User:刘备字玄德",
+      "account_name": "刘备字玄德",
+      "timestamp": "2026-12-26T13:54:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "刘备字玄德"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T08:54:46.224084+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-26T09:09:46.799507+00:00",
       "result": "normal",
@@ -345,6 +354,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 18
+    },
+    {
+      "at": "2026-12-26T13:54:43.996007+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 20
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2006,6 +2024,26 @@
     "17302782": {
       "title": "User:Winston2005",
       "timestamp": "2026-12-26T13:35:42Z"
+    },
+    "17302805": {
+      "title": "User:Fghhhhhffd",
+      "timestamp": "2026-12-26T13:43:24Z"
+    },
+    "17302816": {
+      "title": "User:阮瑋祥",
+      "timestamp": "2026-12-26T13:48:59Z"
+    },
+    "17302818": {
+      "title": "User:Samanthazhang0121tsutsu",
+      "timestamp": "2026-12-26T13:50:46Z"
+    },
+    "17302822": {
+      "title": "User:难说",
+      "timestamp": "2026-12-26T13:52:22Z"
+    },
+    "17302827": {
+      "title": "User:刘备字玄德",
+      "timestamp": "2026-12-26T13:54:22Z"
     }
   }
 }
