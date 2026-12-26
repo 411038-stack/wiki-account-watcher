@@ -1,5 +1,5 @@
 {
-  "last_logid": 17303635,
+  "last_logid": 17303648,
   "recent_events": [
     {
       "logid": 17303608,
@@ -36,19 +36,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Barroso jaime"
+    },
+    {
+      "logid": 17303646,
+      "title": "User:Popgfgjtffh",
+      "account_name": "Popgfgjtffh",
+      "timestamp": "2026-12-26T20:49:14Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Popgfgjtffh"
+    },
+    {
+      "logid": 17303648,
+      "title": "User:AmorFati9966",
+      "account_name": "AmorFati9966",
+      "timestamp": "2026-12-26T20:49:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "AmorFati9966"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T15:54:45.200147+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 26
-    },
     {
       "at": "2026-12-26T16:09:44.917209+00:00",
       "result": "normal",
@@ -219,6 +228,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 4
+    },
+    {
+      "at": "2026-12-26T20:54:44.961530+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 6
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2200,6 +2218,14 @@
     "17303635": {
       "title": "User:Barroso jaime",
       "timestamp": "2026-12-26T20:31:16Z"
+    },
+    "17303646": {
+      "title": "User:Popgfgjtffh",
+      "timestamp": "2026-12-26T20:49:14Z"
+    },
+    "17303648": {
+      "title": "User:AmorFati9966",
+      "timestamp": "2026-12-26T20:49:51Z"
     }
   }
 }
