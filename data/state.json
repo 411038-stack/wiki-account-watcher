@@ -1,42 +1,6 @@
 {
-  "last_logid": 17301796,
+  "last_logid": 17301847,
   "recent_events": [
-    {
-      "logid": 17301642,
-      "title": "User:快乐的小豆豆",
-      "account_name": "快乐的小豆豆",
-      "timestamp": "2026-12-26T06:29:17Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "快乐的小豆豆"
-    },
-    {
-      "logid": 17301648,
-      "title": "User:Tyyjttngjhmg",
-      "account_name": "Tyyjttngjhmg",
-      "timestamp": "2026-12-26T06:30:47Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Tyyjttngjhmg"
-    },
-    {
-      "logid": 17301653,
-      "title": "User:莱瓦汀",
-      "account_name": "莱瓦汀",
-      "timestamp": "2026-12-26T06:32:32Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "莱瓦汀"
-    },
-    {
-      "logid": 17301655,
-      "title": "User:Aloneyuejun",
-      "account_name": "Aloneyuejun",
-      "timestamp": "2026-12-26T06:33:08Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Aloneyuejun"
-    },
     {
       "logid": 17301681,
       "title": "User:Dryvfhfhcfjv",
@@ -117,19 +81,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Mj www"
+    },
+    {
+      "logid": 17301806,
+      "title": "User:Wei Froian",
+      "account_name": "Wei Froian",
+      "timestamp": "2026-12-26T07:40:21Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wei Froian"
+    },
+    {
+      "logid": 17301833,
+      "title": "User:Make666",
+      "account_name": "Make666",
+      "timestamp": "2026-12-26T07:49:21Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Make666"
+    },
+    {
+      "logid": 17301847,
+      "title": "User:Max.tw128",
+      "account_name": "Max.tw128",
+      "timestamp": "2026-12-26T07:53:25Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Max.tw128"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T02:54:46.665824+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-26T03:09:48.114614+00:00",
       "result": "normal",
@@ -300,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-26T07:54:44.753091+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1669,6 +1660,18 @@
     "17301796": {
       "title": "User:Mj www",
       "timestamp": "2026-12-26T07:34:51Z"
+    },
+    "17301806": {
+      "title": "User:Wei Froian",
+      "timestamp": "2026-12-26T07:40:21Z"
+    },
+    "17301833": {
+      "title": "User:Make666",
+      "timestamp": "2026-12-26T07:49:21Z"
+    },
+    "17301847": {
+      "title": "User:Max.tw128",
+      "timestamp": "2026-12-26T07:53:25Z"
     }
   }
 }
