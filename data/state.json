@@ -1,15 +1,6 @@
 {
-  "last_logid": 17302683,
+  "last_logid": 17302699,
   "recent_events": [
-    {
-      "logid": 17302468,
-      "title": "User:殇春",
-      "account_name": "殇春",
-      "timestamp": "2026-12-26T11:47:42Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "殇春"
-    },
     {
       "logid": 17302481,
       "title": "User:Zhangguilong",
@@ -171,19 +162,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "言星"
+    },
+    {
+      "logid": 17302694,
+      "title": "User:HachimanFrog",
+      "account_name": "HachimanFrog",
+      "timestamp": "2026-12-26T13:01:15Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "HachimanFrog"
+    },
+    {
+      "logid": 17302699,
+      "title": "User:123asdzz5",
+      "account_name": "123asdzz5",
+      "timestamp": "2026-12-26T13:03:01Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "123asdzz5"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T08:09:45.606897+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-26T08:24:46.807449+00:00",
       "result": "normal",
@@ -354,6 +354,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 19
+    },
+    {
+      "at": "2026-12-26T13:09:50.056111+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 20
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1975,6 +1984,14 @@
     "17302683": {
       "title": "User:言星",
       "timestamp": "2026-12-26T12:53:00Z"
+    },
+    "17302694": {
+      "title": "User:HachimanFrog",
+      "timestamp": "2026-12-26T13:01:15Z"
+    },
+    "17302699": {
+      "title": "User:123asdzz5",
+      "timestamp": "2026-12-26T13:03:01Z"
     }
   }
 }
