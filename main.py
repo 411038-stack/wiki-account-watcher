@@ -51,7 +51,7 @@ BOT_NAME = os.getenv(
     "WIKI_BOT_NAME_FOR_EXCLUSION", "wikiaccountwatcher"
 ).strip().lower()
 
-ALLOWED_RECIPIENTS = {"就是一隻狐狸", "溿"}
+ALLOWED_RECIPIENTS = {"就是一隻狐狸", "溿","ChemicalCatalyst", "jdjeqtic"}
 TEMP_ACCOUNT_RE = re.compile(r"^~\d{4}-\d+(?:-\d+)*$")
 STATE_SCHEMA_VERSION = 4
 
