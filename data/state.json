@@ -1,60 +1,6 @@
 {
-  "last_logid": 17303037,
+  "last_logid": 17303072,
   "recent_events": [
-    {
-      "logid": 17302851,
-      "title": "User:許晨荺",
-      "account_name": "許晨荺",
-      "timestamp": "2026-12-26T14:10:08Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "許晨荺"
-    },
-    {
-      "logid": 17302854,
-      "title": "User:WWJJYY",
-      "account_name": "WWJJYY",
-      "timestamp": "2026-12-26T14:10:29Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "WWJJYY"
-    },
-    {
-      "logid": 17302857,
-      "title": "User:Hackerxsl76",
-      "account_name": "Hackerxsl76",
-      "timestamp": "2026-12-26T14:10:55Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Hackerxsl76"
-    },
-    {
-      "logid": 17302859,
-      "title": "User:Cycchen 1",
-      "account_name": "Cycchen 1",
-      "timestamp": "2026-12-26T14:10:57Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Cycchen 1"
-    },
-    {
-      "logid": 17302861,
-      "title": "User:Justinlai wiki",
-      "account_name": "Justinlai wiki",
-      "timestamp": "2026-12-26T14:11:09Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Justinlai wiki"
-    },
-    {
-      "logid": 17302868,
-      "title": "User:ZenithEgg",
-      "account_name": "ZenithEgg",
-      "timestamp": "2026-12-26T14:13:44Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "ZenithEgg"
-    },
     {
       "logid": 17302882,
       "title": "User:港科",
@@ -261,19 +207,64 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "QuestionTest"
+    },
+    {
+      "logid": 17303041,
+      "title": "User:李滾滾",
+      "account_name": "李滾滾",
+      "timestamp": "2026-12-26T15:27:14Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "李滾滾"
+    },
+    {
+      "logid": 17303049,
+      "title": "User:Wuluuuu",
+      "account_name": "Wuluuuu",
+      "timestamp": "2026-12-26T15:32:17Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wuluuuu"
+    },
+    {
+      "logid": 17303062,
+      "title": "User:Gdhhgaa",
+      "account_name": "Gdhhgaa",
+      "timestamp": "2026-12-26T15:35:01Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Gdhhgaa"
+    },
+    {
+      "logid": 17303065,
+      "title": "User:王老八",
+      "account_name": "王老八",
+      "timestamp": "2026-12-26T15:36:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "王老八"
+    },
+    {
+      "logid": 17303070,
+      "title": "User:Elio Song",
+      "account_name": "Elio Song",
+      "timestamp": "2026-12-26T15:38:43Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Elio Song"
+    },
+    {
+      "logid": 17303072,
+      "title": "User:Marefoecunditatis",
+      "account_name": "Marefoecunditatis",
+      "timestamp": "2026-12-26T15:38:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Marefoecunditatis"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T10:39:48.278853+00:00",
-      "result": "normal",
-      "new_events": 5,
-      "eligible_events": 5,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 17
-    },
     {
       "at": "2026-12-26T10:54:42.480974+00:00",
       "result": "normal",
@@ -441,6 +432,15 @@
       "result": "normal",
       "new_events": 4,
       "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 29
+    },
+    {
+      "at": "2026-12-26T15:39:44.986730+00:00",
+      "result": "normal",
+      "new_events": 6,
+      "eligible_events": 6,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 29
@@ -2257,6 +2257,30 @@
     "17303037": {
       "title": "User:QuestionTest",
       "timestamp": "2026-12-26T15:24:25Z"
+    },
+    "17303041": {
+      "title": "User:李滾滾",
+      "timestamp": "2026-12-26T15:27:14Z"
+    },
+    "17303049": {
+      "title": "User:Wuluuuu",
+      "timestamp": "2026-12-26T15:32:17Z"
+    },
+    "17303062": {
+      "title": "User:Gdhhgaa",
+      "timestamp": "2026-12-26T15:35:01Z"
+    },
+    "17303065": {
+      "title": "User:王老八",
+      "timestamp": "2026-12-26T15:36:22Z"
+    },
+    "17303070": {
+      "title": "User:Elio Song",
+      "timestamp": "2026-12-26T15:38:43Z"
+    },
+    "17303072": {
+      "title": "User:Marefoecunditatis",
+      "timestamp": "2026-12-26T15:38:53Z"
     }
   }
 }
