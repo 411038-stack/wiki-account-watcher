@@ -1,33 +1,6 @@
 {
-  "last_logid": 17303289,
+  "last_logid": 17303349,
   "recent_events": [
-    {
-      "logid": 17303124,
-      "title": "User:晋兰人",
-      "account_name": "晋兰人",
-      "timestamp": "2026-12-26T16:07:18Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "晋兰人"
-    },
-    {
-      "logid": 17303128,
-      "title": "User:邓博仁",
-      "account_name": "邓博仁",
-      "timestamp": "2026-12-26T16:09:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "邓博仁"
-    },
-    {
-      "logid": 17303142,
-      "title": "User:寒岳",
-      "account_name": "寒岳",
-      "timestamp": "2026-12-26T16:17:37Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "寒岳"
-    },
     {
       "logid": 17303154,
       "title": "User:XyaLeu",
@@ -144,19 +117,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Thisisketone"
+    },
+    {
+      "logid": 17303316,
+      "title": "User:Xuxu is yueyue",
+      "account_name": "Xuxu is yueyue",
+      "timestamp": "2026-12-26T17:29:35Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Xuxu is yueyue"
+    },
+    {
+      "logid": 17303344,
+      "title": "User:Byb1788",
+      "account_name": "Byb1788",
+      "timestamp": "2026-12-26T17:36:07Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Byb1788"
+    },
+    {
+      "logid": 17303349,
+      "title": "User:阴散人",
+      "account_name": "阴散人",
+      "timestamp": "2026-12-26T17:37:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "阴散人"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T12:39:52.572649+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 17
-    },
     {
       "at": "2026-12-26T12:54:43.234634+00:00",
       "result": "normal",
@@ -324,6 +315,15 @@
       "result": "normal",
       "new_events": 5,
       "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 16
+    },
+    {
+      "at": "2026-12-26T17:39:45.138166+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 16
@@ -2244,6 +2244,18 @@
     "17303289": {
       "title": "User:Thisisketone",
       "timestamp": "2026-12-26T17:18:30Z"
+    },
+    "17303316": {
+      "title": "User:Xuxu is yueyue",
+      "timestamp": "2026-12-26T17:29:35Z"
+    },
+    "17303344": {
+      "title": "User:Byb1788",
+      "timestamp": "2026-12-26T17:36:07Z"
+    },
+    "17303349": {
+      "title": "User:阴散人",
+      "timestamp": "2026-12-26T17:37:22Z"
     }
   }
 }
