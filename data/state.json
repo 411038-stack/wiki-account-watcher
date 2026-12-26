@@ -1,51 +1,6 @@
 {
-  "last_logid": 17303072,
+  "last_logid": 17303080,
   "recent_events": [
-    {
-      "logid": 17302882,
-      "title": "User:港科",
-      "account_name": "港科",
-      "timestamp": "2026-12-26T14:25:17Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "港科"
-    },
-    {
-      "logid": 17302884,
-      "title": "User:Mengming",
-      "account_name": "Mengming",
-      "timestamp": "2026-12-26T14:26:47Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Mengming"
-    },
-    {
-      "logid": 17302887,
-      "title": "User:Wu1417",
-      "account_name": "Wu1417",
-      "timestamp": "2026-12-26T14:27:16Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wu1417"
-    },
-    {
-      "logid": 17302904,
-      "title": "User:轰天裂地罗三炮",
-      "account_name": "轰天裂地罗三炮",
-      "timestamp": "2026-12-26T14:32:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "轰天裂地罗三炮"
-    },
-    {
-      "logid": 17302906,
-      "title": "User:Xiaozhoutongxue",
-      "account_name": "Xiaozhoutongxue",
-      "timestamp": "2026-12-26T14:32:48Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Xiaozhoutongxue"
-    },
     {
       "logid": 17302927,
       "title": "User:Hellowiikii",
@@ -261,19 +216,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Marefoecunditatis"
+    },
+    {
+      "logid": 17303077,
+      "title": "User:折毛折毛折毛折毛",
+      "account_name": "折毛折毛折毛折毛",
+      "timestamp": "2026-12-26T15:42:26Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "折毛折毛折毛折毛"
+    },
+    {
+      "logid": 17303080,
+      "title": "User:穗娅",
+      "account_name": "穗娅",
+      "timestamp": "2026-12-26T15:44:55Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "穗娅"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T10:54:42.480974+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-26T11:09:43.527194+00:00",
       "result": "normal",
@@ -444,6 +408,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 29
+    },
+    {
+      "at": "2026-12-26T15:54:45.200147+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 26
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2281,6 +2254,14 @@
     "17303072": {
       "title": "User:Marefoecunditatis",
       "timestamp": "2026-12-26T15:38:53Z"
+    },
+    "17303077": {
+      "title": "User:折毛折毛折毛折毛",
+      "timestamp": "2026-12-26T15:42:26Z"
+    },
+    "17303080": {
+      "title": "User:穗娅",
+      "timestamp": "2026-12-26T15:44:55Z"
     }
   }
 }
