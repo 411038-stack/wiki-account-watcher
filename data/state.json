@@ -1,5 +1,5 @@
 {
-  "last_logid": 17303769,
+  "last_logid": 17303777,
   "recent_events": [
     {
       "logid": 17303753,
@@ -18,19 +18,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "尊榮"
+    },
+    {
+      "logid": 17303777,
+      "title": "User:CnAokai",
+      "account_name": "CnAokai",
+      "timestamp": "2026-12-26T22:59:38Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "CnAokai"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T18:09:44.982974+00:00",
-      "result": "normal",
-      "new_events": 5,
-      "eligible_events": 5,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-26T18:24:45.691201+00:00",
       "result": "normal",
@@ -201,6 +201,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 2
+    },
+    {
+      "at": "2026-12-26T23:09:43.879787+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 3
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2202,6 +2211,10 @@
     "17303769": {
       "title": "User:尊榮",
       "timestamp": "2026-12-26T22:50:59Z"
+    },
+    "17303777": {
+      "title": "User:CnAokai",
+      "timestamp": "2026-12-26T22:59:38Z"
     }
   }
 }
