@@ -1,15 +1,6 @@
 {
-  "last_logid": 17301335,
+  "last_logid": 17301346,
   "recent_events": [
-    {
-      "logid": 17301222,
-      "title": "User:黄宜楠",
-      "account_name": "黄宜楠",
-      "timestamp": "2026-12-26T02:58:36Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "黄宜楠"
-    },
     {
       "logid": 17301237,
       "title": "User:呂尚軒",
@@ -81,19 +72,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Spbird1015"
+    },
+    {
+      "logid": 17301338,
+      "title": "User:Bondoy78",
+      "account_name": "Bondoy78",
+      "timestamp": "2026-12-26T04:09:58Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Bondoy78"
+    },
+    {
+      "logid": 17301346,
+      "title": "User:Josoning",
+      "account_name": "Josoning",
+      "timestamp": "2026-12-26T04:14:05Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Josoning"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T23:24:45.050446+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 1
-    },
     {
       "at": "2026-12-25T23:39:43.883283+00:00",
       "result": "normal",
@@ -264,6 +264,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-26T04:24:43.862301+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 10
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1489,6 +1498,14 @@
     "17301335": {
       "title": "User:Spbird1015",
       "timestamp": "2026-12-26T04:04:15Z"
+    },
+    "17301338": {
+      "title": "User:Bondoy78",
+      "timestamp": "2026-12-26T04:09:58Z"
+    },
+    "17301346": {
+      "title": "User:Josoning",
+      "timestamp": "2026-12-26T04:14:05Z"
     }
   }
 }
