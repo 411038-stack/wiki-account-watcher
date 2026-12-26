@@ -1,15 +1,6 @@
 {
-  "last_logid": 17300941,
+  "last_logid": 17300967,
   "recent_events": [
-    {
-      "logid": 17300863,
-      "title": "User:Xyx0605",
-      "account_name": "Xyx0605",
-      "timestamp": "2026-12-25T23:45:36Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Xyx0605"
-    },
     {
       "logid": 17300891,
       "title": "User:Smackwiki",
@@ -81,19 +72,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Y1ting.0110"
+    },
+    {
+      "logid": 17300960,
+      "title": "User:Andy1517",
+      "account_name": "Andy1517",
+      "timestamp": "2026-12-26T00:55:10Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Andy1517"
+    },
+    {
+      "logid": 17300967,
+      "title": "User:Kz712300369",
+      "account_name": "Kz712300369",
+      "timestamp": "2026-12-26T01:06:59Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Kz712300369"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T20:09:45.779304+00:00",
-      "result": "normal",
-      "new_events": 6,
-      "eligible_events": 6,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 7
-    },
     {
       "at": "2026-12-25T20:25:01.965170+00:00",
       "result": "normal",
@@ -264,6 +264,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-26T01:09:46.184418+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 10
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1393,6 +1402,14 @@
     "17300941": {
       "title": "User:Y1ting.0110",
       "timestamp": "2026-12-26T00:45:40Z"
+    },
+    "17300960": {
+      "title": "User:Andy1517",
+      "timestamp": "2026-12-26T00:55:10Z"
+    },
+    "17300967": {
+      "title": "User:Kz712300369",
+      "timestamp": "2026-12-26T01:06:59Z"
     }
   }
 }
