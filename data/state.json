@@ -1,42 +1,6 @@
 {
-  "last_logid": 17301560,
+  "last_logid": 17301589,
   "recent_events": [
-    {
-      "logid": 17301453,
-      "title": "User:松風有信",
-      "account_name": "松風有信",
-      "timestamp": "2026-12-26T04:35:59Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "松風有信"
-    },
-    {
-      "logid": 17301466,
-      "title": "User:641591932a",
-      "account_name": "641591932a",
-      "timestamp": "2026-12-26T04:44:57Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "641591932a"
-    },
-    {
-      "logid": 17301469,
-      "title": "User:Wddjz",
-      "account_name": "Wddjz",
-      "timestamp": "2026-12-26T04:45:59Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wddjz"
-    },
-    {
-      "logid": 17301471,
-      "title": "User:Thir3y",
-      "account_name": "Thir3y",
-      "timestamp": "2026-12-26T04:49:36Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Thir3y"
-    },
     {
       "logid": 17301481,
       "title": "User:Jeremy jia",
@@ -135,19 +99,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Taizhuli685"
+    },
+    {
+      "logid": 17301568,
+      "title": "User:余冠霖",
+      "account_name": "余冠霖",
+      "timestamp": "2026-12-26T05:57:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "余冠霖"
+    },
+    {
+      "logid": 17301576,
+      "title": "User:HandYuan",
+      "account_name": "HandYuan",
+      "timestamp": "2026-12-26T06:01:26Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "HandYuan"
+    },
+    {
+      "logid": 17301580,
+      "title": "User:BroBroBroo",
+      "account_name": "BroBroBroo",
+      "timestamp": "2026-12-26T06:02:37Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "BroBroBroo"
+    },
+    {
+      "logid": 17301589,
+      "title": "User:Qhljhlj",
+      "account_name": "Qhljhlj",
+      "timestamp": "2026-12-26T06:07:05Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Qhljhlj"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T01:09:46.184418+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 10
-    },
     {
       "at": "2026-12-26T01:24:43.615009+00:00",
       "result": "normal",
@@ -315,6 +306,15 @@
       "result": "normal",
       "new_events": 5,
       "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 15
+    },
+    {
+      "at": "2026-12-26T06:09:46.109098+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 15
@@ -1615,6 +1615,22 @@
     "17301560": {
       "title": "User:Taizhuli685",
       "timestamp": "2026-12-26T05:51:22Z"
+    },
+    "17301568": {
+      "title": "User:余冠霖",
+      "timestamp": "2026-12-26T05:57:22Z"
+    },
+    "17301576": {
+      "title": "User:HandYuan",
+      "timestamp": "2026-12-26T06:01:26Z"
+    },
+    "17301580": {
+      "title": "User:BroBroBroo",
+      "timestamp": "2026-12-26T06:02:37Z"
+    },
+    "17301589": {
+      "title": "User:Qhljhlj",
+      "timestamp": "2026-12-26T06:07:05Z"
     }
   }
 }
