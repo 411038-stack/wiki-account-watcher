@@ -1,33 +1,6 @@
 {
-  "last_logid": 17300972,
+  "last_logid": 17301003,
   "recent_events": [
-    {
-      "logid": 17300891,
-      "title": "User:Smackwiki",
-      "account_name": "Smackwiki",
-      "timestamp": "2026-12-26T00:14:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Smackwiki"
-    },
-    {
-      "logid": 17300893,
-      "title": "User:李博漢",
-      "account_name": "李博漢",
-      "timestamp": "2026-12-26T00:15:40Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "李博漢"
-    },
-    {
-      "logid": 17300895,
-      "title": "User:Hello not me",
-      "account_name": "Hello not me",
-      "timestamp": "2026-12-26T00:16:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Hello not me"
-    },
     {
       "logid": 17300915,
       "title": "User:Jk Keith",
@@ -99,19 +72,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Owentang8964"
+    },
+    {
+      "logid": 17301003,
+      "title": "User:XJaywalk",
+      "account_name": "XJaywalk",
+      "timestamp": "2026-12-26T01:33:02Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "XJaywalk"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T20:40:00.837775+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 7
-    },
     {
       "at": "2026-12-25T20:55:02.635852+00:00",
       "result": "normal",
@@ -282,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-26T01:39:45.373567+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1423,6 +1405,10 @@
     "17300972": {
       "title": "User:Owentang8964",
       "timestamp": "2026-12-26T01:10:19Z"
+    },
+    "17301003": {
+      "title": "User:XJaywalk",
+      "timestamp": "2026-12-26T01:33:02Z"
     }
   }
 }
