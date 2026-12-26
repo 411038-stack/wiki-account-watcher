@@ -1,60 +1,6 @@
 {
-  "last_logid": 17303154,
+  "last_logid": 17303197,
   "recent_events": [
-    {
-      "logid": 17302984,
-      "title": "User:Elaine Chi729",
-      "account_name": "Elaine Chi729",
-      "timestamp": "2026-12-26T15:07:03Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Elaine Chi729"
-    },
-    {
-      "logid": 17302986,
-      "title": "User:CL99123",
-      "account_name": "CL99123",
-      "timestamp": "2026-12-26T15:08:19Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "CL99123"
-    },
-    {
-      "logid": 17302988,
-      "title": "User:Kyovouo",
-      "account_name": "Kyovouo",
-      "timestamp": "2026-12-26T15:08:43Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Kyovouo"
-    },
-    {
-      "logid": 17302993,
-      "title": "User:正義組",
-      "account_name": "正義組",
-      "timestamp": "2026-12-26T15:12:36Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "正義組"
-    },
-    {
-      "logid": 17303007,
-      "title": "User:一微微",
-      "account_name": "一微微",
-      "timestamp": "2026-12-26T15:18:30Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "一微微"
-    },
-    {
-      "logid": 17303010,
-      "title": "User:Wng0621",
-      "account_name": "Wng0621",
-      "timestamp": "2026-12-26T15:18:52Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wng0621"
-    },
     {
       "logid": 17303037,
       "title": "User:QuestionTest",
@@ -189,19 +135,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "XyaLeu"
+    },
+    {
+      "logid": 17303169,
+      "title": "User:39fans",
+      "account_name": "39fans",
+      "timestamp": "2026-12-26T16:28:04Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "39fans"
+    },
+    {
+      "logid": 17303174,
+      "title": "User:Cleverzzz",
+      "account_name": "Cleverzzz",
+      "timestamp": "2026-12-26T16:29:59Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Cleverzzz"
+    },
+    {
+      "logid": 17303197,
+      "title": "User:Nio 1224",
+      "account_name": "Nio 1224",
+      "timestamp": "2026-12-26T16:37:15Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Nio 1224"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T11:39:44.434316+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2026-12-26T11:54:47.356637+00:00",
       "result": "normal",
@@ -372,6 +336,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 21
+    },
+    {
+      "at": "2026-12-26T16:39:43.187136+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 18
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2241,6 +2214,18 @@
     "17303154": {
       "title": "User:XyaLeu",
       "timestamp": "2026-12-26T16:20:15Z"
+    },
+    "17303169": {
+      "title": "User:39fans",
+      "timestamp": "2026-12-26T16:28:04Z"
+    },
+    "17303174": {
+      "title": "User:Cleverzzz",
+      "timestamp": "2026-12-26T16:29:59Z"
+    },
+    "17303197": {
+      "title": "User:Nio 1224",
+      "timestamp": "2026-12-26T16:37:15Z"
     }
   }
 }
