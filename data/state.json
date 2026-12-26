@@ -1,27 +1,27 @@
 {
-  "last_logid": 17303679,
+  "last_logid": 17303769,
   "recent_events": [
     {
-      "logid": 17303679,
-      "title": "User:Afafafjjd91",
-      "account_name": "Afafafjjd91",
-      "timestamp": "2026-12-26T21:23:38Z",
+      "logid": 17303753,
+      "title": "User:Xiaohaodong",
+      "account_name": "Xiaohaodong",
+      "timestamp": "2026-12-26T22:42:31Z",
       "event_type": "newusers",
       "event_action": "create",
-      "log_user": "Afafafjjd91"
+      "log_user": "Xiaohaodong"
+    },
+    {
+      "logid": 17303769,
+      "title": "User:尊榮",
+      "account_name": "尊榮",
+      "timestamp": "2026-12-26T22:50:59Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "尊榮"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T17:54:50.242178+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-26T18:09:44.982974+00:00",
       "result": "normal",
@@ -192,6 +192,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 1
+    },
+    {
+      "at": "2026-12-26T22:54:41.843864+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 2
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2185,6 +2194,14 @@
     "17303679": {
       "title": "User:Afafafjjd91",
       "timestamp": "2026-12-26T21:23:38Z"
+    },
+    "17303753": {
+      "title": "User:Xiaohaodong",
+      "timestamp": "2026-12-26T22:42:31Z"
+    },
+    "17303769": {
+      "title": "User:尊榮",
+      "timestamp": "2026-12-26T22:50:59Z"
     }
   }
 }
