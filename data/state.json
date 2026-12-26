@@ -1,15 +1,6 @@
 {
-  "last_logid": 17301538,
+  "last_logid": 17301560,
   "recent_events": [
-    {
-      "logid": 17301449,
-      "title": "User:Ciake",
-      "account_name": "Ciake",
-      "timestamp": "2026-12-26T04:34:36Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ciake"
-    },
     {
       "logid": 17301453,
       "title": "User:松風有信",
@@ -99,19 +90,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "王副主席"
+    },
+    {
+      "logid": 17301546,
+      "title": "User:Zcvy",
+      "account_name": "Zcvy",
+      "timestamp": "2026-12-26T05:44:44Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zcvy"
+    },
+    {
+      "logid": 17301550,
+      "title": "User:Cheung457",
+      "account_name": "Cheung457",
+      "timestamp": "2026-12-26T05:47:23Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Cheung457"
+    },
+    {
+      "logid": 17301552,
+      "title": "User:川普爱打牌",
+      "account_name": "川普爱打牌",
+      "timestamp": "2026-12-26T05:47:55Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "川普爱打牌"
+    },
+    {
+      "logid": 17301558,
+      "title": "User:Agi21212845",
+      "account_name": "Agi21212845",
+      "timestamp": "2026-12-26T05:51:00Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Agi21212845"
+    },
+    {
+      "logid": 17301560,
+      "title": "User:Taizhuli685",
+      "account_name": "Taizhuli685",
+      "timestamp": "2026-12-26T05:51:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Taizhuli685"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T00:54:42.322275+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-26T01:09:46.184418+00:00",
       "result": "normal",
@@ -282,6 +309,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-26T05:54:45.261085+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 15
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1559,6 +1595,26 @@
     "17301538": {
       "title": "User:王副主席",
       "timestamp": "2026-12-26T05:36:13Z"
+    },
+    "17301546": {
+      "title": "User:Zcvy",
+      "timestamp": "2026-12-26T05:44:44Z"
+    },
+    "17301550": {
+      "title": "User:Cheung457",
+      "timestamp": "2026-12-26T05:47:23Z"
+    },
+    "17301552": {
+      "title": "User:川普爱打牌",
+      "timestamp": "2026-12-26T05:47:55Z"
+    },
+    "17301558": {
+      "title": "User:Agi21212845",
+      "timestamp": "2026-12-26T05:51:00Z"
+    },
+    "17301560": {
+      "title": "User:Taizhuli685",
+      "timestamp": "2026-12-26T05:51:22Z"
     }
   }
 }
