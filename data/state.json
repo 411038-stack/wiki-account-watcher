@@ -1,24 +1,6 @@
 {
-  "last_logid": 17301655,
+  "last_logid": 17301700,
   "recent_events": [
-    {
-      "logid": 17301523,
-      "title": "User:Hash swan",
-      "account_name": "Hash swan",
-      "timestamp": "2026-12-26T05:21:53Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Hash swan"
-    },
-    {
-      "logid": 17301528,
-      "title": "User:叶先生001",
-      "account_name": "叶先生001",
-      "timestamp": "2026-12-26T05:25:43Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "叶先生001"
-    },
     {
       "logid": 17301538,
       "title": "User:王副主席",
@@ -153,19 +135,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Aloneyuejun"
+    },
+    {
+      "logid": 17301681,
+      "title": "User:Dryvfhfhcfjv",
+      "account_name": "Dryvfhfhcfjv",
+      "timestamp": "2026-12-26T06:43:01Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Dryvfhfhcfjv"
+    },
+    {
+      "logid": 17301684,
+      "title": "User:Owenlu888",
+      "account_name": "Owenlu888",
+      "timestamp": "2026-12-26T06:44:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Owenlu888"
+    },
+    {
+      "logid": 17301693,
+      "title": "User:用户0479",
+      "account_name": "用户0479",
+      "timestamp": "2026-12-26T06:49:40Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "用户0479"
+    },
+    {
+      "logid": 17301700,
+      "title": "User:Aleph32768",
+      "account_name": "Aleph32768",
+      "timestamp": "2026-12-26T06:50:57Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Aleph32768"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T01:54:44.903009+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 10
-    },
     {
       "at": "2026-12-26T02:09:56.461383+00:00",
       "result": "normal",
@@ -336,6 +345,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 17
+    },
+    {
+      "at": "2026-12-26T06:54:44.944810+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 19
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1669,6 +1687,22 @@
     "17301655": {
       "title": "User:Aloneyuejun",
       "timestamp": "2026-12-26T06:33:08Z"
+    },
+    "17301681": {
+      "title": "User:Dryvfhfhcfjv",
+      "timestamp": "2026-12-26T06:43:01Z"
+    },
+    "17301684": {
+      "title": "User:Owenlu888",
+      "timestamp": "2026-12-26T06:44:51Z"
+    },
+    "17301693": {
+      "title": "User:用户0479",
+      "timestamp": "2026-12-26T06:49:40Z"
+    },
+    "17301700": {
+      "title": "User:Aleph32768",
+      "timestamp": "2026-12-26T06:50:57Z"
     }
   }
 }
