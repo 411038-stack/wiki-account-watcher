@@ -1,60 +1,6 @@
 {
-  "last_logid": 17303080,
+  "last_logid": 17303128,
   "recent_events": [
-    {
-      "logid": 17302927,
-      "title": "User:Hellowiikii",
-      "account_name": "Hellowiikii",
-      "timestamp": "2026-12-26T14:41:30Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Hellowiikii"
-    },
-    {
-      "logid": 17302931,
-      "title": "User:ChiuYH",
-      "account_name": "ChiuYH",
-      "timestamp": "2026-12-26T14:42:20Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "ChiuYH"
-    },
-    {
-      "logid": 17302934,
-      "title": "User:XYTLibra1007",
-      "account_name": "XYTLibra1007",
-      "timestamp": "2026-12-26T14:42:43Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "XYTLibra1007"
-    },
-    {
-      "logid": 17302937,
-      "title": "User:Wgj1235",
-      "account_name": "Wgj1235",
-      "timestamp": "2026-12-26T14:44:29Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wgj1235"
-    },
-    {
-      "logid": 17302941,
-      "title": "User:Sunxiaochuan538",
-      "account_name": "Sunxiaochuan538",
-      "timestamp": "2026-12-26T14:47:20Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Sunxiaochuan538"
-    },
-    {
-      "logid": 17302944,
-      "title": "User:单宝园",
-      "account_name": "单宝园",
-      "timestamp": "2026-12-26T14:48:03Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "单宝园"
-    },
     {
       "logid": 17302952,
       "title": "User:Justinyeahhaha",
@@ -234,19 +180,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "穗娅"
+    },
+    {
+      "logid": 17303103,
+      "title": "User:故国三千",
+      "account_name": "故国三千",
+      "timestamp": "2026-12-26T15:57:26Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "故国三千"
+    },
+    {
+      "logid": 17303113,
+      "title": "User:Inki39",
+      "account_name": "Inki39",
+      "timestamp": "2026-12-26T16:02:12Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Inki39"
+    },
+    {
+      "logid": 17303124,
+      "title": "User:晋兰人",
+      "account_name": "晋兰人",
+      "timestamp": "2026-12-26T16:07:18Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "晋兰人"
+    },
+    {
+      "logid": 17303128,
+      "title": "User:邓博仁",
+      "account_name": "邓博仁",
+      "timestamp": "2026-12-26T16:09:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "邓博仁"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T11:09:43.527194+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2026-12-26T11:24:47.890235+00:00",
       "result": "normal",
@@ -417,6 +390,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 26
+    },
+    {
+      "at": "2026-12-26T16:09:44.917209+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 24
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2262,6 +2244,22 @@
     "17303080": {
       "title": "User:穗娅",
       "timestamp": "2026-12-26T15:44:55Z"
+    },
+    "17303103": {
+      "title": "User:故国三千",
+      "timestamp": "2026-12-26T15:57:26Z"
+    },
+    "17303113": {
+      "title": "User:Inki39",
+      "timestamp": "2026-12-26T16:02:12Z"
+    },
+    "17303124": {
+      "title": "User:晋兰人",
+      "timestamp": "2026-12-26T16:07:18Z"
+    },
+    "17303128": {
+      "title": "User:邓博仁",
+      "timestamp": "2026-12-26T16:09:13Z"
     }
   }
 }
