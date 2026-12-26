@@ -1,33 +1,6 @@
 {
-  "last_logid": 17301960,
+  "last_logid": 17302034,
   "recent_events": [
-    {
-      "logid": 17301796,
-      "title": "User:Mj www",
-      "account_name": "Mj www",
-      "timestamp": "2026-12-26T07:34:51Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Mj www"
-    },
-    {
-      "logid": 17301806,
-      "title": "User:Wei Froian",
-      "account_name": "Wei Froian",
-      "timestamp": "2026-12-26T07:40:21Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wei Froian"
-    },
-    {
-      "logid": 17301833,
-      "title": "User:Make666",
-      "account_name": "Make666",
-      "timestamp": "2026-12-26T07:49:21Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Make666"
-    },
     {
       "logid": 17301847,
       "title": "User:Max.tw128",
@@ -81,19 +54,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Wiwsjjs"
+    },
+    {
+      "logid": 17301999,
+      "title": "User:丘斯文",
+      "account_name": "丘斯文",
+      "timestamp": "2026-12-26T08:57:32Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "丘斯文"
+    },
+    {
+      "logid": 17302001,
+      "title": "User:叶利",
+      "account_name": "叶利",
+      "timestamp": "2026-12-26T08:57:39Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "叶利"
+    },
+    {
+      "logid": 17302003,
+      "title": "User:Rggdnt",
+      "account_name": "Rggdnt",
+      "timestamp": "2026-12-26T08:58:08Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Rggdnt"
+    },
+    {
+      "logid": 17302005,
+      "title": "User:Bolt1573",
+      "account_name": "Bolt1573",
+      "timestamp": "2026-12-26T08:58:15Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Bolt1573"
+    },
+    {
+      "logid": 17302034,
+      "title": "User:Voteyesornot",
+      "account_name": "Voteyesornot",
+      "timestamp": "2026-12-26T09:07:39Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Voteyesornot"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T04:09:44.927727+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-26T04:24:43.862301+00:00",
       "result": "normal",
@@ -264,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-26T09:09:46.799507+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1665,6 +1683,26 @@
     "17301960": {
       "title": "User:Wiwsjjs",
       "timestamp": "2026-12-26T08:39:27Z"
+    },
+    "17301999": {
+      "title": "User:丘斯文",
+      "timestamp": "2026-12-26T08:57:32Z"
+    },
+    "17302001": {
+      "title": "User:叶利",
+      "timestamp": "2026-12-26T08:57:39Z"
+    },
+    "17302003": {
+      "title": "User:Rggdnt",
+      "timestamp": "2026-12-26T08:58:08Z"
+    },
+    "17302005": {
+      "title": "User:Bolt1573",
+      "timestamp": "2026-12-26T08:58:15Z"
+    },
+    "17302034": {
+      "title": "User:Voteyesornot",
+      "timestamp": "2026-12-26T09:07:39Z"
     }
   }
 }
