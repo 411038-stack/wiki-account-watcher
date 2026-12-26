@@ -1,33 +1,6 @@
 {
-  "last_logid": 17301847,
+  "last_logid": 17301873,
   "recent_events": [
-    {
-      "logid": 17301681,
-      "title": "User:Dryvfhfhcfjv",
-      "account_name": "Dryvfhfhcfjv",
-      "timestamp": "2026-12-26T06:43:01Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Dryvfhfhcfjv"
-    },
-    {
-      "logid": 17301684,
-      "title": "User:Owenlu888",
-      "account_name": "Owenlu888",
-      "timestamp": "2026-12-26T06:44:51Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Owenlu888"
-    },
-    {
-      "logid": 17301693,
-      "title": "User:用户0479",
-      "account_name": "用户0479",
-      "timestamp": "2026-12-26T06:49:40Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "用户0479"
-    },
     {
       "logid": 17301700,
       "title": "User:Aleph32768",
@@ -108,19 +81,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Max.tw128"
+    },
+    {
+      "logid": 17301855,
+      "title": "User:Niuge2679",
+      "account_name": "Niuge2679",
+      "timestamp": "2026-12-26T07:58:32Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Niuge2679"
+    },
+    {
+      "logid": 17301871,
+      "title": "User:Azothaqua",
+      "account_name": "Azothaqua",
+      "timestamp": "2026-12-26T08:04:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Azothaqua"
+    },
+    {
+      "logid": 17301873,
+      "title": "User:Eugene201426",
+      "account_name": "Eugene201426",
+      "timestamp": "2026-12-26T08:05:33Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Eugene201426"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T03:09:48.114614+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-26T03:24:44.082622+00:00",
       "result": "normal",
@@ -285,6 +276,15 @@
     },
     {
       "at": "2026-12-26T07:54:44.753091+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
+    },
+    {
+      "at": "2026-12-26T08:09:45.606897+00:00",
       "result": "normal",
       "new_events": 3,
       "eligible_events": 3,
@@ -1672,6 +1672,18 @@
     "17301847": {
       "title": "User:Max.tw128",
       "timestamp": "2026-12-26T07:53:25Z"
+    },
+    "17301855": {
+      "title": "User:Niuge2679",
+      "timestamp": "2026-12-26T07:58:32Z"
+    },
+    "17301871": {
+      "title": "User:Azothaqua",
+      "timestamp": "2026-12-26T08:04:53Z"
+    },
+    "17301873": {
+      "title": "User:Eugene201426",
+      "timestamp": "2026-12-26T08:05:33Z"
     }
   }
 }
