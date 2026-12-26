@@ -1,33 +1,6 @@
 {
-  "last_logid": 17302827,
+  "last_logid": 17302842,
   "recent_events": [
-    {
-      "logid": 17302633,
-      "title": "User:Razgriz931206",
-      "account_name": "Razgriz931206",
-      "timestamp": "2026-12-26T12:37:43Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Razgriz931206"
-    },
-    {
-      "logid": 17302658,
-      "title": "User:Yves.YuYang",
-      "account_name": "Yves.YuYang",
-      "timestamp": "2026-12-26T12:46:09Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yves.YuYang"
-    },
-    {
-      "logid": 17302664,
-      "title": "User:华女士",
-      "account_name": "华女士",
-      "timestamp": "2026-12-26T12:49:00Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "华女士"
-    },
     {
       "logid": 17302681,
       "title": "User:Longzuluguo",
@@ -180,19 +153,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "刘备字玄德"
+    },
+    {
+      "logid": 17302830,
+      "title": "User:Btg626",
+      "account_name": "Btg626",
+      "timestamp": "2026-12-26T13:56:06Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Btg626"
+    },
+    {
+      "logid": 17302832,
+      "title": "User:Swhuatugo",
+      "account_name": "Swhuatugo",
+      "timestamp": "2026-12-26T13:57:19Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Swhuatugo"
+    },
+    {
+      "logid": 17302837,
+      "title": "User:Weixianni",
+      "account_name": "Weixianni",
+      "timestamp": "2026-12-26T14:02:21Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Weixianni"
+    },
+    {
+      "logid": 17302842,
+      "title": "User:鎣余",
+      "account_name": "鎣余",
+      "timestamp": "2026-12-26T14:04:06Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "鎣余"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T09:09:46.799507+00:00",
-      "result": "normal",
-      "new_events": 5,
-      "eligible_events": 5,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-26T09:24:44.914558+00:00",
       "result": "normal",
@@ -363,6 +363,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 20
+    },
+    {
+      "at": "2026-12-26T14:09:45.627614+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 21
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2044,6 +2053,22 @@
     "17302827": {
       "title": "User:刘备字玄德",
       "timestamp": "2026-12-26T13:54:22Z"
+    },
+    "17302830": {
+      "title": "User:Btg626",
+      "timestamp": "2026-12-26T13:56:06Z"
+    },
+    "17302832": {
+      "title": "User:Swhuatugo",
+      "timestamp": "2026-12-26T13:57:19Z"
+    },
+    "17302837": {
+      "title": "User:Weixianni",
+      "timestamp": "2026-12-26T14:02:21Z"
+    },
+    "17302842": {
+      "title": "User:鎣余",
+      "timestamp": "2026-12-26T14:04:06Z"
     }
   }
 }
