@@ -43,8 +43,8 @@ MAX_ALERTS = max(1, int(os.getenv("WIKI_MAX_ALERTS", "100")))
 MAX_RUN_HISTORY = max(1, int(os.getenv("WIKI_MAX_RUN_HISTORY", "20")))
 STATE_FILE = Path(os.getenv("WIKI_STATE_FILE", "data/state.json"))
 
-POST_ENABLED = os.getenv("WIKI_POST_ENABLED", "0") == "1"
-BOT_APPROVED = os.getenv("WIKI_BOT_APPROVED", "0") == "1"
+POST_ENABLED = os.getenv("WIKI_POST_ENABLED", "1") == "1"
+BOT_APPROVED = os.getenv("WIKI_BOT_APPROVED", "1") == "1"
 BOT_USERNAME = os.getenv("WIKI_BOT_USERNAME", "").strip()
 BOT_PASSWORD = os.getenv("WIKI_BOT_PASSWORD", "")
 BOT_NAME = os.getenv(
