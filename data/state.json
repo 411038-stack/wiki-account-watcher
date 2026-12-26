@@ -1,33 +1,6 @@
 {
-  "last_logid": 17302502,
+  "last_logid": 17302600,
   "recent_events": [
-    {
-      "logid": 17302390,
-      "title": "User:Yep 0811",
-      "account_name": "Yep 0811",
-      "timestamp": "2026-12-26T10:58:21Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yep 0811"
-    },
-    {
-      "logid": 17302393,
-      "title": "User:XTravelleryOWO",
-      "account_name": "XTravelleryOWO",
-      "timestamp": "2026-12-26T11:00:08Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "XTravelleryOWO"
-    },
-    {
-      "logid": 17302398,
-      "title": "User:Juno3000",
-      "account_name": "Juno3000",
-      "timestamp": "2026-12-26T11:02:49Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Juno3000"
-    },
     {
       "logid": 17302408,
       "title": "User:Cheewel",
@@ -135,19 +108,73 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "五台山人"
+    },
+    {
+      "logid": 17302536,
+      "title": "User:Lan1419080",
+      "account_name": "Lan1419080",
+      "timestamp": "2026-12-26T12:09:52Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Lan1419080"
+    },
+    {
+      "logid": 17302538,
+      "title": "User:Ehuroya",
+      "account_name": "Ehuroya",
+      "timestamp": "2026-12-26T12:10:17Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ehuroya"
+    },
+    {
+      "logid": 17302552,
+      "title": "User:Mike00130",
+      "account_name": "Mike00130",
+      "timestamp": "2026-12-26T12:11:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Mike00130"
+    },
+    {
+      "logid": 17302558,
+      "title": "User:Yzxb67",
+      "account_name": "Yzxb67",
+      "timestamp": "2026-12-26T12:13:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yzxb67"
+    },
+    {
+      "logid": 17302572,
+      "title": "User:Nero6407",
+      "account_name": "Nero6407",
+      "timestamp": "2026-12-26T12:19:14Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Nero6407"
+    },
+    {
+      "logid": 17302589,
+      "title": "User:Oranje65",
+      "account_name": "Oranje65",
+      "timestamp": "2026-12-26T12:22:23Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Oranje65"
+    },
+    {
+      "logid": 17302600,
+      "title": "User:DipsyLI",
+      "account_name": "DipsyLI",
+      "timestamp": "2026-12-26T12:24:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "DipsyLI"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T07:24:43.402777+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-26T07:39:48.094789+00:00",
       "result": "normal",
@@ -318,6 +345,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 15
+    },
+    {
+      "at": "2026-12-26T12:24:46.763416+00:00",
+      "result": "normal",
+      "new_events": 7,
+      "eligible_events": 7,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 19
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1887,6 +1923,34 @@
     "17302502": {
       "title": "User:五台山人",
       "timestamp": "2026-12-26T12:01:34Z"
+    },
+    "17302536": {
+      "title": "User:Lan1419080",
+      "timestamp": "2026-12-26T12:09:52Z"
+    },
+    "17302538": {
+      "title": "User:Ehuroya",
+      "timestamp": "2026-12-26T12:10:17Z"
+    },
+    "17302552": {
+      "title": "User:Mike00130",
+      "timestamp": "2026-12-26T12:11:53Z"
+    },
+    "17302558": {
+      "title": "User:Yzxb67",
+      "timestamp": "2026-12-26T12:13:42Z"
+    },
+    "17302572": {
+      "title": "User:Nero6407",
+      "timestamp": "2026-12-26T12:19:14Z"
+    },
+    "17302589": {
+      "title": "User:Oranje65",
+      "timestamp": "2026-12-26T12:22:23Z"
+    },
+    "17302600": {
+      "title": "User:DipsyLI",
+      "timestamp": "2026-12-26T12:24:22Z"
     }
   }
 }
