@@ -1,24 +1,6 @@
 {
-  "last_logid": 17302056,
+  "last_logid": 17302095,
   "recent_events": [
-    {
-      "logid": 17301871,
-      "title": "User:Azothaqua",
-      "account_name": "Azothaqua",
-      "timestamp": "2026-12-26T08:04:53Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Azothaqua"
-    },
-    {
-      "logid": 17301873,
-      "title": "User:Eugene201426",
-      "account_name": "Eugene201426",
-      "timestamp": "2026-12-26T08:05:33Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Eugene201426"
-    },
     {
       "logid": 17301922,
       "title": "User:Wong seng wye",
@@ -126,19 +108,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "HuaHua16"
+    },
+    {
+      "logid": 17302083,
+      "title": "User:Hgsshh",
+      "account_name": "Hgsshh",
+      "timestamp": "2026-12-26T09:27:49Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Hgsshh"
+    },
+    {
+      "logid": 17302086,
+      "title": "User:PEPER-BAI",
+      "account_name": "PEPER-BAI",
+      "timestamp": "2026-12-26T09:28:32Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "PEPER-BAI"
+    },
+    {
+      "logid": 17302088,
+      "title": "User:Fhng",
+      "account_name": "Fhng",
+      "timestamp": "2026-12-26T09:28:56Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Fhng"
+    },
+    {
+      "logid": 17302095,
+      "title": "User:我野",
+      "account_name": "我野",
+      "timestamp": "2026-12-26T09:32:28Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "我野"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T04:39:45.897936+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-26T04:54:58.320527+00:00",
       "result": "normal",
@@ -309,6 +318,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 14
+    },
+    {
+      "at": "2026-12-26T09:39:54.000590+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 16
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1750,6 +1768,22 @@
     "17302056": {
       "title": "User:HuaHua16",
       "timestamp": "2026-12-26T09:17:32Z"
+    },
+    "17302083": {
+      "title": "User:Hgsshh",
+      "timestamp": "2026-12-26T09:27:49Z"
+    },
+    "17302086": {
+      "title": "User:PEPER-BAI",
+      "timestamp": "2026-12-26T09:28:32Z"
+    },
+    "17302088": {
+      "title": "User:Fhng",
+      "timestamp": "2026-12-26T09:28:56Z"
+    },
+    "17302095": {
+      "title": "User:我野",
+      "timestamp": "2026-12-26T09:32:28Z"
     }
   }
 }
