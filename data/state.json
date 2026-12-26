@@ -1,15 +1,6 @@
 {
-  "last_logid": 17303648,
+  "last_logid": 17303679,
   "recent_events": [
-    {
-      "logid": 17303608,
-      "title": "User:Dongtomand",
-      "account_name": "Dongtomand",
-      "timestamp": "2026-12-26T20:03:11Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Dongtomand"
-    },
     {
       "logid": 17303617,
       "title": "User:Saozhu995",
@@ -54,19 +45,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "AmorFati9966"
+    },
+    {
+      "logid": 17303679,
+      "title": "User:Afafafjjd91",
+      "account_name": "Afafafjjd91",
+      "timestamp": "2026-12-26T21:23:38Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Afafafjjd91"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T16:24:45.029898+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 21
-    },
     {
       "at": "2026-12-26T16:39:43.187136+00:00",
       "result": "normal",
@@ -234,6 +225,15 @@
       "result": "normal",
       "new_events": 0,
       "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 6
+    },
+    {
+      "at": "2026-12-26T21:24:46.441893+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 6
@@ -2226,6 +2226,10 @@
     "17303648": {
       "title": "User:AmorFati9966",
       "timestamp": "2026-12-26T20:49:51Z"
+    },
+    "17303679": {
+      "title": "User:Afafafjjd91",
+      "timestamp": "2026-12-26T21:23:38Z"
     }
   }
 }
