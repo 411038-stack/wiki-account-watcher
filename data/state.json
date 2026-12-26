@@ -1,33 +1,6 @@
 {
-  "last_logid": 17301873,
+  "last_logid": 17301960,
   "recent_events": [
-    {
-      "logid": 17301752,
-      "title": "User:ARKZEROONE1213",
-      "account_name": "ARKZEROONE1213",
-      "timestamp": "2026-12-26T07:11:35Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "ARKZEROONE1213"
-    },
-    {
-      "logid": 17301760,
-      "title": "User:Re cybele2019",
-      "account_name": "Re cybele2019",
-      "timestamp": "2026-12-26T07:15:00Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Re cybele2019"
-    },
-    {
-      "logid": 17301762,
-      "title": "User:Dashi666666",
-      "account_name": "Dashi666666",
-      "timestamp": "2026-12-26T07:15:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Dashi666666"
-    },
     {
       "logid": 17301796,
       "title": "User:Mj www",
@@ -90,19 +63,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Eugene201426"
+    },
+    {
+      "logid": 17301922,
+      "title": "User:Wong seng wye",
+      "account_name": "Wong seng wye",
+      "timestamp": "2026-12-26T08:30:17Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wong seng wye"
+    },
+    {
+      "logid": 17301960,
+      "title": "User:Wiwsjjs",
+      "account_name": "Wiwsjjs",
+      "timestamp": "2026-12-26T08:39:27Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wiwsjjs"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T03:39:50.354439+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-26T03:54:48.172886+00:00",
       "result": "normal",
@@ -273,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2026-12-26T08:39:42.629300+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1666,6 +1657,14 @@
     "17301873": {
       "title": "User:Eugene201426",
       "timestamp": "2026-12-26T08:05:33Z"
+    },
+    "17301922": {
+      "title": "User:Wong seng wye",
+      "timestamp": "2026-12-26T08:30:17Z"
+    },
+    "17301960": {
+      "title": "User:Wiwsjjs",
+      "timestamp": "2026-12-26T08:39:27Z"
     }
   }
 }
