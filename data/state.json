@@ -1,33 +1,6 @@
 {
-  "last_logid": 17301237,
+  "last_logid": 17301244,
   "recent_events": [
-    {
-      "logid": 17301038,
-      "title": "User:溯雪",
-      "account_name": "溯雪",
-      "timestamp": "2026-12-26T01:50:33Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "溯雪"
-    },
-    {
-      "logid": 17301043,
-      "title": "User:小米曽雪菜",
-      "account_name": "小米曽雪菜",
-      "timestamp": "2026-12-26T01:51:53Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "小米曽雪菜"
-    },
-    {
-      "logid": 17301058,
-      "title": "User:Joycetang0222",
-      "account_name": "Joycetang0222",
-      "timestamp": "2026-12-26T02:00:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Joycetang0222"
-    },
     {
       "logid": 17301097,
       "title": "User:Olona03",
@@ -108,19 +81,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "呂尚軒"
+    },
+    {
+      "logid": 17301241,
+      "title": "User:Dawson Hua",
+      "account_name": "Dawson Hua",
+      "timestamp": "2026-12-26T03:11:29Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Dawson Hua"
+    },
+    {
+      "logid": 17301244,
+      "title": "User:Owne1144",
+      "account_name": "Owne1144",
+      "timestamp": "2026-12-26T03:13:50Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Owne1144"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T22:24:44.525949+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-25T22:39:48.719835+00:00",
       "result": "normal",
@@ -291,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
+    },
+    {
+      "at": "2026-12-26T03:24:44.082622+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1488,6 +1479,14 @@
     "17301237": {
       "title": "User:呂尚軒",
       "timestamp": "2026-12-26T03:07:12Z"
+    },
+    "17301241": {
+      "title": "User:Dawson Hua",
+      "timestamp": "2026-12-26T03:11:29Z"
+    },
+    "17301244": {
+      "title": "User:Owne1144",
+      "timestamp": "2026-12-26T03:13:50Z"
     }
   }
 }
