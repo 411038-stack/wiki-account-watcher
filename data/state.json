@@ -1,24 +1,6 @@
 {
-  "last_logid": 17301523,
+  "last_logid": 17301538,
   "recent_events": [
-    {
-      "logid": 17301338,
-      "title": "User:Bondoy78",
-      "account_name": "Bondoy78",
-      "timestamp": "2026-12-26T04:09:58Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Bondoy78"
-    },
-    {
-      "logid": 17301346,
-      "title": "User:Josoning",
-      "account_name": "Josoning",
-      "timestamp": "2026-12-26T04:14:05Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Josoning"
-    },
     {
       "logid": 17301449,
       "title": "User:Ciake",
@@ -99,19 +81,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Hash swan"
+    },
+    {
+      "logid": 17301528,
+      "title": "User:叶先生001",
+      "account_name": "叶先生001",
+      "timestamp": "2026-12-26T05:25:43Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "叶先生001"
+    },
+    {
+      "logid": 17301538,
+      "title": "User:王副主席",
+      "account_name": "王副主席",
+      "timestamp": "2026-12-26T05:36:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "王副主席"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T00:39:43.977676+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 8
-    },
     {
       "at": "2026-12-26T00:54:42.322275+00:00",
       "result": "normal",
@@ -276,6 +267,15 @@
     },
     {
       "at": "2026-12-26T05:24:47.741034+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
+    },
+    {
+      "at": "2026-12-26T05:39:44.107286+00:00",
       "result": "normal",
       "new_events": 2,
       "eligible_events": 2,
@@ -1551,6 +1551,14 @@
     "17301523": {
       "title": "User:Hash swan",
       "timestamp": "2026-12-26T05:21:53Z"
+    },
+    "17301528": {
+      "title": "User:叶先生001",
+      "timestamp": "2026-12-26T05:25:43Z"
+    },
+    "17301538": {
+      "title": "User:王副主席",
+      "timestamp": "2026-12-26T05:36:13Z"
     }
   }
 }
