@@ -1,15 +1,6 @@
 {
-  "last_logid": 17301453,
+  "last_logid": 17301471,
   "recent_events": [
-    {
-      "logid": 17301279,
-      "title": "User:疏離",
-      "account_name": "疏離",
-      "timestamp": "2026-12-26T03:25:20Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "疏離"
-    },
     {
       "logid": 17301302,
       "title": "User:Carrotknight",
@@ -81,19 +72,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "松風有信"
+    },
+    {
+      "logid": 17301466,
+      "title": "User:641591932a",
+      "account_name": "641591932a",
+      "timestamp": "2026-12-26T04:44:57Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "641591932a"
+    },
+    {
+      "logid": 17301469,
+      "title": "User:Wddjz",
+      "account_name": "Wddjz",
+      "timestamp": "2026-12-26T04:45:59Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wddjz"
+    },
+    {
+      "logid": 17301471,
+      "title": "User:Thir3y",
+      "account_name": "Thir3y",
+      "timestamp": "2026-12-26T04:49:36Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Thir3y"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T23:54:45.287287+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 2
-    },
     {
       "at": "2026-12-26T00:09:45.498403+00:00",
       "result": "normal",
@@ -264,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-26T04:54:58.320527+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1505,6 +1523,18 @@
     "17301453": {
       "title": "User:松風有信",
       "timestamp": "2026-12-26T04:35:59Z"
+    },
+    "17301466": {
+      "title": "User:641591932a",
+      "timestamp": "2026-12-26T04:44:57Z"
+    },
+    "17301469": {
+      "title": "User:Wddjz",
+      "timestamp": "2026-12-26T04:45:59Z"
+    },
+    "17301471": {
+      "title": "User:Thir3y",
+      "timestamp": "2026-12-26T04:49:36Z"
     }
   }
 }
