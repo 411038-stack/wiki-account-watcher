@@ -1,51 +1,6 @@
 {
-  "last_logid": 17302761,
+  "last_logid": 17302782,
   "recent_events": [
-    {
-      "logid": 17302536,
-      "title": "User:Lan1419080",
-      "account_name": "Lan1419080",
-      "timestamp": "2026-12-26T12:09:52Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Lan1419080"
-    },
-    {
-      "logid": 17302538,
-      "title": "User:Ehuroya",
-      "account_name": "Ehuroya",
-      "timestamp": "2026-12-26T12:10:17Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ehuroya"
-    },
-    {
-      "logid": 17302552,
-      "title": "User:Mike00130",
-      "account_name": "Mike00130",
-      "timestamp": "2026-12-26T12:11:53Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Mike00130"
-    },
-    {
-      "logid": 17302558,
-      "title": "User:Yzxb67",
-      "account_name": "Yzxb67",
-      "timestamp": "2026-12-26T12:13:42Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yzxb67"
-    },
-    {
-      "logid": 17302572,
-      "title": "User:Nero6407",
-      "account_name": "Nero6407",
-      "timestamp": "2026-12-26T12:19:14Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Nero6407"
-    },
     {
       "logid": 17302589,
       "title": "User:Oranje65",
@@ -180,19 +135,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "I love AN 94"
+    },
+    {
+      "logid": 17302771,
+      "title": "User:Koanoko",
+      "account_name": "Koanoko",
+      "timestamp": "2026-12-26T13:31:01Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Koanoko"
+    },
+    {
+      "logid": 17302777,
+      "title": "User:強納森何",
+      "account_name": "強納森何",
+      "timestamp": "2026-12-26T13:32:32Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "強納森何"
+    },
+    {
+      "logid": 17302782,
+      "title": "User:Winston2005",
+      "account_name": "Winston2005",
+      "timestamp": "2026-12-26T13:35:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Winston2005"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T08:39:42.629300+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-26T08:54:46.224084+00:00",
       "result": "normal",
@@ -363,6 +336,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 20
+    },
+    {
+      "at": "2026-12-26T13:39:51.391795+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 18
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2012,6 +1994,18 @@
     "17302761": {
       "title": "User:I love AN 94",
       "timestamp": "2026-12-26T13:22:52Z"
+    },
+    "17302771": {
+      "title": "User:Koanoko",
+      "timestamp": "2026-12-26T13:31:01Z"
+    },
+    "17302777": {
+      "title": "User:強納森何",
+      "timestamp": "2026-12-26T13:32:32Z"
+    },
+    "17302782": {
+      "title": "User:Winston2005",
+      "timestamp": "2026-12-26T13:35:42Z"
     }
   }
 }
