@@ -1,24 +1,6 @@
 {
-  "last_logid": 17302034,
+  "last_logid": 17302056,
   "recent_events": [
-    {
-      "logid": 17301847,
-      "title": "User:Max.tw128",
-      "account_name": "Max.tw128",
-      "timestamp": "2026-12-26T07:53:25Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Max.tw128"
-    },
-    {
-      "logid": 17301855,
-      "title": "User:Niuge2679",
-      "account_name": "Niuge2679",
-      "timestamp": "2026-12-26T07:58:32Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Niuge2679"
-    },
     {
       "logid": 17301871,
       "title": "User:Azothaqua",
@@ -99,19 +81,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Voteyesornot"
+    },
+    {
+      "logid": 17302045,
+      "title": "User:Renamed user 9827ff2248e6849e6c33735a31cddb2d",
+      "account_name": "Renamed user 9827ff2248e6849e6c33735a31cddb2d",
+      "timestamp": "2026-12-26T09:15:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Renamed user 9827ff2248e6849e6c33735a31cddb2d"
+    },
+    {
+      "logid": 17302050,
+      "title": "User:SYW06",
+      "account_name": "SYW06",
+      "timestamp": "2026-12-26T09:16:05Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "SYW06"
+    },
+    {
+      "logid": 17302052,
+      "title": "User:Johnnyfanpl",
+      "account_name": "Johnnyfanpl",
+      "timestamp": "2026-12-26T09:16:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Johnnyfanpl"
+    },
+    {
+      "logid": 17302054,
+      "title": "User:LovR0221",
+      "account_name": "LovR0221",
+      "timestamp": "2026-12-26T09:17:05Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "LovR0221"
+    },
+    {
+      "logid": 17302056,
+      "title": "User:HuaHua16",
+      "account_name": "HuaHua16",
+      "timestamp": "2026-12-26T09:17:32Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "HuaHua16"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T04:24:43.862301+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 10
-    },
     {
       "at": "2026-12-26T04:39:45.897936+00:00",
       "result": "normal",
@@ -282,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-26T09:24:44.914558+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1703,6 +1730,26 @@
     "17302034": {
       "title": "User:Voteyesornot",
       "timestamp": "2026-12-26T09:07:39Z"
+    },
+    "17302045": {
+      "title": "User:Renamed user 9827ff2248e6849e6c33735a31cddb2d",
+      "timestamp": "2026-12-26T09:15:13Z"
+    },
+    "17302050": {
+      "title": "User:SYW06",
+      "timestamp": "2026-12-26T09:16:05Z"
+    },
+    "17302052": {
+      "title": "User:Johnnyfanpl",
+      "timestamp": "2026-12-26T09:16:42Z"
+    },
+    "17302054": {
+      "title": "User:LovR0221",
+      "timestamp": "2026-12-26T09:17:05Z"
+    },
+    "17302056": {
+      "title": "User:HuaHua16",
+      "timestamp": "2026-12-26T09:17:32Z"
     }
   }
 }
