@@ -1,24 +1,6 @@
 {
-  "last_logid": 17301762,
+  "last_logid": 17301796,
   "recent_events": [
-    {
-      "logid": 17301589,
-      "title": "User:Qhljhlj",
-      "account_name": "Qhljhlj",
-      "timestamp": "2026-12-26T06:07:05Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Qhljhlj"
-    },
-    {
-      "logid": 17301608,
-      "title": "User:我不会退缩",
-      "account_name": "我不会退缩",
-      "timestamp": "2026-12-26T06:16:27Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "我不会退缩"
-    },
     {
       "logid": 17301642,
       "title": "User:快乐的小豆豆",
@@ -126,19 +108,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Dashi666666"
+    },
+    {
+      "logid": 17301796,
+      "title": "User:Mj www",
+      "account_name": "Mj www",
+      "timestamp": "2026-12-26T07:34:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Mj www"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T02:39:43.561444+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-26T02:54:46.665824+00:00",
       "result": "normal",
@@ -309,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 14
+    },
+    {
+      "at": "2026-12-26T07:39:48.094789+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1674,6 +1665,10 @@
     "17301762": {
       "title": "User:Dashi666666",
       "timestamp": "2026-12-26T07:15:06Z"
+    },
+    "17301796": {
+      "title": "User:Mj www",
+      "timestamp": "2026-12-26T07:34:51Z"
     }
   }
 }
