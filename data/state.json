@@ -1,33 +1,6 @@
 {
-  "last_logid": 17302952,
+  "last_logid": 17302988,
   "recent_events": [
-    {
-      "logid": 17302782,
-      "title": "User:Winston2005",
-      "account_name": "Winston2005",
-      "timestamp": "2026-12-26T13:35:42Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Winston2005"
-    },
-    {
-      "logid": 17302805,
-      "title": "User:Fghhhhhffd",
-      "account_name": "Fghhhhhffd",
-      "timestamp": "2026-12-26T13:43:24Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Fghhhhhffd"
-    },
-    {
-      "logid": 17302816,
-      "title": "User:阮瑋祥",
-      "account_name": "阮瑋祥",
-      "timestamp": "2026-12-26T13:48:59Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "阮瑋祥"
-    },
     {
       "logid": 17302818,
       "title": "User:Samanthazhang0121tsutsu",
@@ -252,19 +225,73 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Justinyeahhaha"
+    },
+    {
+      "logid": 17302966,
+      "title": "User:Jay Hong99",
+      "account_name": "Jay Hong99",
+      "timestamp": "2026-12-26T15:00:18Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jay Hong99"
+    },
+    {
+      "logid": 17302968,
+      "title": "User:Ixiangl291",
+      "account_name": "Ixiangl291",
+      "timestamp": "2026-12-26T15:00:58Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ixiangl291"
+    },
+    {
+      "logid": 17302970,
+      "title": "User:BearAndHarry",
+      "account_name": "BearAndHarry",
+      "timestamp": "2026-12-26T15:01:12Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "BearAndHarry"
+    },
+    {
+      "logid": 17302977,
+      "title": "User:Wyc17751241924",
+      "account_name": "Wyc17751241924",
+      "timestamp": "2026-12-26T15:02:19Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wyc17751241924"
+    },
+    {
+      "logid": 17302984,
+      "title": "User:Elaine Chi729",
+      "account_name": "Elaine Chi729",
+      "timestamp": "2026-12-26T15:07:03Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Elaine Chi729"
+    },
+    {
+      "logid": 17302986,
+      "title": "User:CL99123",
+      "account_name": "CL99123",
+      "timestamp": "2026-12-26T15:08:19Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "CL99123"
+    },
+    {
+      "logid": 17302988,
+      "title": "User:Kyovouo",
+      "account_name": "Kyovouo",
+      "timestamp": "2026-12-26T15:08:43Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Kyovouo"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T10:10:03.984989+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 20
-    },
     {
       "at": "2026-12-26T10:24:45.980418+00:00",
       "result": "normal",
@@ -435,6 +462,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 28
+    },
+    {
+      "at": "2026-12-26T15:09:48.372818+00:00",
+      "result": "normal",
+      "new_events": 7,
+      "eligible_events": 7,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 32
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2204,6 +2240,34 @@
     "17302952": {
       "title": "User:Justinyeahhaha",
       "timestamp": "2026-12-26T14:52:23Z"
+    },
+    "17302966": {
+      "title": "User:Jay Hong99",
+      "timestamp": "2026-12-26T15:00:18Z"
+    },
+    "17302968": {
+      "title": "User:Ixiangl291",
+      "timestamp": "2026-12-26T15:00:58Z"
+    },
+    "17302970": {
+      "title": "User:BearAndHarry",
+      "timestamp": "2026-12-26T15:01:12Z"
+    },
+    "17302977": {
+      "title": "User:Wyc17751241924",
+      "timestamp": "2026-12-26T15:02:19Z"
+    },
+    "17302984": {
+      "title": "User:Elaine Chi729",
+      "timestamp": "2026-12-26T15:07:03Z"
+    },
+    "17302986": {
+      "title": "User:CL99123",
+      "timestamp": "2026-12-26T15:08:19Z"
+    },
+    "17302988": {
+      "title": "User:Kyovouo",
+      "timestamp": "2026-12-26T15:08:43Z"
     }
   }
 }
