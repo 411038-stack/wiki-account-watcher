@@ -1,24 +1,6 @@
 {
-  "last_logid": 17301495,
+  "last_logid": 17301523,
   "recent_events": [
-    {
-      "logid": 17301332,
-      "title": "User:Asfryy",
-      "account_name": "Asfryy",
-      "timestamp": "2026-12-26T04:03:57Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Asfryy"
-    },
-    {
-      "logid": 17301335,
-      "title": "User:Spbird1015",
-      "account_name": "Spbird1015",
-      "timestamp": "2026-12-26T04:04:15Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Spbird1015"
-    },
     {
       "logid": 17301338,
       "title": "User:Bondoy78",
@@ -99,19 +81,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Vellwang"
+    },
+    {
+      "logid": 17301510,
+      "title": "User:Jack0728",
+      "account_name": "Jack0728",
+      "timestamp": "2026-12-26T05:16:07Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jack0728"
+    },
+    {
+      "logid": 17301523,
+      "title": "User:Hash swan",
+      "account_name": "Hash swan",
+      "timestamp": "2026-12-26T05:21:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Hash swan"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T00:24:44.696147+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-26T00:39:43.977676+00:00",
       "result": "normal",
@@ -276,6 +267,15 @@
     },
     {
       "at": "2026-12-26T05:09:43.948808+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
+    },
+    {
+      "at": "2026-12-26T05:24:47.741034+00:00",
       "result": "normal",
       "new_events": 2,
       "eligible_events": 2,
@@ -1543,6 +1543,14 @@
     "17301495": {
       "title": "User:Vellwang",
       "timestamp": "2026-12-26T05:07:47Z"
+    },
+    "17301510": {
+      "title": "User:Jack0728",
+      "timestamp": "2026-12-26T05:16:07Z"
+    },
+    "17301523": {
+      "title": "User:Hash swan",
+      "timestamp": "2026-12-26T05:21:53Z"
     }
   }
 }
