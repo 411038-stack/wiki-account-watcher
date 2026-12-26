@@ -2,15 +2,6 @@
   "last_logid": 17301058,
   "recent_events": [
     {
-      "logid": 17300960,
-      "title": "User:Andy1517",
-      "account_name": "Andy1517",
-      "timestamp": "2026-12-26T00:55:10Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Andy1517"
-    },
-    {
       "logid": 17300967,
       "title": "User:Kz712300369",
       "account_name": "Kz712300369",
@@ -76,15 +67,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T21:24:46.939223+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 8
-    },
     {
       "at": "2026-12-25T21:39:47.140257+00:00",
       "result": "normal",
@@ -255,6 +237,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 8
+    },
+    {
+      "at": "2026-12-26T02:24:44.816011+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 7
     }
   ],
   "legacy_v20_sent_alerts": {
