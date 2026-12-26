@@ -41,15 +41,6 @@
   "alerts": {},
   "run_history": [
     {
-      "at": "2026-12-26T18:54:49.282320+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 8
-    },
-    {
       "at": "2026-12-26T19:09:47.978890+00:00",
       "result": "normal",
       "new_events": 2,
@@ -216,6 +207,15 @@
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 4
+    },
+    {
+      "at": "2026-12-26T23:54:44.782875+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 4
