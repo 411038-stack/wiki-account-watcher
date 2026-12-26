@@ -1,42 +1,6 @@
 {
-  "last_logid": 17302442,
+  "last_logid": 17302483,
   "recent_events": [
-    {
-      "logid": 17302221,
-      "title": "User:Kxloveyou",
-      "account_name": "Kxloveyou",
-      "timestamp": "2026-12-26T10:20:16Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Kxloveyou"
-    },
-    {
-      "logid": 17302236,
-      "title": "User:Hiihyw",
-      "account_name": "Hiihyw",
-      "timestamp": "2026-12-26T10:25:54Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Hiihyw"
-    },
-    {
-      "logid": 17302238,
-      "title": "User:大狗嚼",
-      "account_name": "大狗嚼",
-      "timestamp": "2026-12-26T10:26:23Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "大狗嚼"
-    },
-    {
-      "logid": 17302242,
-      "title": "User:杨书伦",
-      "account_name": "杨书伦",
-      "timestamp": "2026-12-26T10:29:29Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "杨书伦"
-    },
     {
       "logid": 17302251,
       "title": "User:Liyichen0904855",
@@ -135,19 +99,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "紅色的茶"
+    },
+    {
+      "logid": 17302468,
+      "title": "User:殇春",
+      "account_name": "殇春",
+      "timestamp": "2026-12-26T11:47:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "殇春"
+    },
+    {
+      "logid": 17302481,
+      "title": "User:Zhangguilong",
+      "account_name": "Zhangguilong",
+      "timestamp": "2026-12-26T11:52:38Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zhangguilong"
+    },
+    {
+      "logid": 17302483,
+      "title": "User:Tp65p",
+      "account_name": "Tp65p",
+      "timestamp": "2026-12-26T11:53:27Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Tp65p"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T06:54:44.944810+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 19
-    },
     {
       "at": "2026-12-26T07:09:46.218346+00:00",
       "result": "normal",
@@ -318,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 15
+    },
+    {
+      "at": "2026-12-26T11:54:47.356637+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1863,6 +1854,18 @@
     "17302442": {
       "title": "User:紅色的茶",
       "timestamp": "2026-12-26T11:25:00Z"
+    },
+    "17302468": {
+      "title": "User:殇春",
+      "timestamp": "2026-12-26T11:47:42Z"
+    },
+    "17302481": {
+      "title": "User:Zhangguilong",
+      "timestamp": "2026-12-26T11:52:38Z"
+    },
+    "17302483": {
+      "title": "User:Tp65p",
+      "timestamp": "2026-12-26T11:53:27Z"
     }
   }
 }
