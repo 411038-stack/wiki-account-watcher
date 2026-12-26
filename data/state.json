@@ -1,51 +1,6 @@
 {
-  "last_logid": 17303349,
+  "last_logid": 17303402,
   "recent_events": [
-    {
-      "logid": 17303197,
-      "title": "User:Nio 1224",
-      "account_name": "Nio 1224",
-      "timestamp": "2026-12-26T16:37:15Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Nio 1224"
-    },
-    {
-      "logid": 17303202,
-      "title": "User:Qingyixuan",
-      "account_name": "Qingyixuan",
-      "timestamp": "2026-12-26T16:40:55Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Qingyixuan"
-    },
-    {
-      "logid": 17303214,
-      "title": "User:Micschau",
-      "account_name": "Micschau",
-      "timestamp": "2026-12-26T16:45:39Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Micschau"
-    },
-    {
-      "logid": 17303218,
-      "title": "User:AA 09340259102",
-      "account_name": "AA 09340259102",
-      "timestamp": "2026-12-26T16:47:48Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "AA 09340259102"
-    },
-    {
-      "logid": 17303220,
-      "title": "User:QGZGM",
-      "account_name": "QGZGM",
-      "timestamp": "2026-12-26T16:48:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "QGZGM"
-    },
     {
       "logid": 17303277,
       "title": "User:Kkjjnj",
@@ -117,19 +72,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "阴散人"
+    },
+    {
+      "logid": 17303378,
+      "title": "User:王西早",
+      "account_name": "王西早",
+      "timestamp": "2026-12-26T17:55:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "王西早"
+    },
+    {
+      "logid": 17303381,
+      "title": "User:Wanomi",
+      "account_name": "Wanomi",
+      "timestamp": "2026-12-26T17:57:06Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wanomi"
+    },
+    {
+      "logid": 17303384,
+      "title": "User:Tiantiandehai",
+      "account_name": "Tiantiandehai",
+      "timestamp": "2026-12-26T17:57:32Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Tiantiandehai"
+    },
+    {
+      "logid": 17303391,
+      "title": "User:秃头叶醇",
+      "account_name": "秃头叶醇",
+      "timestamp": "2026-12-26T18:02:04Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "秃头叶醇"
+    },
+    {
+      "logid": 17303402,
+      "title": "User:Rio2351",
+      "account_name": "Rio2351",
+      "timestamp": "2026-12-26T18:06:14Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Rio2351"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T13:09:50.056111+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 20
-    },
     {
       "at": "2026-12-26T13:24:43.913924+00:00",
       "result": "normal",
@@ -297,6 +288,15 @@
       "result": "normal",
       "new_events": 0,
       "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
+    },
+    {
+      "at": "2026-12-26T18:09:44.982974+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
@@ -2229,6 +2229,26 @@
     "17303349": {
       "title": "User:阴散人",
       "timestamp": "2026-12-26T17:37:22Z"
+    },
+    "17303378": {
+      "title": "User:王西早",
+      "timestamp": "2026-12-26T17:55:51Z"
+    },
+    "17303381": {
+      "title": "User:Wanomi",
+      "timestamp": "2026-12-26T17:57:06Z"
+    },
+    "17303384": {
+      "title": "User:Tiantiandehai",
+      "timestamp": "2026-12-26T17:57:32Z"
+    },
+    "17303391": {
+      "title": "User:秃头叶醇",
+      "timestamp": "2026-12-26T18:02:04Z"
+    },
+    "17303402": {
+      "title": "User:Rio2351",
+      "timestamp": "2026-12-26T18:06:14Z"
     }
   }
 }
