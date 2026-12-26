@@ -1,15 +1,6 @@
 {
-  "last_logid": 17301151,
+  "last_logid": 17301192,
   "recent_events": [
-    {
-      "logid": 17301003,
-      "title": "User:XJaywalk",
-      "account_name": "XJaywalk",
-      "timestamp": "2026-12-26T01:33:02Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "XJaywalk"
-    },
     {
       "logid": 17301013,
       "title": "User:王習同志",
@@ -81,19 +72,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Rarat dddf"
+    },
+    {
+      "logid": 17301187,
+      "title": "User:Zyj419999",
+      "account_name": "Zyj419999",
+      "timestamp": "2026-12-26T02:43:48Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zyj419999"
+    },
+    {
+      "logid": 17301189,
+      "title": "User:Jasonxyz998877",
+      "account_name": "Jasonxyz998877",
+      "timestamp": "2026-12-26T02:44:05Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jasonxyz998877"
+    },
+    {
+      "logid": 17301192,
+      "title": "User:Mylordpleasebe",
+      "account_name": "Mylordpleasebe",
+      "timestamp": "2026-12-26T02:46:01Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Mylordpleasebe"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T21:55:00.958035+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-25T22:09:44.319665+00:00",
       "result": "normal",
@@ -264,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-26T02:54:46.665824+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1441,6 +1459,18 @@
     "17301151": {
       "title": "User:Rarat dddf",
       "timestamp": "2026-12-26T02:36:45Z"
+    },
+    "17301187": {
+      "title": "User:Zyj419999",
+      "timestamp": "2026-12-26T02:43:48Z"
+    },
+    "17301189": {
+      "title": "User:Jasonxyz998877",
+      "timestamp": "2026-12-26T02:44:05Z"
+    },
+    "17301192": {
+      "title": "User:Mylordpleasebe",
+      "timestamp": "2026-12-26T02:46:01Z"
     }
   }
 }
