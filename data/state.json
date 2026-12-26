@@ -1,15 +1,6 @@
 {
-  "last_logid": 17301589,
+  "last_logid": 17301608,
   "recent_events": [
-    {
-      "logid": 17301481,
-      "title": "User:Jeremy jia",
-      "account_name": "Jeremy jia",
-      "timestamp": "2026-12-26T04:58:04Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jeremy jia"
-    },
     {
       "logid": 17301495,
       "title": "User:Vellwang",
@@ -135,19 +126,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Qhljhlj"
+    },
+    {
+      "logid": 17301608,
+      "title": "User:我不会退缩",
+      "account_name": "我不会退缩",
+      "timestamp": "2026-12-26T06:16:27Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "我不会退缩"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T01:24:43.615009+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-26T01:39:45.373567+00:00",
       "result": "normal",
@@ -315,6 +306,15 @@
       "result": "normal",
       "new_events": 4,
       "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 15
+    },
+    {
+      "at": "2026-12-26T06:24:42.972768+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 15
@@ -1631,6 +1631,10 @@
     "17301589": {
       "title": "User:Qhljhlj",
       "timestamp": "2026-12-26T06:07:05Z"
+    },
+    "17301608": {
+      "title": "User:我不会退缩",
+      "timestamp": "2026-12-26T06:16:27Z"
     }
   }
 }
