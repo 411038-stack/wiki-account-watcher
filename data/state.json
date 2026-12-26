@@ -1,69 +1,6 @@
 {
-  "last_logid": 17302988,
+  "last_logid": 17303037,
   "recent_events": [
-    {
-      "logid": 17302818,
-      "title": "User:Samanthazhang0121tsutsu",
-      "account_name": "Samanthazhang0121tsutsu",
-      "timestamp": "2026-12-26T13:50:46Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Samanthazhang0121tsutsu"
-    },
-    {
-      "logid": 17302822,
-      "title": "User:难说",
-      "account_name": "难说",
-      "timestamp": "2026-12-26T13:52:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "难说"
-    },
-    {
-      "logid": 17302827,
-      "title": "User:刘备字玄德",
-      "account_name": "刘备字玄德",
-      "timestamp": "2026-12-26T13:54:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "刘备字玄德"
-    },
-    {
-      "logid": 17302830,
-      "title": "User:Btg626",
-      "account_name": "Btg626",
-      "timestamp": "2026-12-26T13:56:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Btg626"
-    },
-    {
-      "logid": 17302832,
-      "title": "User:Swhuatugo",
-      "account_name": "Swhuatugo",
-      "timestamp": "2026-12-26T13:57:19Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Swhuatugo"
-    },
-    {
-      "logid": 17302837,
-      "title": "User:Weixianni",
-      "account_name": "Weixianni",
-      "timestamp": "2026-12-26T14:02:21Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Weixianni"
-    },
-    {
-      "logid": 17302842,
-      "title": "User:鎣余",
-      "account_name": "鎣余",
-      "timestamp": "2026-12-26T14:04:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "鎣余"
-    },
     {
       "logid": 17302851,
       "title": "User:許晨荺",
@@ -288,19 +225,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Kyovouo"
+    },
+    {
+      "logid": 17302993,
+      "title": "User:正義組",
+      "account_name": "正義組",
+      "timestamp": "2026-12-26T15:12:36Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "正義組"
+    },
+    {
+      "logid": 17303007,
+      "title": "User:一微微",
+      "account_name": "一微微",
+      "timestamp": "2026-12-26T15:18:30Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "一微微"
+    },
+    {
+      "logid": 17303010,
+      "title": "User:Wng0621",
+      "account_name": "Wng0621",
+      "timestamp": "2026-12-26T15:18:52Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wng0621"
+    },
+    {
+      "logid": 17303037,
+      "title": "User:QuestionTest",
+      "account_name": "QuestionTest",
+      "timestamp": "2026-12-26T15:24:25Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "QuestionTest"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T10:24:45.980418+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 18
-    },
     {
       "at": "2026-12-26T10:39:48.278853+00:00",
       "result": "normal",
@@ -471,6 +435,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 32
+    },
+    {
+      "at": "2026-12-26T15:24:48.958823+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 29
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2268,6 +2241,22 @@
     "17302988": {
       "title": "User:Kyovouo",
       "timestamp": "2026-12-26T15:08:43Z"
+    },
+    "17302993": {
+      "title": "User:正義組",
+      "timestamp": "2026-12-26T15:12:36Z"
+    },
+    "17303007": {
+      "title": "User:一微微",
+      "timestamp": "2026-12-26T15:18:30Z"
+    },
+    "17303010": {
+      "title": "User:Wng0621",
+      "timestamp": "2026-12-26T15:18:52Z"
+    },
+    "17303037": {
+      "title": "User:QuestionTest",
+      "timestamp": "2026-12-26T15:24:25Z"
     }
   }
 }
