@@ -1,42 +1,6 @@
 {
-  "last_logid": 17302184,
+  "last_logid": 17302221,
   "recent_events": [
-    {
-      "logid": 17301999,
-      "title": "User:丘斯文",
-      "account_name": "丘斯文",
-      "timestamp": "2026-12-26T08:57:32Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "丘斯文"
-    },
-    {
-      "logid": 17302001,
-      "title": "User:叶利",
-      "account_name": "叶利",
-      "timestamp": "2026-12-26T08:57:39Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "叶利"
-    },
-    {
-      "logid": 17302003,
-      "title": "User:Rggdnt",
-      "account_name": "Rggdnt",
-      "timestamp": "2026-12-26T08:58:08Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Rggdnt"
-    },
-    {
-      "logid": 17302005,
-      "title": "User:Bolt1573",
-      "account_name": "Bolt1573",
-      "timestamp": "2026-12-26T08:58:15Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Bolt1573"
-    },
     {
       "logid": 17302034,
       "title": "User:Voteyesornot",
@@ -180,19 +144,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Xkr0406"
+    },
+    {
+      "logid": 17302190,
+      "title": "User:Oscar20141108",
+      "account_name": "Oscar20141108",
+      "timestamp": "2026-12-26T10:10:21Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Oscar20141108"
+    },
+    {
+      "logid": 17302221,
+      "title": "User:Kxloveyou",
+      "account_name": "Kxloveyou",
+      "timestamp": "2026-12-26T10:20:16Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Kxloveyou"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T05:24:47.741034+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-26T05:39:44.107286+00:00",
       "result": "normal",
@@ -363,6 +336,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 20
+    },
+    {
+      "at": "2026-12-26T10:24:45.980418+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 18
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1844,6 +1826,14 @@
     "17302184": {
       "title": "User:Xkr0406",
       "timestamp": "2026-12-26T10:06:42Z"
+    },
+    "17302190": {
+      "title": "User:Oscar20141108",
+      "timestamp": "2026-12-26T10:10:21Z"
+    },
+    "17302221": {
+      "title": "User:Kxloveyou",
+      "timestamp": "2026-12-26T10:20:16Z"
     }
   }
 }
