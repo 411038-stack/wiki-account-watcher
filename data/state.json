@@ -1,5 +1,5 @@
 {
-  "last_logid": 17303777,
+  "last_logid": 17303804,
   "recent_events": [
     {
       "logid": 17303753,
@@ -27,19 +27,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "CnAokai"
+    },
+    {
+      "logid": 17303804,
+      "title": "User:Xia jXiaXiXX",
+      "account_name": "Xia jXiaXiXX",
+      "timestamp": "2026-12-26T23:31:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Xia jXiaXiXX"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T18:39:43.160715+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 8
-    },
     {
       "at": "2026-12-26T18:54:49.282320+00:00",
       "result": "normal",
@@ -210,6 +210,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 3
+    },
+    {
+      "at": "2026-12-26T23:39:43.926146+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 4
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2215,6 +2224,10 @@
     "17303777": {
       "title": "User:CnAokai",
       "timestamp": "2026-12-26T22:59:38Z"
+    },
+    "17303804": {
+      "title": "User:Xia jXiaXiXX",
+      "timestamp": "2026-12-26T23:31:13Z"
     }
   }
 }
