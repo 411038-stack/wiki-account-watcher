@@ -1,15 +1,6 @@
 {
-  "last_logid": 17303631,
+  "last_logid": 17303635,
   "recent_events": [
-    {
-      "logid": 17303490,
-      "title": "User:Liuyuanqian",
-      "account_name": "Liuyuanqian",
-      "timestamp": "2026-12-26T19:10:36Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Liuyuanqian"
-    },
     {
       "logid": 17303608,
       "title": "User:Dongtomand",
@@ -36,19 +27,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Skyyeah0"
+    },
+    {
+      "logid": 17303635,
+      "title": "User:Barroso jaime",
+      "account_name": "Barroso jaime",
+      "timestamp": "2026-12-26T20:31:16Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Barroso jaime"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T15:39:44.986730+00:00",
-      "result": "normal",
-      "new_events": 6,
-      "eligible_events": 6,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 29
-    },
     {
       "at": "2026-12-26T15:54:45.200147+00:00",
       "result": "normal",
@@ -216,6 +207,15 @@
       "result": "normal",
       "new_events": 2,
       "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 4
+    },
+    {
+      "at": "2026-12-26T20:40:02.664025+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 4
@@ -2196,6 +2196,10 @@
     "17303631": {
       "title": "User:Skyyeah0",
       "timestamp": "2026-12-26T20:22:11Z"
+    },
+    "17303635": {
+      "title": "User:Barroso jaime",
+      "timestamp": "2026-12-26T20:31:16Z"
     }
   }
 }
