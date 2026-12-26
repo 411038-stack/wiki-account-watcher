@@ -1,42 +1,6 @@
 {
-  "last_logid": 17303477,
+  "last_logid": 17303490,
   "recent_events": [
-    {
-      "logid": 17303378,
-      "title": "User:王西早",
-      "account_name": "王西早",
-      "timestamp": "2026-12-26T17:55:51Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "王西早"
-    },
-    {
-      "logid": 17303381,
-      "title": "User:Wanomi",
-      "account_name": "Wanomi",
-      "timestamp": "2026-12-26T17:57:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wanomi"
-    },
-    {
-      "logid": 17303384,
-      "title": "User:Tiantiandehai",
-      "account_name": "Tiantiandehai",
-      "timestamp": "2026-12-26T17:57:32Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Tiantiandehai"
-    },
-    {
-      "logid": 17303391,
-      "title": "User:秃头叶醇",
-      "account_name": "秃头叶醇",
-      "timestamp": "2026-12-26T18:02:04Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "秃头叶醇"
-    },
     {
       "logid": 17303402,
       "title": "User:Rio2351",
@@ -72,19 +36,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Raven su"
+    },
+    {
+      "logid": 17303490,
+      "title": "User:Liuyuanqian",
+      "account_name": "Liuyuanqian",
+      "timestamp": "2026-12-26T19:10:36Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Liuyuanqian"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T14:24:42.340643+00:00",
-      "result": "normal",
-      "new_events": 6,
-      "eligible_events": 6,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 23
-    },
     {
       "at": "2026-12-26T14:39:44.535688+00:00",
       "result": "normal",
@@ -255,6 +219,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 8
+    },
+    {
+      "at": "2026-12-26T19:24:44.053173+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 5
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2216,6 +2189,10 @@
     "17303477": {
       "title": "User:Raven su",
       "timestamp": "2026-12-26T18:58:51Z"
+    },
+    "17303490": {
+      "title": "User:Liuyuanqian",
+      "timestamp": "2026-12-26T19:10:36Z"
     }
   }
 }
