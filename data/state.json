@@ -1,15 +1,6 @@
 {
-  "last_logid": 17302126,
+  "last_logid": 17302184,
   "recent_events": [
-    {
-      "logid": 17301960,
-      "title": "User:Wiwsjjs",
-      "account_name": "Wiwsjjs",
-      "timestamp": "2026-12-26T08:39:27Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wiwsjjs"
-    },
     {
       "logid": 17301999,
       "title": "User:丘斯文",
@@ -153,19 +144,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Floraserein"
+    },
+    {
+      "logid": 17302135,
+      "title": "User:Tianwen1",
+      "account_name": "Tianwen1",
+      "timestamp": "2026-12-26T09:54:56Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Tianwen1"
+    },
+    {
+      "logid": 17302172,
+      "title": "User:Mmyhuu",
+      "account_name": "Mmyhuu",
+      "timestamp": "2026-12-26T10:04:12Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Mmyhuu"
+    },
+    {
+      "logid": 17302181,
+      "title": "User:铃木杏子",
+      "account_name": "铃木杏子",
+      "timestamp": "2026-12-26T10:06:27Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "铃木杏子"
+    },
+    {
+      "logid": 17302184,
+      "title": "User:Xkr0406",
+      "account_name": "Xkr0406",
+      "timestamp": "2026-12-26T10:06:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Xkr0406"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T05:09:43.948808+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-26T05:24:47.741034+00:00",
       "result": "normal",
@@ -336,6 +354,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 17
+    },
+    {
+      "at": "2026-12-26T10:10:03.984989+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 20
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1801,6 +1828,22 @@
     "17302126": {
       "title": "User:Floraserein",
       "timestamp": "2026-12-26T09:49:31Z"
+    },
+    "17302135": {
+      "title": "User:Tianwen1",
+      "timestamp": "2026-12-26T09:54:56Z"
+    },
+    "17302172": {
+      "title": "User:Mmyhuu",
+      "timestamp": "2026-12-26T10:04:12Z"
+    },
+    "17302181": {
+      "title": "User:铃木杏子",
+      "timestamp": "2026-12-26T10:06:27Z"
+    },
+    "17302184": {
+      "title": "User:Xkr0406",
+      "timestamp": "2026-12-26T10:06:42Z"
     }
   }
 }
