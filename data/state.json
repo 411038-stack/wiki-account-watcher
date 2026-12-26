@@ -1,33 +1,6 @@
 {
-  "last_logid": 17302439,
+  "last_logid": 17302442,
   "recent_events": [
-    {
-      "logid": 17302181,
-      "title": "User:铃木杏子",
-      "account_name": "铃木杏子",
-      "timestamp": "2026-12-26T10:06:27Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "铃木杏子"
-    },
-    {
-      "logid": 17302184,
-      "title": "User:Xkr0406",
-      "account_name": "Xkr0406",
-      "timestamp": "2026-12-26T10:06:42Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Xkr0406"
-    },
-    {
-      "logid": 17302190,
-      "title": "User:Oscar20141108",
-      "account_name": "Oscar20141108",
-      "timestamp": "2026-12-26T10:10:21Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Oscar20141108"
-    },
     {
       "logid": 17302221,
       "title": "User:Kxloveyou",
@@ -153,19 +126,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Ljhgyh"
+    },
+    {
+      "logid": 17302442,
+      "title": "User:紅色的茶",
+      "account_name": "紅色的茶",
+      "timestamp": "2026-12-26T11:25:00Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "紅色的茶"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T06:39:55.213679+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 17
-    },
     {
       "at": "2026-12-26T06:54:44.944810+00:00",
       "result": "normal",
@@ -336,6 +309,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 17
+    },
+    {
+      "at": "2026-12-26T11:39:44.434316+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 15
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1877,6 +1859,10 @@
     "17302439": {
       "title": "User:Ljhgyh",
       "timestamp": "2026-12-26T11:21:43Z"
+    },
+    "17302442": {
+      "title": "User:紅色的茶",
+      "timestamp": "2026-12-26T11:25:00Z"
     }
   }
 }
