@@ -1,60 +1,6 @@
 {
-  "last_logid": 17302221,
+  "last_logid": 17302253,
   "recent_events": [
-    {
-      "logid": 17302034,
-      "title": "User:Voteyesornot",
-      "account_name": "Voteyesornot",
-      "timestamp": "2026-12-26T09:07:39Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Voteyesornot"
-    },
-    {
-      "logid": 17302045,
-      "title": "User:Renamed user 9827ff2248e6849e6c33735a31cddb2d",
-      "account_name": "Renamed user 9827ff2248e6849e6c33735a31cddb2d",
-      "timestamp": "2026-12-26T09:15:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Renamed user 9827ff2248e6849e6c33735a31cddb2d"
-    },
-    {
-      "logid": 17302050,
-      "title": "User:SYW06",
-      "account_name": "SYW06",
-      "timestamp": "2026-12-26T09:16:05Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "SYW06"
-    },
-    {
-      "logid": 17302052,
-      "title": "User:Johnnyfanpl",
-      "account_name": "Johnnyfanpl",
-      "timestamp": "2026-12-26T09:16:42Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Johnnyfanpl"
-    },
-    {
-      "logid": 17302054,
-      "title": "User:LovR0221",
-      "account_name": "LovR0221",
-      "timestamp": "2026-12-26T09:17:05Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "LovR0221"
-    },
-    {
-      "logid": 17302056,
-      "title": "User:HuaHua16",
-      "account_name": "HuaHua16",
-      "timestamp": "2026-12-26T09:17:32Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "HuaHua16"
-    },
     {
       "logid": 17302083,
       "title": "User:Hgsshh",
@@ -162,19 +108,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Kxloveyou"
+    },
+    {
+      "logid": 17302236,
+      "title": "User:Hiihyw",
+      "account_name": "Hiihyw",
+      "timestamp": "2026-12-26T10:25:54Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Hiihyw"
+    },
+    {
+      "logid": 17302238,
+      "title": "User:大狗嚼",
+      "account_name": "大狗嚼",
+      "timestamp": "2026-12-26T10:26:23Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "大狗嚼"
+    },
+    {
+      "logid": 17302242,
+      "title": "User:杨书伦",
+      "account_name": "杨书伦",
+      "timestamp": "2026-12-26T10:29:29Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "杨书伦"
+    },
+    {
+      "logid": 17302251,
+      "title": "User:Liyichen0904855",
+      "account_name": "Liyichen0904855",
+      "timestamp": "2026-12-26T10:35:08Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Liyichen0904855"
+    },
+    {
+      "logid": 17302253,
+      "title": "User:Dawn z larkin",
+      "account_name": "Dawn z larkin",
+      "timestamp": "2026-12-26T10:35:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Dawn z larkin"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T05:39:44.107286+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-26T05:54:45.261085+00:00",
       "result": "normal",
@@ -345,6 +327,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 18
+    },
+    {
+      "at": "2026-12-26T10:39:48.278853+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 17
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1834,6 +1825,26 @@
     "17302221": {
       "title": "User:Kxloveyou",
       "timestamp": "2026-12-26T10:20:16Z"
+    },
+    "17302236": {
+      "title": "User:Hiihyw",
+      "timestamp": "2026-12-26T10:25:54Z"
+    },
+    "17302238": {
+      "title": "User:大狗嚼",
+      "timestamp": "2026-12-26T10:26:23Z"
+    },
+    "17302242": {
+      "title": "User:杨书伦",
+      "timestamp": "2026-12-26T10:29:29Z"
+    },
+    "17302251": {
+      "title": "User:Liyichen0904855",
+      "timestamp": "2026-12-26T10:35:08Z"
+    },
+    "17302253": {
+      "title": "User:Dawn z larkin",
+      "timestamp": "2026-12-26T10:35:13Z"
     }
   }
 }
