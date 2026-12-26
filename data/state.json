@@ -1,51 +1,6 @@
 {
-  "last_logid": 17303128,
+  "last_logid": 17303154,
   "recent_events": [
-    {
-      "logid": 17302952,
-      "title": "User:Justinyeahhaha",
-      "account_name": "Justinyeahhaha",
-      "timestamp": "2026-12-26T14:52:23Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Justinyeahhaha"
-    },
-    {
-      "logid": 17302966,
-      "title": "User:Jay Hong99",
-      "account_name": "Jay Hong99",
-      "timestamp": "2026-12-26T15:00:18Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jay Hong99"
-    },
-    {
-      "logid": 17302968,
-      "title": "User:Ixiangl291",
-      "account_name": "Ixiangl291",
-      "timestamp": "2026-12-26T15:00:58Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ixiangl291"
-    },
-    {
-      "logid": 17302970,
-      "title": "User:BearAndHarry",
-      "account_name": "BearAndHarry",
-      "timestamp": "2026-12-26T15:01:12Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "BearAndHarry"
-    },
-    {
-      "logid": 17302977,
-      "title": "User:Wyc17751241924",
-      "account_name": "Wyc17751241924",
-      "timestamp": "2026-12-26T15:02:19Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wyc17751241924"
-    },
     {
       "logid": 17302984,
       "title": "User:Elaine Chi729",
@@ -216,19 +171,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "邓博仁"
+    },
+    {
+      "logid": 17303142,
+      "title": "User:寒岳",
+      "account_name": "寒岳",
+      "timestamp": "2026-12-26T16:17:37Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "寒岳"
+    },
+    {
+      "logid": 17303154,
+      "title": "User:XyaLeu",
+      "account_name": "XyaLeu",
+      "timestamp": "2026-12-26T16:20:15Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "XyaLeu"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T11:24:47.890235+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 17
-    },
     {
       "at": "2026-12-26T11:39:44.434316+00:00",
       "result": "normal",
@@ -399,6 +363,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 24
+    },
+    {
+      "at": "2026-12-26T16:24:45.029898+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 21
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2260,6 +2233,14 @@
     "17303128": {
       "title": "User:邓博仁",
       "timestamp": "2026-12-26T16:09:13Z"
+    },
+    "17303142": {
+      "title": "User:寒岳",
+      "timestamp": "2026-12-26T16:17:37Z"
+    },
+    "17303154": {
+      "title": "User:XyaLeu",
+      "timestamp": "2026-12-26T16:20:15Z"
     }
   }
 }
