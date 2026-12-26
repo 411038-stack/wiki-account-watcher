@@ -1,51 +1,6 @@
 {
-  "last_logid": 17301711,
+  "last_logid": 17301762,
   "recent_events": [
-    {
-      "logid": 17301558,
-      "title": "User:Agi21212845",
-      "account_name": "Agi21212845",
-      "timestamp": "2026-12-26T05:51:00Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Agi21212845"
-    },
-    {
-      "logid": 17301560,
-      "title": "User:Taizhuli685",
-      "account_name": "Taizhuli685",
-      "timestamp": "2026-12-26T05:51:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Taizhuli685"
-    },
-    {
-      "logid": 17301568,
-      "title": "User:余冠霖",
-      "account_name": "余冠霖",
-      "timestamp": "2026-12-26T05:57:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "余冠霖"
-    },
-    {
-      "logid": 17301576,
-      "title": "User:HandYuan",
-      "account_name": "HandYuan",
-      "timestamp": "2026-12-26T06:01:26Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "HandYuan"
-    },
-    {
-      "logid": 17301580,
-      "title": "User:BroBroBroo",
-      "account_name": "BroBroBroo",
-      "timestamp": "2026-12-26T06:02:37Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "BroBroBroo"
-    },
     {
       "logid": 17301589,
       "title": "User:Qhljhlj",
@@ -144,19 +99,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "MYYyym12342"
+    },
+    {
+      "logid": 17301752,
+      "title": "User:ARKZEROONE1213",
+      "account_name": "ARKZEROONE1213",
+      "timestamp": "2026-12-26T07:11:35Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "ARKZEROONE1213"
+    },
+    {
+      "logid": 17301760,
+      "title": "User:Re cybele2019",
+      "account_name": "Re cybele2019",
+      "timestamp": "2026-12-26T07:15:00Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Re cybele2019"
+    },
+    {
+      "logid": 17301762,
+      "title": "User:Dashi666666",
+      "account_name": "Dashi666666",
+      "timestamp": "2026-12-26T07:15:06Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Dashi666666"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T02:24:44.816011+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 7
-    },
     {
       "at": "2026-12-26T02:39:43.561444+00:00",
       "result": "normal",
@@ -327,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 16
+    },
+    {
+      "at": "2026-12-26T07:24:43.402777+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1680,6 +1662,18 @@
     "17301711": {
       "title": "User:MYYyym12342",
       "timestamp": "2026-12-26T06:55:32Z"
+    },
+    "17301752": {
+      "title": "User:ARKZEROONE1213",
+      "timestamp": "2026-12-26T07:11:35Z"
+    },
+    "17301760": {
+      "title": "User:Re cybele2019",
+      "timestamp": "2026-12-26T07:15:00Z"
+    },
+    "17301762": {
+      "title": "User:Dashi666666",
+      "timestamp": "2026-12-26T07:15:06Z"
     }
   }
 }
