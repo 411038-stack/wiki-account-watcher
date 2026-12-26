@@ -1,24 +1,6 @@
 {
-  "last_logid": 17302868,
+  "last_logid": 17302906,
   "recent_events": [
-    {
-      "logid": 17302734,
-      "title": "User:Wjdhsidjnf",
-      "account_name": "Wjdhsidjnf",
-      "timestamp": "2026-12-26T13:13:39Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wjdhsidjnf"
-    },
-    {
-      "logid": 17302741,
-      "title": "User:蚀宪",
-      "account_name": "蚀宪",
-      "timestamp": "2026-12-26T13:18:37Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "蚀宪"
-    },
     {
       "logid": 17302753,
       "title": "User:Ling HK",
@@ -207,19 +189,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "ZenithEgg"
+    },
+    {
+      "logid": 17302882,
+      "title": "User:港科",
+      "account_name": "港科",
+      "timestamp": "2026-12-26T14:25:17Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "港科"
+    },
+    {
+      "logid": 17302884,
+      "title": "User:Mengming",
+      "account_name": "Mengming",
+      "timestamp": "2026-12-26T14:26:47Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Mengming"
+    },
+    {
+      "logid": 17302887,
+      "title": "User:Wu1417",
+      "account_name": "Wu1417",
+      "timestamp": "2026-12-26T14:27:16Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wu1417"
+    },
+    {
+      "logid": 17302904,
+      "title": "User:轰天裂地罗三炮",
+      "account_name": "轰天裂地罗三炮",
+      "timestamp": "2026-12-26T14:32:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "轰天裂地罗三炮"
+    },
+    {
+      "logid": 17302906,
+      "title": "User:Xiaozhoutongxue",
+      "account_name": "Xiaozhoutongxue",
+      "timestamp": "2026-12-26T14:32:48Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Xiaozhoutongxue"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T09:39:54.000590+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 16
-    },
     {
       "at": "2026-12-26T09:54:44.872070+00:00",
       "result": "normal",
@@ -390,6 +408,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 23
+    },
+    {
+      "at": "2026-12-26T14:39:44.535688+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 26
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2111,6 +2138,26 @@
     "17302868": {
       "title": "User:ZenithEgg",
       "timestamp": "2026-12-26T14:13:44Z"
+    },
+    "17302882": {
+      "title": "User:港科",
+      "timestamp": "2026-12-26T14:25:17Z"
+    },
+    "17302884": {
+      "title": "User:Mengming",
+      "timestamp": "2026-12-26T14:26:47Z"
+    },
+    "17302887": {
+      "title": "User:Wu1417",
+      "timestamp": "2026-12-26T14:27:16Z"
+    },
+    "17302904": {
+      "title": "User:轰天裂地罗三炮",
+      "timestamp": "2026-12-26T14:32:22Z"
+    },
+    "17302906": {
+      "title": "User:Xiaozhoutongxue",
+      "timestamp": "2026-12-26T14:32:48Z"
     }
   }
 }
