@@ -336,7 +336,7 @@ def name_filter_notice(account_name, timestamp, matched):
                        for c in str(value))
     lines = [
         "== Wiki Account Watcher：出現疑似破壞者 ==",
-        "* 帳號名稱：" + literal(account_name),
+        "* 帳號名稱：{{User|" + literal(account_name) + "}}",
         "* 建立時間：" + literal(timestamp or "未提供"),
         "以下僅表示名稱符合設定的文字規則，不代表帳號違規、屬於某個 LTA 或與其他帳號有關。",
     ]
