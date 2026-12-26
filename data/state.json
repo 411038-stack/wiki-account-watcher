@@ -2,60 +2,6 @@
   "last_logid": 17303220,
   "recent_events": [
     {
-      "logid": 17303062,
-      "title": "User:Gdhhgaa",
-      "account_name": "Gdhhgaa",
-      "timestamp": "2026-12-26T15:35:01Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Gdhhgaa"
-    },
-    {
-      "logid": 17303065,
-      "title": "User:王老八",
-      "account_name": "王老八",
-      "timestamp": "2026-12-26T15:36:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "王老八"
-    },
-    {
-      "logid": 17303070,
-      "title": "User:Elio Song",
-      "account_name": "Elio Song",
-      "timestamp": "2026-12-26T15:38:43Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Elio Song"
-    },
-    {
-      "logid": 17303072,
-      "title": "User:Marefoecunditatis",
-      "account_name": "Marefoecunditatis",
-      "timestamp": "2026-12-26T15:38:53Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Marefoecunditatis"
-    },
-    {
-      "logid": 17303077,
-      "title": "User:折毛折毛折毛折毛",
-      "account_name": "折毛折毛折毛折毛",
-      "timestamp": "2026-12-26T15:42:26Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "折毛折毛折毛折毛"
-    },
-    {
-      "logid": 17303080,
-      "title": "User:穗娅",
-      "account_name": "穗娅",
-      "timestamp": "2026-12-26T15:44:55Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "穗娅"
-    },
-    {
       "logid": 17303103,
       "title": "User:故国三千",
       "account_name": "故国三千",
@@ -175,15 +121,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T12:09:43.514909+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2026-12-26T12:24:46.763416+00:00",
       "result": "normal",
@@ -354,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 19
+    },
+    {
+      "at": "2026-12-26T17:09:48.454140+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
