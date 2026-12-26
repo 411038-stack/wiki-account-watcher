@@ -1,5 +1,5 @@
 {
-  "last_logid": 17300937,
+  "last_logid": 17300941,
   "recent_events": [
     {
       "logid": 17300863,
@@ -72,19 +72,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Zhaojiusheng"
+    },
+    {
+      "logid": 17300941,
+      "title": "User:Y1ting.0110",
+      "account_name": "Y1ting.0110",
+      "timestamp": "2026-12-26T00:45:40Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Y1ting.0110"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-25T19:54:42.543124+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 1
-    },
     {
       "at": "2026-12-25T20:09:45.779304+00:00",
       "result": "normal",
@@ -255,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 8
+    },
+    {
+      "at": "2026-12-26T00:54:42.322275+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1380,6 +1389,10 @@
     "17300937": {
       "title": "User:Zhaojiusheng",
       "timestamp": "2026-12-26T00:36:35Z"
+    },
+    "17300941": {
+      "title": "User:Y1ting.0110",
+      "timestamp": "2026-12-26T00:45:40Z"
     }
   }
 }
