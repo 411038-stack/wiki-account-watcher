@@ -1,24 +1,6 @@
 {
-  "last_logid": 17301608,
+  "last_logid": 17301655,
   "recent_events": [
-    {
-      "logid": 17301495,
-      "title": "User:Vellwang",
-      "account_name": "Vellwang",
-      "timestamp": "2026-12-26T05:07:47Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Vellwang"
-    },
-    {
-      "logid": 17301510,
-      "title": "User:Jack0728",
-      "account_name": "Jack0728",
-      "timestamp": "2026-12-26T05:16:07Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jack0728"
-    },
     {
       "logid": 17301523,
       "title": "User:Hash swan",
@@ -135,19 +117,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "我不会退缩"
+    },
+    {
+      "logid": 17301642,
+      "title": "User:快乐的小豆豆",
+      "account_name": "快乐的小豆豆",
+      "timestamp": "2026-12-26T06:29:17Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "快乐的小豆豆"
+    },
+    {
+      "logid": 17301648,
+      "title": "User:Tyyjttngjhmg",
+      "account_name": "Tyyjttngjhmg",
+      "timestamp": "2026-12-26T06:30:47Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Tyyjttngjhmg"
+    },
+    {
+      "logid": 17301653,
+      "title": "User:莱瓦汀",
+      "account_name": "莱瓦汀",
+      "timestamp": "2026-12-26T06:32:32Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "莱瓦汀"
+    },
+    {
+      "logid": 17301655,
+      "title": "User:Aloneyuejun",
+      "account_name": "Aloneyuejun",
+      "timestamp": "2026-12-26T06:33:08Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Aloneyuejun"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T01:39:45.373567+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-26T01:54:44.903009+00:00",
       "result": "normal",
@@ -318,6 +327,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 15
+    },
+    {
+      "at": "2026-12-26T06:39:55.213679+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 17
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -1635,6 +1653,22 @@
     "17301608": {
       "title": "User:我不会退缩",
       "timestamp": "2026-12-26T06:16:27Z"
+    },
+    "17301642": {
+      "title": "User:快乐的小豆豆",
+      "timestamp": "2026-12-26T06:29:17Z"
+    },
+    "17301648": {
+      "title": "User:Tyyjttngjhmg",
+      "timestamp": "2026-12-26T06:30:47Z"
+    },
+    "17301653": {
+      "title": "User:莱瓦汀",
+      "timestamp": "2026-12-26T06:32:32Z"
+    },
+    "17301655": {
+      "title": "User:Aloneyuejun",
+      "timestamp": "2026-12-26T06:33:08Z"
     }
   }
 }
