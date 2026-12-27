@@ -1,5 +1,5 @@
 {
-  "last_logid": 17306817,
+  "last_logid": 17306842,
   "recent_events": [
     {
       "logid": 17306777,
@@ -36,19 +36,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "盛焕亮"
+    },
+    {
+      "logid": 17306842,
+      "title": "User:张拉各",
+      "account_name": "张拉各",
+      "timestamp": "2026-12-27T21:40:41Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "张拉各"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T16:55:02.800264+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-27T17:09:45.088707+00:00",
       "result": "normal",
@@ -219,6 +219,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 4
+    },
+    {
+      "at": "2026-12-27T21:54:43.791941+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 5
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2908,6 +2917,10 @@
     "17306817": {
       "title": "User:盛焕亮",
       "timestamp": "2026-12-27T21:20:58Z"
+    },
+    "17306842": {
+      "title": "User:张拉各",
+      "timestamp": "2026-12-27T21:40:41Z"
     }
   }
 }
