@@ -1,24 +1,6 @@
 {
-  "last_logid": 17304152,
+  "last_logid": 17304166,
   "recent_events": [
-    {
-      "logid": 17304044,
-      "title": "User:劫缘",
-      "account_name": "劫缘",
-      "timestamp": "2026-12-27T01:28:56Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "劫缘"
-    },
-    {
-      "logid": 17304048,
-      "title": "User:Suthree",
-      "account_name": "Suthree",
-      "timestamp": "2026-12-27T01:33:18Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Suthree"
-    },
     {
       "logid": 17304069,
       "title": "User:Cuute1234",
@@ -63,19 +45,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Santohu"
+    },
+    {
+      "logid": 17304158,
+      "title": "User:避免使用真實姓名",
+      "account_name": "避免使用真實姓名",
+      "timestamp": "2026-12-27T02:42:39Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "避免使用真實姓名"
+    },
+    {
+      "logid": 17304166,
+      "title": "User:Qwsteven",
+      "account_name": "Qwsteven",
+      "timestamp": "2026-12-27T02:47:02Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Qwsteven"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T21:54:46.503554+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 3
-    },
     {
       "at": "2026-12-26T22:10:03.941004+00:00",
       "result": "normal",
@@ -243,6 +234,15 @@
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 7
+    },
+    {
+      "at": "2026-12-27T02:54:46.765110+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 7
@@ -2291,6 +2291,14 @@
     "17304152": {
       "title": "User:Santohu",
       "timestamp": "2026-12-27T02:36:41Z"
+    },
+    "17304158": {
+      "title": "User:避免使用真實姓名",
+      "timestamp": "2026-12-27T02:42:39Z"
+    },
+    "17304166": {
+      "title": "User:Qwsteven",
+      "timestamp": "2026-12-27T02:47:02Z"
     }
   }
 }
