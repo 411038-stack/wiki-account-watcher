@@ -1,15 +1,6 @@
 {
-  "last_logid": 17306678,
+  "last_logid": 17306720,
   "recent_events": [
-    {
-      "logid": 17306638,
-      "title": "User:Beiyongdi123",
-      "account_name": "Beiyongdi123",
-      "timestamp": "2026-12-27T18:46:51Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Beiyongdi123"
-    },
     {
       "logid": 17306660,
       "title": "User:Bkcwchen",
@@ -27,19 +18,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Jclinkin"
+    },
+    {
+      "logid": 17306720,
+      "title": "User:苏炳添",
+      "account_name": "苏炳添",
+      "timestamp": "2026-12-27T20:01:18Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "苏炳添"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T15:09:44.608400+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-27T15:24:44.713600+00:00",
       "result": "normal",
@@ -207,6 +198,15 @@
       "result": "normal",
       "new_events": 0,
       "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 3
+    },
+    {
+      "at": "2026-12-27T20:09:47.222731+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 3
@@ -2879,6 +2879,10 @@
     "17306678": {
       "title": "User:Jclinkin",
       "timestamp": "2026-12-27T19:17:09Z"
+    },
+    "17306720": {
+      "title": "User:苏炳添",
+      "timestamp": "2026-12-27T20:01:18Z"
     }
   }
 }
