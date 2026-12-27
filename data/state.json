@@ -1,27 +1,27 @@
 {
-  "last_logid": 17303868,
+  "last_logid": 17304048,
   "recent_events": [
     {
-      "logid": 17303868,
-      "title": "User:蔡仙珠小姐",
-      "account_name": "蔡仙珠小姐",
-      "timestamp": "2026-12-27T00:12:30Z",
+      "logid": 17304044,
+      "title": "User:劫缘",
+      "account_name": "劫缘",
+      "timestamp": "2026-12-27T01:28:56Z",
       "event_type": "newusers",
       "event_action": "create",
-      "log_user": "蔡仙珠小姐"
+      "log_user": "劫缘"
+    },
+    {
+      "logid": 17304048,
+      "title": "User:Suthree",
+      "account_name": "Suthree",
+      "timestamp": "2026-12-27T01:33:18Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Suthree"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T20:40:02.664025+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-26T20:54:44.961530+00:00",
       "result": "normal",
@@ -192,6 +192,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 1
+    },
+    {
+      "at": "2026-12-27T01:39:45.110437+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 2
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2209,6 +2218,14 @@
     "17303868": {
       "title": "User:蔡仙珠小姐",
       "timestamp": "2026-12-27T00:12:30Z"
+    },
+    "17304044": {
+      "title": "User:劫缘",
+      "timestamp": "2026-12-27T01:28:56Z"
+    },
+    "17304048": {
+      "title": "User:Suthree",
+      "timestamp": "2026-12-27T01:33:18Z"
     }
   }
 }
