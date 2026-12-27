@@ -2,15 +2,6 @@
   "last_logid": 17306879,
   "recent_events": [
     {
-      "logid": 17306807,
-      "title": "User:Li Sua tan",
-      "account_name": "Li Sua tan",
-      "timestamp": "2026-12-27T21:15:08Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Li Sua tan"
-    },
-    {
       "logid": 17306817,
       "title": "User:盛焕亮",
       "account_name": "盛焕亮",
@@ -40,15 +31,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T17:39:46.653557+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 10
-    },
     {
       "at": "2026-12-27T17:54:43.127440+00:00",
       "result": "normal",
@@ -219,6 +201,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 4
+    },
+    {
+      "at": "2026-12-27T22:39:45.371402+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 3
     }
   ],
   "legacy_v20_sent_alerts": {
