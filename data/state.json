@@ -1,24 +1,6 @@
 {
-  "last_logid": 17305003,
+  "last_logid": 17305025,
   "recent_events": [
-    {
-      "logid": 17304820,
-      "title": "User:Aioriaqw",
-      "account_name": "Aioriaqw",
-      "timestamp": "2026-12-27T08:24:42Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Aioriaqw"
-    },
-    {
-      "logid": 17304837,
-      "title": "User:殿堂極限實驗室",
-      "account_name": "殿堂極限實驗室",
-      "timestamp": "2026-12-27T08:30:05Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "殿堂極限實驗室"
-    },
     {
       "logid": 17304855,
       "title": "User:Acni",
@@ -126,19 +108,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Sancwie"
+    },
+    {
+      "logid": 17305022,
+      "title": "User:小黃日常",
+      "account_name": "小黃日常",
+      "timestamp": "2026-12-27T09:44:37Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "小黃日常"
+    },
+    {
+      "logid": 17305025,
+      "title": "User:七萬七",
+      "account_name": "七萬七",
+      "timestamp": "2026-12-27T09:45:21Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "七萬七"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T04:54:46.445684+00:00",
-      "result": "normal",
-      "new_events": 5,
-      "eligible_events": 5,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2026-12-27T05:09:42.302805+00:00",
       "result": "normal",
@@ -306,6 +297,15 @@
       "result": "normal",
       "new_events": 3,
       "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
+    },
+    {
+      "at": "2026-12-27T09:54:45.448728+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 14
@@ -2630,6 +2630,14 @@
     "17305003": {
       "title": "User:Sancwie",
       "timestamp": "2026-12-27T09:35:13Z"
+    },
+    "17305022": {
+      "title": "User:小黃日常",
+      "timestamp": "2026-12-27T09:44:37Z"
+    },
+    "17305025": {
+      "title": "User:七萬七",
+      "timestamp": "2026-12-27T09:45:21Z"
     }
   }
 }
