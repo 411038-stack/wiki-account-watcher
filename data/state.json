@@ -1,15 +1,6 @@
 {
-  "last_logid": 17304625,
+  "last_logid": 17304654,
   "recent_events": [
-    {
-      "logid": 17304505,
-      "title": "User:Yinglongkim",
-      "account_name": "Yinglongkim",
-      "timestamp": "2026-12-27T05:37:32Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yinglongkim"
-    },
     {
       "logid": 17304528,
       "title": "User:Changhuishi98",
@@ -108,19 +99,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "五洲味谱"
+    },
+    {
+      "logid": 17304634,
+      "title": "User:Ftttdominique",
+      "account_name": "Ftttdominique",
+      "timestamp": "2026-12-27T06:58:20Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ftttdominique"
+    },
+    {
+      "logid": 17304651,
+      "title": "User:Alvinc5550",
+      "account_name": "Alvinc5550",
+      "timestamp": "2026-12-27T07:06:30Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Alvinc5550"
+    },
+    {
+      "logid": 17304654,
+      "title": "User:Leo Sam7188",
+      "account_name": "Leo Sam7188",
+      "timestamp": "2026-12-27T07:09:05Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Leo Sam7188"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T02:09:52.991948+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 3
-    },
     {
       "at": "2026-12-27T02:24:44.452544+00:00",
       "result": "normal",
@@ -291,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
+    },
+    {
+      "at": "2026-12-27T07:09:43.297396+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2508,6 +2526,18 @@
     "17304625": {
       "title": "User:五洲味谱",
       "timestamp": "2026-12-27T06:49:18Z"
+    },
+    "17304634": {
+      "title": "User:Ftttdominique",
+      "timestamp": "2026-12-27T06:58:20Z"
+    },
+    "17304651": {
+      "title": "User:Alvinc5550",
+      "timestamp": "2026-12-27T07:06:30Z"
+    },
+    "17304654": {
+      "title": "User:Leo Sam7188",
+      "timestamp": "2026-12-27T07:09:05Z"
     }
   }
 }
