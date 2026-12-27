@@ -2,42 +2,6 @@
   "last_logid": 17305025,
   "recent_events": [
     {
-      "logid": 17304855,
-      "title": "User:Acni",
-      "account_name": "Acni",
-      "timestamp": "2026-12-27T08:39:49Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Acni"
-    },
-    {
-      "logid": 17304857,
-      "title": "User:自由民123",
-      "account_name": "自由民123",
-      "timestamp": "2026-12-27T08:39:55Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "自由民123"
-    },
-    {
-      "logid": 17304865,
-      "title": "User:上帝的二儿子",
-      "account_name": "上帝的二儿子",
-      "timestamp": "2026-12-27T08:44:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "上帝的二儿子"
-    },
-    {
-      "logid": 17304873,
-      "title": "User:Mjjiuliang",
-      "account_name": "Mjjiuliang",
-      "timestamp": "2026-12-27T08:46:17Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Mjjiuliang"
-    },
-    {
       "logid": 17304910,
       "title": "User:Zanzao",
       "account_name": "Zanzao",
@@ -130,15 +94,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T05:09:42.302805+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-27T05:24:55.083241+00:00",
       "result": "normal",
@@ -309,6 +264,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 14
+    },
+    {
+      "at": "2026-12-27T10:09:55.908378+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 10
     }
   ],
   "legacy_v20_sent_alerts": {
