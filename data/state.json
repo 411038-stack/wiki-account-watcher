@@ -1,5 +1,5 @@
 {
-  "last_logid": 17304979,
+  "last_logid": 17305003,
   "recent_events": [
     {
       "logid": 17304820,
@@ -99,19 +99,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Sy0103"
+    },
+    {
+      "logid": 17304987,
+      "title": "User:Oceanxxx",
+      "account_name": "Oceanxxx",
+      "timestamp": "2026-12-27T09:27:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Oceanxxx"
+    },
+    {
+      "logid": 17304997,
+      "title": "User:李威毅",
+      "account_name": "李威毅",
+      "timestamp": "2026-12-27T09:33:49Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "李威毅"
+    },
+    {
+      "logid": 17305003,
+      "title": "User:Sancwie",
+      "account_name": "Sancwie",
+      "timestamp": "2026-12-27T09:35:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Sancwie"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T04:39:50.888382+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-27T04:54:46.445684+00:00",
       "result": "normal",
@@ -282,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-27T09:39:43.888956+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2591,6 +2618,18 @@
     "17304979": {
       "title": "User:Sy0103",
       "timestamp": "2026-12-27T09:21:47Z"
+    },
+    "17304987": {
+      "title": "User:Oceanxxx",
+      "timestamp": "2026-12-27T09:27:13Z"
+    },
+    "17304997": {
+      "title": "User:李威毅",
+      "timestamp": "2026-12-27T09:33:49Z"
+    },
+    "17305003": {
+      "title": "User:Sancwie",
+      "timestamp": "2026-12-27T09:35:13Z"
     }
   }
 }
