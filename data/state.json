@@ -1,33 +1,6 @@
 {
-  "last_logid": 17306232,
+  "last_logid": 17306284,
   "recent_events": [
-    {
-      "logid": 17306076,
-      "title": "User:Yy2778",
-      "account_name": "Yy2778",
-      "timestamp": "2026-12-27T14:37:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yy2778"
-    },
-    {
-      "logid": 17306081,
-      "title": "User:莫欺中年窮",
-      "account_name": "莫欺中年窮",
-      "timestamp": "2026-12-27T14:37:48Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "莫欺中年窮"
-    },
-    {
-      "logid": 17306083,
-      "title": "User:Velvira",
-      "account_name": "Velvira",
-      "timestamp": "2026-12-27T14:37:51Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Velvira"
-    },
     {
       "logid": 17306122,
       "title": "User:鄭小璇",
@@ -126,19 +99,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "唐青20261227"
+    },
+    {
+      "logid": 17306277,
+      "title": "User:Tanglian173",
+      "account_name": "Tanglian173",
+      "timestamp": "2026-12-27T15:59:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Tanglian173"
+    },
+    {
+      "logid": 17306284,
+      "title": "User:Sh17361823934",
+      "account_name": "Sh17361823934",
+      "timestamp": "2026-12-27T16:01:41Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Sh17361823934"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T11:09:48.371340+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-27T11:24:48.030737+00:00",
       "result": "normal",
@@ -309,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 14
+    },
+    {
+      "at": "2026-12-27T16:09:48.599052+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2878,6 +2869,14 @@
     "17306232": {
       "title": "User:唐青20261227",
       "timestamp": "2026-12-27T15:37:50Z"
+    },
+    "17306277": {
+      "title": "User:Tanglian173",
+      "timestamp": "2026-12-27T15:59:42Z"
+    },
+    "17306284": {
+      "title": "User:Sh17361823934",
+      "timestamp": "2026-12-27T16:01:41Z"
     }
   }
 }
