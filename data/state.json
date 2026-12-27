@@ -1,24 +1,6 @@
 {
-  "last_logid": 17306008,
+  "last_logid": 17306083,
   "recent_events": [
-    {
-      "logid": 17305790,
-      "title": "User:Zhaojuxa",
-      "account_name": "Zhaojuxa",
-      "timestamp": "2026-12-27T13:07:24Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zhaojuxa"
-    },
-    {
-      "logid": 17305822,
-      "title": "User:Cavy26",
-      "account_name": "Cavy26",
-      "timestamp": "2026-12-27T13:19:39Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Cavy26"
-    },
     {
       "logid": 17305840,
       "title": "User:NickShu75",
@@ -81,19 +63,64 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "卞晨阳"
+    },
+    {
+      "logid": 17306038,
+      "title": "User:Amixiya",
+      "account_name": "Amixiya",
+      "timestamp": "2026-12-27T14:24:45Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Amixiya"
+    },
+    {
+      "logid": 17306042,
+      "title": "User:Ttthousand",
+      "account_name": "Ttthousand",
+      "timestamp": "2026-12-27T14:25:48Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ttthousand"
+    },
+    {
+      "logid": 17306062,
+      "title": "User:Wangcaiwan",
+      "account_name": "Wangcaiwan",
+      "timestamp": "2026-12-27T14:33:58Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wangcaiwan"
+    },
+    {
+      "logid": 17306076,
+      "title": "User:Yy2778",
+      "account_name": "Yy2778",
+      "timestamp": "2026-12-27T14:37:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yy2778"
+    },
+    {
+      "logid": 17306081,
+      "title": "User:莫欺中年窮",
+      "account_name": "莫欺中年窮",
+      "timestamp": "2026-12-27T14:37:48Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "莫欺中年窮"
+    },
+    {
+      "logid": 17306083,
+      "title": "User:Velvira",
+      "account_name": "Velvira",
+      "timestamp": "2026-12-27T14:37:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Velvira"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T09:39:43.888956+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-27T09:54:45.448728+00:00",
       "result": "normal",
@@ -264,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-27T14:39:46.735479+00:00",
+      "result": "normal",
+      "new_events": 6,
+      "eligible_events": 6,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2765,6 +2801,30 @@
     "17306008": {
       "title": "User:卞晨阳",
       "timestamp": "2026-12-27T14:19:46Z"
+    },
+    "17306038": {
+      "title": "User:Amixiya",
+      "timestamp": "2026-12-27T14:24:45Z"
+    },
+    "17306042": {
+      "title": "User:Ttthousand",
+      "timestamp": "2026-12-27T14:25:48Z"
+    },
+    "17306062": {
+      "title": "User:Wangcaiwan",
+      "timestamp": "2026-12-27T14:33:58Z"
+    },
+    "17306076": {
+      "title": "User:Yy2778",
+      "timestamp": "2026-12-27T14:37:22Z"
+    },
+    "17306081": {
+      "title": "User:莫欺中年窮",
+      "timestamp": "2026-12-27T14:37:48Z"
+    },
+    "17306083": {
+      "title": "User:Velvira",
+      "timestamp": "2026-12-27T14:37:51Z"
     }
   }
 }
