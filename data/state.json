@@ -1,5 +1,5 @@
 {
-  "last_logid": 17304133,
+  "last_logid": 17304152,
   "recent_events": [
     {
       "logid": 17304044,
@@ -54,19 +54,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Xiaochuo2006"
+    },
+    {
+      "logid": 17304152,
+      "title": "User:Santohu",
+      "account_name": "Santohu",
+      "timestamp": "2026-12-27T02:36:41Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Santohu"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T21:39:50.330250+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 5
-    },
     {
       "at": "2026-12-26T21:54:46.503554+00:00",
       "result": "normal",
@@ -237,6 +237,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 6
+    },
+    {
+      "at": "2026-12-27T02:39:43.049040+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 7
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2278,6 +2287,10 @@
     "17304133": {
       "title": "User:Xiaochuo2006",
       "timestamp": "2026-12-27T02:22:10Z"
+    },
+    "17304152": {
+      "title": "User:Santohu",
+      "timestamp": "2026-12-27T02:36:41Z"
     }
   }
 }
