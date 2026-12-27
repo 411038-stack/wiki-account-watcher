@@ -1,15 +1,6 @@
 {
-  "last_logid": 17306786,
+  "last_logid": 17306817,
   "recent_events": [
-    {
-      "logid": 17306720,
-      "title": "User:苏炳添",
-      "account_name": "苏炳添",
-      "timestamp": "2026-12-27T20:01:18Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "苏炳添"
-    },
     {
       "logid": 17306777,
       "title": "User:Whw125815",
@@ -27,19 +18,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Little dantes"
+    },
+    {
+      "logid": 17306807,
+      "title": "User:Li Sua tan",
+      "account_name": "Li Sua tan",
+      "timestamp": "2026-12-27T21:15:08Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Li Sua tan"
+    },
+    {
+      "logid": 17306817,
+      "title": "User:盛焕亮",
+      "account_name": "盛焕亮",
+      "timestamp": "2026-12-27T21:20:58Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "盛焕亮"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T16:24:47.772032+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-27T16:39:44.965446+00:00",
       "result": "normal",
@@ -210,6 +210,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 3
+    },
+    {
+      "at": "2026-12-27T21:24:44.111390+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 4
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2891,6 +2900,14 @@
     "17306786": {
       "title": "User:Little dantes",
       "timestamp": "2026-12-27T20:55:52Z"
+    },
+    "17306807": {
+      "title": "User:Li Sua tan",
+      "timestamp": "2026-12-27T21:15:08Z"
+    },
+    "17306817": {
+      "title": "User:盛焕亮",
+      "timestamp": "2026-12-27T21:20:58Z"
     }
   }
 }
