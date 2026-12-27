@@ -1,5 +1,5 @@
 {
-  "last_logid": 17306777,
+  "last_logid": 17306786,
   "recent_events": [
     {
       "logid": 17306720,
@@ -18,19 +18,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Whw125815"
+    },
+    {
+      "logid": 17306786,
+      "title": "User:Little dantes",
+      "account_name": "Little dantes",
+      "timestamp": "2026-12-27T20:55:52Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Little dantes"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T16:09:48.599052+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-27T16:24:47.772032+00:00",
       "result": "normal",
@@ -201,6 +201,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 2
+    },
+    {
+      "at": "2026-12-27T21:09:48.140154+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 3
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2878,6 +2887,10 @@
     "17306777": {
       "title": "User:Whw125815",
       "timestamp": "2026-12-27T20:48:27Z"
+    },
+    "17306786": {
+      "title": "User:Little dantes",
+      "timestamp": "2026-12-27T20:55:52Z"
     }
   }
 }
