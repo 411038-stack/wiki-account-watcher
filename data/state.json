@@ -1,33 +1,6 @@
 {
-  "last_logid": 17304479,
+  "last_logid": 17304505,
   "recent_events": [
-    {
-      "logid": 17304359,
-      "title": "User:陳霆書",
-      "account_name": "陳霆書",
-      "timestamp": "2026-12-27T04:09:55Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "陳霆書"
-    },
-    {
-      "logid": 17304362,
-      "title": "User:Jackboi960516",
-      "account_name": "Jackboi960516",
-      "timestamp": "2026-12-27T04:12:37Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jackboi960516"
-    },
-    {
-      "logid": 17304365,
-      "title": "User:Lumos1927911320",
-      "account_name": "Lumos1927911320",
-      "timestamp": "2026-12-27T04:12:57Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Lumos1927911320"
-    },
     {
       "logid": 17304376,
       "title": "User:庆云",
@@ -153,19 +126,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Jonard333"
+    },
+    {
+      "logid": 17304481,
+      "title": "User:Version.utac",
+      "account_name": "Version.utac",
+      "timestamp": "2026-12-27T05:25:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Version.utac"
+    },
+    {
+      "logid": 17304494,
+      "title": "User:Eiven yuan",
+      "account_name": "Eiven yuan",
+      "timestamp": "2026-12-27T05:30:19Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Eiven yuan"
+    },
+    {
+      "logid": 17304505,
+      "title": "User:Yinglongkim",
+      "account_name": "Yinglongkim",
+      "timestamp": "2026-12-27T05:37:32Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yinglongkim"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T00:39:44.905950+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 3
-    },
     {
       "at": "2026-12-27T00:54:48.320284+00:00",
       "result": "normal",
@@ -333,6 +324,15 @@
       "result": "normal",
       "new_events": 4,
       "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 17
+    },
+    {
+      "at": "2026-12-27T05:39:49.198494+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 17
@@ -2497,6 +2497,18 @@
     "17304479": {
       "title": "User:Jonard333",
       "timestamp": "2026-12-27T05:24:20Z"
+    },
+    "17304481": {
+      "title": "User:Version.utac",
+      "timestamp": "2026-12-27T05:25:13Z"
+    },
+    "17304494": {
+      "title": "User:Eiven yuan",
+      "timestamp": "2026-12-27T05:30:19Z"
+    },
+    "17304505": {
+      "title": "User:Yinglongkim",
+      "timestamp": "2026-12-27T05:37:32Z"
     }
   }
 }
