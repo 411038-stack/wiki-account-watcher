@@ -1,5 +1,5 @@
 {
-  "last_logid": 17304204,
+  "last_logid": 17304228,
   "recent_events": [
     {
       "logid": 17304102,
@@ -99,19 +99,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "XYCharles"
+    },
+    {
+      "logid": 17304213,
+      "title": "User:Fengtao0822",
+      "account_name": "Fengtao0822",
+      "timestamp": "2026-12-27T03:11:59Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Fengtao0822"
+    },
+    {
+      "logid": 17304228,
+      "title": "User:Explore the world of words",
+      "account_name": "Explore the world of words",
+      "timestamp": "2026-12-27T03:16:11Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Explore the world of words"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T22:24:46.866557+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 1
-    },
     {
       "at": "2026-12-26T22:39:47.854481+00:00",
       "result": "normal",
@@ -282,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-27T03:24:59.755812+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2355,6 +2373,14 @@
     "17304204": {
       "title": "User:XYCharles",
       "timestamp": "2026-12-27T03:09:42Z"
+    },
+    "17304213": {
+      "title": "User:Fengtao0822",
+      "timestamp": "2026-12-27T03:11:59Z"
+    },
+    "17304228": {
+      "title": "User:Explore the world of words",
+      "timestamp": "2026-12-27T03:16:11Z"
     }
   }
 }
