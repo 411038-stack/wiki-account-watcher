@@ -2,15 +2,6 @@
   "last_logid": 17306720,
   "recent_events": [
     {
-      "logid": 17306660,
-      "title": "User:Bkcwchen",
-      "account_name": "Bkcwchen",
-      "timestamp": "2026-12-27T18:58:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Bkcwchen"
-    },
-    {
       "logid": 17306678,
       "title": "User:Jclinkin",
       "account_name": "Jclinkin",
@@ -31,15 +22,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T15:24:44.713600+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-27T15:39:44.590329+00:00",
       "result": "normal",
@@ -210,6 +192,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 3
+    },
+    {
+      "at": "2026-12-27T20:24:45.257730+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 2
     }
   ],
   "legacy_v20_sent_alerts": {
