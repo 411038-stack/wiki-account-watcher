@@ -1,42 +1,6 @@
 {
-  "last_logid": 17305673,
+  "last_logid": 17305702,
   "recent_events": [
-    {
-      "logid": 17305284,
-      "title": "User:Galinesky",
-      "account_name": "Galinesky",
-      "timestamp": "2026-12-27T10:53:51Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Galinesky"
-    },
-    {
-      "logid": 17305303,
-      "title": "User:V5q2qjez",
-      "account_name": "V5q2qjez",
-      "timestamp": "2026-12-27T10:53:57Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "V5q2qjez"
-    },
-    {
-      "logid": 17305334,
-      "title": "User:HABITS-2026",
-      "account_name": "HABITS-2026",
-      "timestamp": "2026-12-27T10:55:15Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "HABITS-2026"
-    },
-    {
-      "logid": 17305365,
-      "title": "User:Zz1233",
-      "account_name": "Zz1233",
-      "timestamp": "2026-12-27T11:00:35Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zz1233"
-    },
     {
       "logid": 17305409,
       "title": "User:Asdfzxcvbnm",
@@ -171,19 +135,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Yulangwo"
+    },
+    {
+      "logid": 17305687,
+      "title": "User:巴拉拉小皮炎",
+      "account_name": "巴拉拉小皮炎",
+      "timestamp": "2026-12-27T12:16:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "巴拉拉小皮炎"
+    },
+    {
+      "logid": 17305692,
+      "title": "User:Brewking",
+      "account_name": "Brewking",
+      "timestamp": "2026-12-27T12:19:15Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Brewking"
+    },
+    {
+      "logid": 17305700,
+      "title": "User:Sakura lmf",
+      "account_name": "Sakura lmf",
+      "timestamp": "2026-12-27T12:22:31Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Sakura lmf"
+    },
+    {
+      "logid": 17305702,
+      "title": "User:Andy sho",
+      "account_name": "Andy sho",
+      "timestamp": "2026-12-27T12:22:46Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Andy sho"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T07:24:46.090577+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2026-12-27T07:39:53.658245+00:00",
       "result": "normal",
@@ -351,6 +342,15 @@
       "result": "normal",
       "new_events": 5,
       "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 19
+    },
+    {
+      "at": "2026-12-27T12:24:43.863798+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 19
@@ -2775,6 +2775,22 @@
     "17305673": {
       "title": "User:Yulangwo",
       "timestamp": "2026-12-27T12:09:22Z"
+    },
+    "17305687": {
+      "title": "User:巴拉拉小皮炎",
+      "timestamp": "2026-12-27T12:16:53Z"
+    },
+    "17305692": {
+      "title": "User:Brewking",
+      "timestamp": "2026-12-27T12:19:15Z"
+    },
+    "17305700": {
+      "title": "User:Sakura lmf",
+      "timestamp": "2026-12-27T12:22:31Z"
+    },
+    "17305702": {
+      "title": "User:Andy sho",
+      "timestamp": "2026-12-27T12:22:46Z"
     }
   }
 }
