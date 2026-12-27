@@ -1,33 +1,6 @@
 {
-  "last_logid": 17305737,
+  "last_logid": 17305765,
   "recent_events": [
-    {
-      "logid": 17305438,
-      "title": "User:Xsyg",
-      "account_name": "Xsyg",
-      "timestamp": "2026-12-27T11:20:45Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Xsyg"
-    },
-    {
-      "logid": 17305461,
-      "title": "User:TimWu005",
-      "account_name": "TimWu005",
-      "timestamp": "2026-12-27T11:29:11Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "TimWu005"
-    },
-    {
-      "logid": 17305470,
-      "title": "User:Handsome boy676767",
-      "account_name": "Handsome boy676767",
-      "timestamp": "2026-12-27T11:31:28Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Handsome boy676767"
-    },
     {
       "logid": 17305495,
       "title": "User:Riley Clair-Aqua",
@@ -171,19 +144,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Anger123"
+    },
+    {
+      "logid": 17305751,
+      "title": "User:QA111",
+      "account_name": "QA111",
+      "timestamp": "2026-12-27T12:47:00Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "QA111"
+    },
+    {
+      "logid": 17305765,
+      "title": "User:辰中孫",
+      "account_name": "辰中孫",
+      "timestamp": "2026-12-27T12:53:58Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "辰中孫"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T07:54:44.900307+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-27T08:09:43.569699+00:00",
       "result": "normal",
@@ -354,6 +336,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 19
+    },
+    {
+      "at": "2026-12-27T12:54:44.672163+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 18
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2803,6 +2794,14 @@
     "17305737": {
       "title": "User:Anger123",
       "timestamp": "2026-12-27T12:36:42Z"
+    },
+    "17305751": {
+      "title": "User:QA111",
+      "timestamp": "2026-12-27T12:47:00Z"
+    },
+    "17305765": {
+      "title": "User:辰中孫",
+      "timestamp": "2026-12-27T12:53:58Z"
     }
   }
 }
