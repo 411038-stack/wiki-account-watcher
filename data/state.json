@@ -1,15 +1,6 @@
 {
-  "last_logid": 17305438,
+  "last_logid": 17305495,
   "recent_events": [
-    {
-      "logid": 17305077,
-      "title": "User:Smyhz",
-      "account_name": "Smyhz",
-      "timestamp": "2026-12-27T10:13:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Smyhz"
-    },
     {
       "logid": 17305093,
       "title": "User:任祈安",
@@ -108,19 +99,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Xsyg"
+    },
+    {
+      "logid": 17305461,
+      "title": "User:TimWu005",
+      "account_name": "TimWu005",
+      "timestamp": "2026-12-27T11:29:11Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "TimWu005"
+    },
+    {
+      "logid": 17305470,
+      "title": "User:Handsome boy676767",
+      "account_name": "Handsome boy676767",
+      "timestamp": "2026-12-27T11:31:28Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Handsome boy676767"
+    },
+    {
+      "logid": 17305495,
+      "title": "User:Riley Clair-Aqua",
+      "account_name": "Riley Clair-Aqua",
+      "timestamp": "2026-12-27T11:35:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Riley Clair-Aqua"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T06:39:45.469359+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-27T06:54:45.302594+00:00",
       "result": "normal",
@@ -291,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
+    },
+    {
+      "at": "2026-12-27T11:39:43.942060+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2668,6 +2686,18 @@
     "17305438": {
       "title": "User:Xsyg",
       "timestamp": "2026-12-27T11:20:45Z"
+    },
+    "17305461": {
+      "title": "User:TimWu005",
+      "timestamp": "2026-12-27T11:29:11Z"
+    },
+    "17305470": {
+      "title": "User:Handsome boy676767",
+      "timestamp": "2026-12-27T11:31:28Z"
+    },
+    "17305495": {
+      "title": "User:Riley Clair-Aqua",
+      "timestamp": "2026-12-27T11:35:53Z"
     }
   }
 }
