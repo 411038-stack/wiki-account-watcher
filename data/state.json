@@ -1,42 +1,6 @@
 {
-  "last_logid": 17304376,
+  "last_logid": 17304391,
   "recent_events": [
-    {
-      "logid": 17304198,
-      "title": "User:Foxy.bott",
-      "account_name": "Foxy.bott",
-      "timestamp": "2026-12-27T03:05:57Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Foxy.bott"
-    },
-    {
-      "logid": 17304204,
-      "title": "User:XYCharles",
-      "account_name": "XYCharles",
-      "timestamp": "2026-12-27T03:09:42Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "XYCharles"
-    },
-    {
-      "logid": 17304213,
-      "title": "User:Fengtao0822",
-      "account_name": "Fengtao0822",
-      "timestamp": "2026-12-27T03:11:59Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Fengtao0822"
-    },
-    {
-      "logid": 17304228,
-      "title": "User:Explore the world of words",
-      "account_name": "Explore the world of words",
-      "timestamp": "2026-12-27T03:16:11Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Explore the world of words"
-    },
     {
       "logid": 17304247,
       "title": "User:Ryan00114",
@@ -99,19 +63,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "庆云"
+    },
+    {
+      "logid": 17304380,
+      "title": "User:施语",
+      "account_name": "施语",
+      "timestamp": "2026-12-27T04:27:14Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "施语"
+    },
+    {
+      "logid": 17304386,
+      "title": "User:Huoyanshuo",
+      "account_name": "Huoyanshuo",
+      "timestamp": "2026-12-27T04:31:19Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Huoyanshuo"
+    },
+    {
+      "logid": 17304388,
+      "title": "User:Zhangzzzzz",
+      "account_name": "Zhangzzzzz",
+      "timestamp": "2026-12-27T04:31:30Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zhangzzzzz"
+    },
+    {
+      "logid": 17304391,
+      "title": "User:Zmjjkkcxy0714",
+      "account_name": "Zmjjkkcxy0714",
+      "timestamp": "2026-12-27T04:32:17Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zmjjkkcxy0714"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T23:39:43.926146+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-26T23:54:44.782875+00:00",
       "result": "normal",
@@ -276,6 +267,15 @@
     },
     {
       "at": "2026-12-27T04:24:46.734774+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
+    },
+    {
+      "at": "2026-12-27T04:39:50.888382+00:00",
       "result": "normal",
       "new_events": 4,
       "eligible_events": 4,
@@ -2391,6 +2391,22 @@
     "17304376": {
       "title": "User:庆云",
       "timestamp": "2026-12-27T04:23:08Z"
+    },
+    "17304380": {
+      "title": "User:施语",
+      "timestamp": "2026-12-27T04:27:14Z"
+    },
+    "17304386": {
+      "title": "User:Huoyanshuo",
+      "timestamp": "2026-12-27T04:31:19Z"
+    },
+    "17304388": {
+      "title": "User:Zhangzzzzz",
+      "timestamp": "2026-12-27T04:31:30Z"
+    },
+    "17304391": {
+      "title": "User:Zmjjkkcxy0714",
+      "timestamp": "2026-12-27T04:32:17Z"
     }
   }
 }
