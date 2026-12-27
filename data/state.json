@@ -1,15 +1,6 @@
 {
-  "last_logid": 17306842,
+  "last_logid": 17306879,
   "recent_events": [
-    {
-      "logid": 17306777,
-      "title": "User:Whw125815",
-      "account_name": "Whw125815",
-      "timestamp": "2026-12-27T20:48:27Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Whw125815"
-    },
     {
       "logid": 17306786,
       "title": "User:Little dantes",
@@ -45,19 +36,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "张拉各"
+    },
+    {
+      "logid": 17306879,
+      "title": "User:Guangmangruijin",
+      "account_name": "Guangmangruijin",
+      "timestamp": "2026-12-27T22:08:11Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Guangmangruijin"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T17:09:45.088707+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-27T17:24:46.498303+00:00",
       "result": "normal",
@@ -222,6 +213,15 @@
     },
     {
       "at": "2026-12-27T21:54:43.791941+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 5
+    },
+    {
+      "at": "2026-12-27T22:09:42.600833+00:00",
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
@@ -2921,6 +2921,10 @@
     "17306842": {
       "title": "User:张拉各",
       "timestamp": "2026-12-27T21:40:41Z"
+    },
+    "17306879": {
+      "title": "User:Guangmangruijin",
+      "timestamp": "2026-12-27T22:08:11Z"
     }
   }
 }
