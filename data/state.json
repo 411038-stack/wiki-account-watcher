@@ -1,33 +1,6 @@
 {
-  "last_logid": 17304290,
+  "last_logid": 17304376,
   "recent_events": [
-    {
-      "logid": 17304174,
-      "title": "User:Man.sea0823",
-      "account_name": "Man.sea0823",
-      "timestamp": "2026-12-27T02:56:16Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Man.sea0823"
-    },
-    {
-      "logid": 17304186,
-      "title": "User:Luca2004621",
-      "account_name": "Luca2004621",
-      "timestamp": "2026-12-27T03:01:38Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Luca2004621"
-    },
-    {
-      "logid": 17304191,
-      "title": "User:Lihai3968",
-      "account_name": "Lihai3968",
-      "timestamp": "2026-12-27T03:03:17Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Lihai3968"
-    },
     {
       "logid": 17304198,
       "title": "User:Foxy.bott",
@@ -90,19 +63,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "MSRaisin63"
+    },
+    {
+      "logid": 17304359,
+      "title": "User:陳霆書",
+      "account_name": "陳霆書",
+      "timestamp": "2026-12-27T04:09:55Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "陳霆書"
+    },
+    {
+      "logid": 17304362,
+      "title": "User:Jackboi960516",
+      "account_name": "Jackboi960516",
+      "timestamp": "2026-12-27T04:12:37Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jackboi960516"
+    },
+    {
+      "logid": 17304365,
+      "title": "User:Lumos1927911320",
+      "account_name": "Lumos1927911320",
+      "timestamp": "2026-12-27T04:12:57Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Lumos1927911320"
+    },
+    {
+      "logid": 17304376,
+      "title": "User:庆云",
+      "account_name": "庆云",
+      "timestamp": "2026-12-27T04:23:08Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "庆云"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T23:24:43.134125+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 3
-    },
     {
       "at": "2026-12-26T23:39:43.926146+00:00",
       "result": "normal",
@@ -273,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2026-12-27T04:24:46.734774+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2366,6 +2375,22 @@
     "17304290": {
       "title": "User:MSRaisin63",
       "timestamp": "2026-12-27T03:42:13Z"
+    },
+    "17304359": {
+      "title": "User:陳霆書",
+      "timestamp": "2026-12-27T04:09:55Z"
+    },
+    "17304362": {
+      "title": "User:Jackboi960516",
+      "timestamp": "2026-12-27T04:12:37Z"
+    },
+    "17304365": {
+      "title": "User:Lumos1927911320",
+      "timestamp": "2026-12-27T04:12:57Z"
+    },
+    "17304376": {
+      "title": "User:庆云",
+      "timestamp": "2026-12-27T04:23:08Z"
     }
   }
 }
