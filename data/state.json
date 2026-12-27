@@ -1,24 +1,6 @@
 {
-  "last_logid": 17304550,
+  "last_logid": 17304584,
   "recent_events": [
-    {
-      "logid": 17304428,
-      "title": "User:新天地門口烤肉",
-      "account_name": "新天地門口烤肉",
-      "timestamp": "2026-12-27T04:53:54Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "新天地門口烤肉"
-    },
-    {
-      "logid": 17304430,
-      "title": "User:拒绝黑箱操作",
-      "account_name": "拒绝黑箱操作",
-      "timestamp": "2026-12-27T04:53:58Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "拒绝黑箱操作"
-    },
     {
       "logid": 17304447,
       "title": "User:A37985",
@@ -108,19 +90,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Sidereal57"
+    },
+    {
+      "logid": 17304566,
+      "title": "User:余念難安",
+      "account_name": "余念難安",
+      "timestamp": "2026-12-27T06:15:17Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "余念難安"
+    },
+    {
+      "logid": 17304568,
+      "title": "User:Jasper2026888",
+      "account_name": "Jasper2026888",
+      "timestamp": "2026-12-27T06:16:45Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jasper2026888"
+    },
+    {
+      "logid": 17304584,
+      "title": "User:仲裁黑箱操作",
+      "account_name": "仲裁黑箱操作",
+      "timestamp": "2026-12-27T06:21:11Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "仲裁黑箱操作"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T01:24:42.999268+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 1
-    },
     {
       "at": "2026-12-27T01:39:45.110437+00:00",
       "result": "normal",
@@ -291,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
+    },
+    {
+      "at": "2026-12-27T06:25:03.672258+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2476,6 +2485,18 @@
     "17304550": {
       "title": "User:Sidereal57",
       "timestamp": "2026-12-27T06:06:32Z"
+    },
+    "17304566": {
+      "title": "User:余念難安",
+      "timestamp": "2026-12-27T06:15:17Z"
+    },
+    "17304568": {
+      "title": "User:Jasper2026888",
+      "timestamp": "2026-12-27T06:16:45Z"
+    },
+    "17304584": {
+      "title": "User:仲裁黑箱操作",
+      "timestamp": "2026-12-27T06:21:11Z"
     }
   }
 }
