@@ -1,33 +1,6 @@
 {
-  "last_logid": 17306460,
+  "last_logid": 17306484,
   "recent_events": [
-    {
-      "logid": 17306329,
-      "title": "User:李睿麟",
-      "account_name": "李睿麟",
-      "timestamp": "2026-12-27T16:24:28Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "李睿麟"
-    },
-    {
-      "logid": 17306343,
-      "title": "User:Duskreedkevin",
-      "account_name": "Duskreedkevin",
-      "timestamp": "2026-12-27T16:32:19Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Duskreedkevin"
-    },
-    {
-      "logid": 17306351,
-      "title": "User:Sinclaiitu",
-      "account_name": "Sinclaiitu",
-      "timestamp": "2026-12-27T16:33:27Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Sinclaiitu"
-    },
     {
       "logid": 17306392,
       "title": "User:Ceto77777",
@@ -90,19 +63,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Chishekun"
+    },
+    {
+      "logid": 17306480,
+      "title": "User:J07734",
+      "account_name": "J07734",
+      "timestamp": "2026-12-27T17:41:52Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "J07734"
+    },
+    {
+      "logid": 17306484,
+      "title": "User:周子瑋",
+      "account_name": "周子瑋",
+      "timestamp": "2026-12-27T17:43:37Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "周子瑋"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T12:54:44.672163+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 18
-    },
     {
       "at": "2026-12-27T13:09:43.354608+00:00",
       "result": "normal",
@@ -273,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2026-12-27T17:54:43.127440+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2902,6 +2893,14 @@
     "17306460": {
       "title": "User:Chishekun",
       "timestamp": "2026-12-27T17:30:49Z"
+    },
+    "17306480": {
+      "title": "User:J07734",
+      "timestamp": "2026-12-27T17:41:52Z"
+    },
+    "17306484": {
+      "title": "User:周子瑋",
+      "timestamp": "2026-12-27T17:43:37Z"
     }
   }
 }
