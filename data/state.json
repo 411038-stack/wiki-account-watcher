@@ -2,15 +2,6 @@
   "last_logid": 17306913,
   "recent_events": [
     {
-      "logid": 17306842,
-      "title": "User:张拉各",
-      "account_name": "张拉各",
-      "timestamp": "2026-12-27T21:40:41Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "张拉各"
-    },
-    {
       "logid": 17306879,
       "title": "User:Guangmangruijin",
       "account_name": "Guangmangruijin",
@@ -40,15 +31,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T18:10:03.188186+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 8
-    },
     {
       "at": "2026-12-27T18:24:44.684819+00:00",
       "result": "normal",
@@ -219,6 +201,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 4
+    },
+    {
+      "at": "2026-12-27T23:09:45.186185+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 3
     }
   ],
   "legacy_v20_sent_alerts": {
