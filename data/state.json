@@ -1,33 +1,6 @@
 {
-  "last_logid": 17306394,
+  "last_logid": 17306430,
   "recent_events": [
-    {
-      "logid": 17306226,
-      "title": "User:Hydashuaib",
-      "account_name": "Hydashuaib",
-      "timestamp": "2026-12-27T15:36:45Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Hydashuaib"
-    },
-    {
-      "logid": 17306228,
-      "title": "User:Enduring zhou",
-      "account_name": "Enduring zhou",
-      "timestamp": "2026-12-27T15:37:12Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Enduring zhou"
-    },
-    {
-      "logid": 17306232,
-      "title": "User:唐青20261227",
-      "account_name": "唐青20261227",
-      "timestamp": "2026-12-27T15:37:50Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "唐青20261227"
-    },
     {
       "logid": 17306277,
       "title": "User:Tanglian173",
@@ -117,19 +90,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Momentobellas"
+    },
+    {
+      "logid": 17306430,
+      "title": "User:Cozease",
+      "account_name": "Cozease",
+      "timestamp": "2026-12-27T17:08:31Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Cozease"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T12:09:45.236890+00:00",
-      "result": "normal",
-      "new_events": 5,
-      "eligible_events": 5,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 19
-    },
     {
       "at": "2026-12-27T12:24:43.863798+00:00",
       "result": "normal",
@@ -300,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-27T17:09:45.088707+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2909,6 +2891,10 @@
     "17306394": {
       "title": "User:Momentobellas",
       "timestamp": "2026-12-27T16:45:39Z"
+    },
+    "17306430": {
+      "title": "User:Cozease",
+      "timestamp": "2026-12-27T17:08:31Z"
     }
   }
 }
