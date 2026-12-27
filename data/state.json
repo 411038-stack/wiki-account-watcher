@@ -1,15 +1,6 @@
 {
-  "last_logid": 17306192,
+  "last_logid": 17306232,
   "recent_events": [
-    {
-      "logid": 17305959,
-      "title": "User:Ting2027",
-      "account_name": "Ting2027",
-      "timestamp": "2026-12-27T14:07:51Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ting2027"
-    },
     {
       "logid": 17306008,
       "title": "User:卞晨阳",
@@ -126,19 +117,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Lj75579433"
+    },
+    {
+      "logid": 17306203,
+      "title": "User:金翔寧",
+      "account_name": "金翔寧",
+      "timestamp": "2026-12-27T15:29:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "金翔寧"
+    },
+    {
+      "logid": 17306208,
+      "title": "User:Gajevy1208",
+      "account_name": "Gajevy1208",
+      "timestamp": "2026-12-27T15:31:03Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Gajevy1208"
+    },
+    {
+      "logid": 17306226,
+      "title": "User:Hydashuaib",
+      "account_name": "Hydashuaib",
+      "timestamp": "2026-12-27T15:36:45Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Hydashuaib"
+    },
+    {
+      "logid": 17306228,
+      "title": "User:Enduring zhou",
+      "account_name": "Enduring zhou",
+      "timestamp": "2026-12-27T15:37:12Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Enduring zhou"
+    },
+    {
+      "logid": 17306232,
+      "title": "User:唐青20261227",
+      "account_name": "唐青20261227",
+      "timestamp": "2026-12-27T15:37:50Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "唐青20261227"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T10:39:43.737617+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-27T10:54:43.360585+00:00",
       "result": "normal",
@@ -309,6 +336,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 14
+    },
+    {
+      "at": "2026-12-27T15:39:44.590329+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 18
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2858,6 +2894,26 @@
     "17306192": {
       "title": "User:Lj75579433",
       "timestamp": "2026-12-27T15:22:43Z"
+    },
+    "17306203": {
+      "title": "User:金翔寧",
+      "timestamp": "2026-12-27T15:29:22Z"
+    },
+    "17306208": {
+      "title": "User:Gajevy1208",
+      "timestamp": "2026-12-27T15:31:03Z"
+    },
+    "17306226": {
+      "title": "User:Hydashuaib",
+      "timestamp": "2026-12-27T15:36:45Z"
+    },
+    "17306228": {
+      "title": "User:Enduring zhou",
+      "timestamp": "2026-12-27T15:37:12Z"
+    },
+    "17306232": {
+      "title": "User:唐青20261227",
+      "timestamp": "2026-12-27T15:37:50Z"
     }
   }
 }
