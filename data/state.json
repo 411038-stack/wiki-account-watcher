@@ -1,33 +1,6 @@
 {
-  "last_logid": 17304528,
+  "last_logid": 17304550,
   "recent_events": [
-    {
-      "logid": 17304400,
-      "title": "User:FengYee",
-      "account_name": "FengYee",
-      "timestamp": "2026-12-27T04:40:40Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "FengYee"
-    },
-    {
-      "logid": 17304402,
-      "title": "User:Anfuzhe",
-      "account_name": "Anfuzhe",
-      "timestamp": "2026-12-27T04:41:53Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Anfuzhe"
-    },
-    {
-      "logid": 17304409,
-      "title": "User:Korvyen",
-      "account_name": "Korvyen",
-      "timestamp": "2026-12-27T04:43:23Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Korvyen"
-    },
     {
       "logid": 17304428,
       "title": "User:新天地門口烤肉",
@@ -117,19 +90,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Changhuishi98"
+    },
+    {
+      "logid": 17304539,
+      "title": "User:ATannedCheeseBurger",
+      "account_name": "ATannedCheeseBurger",
+      "timestamp": "2026-12-27T06:00:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "ATannedCheeseBurger"
+    },
+    {
+      "logid": 17304550,
+      "title": "User:Sidereal57",
+      "account_name": "Sidereal57",
+      "timestamp": "2026-12-27T06:06:32Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Sidereal57"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T01:09:47.234834+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 2
-    },
     {
       "at": "2026-12-27T01:24:42.999268+00:00",
       "result": "normal",
@@ -300,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-27T06:09:45.164156+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2477,6 +2468,14 @@
     "17304528": {
       "title": "User:Changhuishi98",
       "timestamp": "2026-12-27T05:54:13Z"
+    },
+    "17304539": {
+      "title": "User:ATannedCheeseBurger",
+      "timestamp": "2026-12-27T06:00:51Z"
+    },
+    "17304550": {
+      "title": "User:Sidereal57",
+      "timestamp": "2026-12-27T06:06:32Z"
     }
   }
 }
