@@ -1,5 +1,5 @@
 {
-  "last_logid": 17304048,
+  "last_logid": 17304069,
   "recent_events": [
     {
       "logid": 17304044,
@@ -18,19 +18,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Suthree"
+    },
+    {
+      "logid": 17304069,
+      "title": "User:Cuute1234",
+      "account_name": "Cuute1234",
+      "timestamp": "2026-12-27T01:48:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Cuute1234"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T20:54:44.961530+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 6
-    },
     {
       "at": "2026-12-26T21:09:46.566542+00:00",
       "result": "normal",
@@ -201,6 +201,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 2
+    },
+    {
+      "at": "2026-12-27T01:54:46.347493+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 3
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2226,6 +2235,10 @@
     "17304048": {
       "title": "User:Suthree",
       "timestamp": "2026-12-27T01:33:18Z"
+    },
+    "17304069": {
+      "title": "User:Cuute1234",
+      "timestamp": "2026-12-27T01:48:22Z"
     }
   }
 }
