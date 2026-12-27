@@ -1,15 +1,6 @@
 {
-  "last_logid": 17304228,
+  "last_logid": 17304272,
   "recent_events": [
-    {
-      "logid": 17304102,
-      "title": "User:Conor1523",
-      "account_name": "Conor1523",
-      "timestamp": "2026-12-27T02:09:58Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Conor1523"
-    },
     {
       "logid": 17304131,
       "title": "User:陈鸿辉",
@@ -117,19 +108,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Explore the world of words"
+    },
+    {
+      "logid": 17304247,
+      "title": "User:Ryan00114",
+      "account_name": "Ryan00114",
+      "timestamp": "2026-12-27T03:30:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ryan00114"
+    },
+    {
+      "logid": 17304272,
+      "title": "User:郑承炫",
+      "account_name": "郑承炫",
+      "timestamp": "2026-12-27T03:36:50Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "郑承炫"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T22:39:47.854481+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 1
-    },
     {
       "at": "2026-12-26T22:54:41.843864+00:00",
       "result": "normal",
@@ -300,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-27T03:39:47.422679+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2381,6 +2390,14 @@
     "17304228": {
       "title": "User:Explore the world of words",
       "timestamp": "2026-12-27T03:16:11Z"
+    },
+    "17304247": {
+      "title": "User:Ryan00114",
+      "timestamp": "2026-12-27T03:30:42Z"
+    },
+    "17304272": {
+      "title": "User:郑承炫",
+      "timestamp": "2026-12-27T03:36:50Z"
     }
   }
 }
