@@ -1,5 +1,5 @@
 {
-  "last_logid": 17306528,
+  "last_logid": 17306592,
   "recent_events": [
     {
       "logid": 17306430,
@@ -72,19 +72,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Dj320623"
+    },
+    {
+      "logid": 17306584,
+      "title": "User:Lulu0324",
+      "account_name": "Lulu0324",
+      "timestamp": "2026-12-27T18:21:37Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Lulu0324"
+    },
+    {
+      "logid": 17306590,
+      "title": "User:Asercvyu",
+      "account_name": "Asercvyu",
+      "timestamp": "2026-12-27T18:24:24Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Asercvyu"
+    },
+    {
+      "logid": 17306592,
+      "title": "User:Nwras1809",
+      "account_name": "Nwras1809",
+      "timestamp": "2026-12-27T18:24:30Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Nwras1809"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T13:24:43.920125+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 16
-    },
     {
       "at": "2026-12-27T13:39:47.694458+00:00",
       "result": "normal",
@@ -255,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 8
+    },
+    {
+      "at": "2026-12-27T18:24:44.684819+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2896,6 +2923,18 @@
     "17306528": {
       "title": "User:Dj320623",
       "timestamp": "2026-12-27T18:08:29Z"
+    },
+    "17306584": {
+      "title": "User:Lulu0324",
+      "timestamp": "2026-12-27T18:21:37Z"
+    },
+    "17306590": {
+      "title": "User:Asercvyu",
+      "timestamp": "2026-12-27T18:24:24Z"
+    },
+    "17306592": {
+      "title": "User:Nwras1809",
+      "timestamp": "2026-12-27T18:24:30Z"
     }
   }
 }
