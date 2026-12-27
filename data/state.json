@@ -1,33 +1,6 @@
 {
-  "last_logid": 17306447,
+  "last_logid": 17306460,
   "recent_events": [
-    {
-      "logid": 17306302,
-      "title": "User:临时大编辑",
-      "account_name": "临时大编辑",
-      "timestamp": "2026-12-27T16:11:46Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "临时大编辑"
-    },
-    {
-      "logid": 17306309,
-      "title": "User:啊啊飄",
-      "account_name": "啊啊飄",
-      "timestamp": "2026-12-27T16:14:33Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "啊啊飄"
-    },
-    {
-      "logid": 17306314,
-      "title": "User:桂秋香",
-      "account_name": "桂秋香",
-      "timestamp": "2026-12-27T16:15:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "桂秋香"
-    },
     {
       "logid": 17306329,
       "title": "User:李睿麟",
@@ -99,19 +72,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Pakkickbeh"
+    },
+    {
+      "logid": 17306457,
+      "title": "User:XIEAIWEI",
+      "account_name": "XIEAIWEI",
+      "timestamp": "2026-12-27T17:28:46Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "XIEAIWEI"
+    },
+    {
+      "logid": 17306460,
+      "title": "User:Chishekun",
+      "account_name": "Chishekun",
+      "timestamp": "2026-12-27T17:30:49Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Chishekun"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T12:39:45.096935+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 19
-    },
     {
       "at": "2026-12-27T12:54:44.672163+00:00",
       "result": "normal",
@@ -282,6 +264,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-27T17:39:46.653557+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 10
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2903,6 +2894,14 @@
     "17306447": {
       "title": "User:Pakkickbeh",
       "timestamp": "2026-12-27T17:23:20Z"
+    },
+    "17306457": {
+      "title": "User:XIEAIWEI",
+      "timestamp": "2026-12-27T17:28:46Z"
+    },
+    "17306460": {
+      "title": "User:Chishekun",
+      "timestamp": "2026-12-27T17:30:49Z"
     }
   }
 }
