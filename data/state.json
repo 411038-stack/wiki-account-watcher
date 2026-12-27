@@ -1,42 +1,6 @@
 {
-  "last_logid": 17304820,
+  "last_logid": 17304837,
   "recent_events": [
-    {
-      "logid": 17304651,
-      "title": "User:Alvinc5550",
-      "account_name": "Alvinc5550",
-      "timestamp": "2026-12-27T07:06:30Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Alvinc5550"
-    },
-    {
-      "logid": 17304654,
-      "title": "User:Leo Sam7188",
-      "account_name": "Leo Sam7188",
-      "timestamp": "2026-12-27T07:09:05Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Leo Sam7188"
-    },
-    {
-      "logid": 17304662,
-      "title": "User:Wangjunyu888",
-      "account_name": "Wangjunyu888",
-      "timestamp": "2026-12-27T07:16:18Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wangjunyu888"
-    },
-    {
-      "logid": 17304666,
-      "title": "User:Kham-Amsirem",
-      "account_name": "Kham-Amsirem",
-      "timestamp": "2026-12-27T07:18:33Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Kham-Amsirem"
-    },
     {
       "logid": 17304671,
       "title": "User:AidenPearce CN",
@@ -108,19 +72,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Aioriaqw"
+    },
+    {
+      "logid": 17304837,
+      "title": "User:殿堂極限實驗室",
+      "account_name": "殿堂極限實驗室",
+      "timestamp": "2026-12-27T08:30:05Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "殿堂極限實驗室"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T03:39:47.422679+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-27T03:54:44.792832+00:00",
       "result": "normal",
@@ -291,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
+    },
+    {
+      "at": "2026-12-27T08:39:43.644832+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2560,6 +2533,10 @@
     "17304820": {
       "title": "User:Aioriaqw",
       "timestamp": "2026-12-27T08:24:42Z"
+    },
+    "17304837": {
+      "title": "User:殿堂極限實驗室",
+      "timestamp": "2026-12-27T08:30:05Z"
     }
   }
 }
