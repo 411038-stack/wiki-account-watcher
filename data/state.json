@@ -1,33 +1,6 @@
 {
-  "last_logid": 17305765,
+  "last_logid": 17305790,
   "recent_events": [
-    {
-      "logid": 17305495,
-      "title": "User:Riley Clair-Aqua",
-      "account_name": "Riley Clair-Aqua",
-      "timestamp": "2026-12-27T11:35:53Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Riley Clair-Aqua"
-    },
-    {
-      "logid": 17305508,
-      "title": "User:Shibaliu",
-      "account_name": "Shibaliu",
-      "timestamp": "2026-12-27T11:41:42Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Shibaliu"
-    },
-    {
-      "logid": 17305535,
-      "title": "User:Attmax",
-      "account_name": "Attmax",
-      "timestamp": "2026-12-27T11:49:15Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Attmax"
-    },
     {
       "logid": 17305577,
       "title": "User:IzsKon",
@@ -162,19 +135,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "辰中孫"
+    },
+    {
+      "logid": 17305772,
+      "title": "User:Joanne Peng",
+      "account_name": "Joanne Peng",
+      "timestamp": "2026-12-27T12:56:35Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Joanne Peng"
+    },
+    {
+      "logid": 17305787,
+      "title": "User:Rainchan0917",
+      "account_name": "Rainchan0917",
+      "timestamp": "2026-12-27T13:03:57Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Rainchan0917"
+    },
+    {
+      "logid": 17305790,
+      "title": "User:Zhaojuxa",
+      "account_name": "Zhaojuxa",
+      "timestamp": "2026-12-27T13:07:24Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zhaojuxa"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T08:09:43.569699+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-27T08:24:57.546130+00:00",
       "result": "normal",
@@ -342,6 +333,15 @@
       "result": "normal",
       "new_events": 2,
       "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 18
+    },
+    {
+      "at": "2026-12-27T13:09:43.354608+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 18
@@ -2802,6 +2802,18 @@
     "17305765": {
       "title": "User:辰中孫",
       "timestamp": "2026-12-27T12:53:58Z"
+    },
+    "17305772": {
+      "title": "User:Joanne Peng",
+      "timestamp": "2026-12-27T12:56:35Z"
+    },
+    "17305787": {
+      "title": "User:Rainchan0917",
+      "timestamp": "2026-12-27T13:03:57Z"
+    },
+    "17305790": {
+      "title": "User:Zhaojuxa",
+      "timestamp": "2026-12-27T13:07:24Z"
     }
   }
 }
