@@ -1,15 +1,6 @@
 {
-  "last_logid": 17306879,
+  "last_logid": 17306913,
   "recent_events": [
-    {
-      "logid": 17306817,
-      "title": "User:盛焕亮",
-      "account_name": "盛焕亮",
-      "timestamp": "2026-12-27T21:20:58Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "盛焕亮"
-    },
     {
       "logid": 17306842,
       "title": "User:张拉各",
@@ -27,19 +18,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Guangmangruijin"
+    },
+    {
+      "logid": 17306908,
+      "title": "User:Friendpeng",
+      "account_name": "Friendpeng",
+      "timestamp": "2026-12-27T22:45:24Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Friendpeng"
+    },
+    {
+      "logid": 17306913,
+      "title": "User:Kelvxx",
+      "account_name": "Kelvxx",
+      "timestamp": "2026-12-27T22:48:25Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Kelvxx"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T17:54:43.127440+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-27T18:10:03.188186+00:00",
       "result": "normal",
@@ -210,6 +210,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 3
+    },
+    {
+      "at": "2026-12-27T22:54:43.751507+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 4
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2907,6 +2916,14 @@
     "17306879": {
       "title": "User:Guangmangruijin",
       "timestamp": "2026-12-27T22:08:11Z"
+    },
+    "17306908": {
+      "title": "User:Friendpeng",
+      "timestamp": "2026-12-27T22:45:24Z"
+    },
+    "17306913": {
+      "title": "User:Kelvxx",
+      "timestamp": "2026-12-27T22:48:25Z"
     }
   }
 }
