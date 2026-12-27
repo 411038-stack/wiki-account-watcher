@@ -1,5 +1,5 @@
 {
-  "last_logid": 17306167,
+  "last_logid": 17306192,
   "recent_events": [
     {
       "logid": 17305959,
@@ -117,19 +117,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "67&π"
+    },
+    {
+      "logid": 17306192,
+      "title": "User:Lj75579433",
+      "account_name": "Lj75579433",
+      "timestamp": "2026-12-27T15:22:43Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Lj75579433"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T10:24:42.765192+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-27T10:39:43.737617+00:00",
       "result": "normal",
@@ -300,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-27T15:24:44.713600+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2845,6 +2854,10 @@
     "17306167": {
       "title": "User:67&π",
       "timestamp": "2026-12-27T15:04:54Z"
+    },
+    "17306192": {
+      "title": "User:Lj75579433",
+      "timestamp": "2026-12-27T15:22:43Z"
     }
   }
 }
