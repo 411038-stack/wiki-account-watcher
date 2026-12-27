@@ -1,24 +1,6 @@
 {
-  "last_logid": 17306122,
+  "last_logid": 17306167,
   "recent_events": [
-    {
-      "logid": 17305898,
-      "title": "User:Barryzhou",
-      "account_name": "Barryzhou",
-      "timestamp": "2026-12-27T13:45:30Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Barryzhou"
-    },
-    {
-      "logid": 17305900,
-      "title": "User:Airzch",
-      "account_name": "Airzch",
-      "timestamp": "2026-12-27T13:46:10Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Airzch"
-    },
     {
       "logid": 17305959,
       "title": "User:Ting2027",
@@ -99,19 +81,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "鄭小璇"
+    },
+    {
+      "logid": 17306147,
+      "title": "User:Ellie Chan16",
+      "account_name": "Ellie Chan16",
+      "timestamp": "2026-12-27T14:58:06Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ellie Chan16"
+    },
+    {
+      "logid": 17306152,
+      "title": "User:大洋琴",
+      "account_name": "大洋琴",
+      "timestamp": "2026-12-27T15:00:34Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "大洋琴"
+    },
+    {
+      "logid": 17306155,
+      "title": "User:Y.Zhong1995",
+      "account_name": "Y.Zhong1995",
+      "timestamp": "2026-12-27T15:01:44Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Y.Zhong1995"
+    },
+    {
+      "logid": 17306167,
+      "title": "User:67&π",
+      "account_name": "67&π",
+      "timestamp": "2026-12-27T15:04:54Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "67&π"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T10:09:55.908378+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 10
-    },
     {
       "at": "2026-12-27T10:24:42.765192+00:00",
       "result": "normal",
@@ -282,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-27T15:09:44.608400+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2811,6 +2829,22 @@
     "17306122": {
       "title": "User:鄭小璇",
       "timestamp": "2026-12-27T14:51:52Z"
+    },
+    "17306147": {
+      "title": "User:Ellie Chan16",
+      "timestamp": "2026-12-27T14:58:06Z"
+    },
+    "17306152": {
+      "title": "User:大洋琴",
+      "timestamp": "2026-12-27T15:00:34Z"
+    },
+    "17306155": {
+      "title": "User:Y.Zhong1995",
+      "timestamp": "2026-12-27T15:01:44Z"
+    },
+    "17306167": {
+      "title": "User:67&π",
+      "timestamp": "2026-12-27T15:04:54Z"
     }
   }
 }
