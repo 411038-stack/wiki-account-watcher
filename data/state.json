@@ -1,15 +1,6 @@
 {
-  "last_logid": 17305025,
+  "last_logid": 17305098,
   "recent_events": [
-    {
-      "logid": 17304910,
-      "title": "User:Zanzao",
-      "account_name": "Zanzao",
-      "timestamp": "2026-12-27T09:02:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zanzao"
-    },
     {
       "logid": 17304964,
       "title": "User:Tonymaxguo",
@@ -90,19 +81,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "七萬七"
+    },
+    {
+      "logid": 17305077,
+      "title": "User:Smyhz",
+      "account_name": "Smyhz",
+      "timestamp": "2026-12-27T10:13:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Smyhz"
+    },
+    {
+      "logid": 17305093,
+      "title": "User:任祈安",
+      "account_name": "任祈安",
+      "timestamp": "2026-12-27T10:20:24Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "任祈安"
+    },
+    {
+      "logid": 17305098,
+      "title": "User:Giorgia100228",
+      "account_name": "Giorgia100228",
+      "timestamp": "2026-12-27T10:23:57Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Giorgia100228"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T05:24:55.083241+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 17
-    },
     {
       "at": "2026-12-27T05:39:49.198494+00:00",
       "result": "normal",
@@ -273,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2026-12-27T10:24:42.765192+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2602,6 +2620,18 @@
     "17305025": {
       "title": "User:七萬七",
       "timestamp": "2026-12-27T09:45:21Z"
+    },
+    "17305077": {
+      "title": "User:Smyhz",
+      "timestamp": "2026-12-27T10:13:13Z"
+    },
+    "17305093": {
+      "title": "User:任祈安",
+      "timestamp": "2026-12-27T10:20:24Z"
+    },
+    "17305098": {
+      "title": "User:Giorgia100228",
+      "timestamp": "2026-12-27T10:23:57Z"
     }
   }
 }
