@@ -1,42 +1,6 @@
 {
-  "last_logid": 17304910,
+  "last_logid": 17304979,
   "recent_events": [
-    {
-      "logid": 17304711,
-      "title": "User:Hehe7723",
-      "account_name": "Hehe7723",
-      "timestamp": "2026-12-27T07:51:04Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Hehe7723"
-    },
-    {
-      "logid": 17304722,
-      "title": "User:Cgdg675",
-      "account_name": "Cgdg675",
-      "timestamp": "2026-12-27T07:56:17Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Cgdg675"
-    },
-    {
-      "logid": 17304734,
-      "title": "User:Imoonyp017",
-      "account_name": "Imoonyp017",
-      "timestamp": "2026-12-27T08:02:38Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Imoonyp017"
-    },
-    {
-      "logid": 17304740,
-      "title": "User:Rei51522",
-      "account_name": "Rei51522",
-      "timestamp": "2026-12-27T08:04:09Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Rei51522"
-    },
     {
       "logid": 17304820,
       "title": "User:Aioriaqw",
@@ -99,19 +63,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Zanzao"
+    },
+    {
+      "logid": 17304964,
+      "title": "User:Tonymaxguo",
+      "account_name": "Tonymaxguo",
+      "timestamp": "2026-12-27T09:15:47Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Tonymaxguo"
+    },
+    {
+      "logid": 17304966,
+      "title": "User:Yanpingcai",
+      "account_name": "Yanpingcai",
+      "timestamp": "2026-12-27T09:16:26Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yanpingcai"
+    },
+    {
+      "logid": 17304968,
+      "title": "User:Zhaohaylen",
+      "account_name": "Zhaohaylen",
+      "timestamp": "2026-12-27T09:16:41Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zhaohaylen"
+    },
+    {
+      "logid": 17304979,
+      "title": "User:Sy0103",
+      "account_name": "Sy0103",
+      "timestamp": "2026-12-27T09:21:47Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Sy0103"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T04:24:46.734774+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-27T04:39:50.888382+00:00",
       "result": "normal",
@@ -279,6 +270,15 @@
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
+    },
+    {
+      "at": "2026-12-27T09:24:47.398072+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
@@ -2575,6 +2575,22 @@
     "17304910": {
       "title": "User:Zanzao",
       "timestamp": "2026-12-27T09:02:13Z"
+    },
+    "17304964": {
+      "title": "User:Tonymaxguo",
+      "timestamp": "2026-12-27T09:15:47Z"
+    },
+    "17304966": {
+      "title": "User:Yanpingcai",
+      "timestamp": "2026-12-27T09:16:26Z"
+    },
+    "17304968": {
+      "title": "User:Zhaohaylen",
+      "timestamp": "2026-12-27T09:16:41Z"
+    },
+    "17304979": {
+      "title": "User:Sy0103",
+      "timestamp": "2026-12-27T09:21:47Z"
     }
   }
 }
