@@ -2,42 +2,6 @@
   "last_logid": 17306678,
   "recent_events": [
     {
-      "logid": 17306584,
-      "title": "User:Lulu0324",
-      "account_name": "Lulu0324",
-      "timestamp": "2026-12-27T18:21:37Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Lulu0324"
-    },
-    {
-      "logid": 17306590,
-      "title": "User:Asercvyu",
-      "account_name": "Asercvyu",
-      "timestamp": "2026-12-27T18:24:24Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Asercvyu"
-    },
-    {
-      "logid": 17306592,
-      "title": "User:Nwras1809",
-      "account_name": "Nwras1809",
-      "timestamp": "2026-12-27T18:24:30Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Nwras1809"
-    },
-    {
-      "logid": 17306608,
-      "title": "User:Nagiu1011",
-      "account_name": "Nagiu1011",
-      "timestamp": "2026-12-27T18:31:28Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Nagiu1011"
-    },
-    {
       "logid": 17306638,
       "title": "User:Beiyongdi123",
       "account_name": "Beiyongdi123",
@@ -67,15 +31,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T14:54:56.318136+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-27T15:09:44.608400+00:00",
       "result": "normal",
@@ -246,6 +201,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 7
+    },
+    {
+      "at": "2026-12-27T19:54:47.658587+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 3
     }
   ],
   "legacy_v20_sent_alerts": {
