@@ -1,33 +1,6 @@
 {
-  "last_logid": 17306083,
+  "last_logid": 17306122,
   "recent_events": [
-    {
-      "logid": 17305840,
-      "title": "User:NickShu75",
-      "account_name": "NickShu75",
-      "timestamp": "2026-12-27T13:24:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "NickShu75"
-    },
-    {
-      "logid": 17305847,
-      "title": "User:木吾木童",
-      "account_name": "木吾木童",
-      "timestamp": "2026-12-27T13:24:54Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "木吾木童"
-    },
-    {
-      "logid": 17305867,
-      "title": "User:ISAACTSZHO",
-      "account_name": "ISAACTSZHO",
-      "timestamp": "2026-12-27T13:33:41Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "ISAACTSZHO"
-    },
     {
       "logid": 17305898,
       "title": "User:Barryzhou",
@@ -117,19 +90,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Velvira"
+    },
+    {
+      "logid": 17306122,
+      "title": "User:鄭小璇",
+      "account_name": "鄭小璇",
+      "timestamp": "2026-12-27T14:51:52Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "鄭小璇"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T09:54:45.448728+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-27T10:09:55.908378+00:00",
       "result": "normal",
@@ -300,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-27T14:54:56.318136+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2825,6 +2807,10 @@
     "17306083": {
       "title": "User:Velvira",
       "timestamp": "2026-12-27T14:37:51Z"
+    },
+    "17306122": {
+      "title": "User:鄭小璇",
+      "timestamp": "2026-12-27T14:51:52Z"
     }
   }
 }
