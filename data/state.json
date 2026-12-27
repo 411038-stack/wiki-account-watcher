@@ -1,5 +1,5 @@
 {
-  "last_logid": 17305409,
+  "last_logid": 17305438,
   "recent_events": [
     {
       "logid": 17305077,
@@ -81,19 +81,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Asdfzxcvbnm"
+    },
+    {
+      "logid": 17305415,
+      "title": "User:42.gllit.haikyuu",
+      "account_name": "42.gllit.haikyuu",
+      "timestamp": "2026-12-27T11:10:18Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "42.gllit.haikyuu"
+    },
+    {
+      "logid": 17305418,
+      "title": "User:Chaiwenqing0304",
+      "account_name": "Chaiwenqing0304",
+      "timestamp": "2026-12-27T11:14:00Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Chaiwenqing0304"
+    },
+    {
+      "logid": 17305438,
+      "title": "User:Xsyg",
+      "account_name": "Xsyg",
+      "timestamp": "2026-12-27T11:20:45Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Xsyg"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T06:25:03.672258+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-27T06:39:45.469359+00:00",
       "result": "normal",
@@ -264,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-27T11:24:48.030737+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2629,6 +2656,18 @@
     "17305409": {
       "title": "User:Asdfzxcvbnm",
       "timestamp": "2026-12-27T11:08:04Z"
+    },
+    "17305415": {
+      "title": "User:42.gllit.haikyuu",
+      "timestamp": "2026-12-27T11:10:18Z"
+    },
+    "17305418": {
+      "title": "User:Chaiwenqing0304",
+      "timestamp": "2026-12-27T11:14:00Z"
+    },
+    "17305438": {
+      "title": "User:Xsyg",
+      "timestamp": "2026-12-27T11:20:45Z"
     }
   }
 }
