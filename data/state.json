@@ -1,24 +1,6 @@
 {
-  "last_logid": 17305495,
+  "last_logid": 17305577,
   "recent_events": [
-    {
-      "logid": 17305093,
-      "title": "User:任祈安",
-      "account_name": "任祈安",
-      "timestamp": "2026-12-27T10:20:24Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "任祈安"
-    },
-    {
-      "logid": 17305098,
-      "title": "User:Giorgia100228",
-      "account_name": "Giorgia100228",
-      "timestamp": "2026-12-27T10:23:57Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Giorgia100228"
-    },
     {
       "logid": 17305187,
       "title": "User:Jaen Chen",
@@ -126,19 +108,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Riley Clair-Aqua"
+    },
+    {
+      "logid": 17305508,
+      "title": "User:Shibaliu",
+      "account_name": "Shibaliu",
+      "timestamp": "2026-12-27T11:41:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Shibaliu"
+    },
+    {
+      "logid": 17305535,
+      "title": "User:Attmax",
+      "account_name": "Attmax",
+      "timestamp": "2026-12-27T11:49:15Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Attmax"
+    },
+    {
+      "logid": 17305577,
+      "title": "User:IzsKon",
+      "account_name": "IzsKon",
+      "timestamp": "2026-12-27T11:54:14Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "IzsKon"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T06:54:45.302594+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-27T07:09:43.297396+00:00",
       "result": "normal",
@@ -309,6 +309,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 14
+    },
+    {
+      "at": "2026-12-27T11:54:45.428611+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 15
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2698,6 +2707,18 @@
     "17305495": {
       "title": "User:Riley Clair-Aqua",
       "timestamp": "2026-12-27T11:35:53Z"
+    },
+    "17305508": {
+      "title": "User:Shibaliu",
+      "timestamp": "2026-12-27T11:41:42Z"
+    },
+    "17305535": {
+      "title": "User:Attmax",
+      "timestamp": "2026-12-27T11:49:15Z"
+    },
+    "17305577": {
+      "title": "User:IzsKon",
+      "timestamp": "2026-12-27T11:54:14Z"
     }
   }
 }
