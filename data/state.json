@@ -1,15 +1,6 @@
 {
-  "last_logid": 17304740,
+  "last_logid": 17304820,
   "recent_events": [
-    {
-      "logid": 17304634,
-      "title": "User:Ftttdominique",
-      "account_name": "Ftttdominique",
-      "timestamp": "2026-12-27T06:58:20Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ftttdominique"
-    },
     {
       "logid": 17304651,
       "title": "User:Alvinc5550",
@@ -108,19 +99,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Rei51522"
+    },
+    {
+      "logid": 17304820,
+      "title": "User:Aioriaqw",
+      "account_name": "Aioriaqw",
+      "timestamp": "2026-12-27T08:24:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Aioriaqw"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T03:24:59.755812+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-27T03:39:47.422679+00:00",
       "result": "normal",
@@ -288,6 +279,15 @@
       "result": "normal",
       "new_events": 3,
       "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
+    },
+    {
+      "at": "2026-12-27T08:24:57.546130+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
@@ -2556,6 +2556,10 @@
     "17304740": {
       "title": "User:Rei51522",
       "timestamp": "2026-12-27T08:04:09Z"
+    },
+    "17304820": {
+      "title": "User:Aioriaqw",
+      "timestamp": "2026-12-27T08:24:42Z"
     }
   }
 }
