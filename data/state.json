@@ -1,24 +1,6 @@
 {
-  "last_logid": 17306430,
+  "last_logid": 17306447,
   "recent_events": [
-    {
-      "logid": 17306277,
-      "title": "User:Tanglian173",
-      "account_name": "Tanglian173",
-      "timestamp": "2026-12-27T15:59:42Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Tanglian173"
-    },
-    {
-      "logid": 17306284,
-      "title": "User:Sh17361823934",
-      "account_name": "Sh17361823934",
-      "timestamp": "2026-12-27T16:01:41Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Sh17361823934"
-    },
     {
       "logid": 17306302,
       "title": "User:临时大编辑",
@@ -99,19 +81,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Cozease"
+    },
+    {
+      "logid": 17306434,
+      "title": "User:Treatless9178",
+      "account_name": "Treatless9178",
+      "timestamp": "2026-12-27T17:13:14Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Treatless9178"
+    },
+    {
+      "logid": 17306447,
+      "title": "User:Pakkickbeh",
+      "account_name": "Pakkickbeh",
+      "timestamp": "2026-12-27T17:23:20Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Pakkickbeh"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T12:24:43.863798+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 19
-    },
     {
       "at": "2026-12-27T12:39:45.096935+00:00",
       "result": "normal",
@@ -279,6 +270,15 @@
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
+    },
+    {
+      "at": "2026-12-27T17:24:46.498303+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
@@ -2895,6 +2895,14 @@
     "17306430": {
       "title": "User:Cozease",
       "timestamp": "2026-12-27T17:08:31Z"
+    },
+    "17306434": {
+      "title": "User:Treatless9178",
+      "timestamp": "2026-12-27T17:13:14Z"
+    },
+    "17306447": {
+      "title": "User:Pakkickbeh",
+      "timestamp": "2026-12-27T17:23:20Z"
     }
   }
 }
