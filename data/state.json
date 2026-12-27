@@ -2,15 +2,6 @@
   "last_logid": 17306879,
   "recent_events": [
     {
-      "logid": 17306786,
-      "title": "User:Little dantes",
-      "account_name": "Little dantes",
-      "timestamp": "2026-12-27T20:55:52Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Little dantes"
-    },
-    {
       "logid": 17306807,
       "title": "User:Li Sua tan",
       "account_name": "Li Sua tan",
@@ -49,15 +40,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T17:24:46.498303+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-27T17:39:46.653557+00:00",
       "result": "normal",
@@ -228,6 +210,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 5
+    },
+    {
+      "at": "2026-12-27T22:24:45.685740+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 4
     }
   ],
   "legacy_v20_sent_alerts": {
