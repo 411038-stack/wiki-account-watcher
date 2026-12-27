@@ -1,42 +1,6 @@
 {
-  "last_logid": 17306284,
+  "last_logid": 17306329,
   "recent_events": [
-    {
-      "logid": 17306122,
-      "title": "User:鄭小璇",
-      "account_name": "鄭小璇",
-      "timestamp": "2026-12-27T14:51:52Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "鄭小璇"
-    },
-    {
-      "logid": 17306147,
-      "title": "User:Ellie Chan16",
-      "account_name": "Ellie Chan16",
-      "timestamp": "2026-12-27T14:58:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ellie Chan16"
-    },
-    {
-      "logid": 17306152,
-      "title": "User:大洋琴",
-      "account_name": "大洋琴",
-      "timestamp": "2026-12-27T15:00:34Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "大洋琴"
-    },
-    {
-      "logid": 17306155,
-      "title": "User:Y.Zhong1995",
-      "account_name": "Y.Zhong1995",
-      "timestamp": "2026-12-27T15:01:44Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Y.Zhong1995"
-    },
     {
       "logid": 17306167,
       "title": "User:67&π",
@@ -117,19 +81,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Sh17361823934"
+    },
+    {
+      "logid": 17306302,
+      "title": "User:临时大编辑",
+      "account_name": "临时大编辑",
+      "timestamp": "2026-12-27T16:11:46Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "临时大编辑"
+    },
+    {
+      "logid": 17306309,
+      "title": "User:啊啊飄",
+      "account_name": "啊啊飄",
+      "timestamp": "2026-12-27T16:14:33Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "啊啊飄"
+    },
+    {
+      "logid": 17306314,
+      "title": "User:桂秋香",
+      "account_name": "桂秋香",
+      "timestamp": "2026-12-27T16:15:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "桂秋香"
+    },
+    {
+      "logid": 17306329,
+      "title": "User:李睿麟",
+      "account_name": "李睿麟",
+      "timestamp": "2026-12-27T16:24:28Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "李睿麟"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T11:24:48.030737+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-27T11:39:43.942060+00:00",
       "result": "normal",
@@ -297,6 +288,15 @@
       "result": "normal",
       "new_events": 2,
       "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
+    },
+    {
+      "at": "2026-12-27T16:24:47.772032+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
@@ -2877,6 +2877,22 @@
     "17306284": {
       "title": "User:Sh17361823934",
       "timestamp": "2026-12-27T16:01:41Z"
+    },
+    "17306302": {
+      "title": "User:临时大编辑",
+      "timestamp": "2026-12-27T16:11:46Z"
+    },
+    "17306309": {
+      "title": "User:啊啊飄",
+      "timestamp": "2026-12-27T16:14:33Z"
+    },
+    "17306314": {
+      "title": "User:桂秋香",
+      "timestamp": "2026-12-27T16:15:13Z"
+    },
+    "17306329": {
+      "title": "User:李睿麟",
+      "timestamp": "2026-12-27T16:24:28Z"
     }
   }
 }
