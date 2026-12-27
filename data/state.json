@@ -1,5 +1,5 @@
 {
-  "last_logid": 17304430,
+  "last_logid": 17304479,
   "recent_events": [
     {
       "logid": 17304359,
@@ -117,19 +117,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "拒绝黑箱操作"
+    },
+    {
+      "logid": 17304447,
+      "title": "User:A37985",
+      "account_name": "A37985",
+      "timestamp": "2026-12-27T05:12:21Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "A37985"
+    },
+    {
+      "logid": 17304449,
+      "title": "User:Edward.Lin1020",
+      "account_name": "Edward.Lin1020",
+      "timestamp": "2026-12-27T05:12:38Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Edward.Lin1020"
+    },
+    {
+      "logid": 17304470,
+      "title": "User:Carol Jam",
+      "account_name": "Carol Jam",
+      "timestamp": "2026-12-27T05:20:59Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Carol Jam"
+    },
+    {
+      "logid": 17304479,
+      "title": "User:Jonard333",
+      "account_name": "Jonard333",
+      "timestamp": "2026-12-27T05:24:20Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jonard333"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T00:24:46.713626+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 3
-    },
     {
       "at": "2026-12-27T00:39:44.905950+00:00",
       "result": "normal",
@@ -300,6 +327,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-27T05:24:55.083241+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 17
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2445,6 +2481,22 @@
     "17304430": {
       "title": "User:拒绝黑箱操作",
       "timestamp": "2026-12-27T04:53:58Z"
+    },
+    "17304447": {
+      "title": "User:A37985",
+      "timestamp": "2026-12-27T05:12:21Z"
+    },
+    "17304449": {
+      "title": "User:Edward.Lin1020",
+      "timestamp": "2026-12-27T05:12:38Z"
+    },
+    "17304470": {
+      "title": "User:Carol Jam",
+      "timestamp": "2026-12-27T05:20:59Z"
+    },
+    "17304479": {
+      "title": "User:Jonard333",
+      "timestamp": "2026-12-27T05:24:20Z"
     }
   }
 }
