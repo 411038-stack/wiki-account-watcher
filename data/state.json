@@ -1,33 +1,6 @@
 {
-  "last_logid": 17304711,
+  "last_logid": 17304740,
   "recent_events": [
-    {
-      "logid": 17304609,
-      "title": "User:Hongqi M",
-      "account_name": "Hongqi M",
-      "timestamp": "2026-12-27T06:43:01Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Hongqi M"
-    },
-    {
-      "logid": 17304621,
-      "title": "User:Kirwinfly0324",
-      "account_name": "Kirwinfly0324",
-      "timestamp": "2026-12-27T06:48:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Kirwinfly0324"
-    },
-    {
-      "logid": 17304625,
-      "title": "User:五洲味谱",
-      "account_name": "五洲味谱",
-      "timestamp": "2026-12-27T06:49:18Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "五洲味谱"
-    },
     {
       "logid": 17304634,
       "title": "User:Ftttdominique",
@@ -108,19 +81,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Hehe7723"
+    },
+    {
+      "logid": 17304722,
+      "title": "User:Cgdg675",
+      "account_name": "Cgdg675",
+      "timestamp": "2026-12-27T07:56:17Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Cgdg675"
+    },
+    {
+      "logid": 17304734,
+      "title": "User:Imoonyp017",
+      "account_name": "Imoonyp017",
+      "timestamp": "2026-12-27T08:02:38Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Imoonyp017"
+    },
+    {
+      "logid": 17304740,
+      "title": "User:Rei51522",
+      "account_name": "Rei51522",
+      "timestamp": "2026-12-27T08:04:09Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Rei51522"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T03:09:50.040985+00:00",
-      "result": "normal",
-      "new_events": 5,
-      "eligible_events": 5,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-27T03:24:59.755812+00:00",
       "result": "normal",
@@ -285,6 +276,15 @@
     },
     {
       "at": "2026-12-27T07:54:44.900307+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
+    },
+    {
+      "at": "2026-12-27T08:09:43.569699+00:00",
       "result": "normal",
       "new_events": 3,
       "eligible_events": 3,
@@ -2544,6 +2544,18 @@
     "17304711": {
       "title": "User:Hehe7723",
       "timestamp": "2026-12-27T07:51:04Z"
+    },
+    "17304722": {
+      "title": "User:Cgdg675",
+      "timestamp": "2026-12-27T07:56:17Z"
+    },
+    "17304734": {
+      "title": "User:Imoonyp017",
+      "timestamp": "2026-12-27T08:02:38Z"
+    },
+    "17304740": {
+      "title": "User:Rei51522",
+      "timestamp": "2026-12-27T08:04:09Z"
     }
   }
 }
