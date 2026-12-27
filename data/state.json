@@ -1,24 +1,6 @@
 {
-  "last_logid": 17306592,
+  "last_logid": 17306608,
   "recent_events": [
-    {
-      "logid": 17306430,
-      "title": "User:Cozease",
-      "account_name": "Cozease",
-      "timestamp": "2026-12-27T17:08:31Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Cozease"
-    },
-    {
-      "logid": 17306434,
-      "title": "User:Treatless9178",
-      "account_name": "Treatless9178",
-      "timestamp": "2026-12-27T17:13:14Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Treatless9178"
-    },
     {
       "logid": 17306447,
       "title": "User:Pakkickbeh",
@@ -99,19 +81,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Nwras1809"
+    },
+    {
+      "logid": 17306608,
+      "title": "User:Nagiu1011",
+      "account_name": "Nagiu1011",
+      "timestamp": "2026-12-27T18:31:28Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Nagiu1011"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T13:39:47.694458+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-27T13:54:42.886385+00:00",
       "result": "normal",
@@ -282,6 +264,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-27T18:40:06.535185+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 10
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2935,6 +2926,10 @@
     "17306592": {
       "title": "User:Nwras1809",
       "timestamp": "2026-12-27T18:24:30Z"
+    },
+    "17306608": {
+      "title": "User:Nagiu1011",
+      "timestamp": "2026-12-27T18:31:28Z"
     }
   }
 }
