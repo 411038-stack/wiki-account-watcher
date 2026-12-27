@@ -1,42 +1,6 @@
 {
-  "last_logid": 17305840,
+  "last_logid": 17305867,
   "recent_events": [
-    {
-      "logid": 17305667,
-      "title": "User:台北老佧",
-      "account_name": "台北老佧",
-      "timestamp": "2026-12-27T12:06:30Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "台北老佧"
-    },
-    {
-      "logid": 17305673,
-      "title": "User:Yulangwo",
-      "account_name": "Yulangwo",
-      "timestamp": "2026-12-27T12:09:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yulangwo"
-    },
-    {
-      "logid": 17305687,
-      "title": "User:巴拉拉小皮炎",
-      "account_name": "巴拉拉小皮炎",
-      "timestamp": "2026-12-27T12:16:53Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "巴拉拉小皮炎"
-    },
-    {
-      "logid": 17305692,
-      "title": "User:Brewking",
-      "account_name": "Brewking",
-      "timestamp": "2026-12-27T12:19:15Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Brewking"
-    },
     {
       "logid": 17305700,
       "title": "User:Sakura lmf",
@@ -144,19 +108,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "NickShu75"
+    },
+    {
+      "logid": 17305847,
+      "title": "User:木吾木童",
+      "account_name": "木吾木童",
+      "timestamp": "2026-12-27T13:24:54Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "木吾木童"
+    },
+    {
+      "logid": 17305867,
+      "title": "User:ISAACTSZHO",
+      "account_name": "ISAACTSZHO",
+      "timestamp": "2026-12-27T13:33:41Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "ISAACTSZHO"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T08:39:43.644832+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-27T08:54:46.273440+00:00",
       "result": "normal",
@@ -327,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 16
+    },
+    {
+      "at": "2026-12-27T13:39:47.694458+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2804,6 +2786,14 @@
     "17305840": {
       "title": "User:NickShu75",
       "timestamp": "2026-12-27T13:24:13Z"
+    },
+    "17305847": {
+      "title": "User:木吾木童",
+      "timestamp": "2026-12-27T13:24:54Z"
+    },
+    "17305867": {
+      "title": "User:ISAACTSZHO",
+      "timestamp": "2026-12-27T13:33:41Z"
     }
   }
 }
