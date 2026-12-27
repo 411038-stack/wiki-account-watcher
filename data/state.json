@@ -1,15 +1,6 @@
 {
-  "last_logid": 17303804,
+  "last_logid": 17303835,
   "recent_events": [
-    {
-      "logid": 17303753,
-      "title": "User:Xiaohaodong",
-      "account_name": "Xiaohaodong",
-      "timestamp": "2026-12-26T22:42:31Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Xiaohaodong"
-    },
     {
       "logid": 17303769,
       "title": "User:尊榮",
@@ -36,19 +27,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Xia jXiaXiXX"
+    },
+    {
+      "logid": 17303835,
+      "title": "User:愛自已",
+      "account_name": "愛自已",
+      "timestamp": "2026-12-27T00:00:40Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "愛自已"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-26T19:09:47.978890+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 8
-    },
     {
       "at": "2026-12-26T19:24:44.053173+00:00",
       "result": "normal",
@@ -216,6 +207,15 @@
       "result": "normal",
       "new_events": 0,
       "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 4
+    },
+    {
+      "at": "2026-12-27T00:09:44.791567+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 4
@@ -2228,6 +2228,10 @@
     "17303804": {
       "title": "User:Xia jXiaXiXX",
       "timestamp": "2026-12-26T23:31:13Z"
+    },
+    "17303835": {
+      "title": "User:愛自已",
+      "timestamp": "2026-12-27T00:00:40Z"
     }
   }
 }
