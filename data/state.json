@@ -1,15 +1,6 @@
 {
-  "last_logid": 17306329,
+  "last_logid": 17306351,
   "recent_events": [
-    {
-      "logid": 17306167,
-      "title": "User:67&π",
-      "account_name": "67&π",
-      "timestamp": "2026-12-27T15:04:54Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "67&π"
-    },
     {
       "logid": 17306192,
       "title": "User:Lj75579433",
@@ -117,19 +108,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "李睿麟"
+    },
+    {
+      "logid": 17306343,
+      "title": "User:Duskreedkevin",
+      "account_name": "Duskreedkevin",
+      "timestamp": "2026-12-27T16:32:19Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Duskreedkevin"
+    },
+    {
+      "logid": 17306351,
+      "title": "User:Sinclaiitu",
+      "account_name": "Sinclaiitu",
+      "timestamp": "2026-12-27T16:33:27Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Sinclaiitu"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T11:39:43.942060+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-27T11:54:45.428611+00:00",
       "result": "normal",
@@ -300,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-27T16:39:44.965446+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2893,6 +2902,14 @@
     "17306329": {
       "title": "User:李睿麟",
       "timestamp": "2026-12-27T16:24:28Z"
+    },
+    "17306343": {
+      "title": "User:Duskreedkevin",
+      "timestamp": "2026-12-27T16:32:19Z"
+    },
+    "17306351": {
+      "title": "User:Sinclaiitu",
+      "timestamp": "2026-12-27T16:33:27Z"
     }
   }
 }
