@@ -1,15 +1,6 @@
 {
-  "last_logid": 17304837,
+  "last_logid": 17304873,
   "recent_events": [
-    {
-      "logid": 17304671,
-      "title": "User:AidenPearce CN",
-      "account_name": "AidenPearce CN",
-      "timestamp": "2026-12-27T07:20:21Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "AidenPearce CN"
-    },
     {
       "logid": 17304698,
       "title": "User:Aubreyheng",
@@ -81,19 +72,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "殿堂極限實驗室"
+    },
+    {
+      "logid": 17304855,
+      "title": "User:Acni",
+      "account_name": "Acni",
+      "timestamp": "2026-12-27T08:39:49Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Acni"
+    },
+    {
+      "logid": 17304857,
+      "title": "User:自由民123",
+      "account_name": "自由民123",
+      "timestamp": "2026-12-27T08:39:55Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "自由民123"
+    },
+    {
+      "logid": 17304865,
+      "title": "User:上帝的二儿子",
+      "account_name": "上帝的二儿子",
+      "timestamp": "2026-12-27T08:44:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "上帝的二儿子"
+    },
+    {
+      "logid": 17304873,
+      "title": "User:Mjjiuliang",
+      "account_name": "Mjjiuliang",
+      "timestamp": "2026-12-27T08:46:17Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Mjjiuliang"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T03:54:44.792832+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-27T04:09:46.099668+00:00",
       "result": "normal",
@@ -264,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-27T08:54:46.273440+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2537,6 +2564,22 @@
     "17304837": {
       "title": "User:殿堂極限實驗室",
       "timestamp": "2026-12-27T08:30:05Z"
+    },
+    "17304855": {
+      "title": "User:Acni",
+      "timestamp": "2026-12-27T08:39:49Z"
+    },
+    "17304857": {
+      "title": "User:自由民123",
+      "timestamp": "2026-12-27T08:39:55Z"
+    },
+    "17304865": {
+      "title": "User:上帝的二儿子",
+      "timestamp": "2026-12-27T08:44:13Z"
+    },
+    "17304873": {
+      "title": "User:Mjjiuliang",
+      "timestamp": "2026-12-27T08:46:17Z"
     }
   }
 }
