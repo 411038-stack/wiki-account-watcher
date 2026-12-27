@@ -1,5 +1,5 @@
 {
-  "last_logid": 17306913,
+  "last_logid": 17306941,
   "recent_events": [
     {
       "logid": 17306879,
@@ -27,19 +27,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Kelvxx"
+    },
+    {
+      "logid": 17306941,
+      "title": "User:Wj20590516",
+      "account_name": "Wj20590516",
+      "timestamp": "2026-12-27T23:11:54Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wj20590516"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T18:24:44.684819+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-27T18:40:06.535185+00:00",
       "result": "normal",
@@ -210,6 +210,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 3
+    },
+    {
+      "at": "2026-12-27T23:24:45.622365+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 4
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2915,6 +2924,10 @@
     "17306913": {
       "title": "User:Kelvxx",
       "timestamp": "2026-12-27T22:48:25Z"
+    },
+    "17306941": {
+      "title": "User:Wj20590516",
+      "timestamp": "2026-12-27T23:11:54Z"
     }
   }
 }
