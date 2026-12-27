@@ -2,42 +2,6 @@
   "last_logid": 17306232,
   "recent_events": [
     {
-      "logid": 17306008,
-      "title": "User:卞晨阳",
-      "account_name": "卞晨阳",
-      "timestamp": "2026-12-27T14:19:46Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "卞晨阳"
-    },
-    {
-      "logid": 17306038,
-      "title": "User:Amixiya",
-      "account_name": "Amixiya",
-      "timestamp": "2026-12-27T14:24:45Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Amixiya"
-    },
-    {
-      "logid": 17306042,
-      "title": "User:Ttthousand",
-      "account_name": "Ttthousand",
-      "timestamp": "2026-12-27T14:25:48Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ttthousand"
-    },
-    {
-      "logid": 17306062,
-      "title": "User:Wangcaiwan",
-      "account_name": "Wangcaiwan",
-      "timestamp": "2026-12-27T14:33:58Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wangcaiwan"
-    },
-    {
       "logid": 17306076,
       "title": "User:Yy2778",
       "account_name": "Yy2778",
@@ -166,15 +130,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T10:54:43.360585+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-27T11:09:48.371340+00:00",
       "result": "normal",
@@ -345,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 18
+    },
+    {
+      "at": "2026-12-27T15:54:46.508460+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
