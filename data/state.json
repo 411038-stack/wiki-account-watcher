@@ -1,24 +1,6 @@
 {
-  "last_logid": 17312698,
+  "last_logid": 17312727,
   "recent_events": [
-    {
-      "logid": 17311275,
-      "title": "User:上網人士",
-      "account_name": "上網人士",
-      "timestamp": "2026-12-28T10:23:10Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "上網人士"
-    },
-    {
-      "logid": 17311286,
-      "title": "User:MMMadokasama",
-      "account_name": "MMMadokasama",
-      "timestamp": "2026-12-28T10:30:36Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "MMMadokasama"
-    },
     {
       "logid": 17311322,
       "title": "User:Meimeibear",
@@ -99,19 +81,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Neonyght"
+    },
+    {
+      "logid": 17312709,
+      "title": "User:玫瑰水手",
+      "account_name": "玫瑰水手",
+      "timestamp": "2026-12-28T11:42:24Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "玫瑰水手"
+    },
+    {
+      "logid": 17312724,
+      "title": "User:落叶生根",
+      "account_name": "落叶生根",
+      "timestamp": "2026-12-28T11:50:11Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "落叶生根"
+    },
+    {
+      "logid": 17312727,
+      "title": "User:JackyLee2015",
+      "account_name": "JackyLee2015",
+      "timestamp": "2026-12-28T11:51:37Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "JackyLee2015"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T06:54:43.469834+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-28T07:09:46.400321+00:00",
       "result": "normal",
@@ -282,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-28T11:54:49.233949+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3379,6 +3388,18 @@
     "17312698": {
       "title": "User:Neonyght",
       "timestamp": "2026-12-28T11:35:57Z"
+    },
+    "17312709": {
+      "title": "User:玫瑰水手",
+      "timestamp": "2026-12-28T11:42:24Z"
+    },
+    "17312724": {
+      "title": "User:落叶生根",
+      "timestamp": "2026-12-28T11:50:11Z"
+    },
+    "17312727": {
+      "title": "User:JackyLee2015",
+      "timestamp": "2026-12-28T11:51:37Z"
     }
   }
 }
