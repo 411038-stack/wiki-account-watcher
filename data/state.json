@@ -1,15 +1,6 @@
 {
-  "last_logid": 17311286,
+  "last_logid": 17311762,
   "recent_events": [
-    {
-      "logid": 17311148,
-      "title": "User:Reneuse",
-      "account_name": "Reneuse",
-      "timestamp": "2026-12-28T09:26:28Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Reneuse"
-    },
     {
       "logid": 17311179,
       "title": "User:20070126jyg",
@@ -81,19 +72,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "MMMadokasama"
+    },
+    {
+      "logid": 17311322,
+      "title": "User:Meimeibear",
+      "account_name": "Meimeibear",
+      "timestamp": "2026-12-28T10:48:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Meimeibear"
+    },
+    {
+      "logid": 17311762,
+      "title": "User:Godh3r",
+      "account_name": "Godh3r",
+      "timestamp": "2026-12-28T10:53:57Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Godh3r"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T05:54:53.732457+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 8
-    },
     {
       "at": "2026-12-28T06:09:47.177819+00:00",
       "result": "normal",
@@ -264,6 +264,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-28T10:54:42.154540+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 10
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3325,6 +3334,14 @@
     "17311286": {
       "title": "User:MMMadokasama",
       "timestamp": "2026-12-28T10:30:36Z"
+    },
+    "17311322": {
+      "title": "User:Meimeibear",
+      "timestamp": "2026-12-28T10:48:53Z"
+    },
+    "17311762": {
+      "title": "User:Godh3r",
+      "timestamp": "2026-12-28T10:53:57Z"
     }
   }
 }
