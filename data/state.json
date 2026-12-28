@@ -1,42 +1,6 @@
 {
-  "last_logid": 17307494,
+  "last_logid": 17307515,
   "recent_events": [
-    {
-      "logid": 17307328,
-      "title": "User:S1040624",
-      "account_name": "S1040624",
-      "timestamp": "2026-12-28T03:06:53Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "S1040624"
-    },
-    {
-      "logid": 17307346,
-      "title": "User:寻双",
-      "account_name": "寻双",
-      "timestamp": "2026-12-28T03:17:50Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "寻双"
-    },
-    {
-      "logid": 17307348,
-      "title": "User:Flame1975",
-      "account_name": "Flame1975",
-      "timestamp": "2026-12-28T03:17:54Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Flame1975"
-    },
-    {
-      "logid": 17307350,
-      "title": "User:Lc22853262",
-      "account_name": "Lc22853262",
-      "timestamp": "2026-12-28T03:18:11Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Lc22853262"
-    },
     {
       "logid": 17307365,
       "title": "User:Tiankaidong",
@@ -81,19 +45,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Vjbk123"
+    },
+    {
+      "logid": 17307507,
+      "title": "User:Mr.Deadslowfish",
+      "account_name": "Mr.Deadslowfish",
+      "timestamp": "2026-12-28T04:26:27Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Mr.Deadslowfish"
+    },
+    {
+      "logid": 17307515,
+      "title": "User:帕青安",
+      "account_name": "帕青安",
+      "timestamp": "2026-12-28T04:34:31Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "帕青安"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T23:39:47.452550+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 3
-    },
     {
       "at": "2026-12-27T23:55:04.966454+00:00",
       "result": "normal",
@@ -264,6 +237,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-28T04:39:47.012953+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 7
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3113,6 +3095,14 @@
     "17307494": {
       "title": "User:Vjbk123",
       "timestamp": "2026-12-28T04:19:23Z"
+    },
+    "17307507": {
+      "title": "User:Mr.Deadslowfish",
+      "timestamp": "2026-12-28T04:26:27Z"
+    },
+    "17307515": {
+      "title": "User:帕青安",
+      "timestamp": "2026-12-28T04:34:31Z"
     }
   }
 }
