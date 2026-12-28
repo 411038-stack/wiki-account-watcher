@@ -2,60 +2,6 @@
   "last_logid": 17313812,
   "recent_events": [
     {
-      "logid": 17313708,
-      "title": "User:Dushuairen",
-      "account_name": "Dushuairen",
-      "timestamp": "2026-12-28T17:35:32Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Dushuairen"
-    },
-    {
-      "logid": 17313710,
-      "title": "User:Kunjinkao9527",
-      "account_name": "Kunjinkao9527",
-      "timestamp": "2026-12-28T17:35:33Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Kunjinkao9527"
-    },
-    {
-      "logid": 17313714,
-      "title": "User:ㄇㄧㄨ太普",
-      "account_name": "ㄇㄧㄨ太普",
-      "timestamp": "2026-12-28T17:37:09Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "ㄇㄧㄨ太普"
-    },
-    {
-      "logid": 17313718,
-      "title": "User:Rosen Reed",
-      "account_name": "Rosen Reed",
-      "timestamp": "2026-12-28T17:38:25Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Rosen Reed"
-    },
-    {
-      "logid": 17313721,
-      "title": "User:葉子吖吖吖",
-      "account_name": "葉子吖吖吖",
-      "timestamp": "2026-12-28T17:39:49Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "葉子吖吖吖"
-    },
-    {
-      "logid": 17313731,
-      "title": "User:Xii.Rebecca",
-      "account_name": "Xii.Rebecca",
-      "timestamp": "2026-12-28T17:47:16Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Xii.Rebecca"
-    },
-    {
       "logid": 17313736,
       "title": "User:Bpetalphantom",
       "account_name": "Bpetalphantom",
@@ -103,15 +49,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T14:09:48.264332+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-28T14:24:49.741132+00:00",
       "result": "normal",
@@ -282,6 +219,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-28T19:09:45.072591+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 5
     }
   ],
   "legacy_v20_sent_alerts": {
