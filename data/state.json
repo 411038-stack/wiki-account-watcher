@@ -1,33 +1,6 @@
 {
-  "last_logid": 17313764,
+  "last_logid": 17313773,
   "recent_events": [
-    {
-      "logid": 17313636,
-      "title": "User:Liaoxin0809",
-      "account_name": "Liaoxin0809",
-      "timestamp": "2026-12-28T16:50:27Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Liaoxin0809"
-    },
-    {
-      "logid": 17313638,
-      "title": "User:王锤锤",
-      "account_name": "王锤锤",
-      "timestamp": "2026-12-28T16:51:30Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "王锤锤"
-    },
-    {
-      "logid": 17313648,
-      "title": "User:Hidenfored",
-      "account_name": "Hidenfored",
-      "timestamp": "2026-12-28T17:01:10Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Hidenfored"
-    },
     {
       "logid": 17313661,
       "title": "User:Chenlike",
@@ -126,19 +99,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Futuanshanren"
+    },
+    {
+      "logid": 17313773,
+      "title": "User:Lelv feng",
+      "account_name": "Lelv feng",
+      "timestamp": "2026-12-28T18:13:23Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Lelv feng"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T13:24:48.109879+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-28T13:39:45.756795+00:00",
       "result": "normal",
@@ -309,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 14
+    },
+    {
+      "at": "2026-12-28T18:24:48.268786+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3658,6 +3640,10 @@
     "17313764": {
       "title": "User:Futuanshanren",
       "timestamp": "2026-12-28T18:07:44Z"
+    },
+    "17313773": {
+      "title": "User:Lelv feng",
+      "timestamp": "2026-12-28T18:13:23Z"
     }
   }
 }
