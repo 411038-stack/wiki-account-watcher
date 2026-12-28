@@ -1,15 +1,6 @@
 {
-  "last_logid": 17313407,
+  "last_logid": 17313453,
   "recent_events": [
-    {
-      "logid": 17313113,
-      "title": "User:123fghuty",
-      "account_name": "123fghuty",
-      "timestamp": "2026-12-28T14:01:58Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "123fghuty"
-    },
     {
       "logid": 17313275,
       "title": "User:Qianqiu910",
@@ -135,19 +126,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Mobekko2"
+    },
+    {
+      "logid": 17313418,
+      "title": "User:Yang pillow",
+      "account_name": "Yang pillow",
+      "timestamp": "2026-12-28T15:14:05Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yang pillow"
+    },
+    {
+      "logid": 17313453,
+      "title": "User:Artyom67",
+      "account_name": "Artyom67",
+      "timestamp": "2026-12-28T15:24:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Artyom67"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T10:24:45.645811+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-28T10:39:44.911040+00:00",
       "result": "normal",
@@ -318,6 +318,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 15
+    },
+    {
+      "at": "2026-12-28T15:24:50.967788+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 16
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3571,6 +3580,14 @@
     "17313407": {
       "title": "User:Mobekko2",
       "timestamp": "2026-12-28T15:06:05Z"
+    },
+    "17313418": {
+      "title": "User:Yang pillow",
+      "timestamp": "2026-12-28T15:14:05Z"
+    },
+    "17313453": {
+      "title": "User:Artyom67",
+      "timestamp": "2026-12-28T15:24:13Z"
     }
   }
 }
