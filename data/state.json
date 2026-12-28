@@ -1,15 +1,6 @@
 {
-  "last_logid": 17311762,
+  "last_logid": 17312172,
   "recent_events": [
-    {
-      "logid": 17311179,
-      "title": "User:20070126jyg",
-      "account_name": "20070126jyg",
-      "timestamp": "2026-12-28T09:43:10Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "20070126jyg"
-    },
     {
       "logid": 17311199,
       "title": "User:Mad Scientist Aric",
@@ -90,19 +81,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Godh3r"
+    },
+    {
+      "logid": 17312130,
+      "title": "User:朱璨",
+      "account_name": "朱璨",
+      "timestamp": "2026-12-28T10:58:07Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "朱璨"
+    },
+    {
+      "logid": 17312159,
+      "title": "User:Jack wsw",
+      "account_name": "Jack wsw",
+      "timestamp": "2026-12-28T11:05:57Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jack wsw"
+    },
+    {
+      "logid": 17312167,
+      "title": "User:DHXDFV",
+      "account_name": "DHXDFV",
+      "timestamp": "2026-12-28T11:07:19Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "DHXDFV"
+    },
+    {
+      "logid": 17312172,
+      "title": "User:Gibsonwu0927",
+      "account_name": "Gibsonwu0927",
+      "timestamp": "2026-12-28T11:09:31Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Gibsonwu0927"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T06:09:47.177819+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-28T06:24:47.003331+00:00",
       "result": "normal",
@@ -273,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2026-12-28T11:09:46.852114+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3342,6 +3369,22 @@
     "17311762": {
       "title": "User:Godh3r",
       "timestamp": "2026-12-28T10:53:57Z"
+    },
+    "17312130": {
+      "title": "User:朱璨",
+      "timestamp": "2026-12-28T10:58:07Z"
+    },
+    "17312159": {
+      "title": "User:Jack wsw",
+      "timestamp": "2026-12-28T11:05:57Z"
+    },
+    "17312167": {
+      "title": "User:DHXDFV",
+      "timestamp": "2026-12-28T11:07:19Z"
+    },
+    "17312172": {
+      "title": "User:Gibsonwu0927",
+      "timestamp": "2026-12-28T11:09:31Z"
     }
   }
 }
