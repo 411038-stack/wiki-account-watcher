@@ -1,15 +1,6 @@
 {
-  "last_logid": 17311148,
+  "last_logid": 17311201,
   "recent_events": [
-    {
-      "logid": 17310984,
-      "title": "User:Abei-wu",
-      "account_name": "Abei-wu",
-      "timestamp": "2026-12-28T08:29:07Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Abei-wu"
-    },
     {
       "logid": 17311005,
       "title": "User:Lhao 01",
@@ -81,19 +72,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Reneuse"
+    },
+    {
+      "logid": 17311179,
+      "title": "User:20070126jyg",
+      "account_name": "20070126jyg",
+      "timestamp": "2026-12-28T09:43:10Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "20070126jyg"
+    },
+    {
+      "logid": 17311199,
+      "title": "User:Mad Scientist Aric",
+      "account_name": "Mad Scientist Aric",
+      "timestamp": "2026-12-28T09:53:28Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Mad Scientist Aric"
+    },
+    {
+      "logid": 17311201,
+      "title": "User:邮箱箱箱",
+      "account_name": "邮箱箱箱",
+      "timestamp": "2026-12-28T09:53:57Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "邮箱箱箱"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T04:54:45.204874+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 6
-    },
     {
       "at": "2026-12-28T05:09:47.476524+00:00",
       "result": "normal",
@@ -264,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-28T09:54:47.437306+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3293,6 +3311,18 @@
     "17311148": {
       "title": "User:Reneuse",
       "timestamp": "2026-12-28T09:26:28Z"
+    },
+    "17311179": {
+      "title": "User:20070126jyg",
+      "timestamp": "2026-12-28T09:43:10Z"
+    },
+    "17311199": {
+      "title": "User:Mad Scientist Aric",
+      "timestamp": "2026-12-28T09:53:28Z"
+    },
+    "17311201": {
+      "title": "User:邮箱箱箱",
+      "timestamp": "2026-12-28T09:53:57Z"
     }
   }
 }
