@@ -1,27 +1,27 @@
 {
-  "last_logid": 17314147,
+  "last_logid": 17314246,
   "recent_events": [
     {
-      "logid": 17314147,
-      "title": "User:Adhamzb",
-      "account_name": "Adhamzb",
-      "timestamp": "2026-12-28T22:05:03Z",
+      "logid": 17314242,
+      "title": "User:Xitler8964",
+      "account_name": "Xitler8964",
+      "timestamp": "2026-12-28T23:34:45Z",
       "event_type": "newusers",
       "event_action": "create",
-      "log_user": "Adhamzb"
+      "log_user": "Xitler8964"
+    },
+    {
+      "logid": 17314246,
+      "title": "User:Kevinyu35",
+      "account_name": "Kevinyu35",
+      "timestamp": "2026-12-28T23:36:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Kevinyu35"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T18:39:47.303424+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-28T18:55:02.384097+00:00",
       "result": "normal",
@@ -192,6 +192,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 1
+    },
+    {
+      "at": "2026-12-28T23:39:44.555261+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 2
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3601,6 +3610,14 @@
     "17314147": {
       "title": "User:Adhamzb",
       "timestamp": "2026-12-28T22:05:03Z"
+    },
+    "17314242": {
+      "title": "User:Xitler8964",
+      "timestamp": "2026-12-28T23:34:45Z"
+    },
+    "17314246": {
+      "title": "User:Kevinyu35",
+      "timestamp": "2026-12-28T23:36:51Z"
     }
   }
 }
