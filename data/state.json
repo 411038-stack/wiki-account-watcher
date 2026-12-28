@@ -1,15 +1,6 @@
 {
-  "last_logid": 17310749,
+  "last_logid": 17310773,
   "recent_events": [
-    {
-      "logid": 17307604,
-      "title": "User:Cheeypz",
-      "account_name": "Cheeypz",
-      "timestamp": "2026-12-28T05:39:45Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Cheeypz"
-    },
     {
       "logid": 17307633,
       "title": "User:曾宥鈞本鈞",
@@ -99,19 +90,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Zdenek0927"
+    },
+    {
+      "logid": 17310760,
+      "title": "User:王梓骅",
+      "account_name": "王梓骅",
+      "timestamp": "2026-12-28T06:58:52Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "王梓骅"
+    },
+    {
+      "logid": 17310771,
+      "title": "User:Mountaineer-B12",
+      "account_name": "Mountaineer-B12",
+      "timestamp": "2026-12-28T07:04:10Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Mountaineer-B12"
+    },
+    {
+      "logid": 17310773,
+      "title": "User:葉家瀚",
+      "account_name": "葉家瀚",
+      "timestamp": "2026-12-28T07:04:11Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "葉家瀚"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T02:10:01.897050+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-28T02:24:43.028622+00:00",
       "result": "normal",
@@ -282,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-28T07:09:46.400321+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3211,6 +3229,18 @@
     "17310749": {
       "title": "User:Zdenek0927",
       "timestamp": "2026-12-28T06:50:28Z"
+    },
+    "17310760": {
+      "title": "User:王梓骅",
+      "timestamp": "2026-12-28T06:58:52Z"
+    },
+    "17310771": {
+      "title": "User:Mountaineer-B12",
+      "timestamp": "2026-12-28T07:04:10Z"
+    },
+    "17310773": {
+      "title": "User:葉家瀚",
+      "timestamp": "2026-12-28T07:04:11Z"
     }
   }
 }
