@@ -1,33 +1,6 @@
 {
-  "last_logid": 17307388,
+  "last_logid": 17307444,
   "recent_events": [
-    {
-      "logid": 17307277,
-      "title": "User:Enr1vius",
-      "account_name": "Enr1vius",
-      "timestamp": "2026-12-28T02:37:24Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Enr1vius"
-    },
-    {
-      "logid": 17307293,
-      "title": "User:Shikiming",
-      "account_name": "Shikiming",
-      "timestamp": "2026-12-28T02:45:19Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Shikiming"
-    },
-    {
-      "logid": 17307296,
-      "title": "User:RuRuYeh",
-      "account_name": "RuRuYeh",
-      "timestamp": "2026-12-28T02:48:56Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "RuRuYeh"
-    },
     {
       "logid": 17307304,
       "title": "User:Yinyi.cn",
@@ -126,19 +99,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "HCR-GEO"
+    },
+    {
+      "logid": 17307444,
+      "title": "User:AndyL2026",
+      "account_name": "AndyL2026",
+      "timestamp": "2026-12-28T03:57:19Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "AndyL2026"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T23:09:45.186185+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 3
-    },
     {
       "at": "2026-12-27T23:24:45.622365+00:00",
       "result": "normal",
@@ -309,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 14
+    },
+    {
+      "at": "2026-12-28T04:09:47.181095+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3150,6 +3132,10 @@
     "17307388": {
       "title": "User:HCR-GEO",
       "timestamp": "2026-12-28T03:35:36Z"
+    },
+    "17307444": {
+      "title": "User:AndyL2026",
+      "timestamp": "2026-12-28T03:57:19Z"
     }
   }
 }
