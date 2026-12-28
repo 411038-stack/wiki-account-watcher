@@ -1,33 +1,6 @@
 {
-  "last_logid": 17307350,
+  "last_logid": 17307388,
   "recent_events": [
-    {
-      "logid": 17307209,
-      "title": "User:Whereareyoumylove",
-      "account_name": "Whereareyoumylove",
-      "timestamp": "2026-12-28T02:06:39Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Whereareyoumylove"
-    },
-    {
-      "logid": 17307243,
-      "title": "User:Zhangzhenghao524",
-      "account_name": "Zhangzhenghao524",
-      "timestamp": "2026-12-28T02:18:28Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zhangzhenghao524"
-    },
-    {
-      "logid": 17307245,
-      "title": "User:Sunhao-25",
-      "account_name": "Sunhao-25",
-      "timestamp": "2026-12-28T02:19:04Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Sunhao-25"
-    },
     {
       "logid": 17307250,
       "title": "User:Lee14501",
@@ -153,19 +126,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Lc22853262"
+    },
+    {
+      "logid": 17307365,
+      "title": "User:Tiankaidong",
+      "account_name": "Tiankaidong",
+      "timestamp": "2026-12-28T03:28:18Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Tiankaidong"
+    },
+    {
+      "logid": 17307367,
+      "title": "User:Ethan Jow",
+      "account_name": "Ethan Jow",
+      "timestamp": "2026-12-28T03:29:14Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ethan Jow"
+    },
+    {
+      "logid": 17307388,
+      "title": "User:HCR-GEO",
+      "account_name": "HCR-GEO",
+      "timestamp": "2026-12-28T03:35:36Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "HCR-GEO"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T22:39:45.371402+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 3
-    },
     {
       "at": "2026-12-27T22:54:43.751507+00:00",
       "result": "normal",
@@ -330,6 +321,15 @@
     },
     {
       "at": "2026-12-28T03:24:48.045298+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 17
+    },
+    {
+      "at": "2026-12-28T03:39:43.991255+00:00",
       "result": "normal",
       "new_events": 3,
       "eligible_events": 3,
@@ -3165,6 +3165,18 @@
     "17307350": {
       "title": "User:Lc22853262",
       "timestamp": "2026-12-28T03:18:11Z"
+    },
+    "17307365": {
+      "title": "User:Tiankaidong",
+      "timestamp": "2026-12-28T03:28:18Z"
+    },
+    "17307367": {
+      "title": "User:Ethan Jow",
+      "timestamp": "2026-12-28T03:29:14Z"
+    },
+    "17307388": {
+      "title": "User:HCR-GEO",
+      "timestamp": "2026-12-28T03:35:36Z"
     }
   }
 }
