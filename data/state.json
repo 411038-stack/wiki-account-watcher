@@ -1,15 +1,6 @@
 {
-  "last_logid": 17313718,
+  "last_logid": 17313736,
   "recent_events": [
-    {
-      "logid": 17313605,
-      "title": "User:Moliyuu",
-      "account_name": "Moliyuu",
-      "timestamp": "2026-12-28T16:23:31Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Moliyuu"
-    },
     {
       "logid": 17313636,
       "title": "User:Liaoxin0809",
@@ -99,19 +90,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Rosen Reed"
+    },
+    {
+      "logid": 17313721,
+      "title": "User:葉子吖吖吖",
+      "account_name": "葉子吖吖吖",
+      "timestamp": "2026-12-28T17:39:49Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "葉子吖吖吖"
+    },
+    {
+      "logid": 17313731,
+      "title": "User:Xii.Rebecca",
+      "account_name": "Xii.Rebecca",
+      "timestamp": "2026-12-28T17:47:16Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Xii.Rebecca"
+    },
+    {
+      "logid": 17313736,
+      "title": "User:Bpetalphantom",
+      "account_name": "Bpetalphantom",
+      "timestamp": "2026-12-28T17:50:30Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Bpetalphantom"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T12:54:47.762142+00:00",
-      "result": "normal",
-      "new_events": 6,
-      "eligible_events": 6,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 17
-    },
     {
       "at": "2026-12-28T13:09:48.742459+00:00",
       "result": "normal",
@@ -282,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-28T17:54:44.799830+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3615,6 +3633,18 @@
     "17313718": {
       "title": "User:Rosen Reed",
       "timestamp": "2026-12-28T17:38:25Z"
+    },
+    "17313721": {
+      "title": "User:葉子吖吖吖",
+      "timestamp": "2026-12-28T17:39:49Z"
+    },
+    "17313731": {
+      "title": "User:Xii.Rebecca",
+      "timestamp": "2026-12-28T17:47:16Z"
+    },
+    "17313736": {
+      "title": "User:Bpetalphantom",
+      "timestamp": "2026-12-28T17:50:30Z"
     }
   }
 }
