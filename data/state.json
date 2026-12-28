@@ -1,15 +1,6 @@
 {
-  "last_logid": 17313773,
+  "last_logid": 17313783,
   "recent_events": [
-    {
-      "logid": 17313661,
-      "title": "User:Chenlike",
-      "account_name": "Chenlike",
-      "timestamp": "2026-12-28T17:06:58Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Chenlike"
-    },
     {
       "logid": 17313691,
       "title": "User:Cjkao1",
@@ -108,19 +99,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Lelv feng"
+    },
+    {
+      "logid": 17313783,
+      "title": "User:Joyecho5716",
+      "account_name": "Joyecho5716",
+      "timestamp": "2026-12-28T18:25:36Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Joyecho5716"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T13:39:45.756795+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2026-12-28T13:54:44.411850+00:00",
       "result": "normal",
@@ -285,6 +276,15 @@
     },
     {
       "at": "2026-12-28T18:24:48.268786+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
+    },
+    {
+      "at": "2026-12-28T18:39:47.303424+00:00",
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
@@ -3644,6 +3644,10 @@
     "17313773": {
       "title": "User:Lelv feng",
       "timestamp": "2026-12-28T18:13:23Z"
+    },
+    "17313783": {
+      "title": "User:Joyecho5716",
+      "timestamp": "2026-12-28T18:25:36Z"
     }
   }
 }
