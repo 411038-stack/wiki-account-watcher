@@ -1,42 +1,6 @@
 {
-  "last_logid": 17310888,
+  "last_logid": 17310926,
   "recent_events": [
-    {
-      "logid": 17310710,
-      "title": "User:ETUFNAWIHS",
-      "account_name": "ETUFNAWIHS",
-      "timestamp": "2026-12-28T06:36:05Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "ETUFNAWIHS"
-    },
-    {
-      "logid": 17310730,
-      "title": "User:天文學威廉",
-      "account_name": "天文學威廉",
-      "timestamp": "2026-12-28T06:40:49Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "天文學威廉"
-    },
-    {
-      "logid": 17310740,
-      "title": "User:和月亮说晚安",
-      "account_name": "和月亮说晚安",
-      "timestamp": "2026-12-28T06:44:31Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "和月亮说晚安"
-    },
-    {
-      "logid": 17310747,
-      "title": "User:Metal Welding",
-      "account_name": "Metal Welding",
-      "timestamp": "2026-12-28T06:49:41Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Metal Welding"
-    },
     {
       "logid": 17310749,
       "title": "User:Zdenek0927",
@@ -144,19 +108,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Lipeidong69"
+    },
+    {
+      "logid": 17310891,
+      "title": "User:Wmdyt",
+      "account_name": "Wmdyt",
+      "timestamp": "2026-12-28T07:55:55Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wmdyt"
+    },
+    {
+      "logid": 17310916,
+      "title": "User:秃头叶丁醇",
+      "account_name": "秃头叶丁醇",
+      "timestamp": "2026-12-28T08:04:21Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "秃头叶丁醇"
+    },
+    {
+      "logid": 17310926,
+      "title": "User:MB123321",
+      "account_name": "MB123321",
+      "timestamp": "2026-12-28T08:06:33Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "MB123321"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T03:09:43.004007+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2026-12-28T03:24:48.045298+00:00",
       "result": "normal",
@@ -327,6 +309,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 16
+    },
+    {
+      "at": "2026-12-28T08:09:43.342195+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 15
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3300,6 +3291,18 @@
     "17310888": {
       "title": "User:Lipeidong69",
       "timestamp": "2026-12-28T07:54:36Z"
+    },
+    "17310891": {
+      "title": "User:Wmdyt",
+      "timestamp": "2026-12-28T07:55:55Z"
+    },
+    "17310916": {
+      "title": "User:秃头叶丁醇",
+      "timestamp": "2026-12-28T08:04:21Z"
+    },
+    "17310926": {
+      "title": "User:MB123321",
+      "timestamp": "2026-12-28T08:06:33Z"
     }
   }
 }
