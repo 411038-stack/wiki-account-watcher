@@ -1,33 +1,6 @@
 {
-  "last_logid": 17313344,
+  "last_logid": 17313377,
   "recent_events": [
-    {
-      "logid": 17313014,
-      "title": "User:Xsrj",
-      "account_name": "Xsrj",
-      "timestamp": "2026-12-28T13:28:12Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Xsrj"
-    },
-    {
-      "logid": 17313026,
-      "title": "User:Chenenpjb",
-      "account_name": "Chenenpjb",
-      "timestamp": "2026-12-28T13:32:57Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Chenenpjb"
-    },
-    {
-      "logid": 17313030,
-      "title": "User:張土豆",
-      "account_name": "張土豆",
-      "timestamp": "2026-12-28T13:34:35Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "張土豆"
-    },
     {
       "logid": 17313034,
       "title": "User:Chacne07",
@@ -135,19 +108,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Rozenchao"
+    },
+    {
+      "logid": 17313360,
+      "title": "User:Struggle0110",
+      "account_name": "Struggle0110",
+      "timestamp": "2026-12-28T14:46:11Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Struggle0110"
+    },
+    {
+      "logid": 17313369,
+      "title": "User:Heroshang",
+      "account_name": "Heroshang",
+      "timestamp": "2026-12-28T14:49:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Heroshang"
+    },
+    {
+      "logid": 17313371,
+      "title": "User:GUOOD",
+      "account_name": "GUOOD",
+      "timestamp": "2026-12-28T14:51:30Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "GUOOD"
+    },
+    {
+      "logid": 17313377,
+      "title": "User:Pippaaa12",
+      "account_name": "Pippaaa12",
+      "timestamp": "2026-12-28T14:54:23Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Pippaaa12"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T09:54:47.437306+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-28T10:09:48.868409+00:00",
       "result": "normal",
@@ -318,6 +318,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 15
+    },
+    {
+      "at": "2026-12-28T14:54:50.493147+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 16
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3547,6 +3556,22 @@
     "17313344": {
       "title": "User:Rozenchao",
       "timestamp": "2026-12-28T14:39:41Z"
+    },
+    "17313360": {
+      "title": "User:Struggle0110",
+      "timestamp": "2026-12-28T14:46:11Z"
+    },
+    "17313369": {
+      "title": "User:Heroshang",
+      "timestamp": "2026-12-28T14:49:53Z"
+    },
+    "17313371": {
+      "title": "User:GUOOD",
+      "timestamp": "2026-12-28T14:51:30Z"
+    },
+    "17313377": {
+      "title": "User:Pippaaa12",
+      "timestamp": "2026-12-28T14:54:23Z"
     }
   }
 }
