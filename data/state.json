@@ -1,5 +1,5 @@
 {
-  "last_logid": 17314104,
+  "last_logid": 17314147,
   "recent_events": [
     {
       "logid": 17314045,
@@ -45,19 +45,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "W1365573526"
+    },
+    {
+      "logid": 17314140,
+      "title": "User:Teto233",
+      "account_name": "Teto233",
+      "timestamp": "2026-12-28T21:55:04Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Teto233"
+    },
+    {
+      "logid": 17314147,
+      "title": "User:Adhamzb",
+      "account_name": "Adhamzb",
+      "timestamp": "2026-12-28T22:05:03Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Adhamzb"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T17:09:59.916968+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-28T17:25:00.168602+00:00",
       "result": "normal",
@@ -228,6 +237,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 5
+    },
+    {
+      "at": "2026-12-28T22:09:48.279425+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 7
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3629,6 +3647,14 @@
     "17314104": {
       "title": "User:W1365573526",
       "timestamp": "2026-12-28T21:32:39Z"
+    },
+    "17314140": {
+      "title": "User:Teto233",
+      "timestamp": "2026-12-28T21:55:04Z"
+    },
+    "17314147": {
+      "title": "User:Adhamzb",
+      "timestamp": "2026-12-28T22:05:03Z"
     }
   }
 }
