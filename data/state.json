@@ -1,24 +1,6 @@
 {
-  "last_logid": 17313561,
+  "last_logid": 17313565,
   "recent_events": [
-    {
-      "logid": 17313344,
-      "title": "User:Rozenchao",
-      "account_name": "Rozenchao",
-      "timestamp": "2026-12-28T14:39:41Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Rozenchao"
-    },
-    {
-      "logid": 17313360,
-      "title": "User:Struggle0110",
-      "account_name": "Struggle0110",
-      "timestamp": "2026-12-28T14:46:11Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Struggle0110"
-    },
     {
       "logid": 17313369,
       "title": "User:Heroshang",
@@ -117,19 +99,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "NOBODYISTHERE123"
+    },
+    {
+      "logid": 17313565,
+      "title": "User:Caramel el el",
+      "account_name": "Caramel el el",
+      "timestamp": "2026-12-28T16:00:00Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Caramel el el"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T11:09:46.852114+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-28T11:24:45.753928+00:00",
       "result": "normal",
@@ -300,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-28T16:09:44.076332+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3577,6 +3568,10 @@
     "17313561": {
       "title": "User:NOBODYISTHERE123",
       "timestamp": "2026-12-28T15:53:39Z"
+    },
+    "17313565": {
+      "title": "User:Caramel el el",
+      "timestamp": "2026-12-28T16:00:00Z"
     }
   }
 }
