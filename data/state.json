@@ -1,33 +1,6 @@
 {
-  "last_logid": 17313113,
+  "last_logid": 17313303,
   "recent_events": [
-    {
-      "logid": 17312918,
-      "title": "User:Shongshu",
-      "account_name": "Shongshu",
-      "timestamp": "2026-12-28T12:50:51Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Shongshu"
-    },
-    {
-      "logid": 17312931,
-      "title": "User:Pettitte046",
-      "account_name": "Pettitte046",
-      "timestamp": "2026-12-28T12:54:24Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Pettitte046"
-    },
-    {
-      "logid": 17312933,
-      "title": "User:AlinayG",
-      "account_name": "AlinayG",
-      "timestamp": "2026-12-28T12:54:34Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "AlinayG"
-    },
     {
       "logid": 17312963,
       "title": "User:Wyanjie264",
@@ -108,19 +81,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "123fghuty"
+    },
+    {
+      "logid": 17313275,
+      "title": "User:Qianqiu910",
+      "account_name": "Qianqiu910",
+      "timestamp": "2026-12-28T14:13:10Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Qianqiu910"
+    },
+    {
+      "logid": 17313281,
+      "title": "User:Jaiwanderer",
+      "account_name": "Jaiwanderer",
+      "timestamp": "2026-12-28T14:16:03Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jaiwanderer"
+    },
+    {
+      "logid": 17313289,
+      "title": "User:Yuyu321718",
+      "account_name": "Yuyu321718",
+      "timestamp": "2026-12-28T14:17:46Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yuyu321718"
+    },
+    {
+      "logid": 17313300,
+      "title": "User:游走边缘",
+      "account_name": "游走边缘",
+      "timestamp": "2026-12-28T14:20:38Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "游走边缘"
+    },
+    {
+      "logid": 17313303,
+      "title": "User:Wsjnbill",
+      "account_name": "Wsjnbill",
+      "timestamp": "2026-12-28T14:22:36Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wsjnbill"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T09:24:45.201765+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-28T09:39:44.454575+00:00",
       "result": "normal",
@@ -291,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
+    },
+    {
+      "at": "2026-12-28T14:24:49.741132+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3488,6 +3506,26 @@
     "17313113": {
       "title": "User:123fghuty",
       "timestamp": "2026-12-28T14:01:58Z"
+    },
+    "17313275": {
+      "title": "User:Qianqiu910",
+      "timestamp": "2026-12-28T14:13:10Z"
+    },
+    "17313281": {
+      "title": "User:Jaiwanderer",
+      "timestamp": "2026-12-28T14:16:03Z"
+    },
+    "17313289": {
+      "title": "User:Yuyu321718",
+      "timestamp": "2026-12-28T14:17:46Z"
+    },
+    "17313300": {
+      "title": "User:游走边缘",
+      "timestamp": "2026-12-28T14:20:38Z"
+    },
+    "17313303": {
+      "title": "User:Wsjnbill",
+      "timestamp": "2026-12-28T14:22:36Z"
     }
   }
 }
