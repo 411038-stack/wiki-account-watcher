@@ -1,15 +1,6 @@
 {
-  "last_logid": 17310830,
+  "last_logid": 17310860,
   "recent_events": [
-    {
-      "logid": 17307633,
-      "title": "User:曾宥鈞本鈞",
-      "account_name": "曾宥鈞本鈞",
-      "timestamp": "2026-12-28T06:05:36Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "曾宥鈞本鈞"
-    },
     {
       "logid": 17307654,
       "title": "User:Weiwuzhuyizhe",
@@ -144,19 +135,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "MolzShi"
+    },
+    {
+      "logid": 17310841,
+      "title": "User:7799663a",
+      "account_name": "7799663a",
+      "timestamp": "2026-12-28T07:28:39Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "7799663a"
+    },
+    {
+      "logid": 17310846,
+      "title": "User:Libin tu",
+      "account_name": "Libin tu",
+      "timestamp": "2026-12-28T07:32:44Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Libin tu"
+    },
+    {
+      "logid": 17310860,
+      "title": "User:15725775757sj",
+      "account_name": "15725775757sj",
+      "timestamp": "2026-12-28T07:37:00Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "15725775757sj"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T02:39:46.082719+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-28T02:54:44.580305+00:00",
       "result": "normal",
@@ -327,6 +336,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 16
+    },
+    {
+      "at": "2026-12-28T07:39:43.718896+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 18
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3280,6 +3298,18 @@
     "17310830": {
       "title": "User:MolzShi",
       "timestamp": "2026-12-28T07:24:27Z"
+    },
+    "17310841": {
+      "title": "User:7799663a",
+      "timestamp": "2026-12-28T07:28:39Z"
+    },
+    "17310846": {
+      "title": "User:Libin tu",
+      "timestamp": "2026-12-28T07:32:44Z"
+    },
+    "17310860": {
+      "title": "User:15725775757sj",
+      "timestamp": "2026-12-28T07:37:00Z"
     }
   }
 }
