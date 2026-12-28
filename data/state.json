@@ -2,42 +2,6 @@
   "last_logid": 17312970,
   "recent_events": [
     {
-      "logid": 17312724,
-      "title": "User:落叶生根",
-      "account_name": "落叶生根",
-      "timestamp": "2026-12-28T11:50:11Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "落叶生根"
-    },
-    {
-      "logid": 17312727,
-      "title": "User:JackyLee2015",
-      "account_name": "JackyLee2015",
-      "timestamp": "2026-12-28T11:51:37Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "JackyLee2015"
-    },
-    {
-      "logid": 17312755,
-      "title": "User:Z335059042",
-      "account_name": "Z335059042",
-      "timestamp": "2026-12-28T12:02:04Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Z335059042"
-    },
-    {
-      "logid": 17312759,
-      "title": "User:Jiangwangxing",
-      "account_name": "Jiangwangxing",
-      "timestamp": "2026-12-28T12:03:31Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jiangwangxing"
-    },
-    {
       "logid": 17312780,
       "title": "User:張皓雲 白帝燭龍",
       "account_name": "張皓雲 白帝燭龍",
@@ -157,15 +121,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T08:24:47.413888+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-28T08:39:44.171108+00:00",
       "result": "normal",
@@ -336,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 17
+    },
+    {
+      "at": "2026-12-28T13:24:48.109879+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
