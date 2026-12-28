@@ -1,15 +1,6 @@
 {
-  "last_logid": 17313812,
+  "last_logid": 17313875,
   "recent_events": [
-    {
-      "logid": 17313736,
-      "title": "User:Bpetalphantom",
-      "account_name": "Bpetalphantom",
-      "timestamp": "2026-12-28T17:50:30Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Bpetalphantom"
-    },
     {
       "logid": 17313764,
       "title": "User:Futuanshanren",
@@ -45,19 +36,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "吴炜华"
+    },
+    {
+      "logid": 17313855,
+      "title": "User:Sandrone111",
+      "account_name": "Sandrone111",
+      "timestamp": "2026-12-28T19:11:15Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Sandrone111"
+    },
+    {
+      "logid": 17313875,
+      "title": "User:田螺君",
+      "account_name": "田螺君",
+      "timestamp": "2026-12-28T19:24:36Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "田螺君"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T14:24:49.741132+00:00",
-      "result": "normal",
-      "new_events": 5,
-      "eligible_events": 5,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-28T14:39:46.779081+00:00",
       "result": "normal",
@@ -228,6 +228,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 5
+    },
+    {
+      "at": "2026-12-28T19:24:46.940895+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 6
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3589,6 +3598,14 @@
     "17313812": {
       "title": "User:吴炜华",
       "timestamp": "2026-12-28T18:42:56Z"
+    },
+    "17313855": {
+      "title": "User:Sandrone111",
+      "timestamp": "2026-12-28T19:11:15Z"
+    },
+    "17313875": {
+      "title": "User:田螺君",
+      "timestamp": "2026-12-28T19:24:36Z"
     }
   }
 }
