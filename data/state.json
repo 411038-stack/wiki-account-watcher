@@ -2,33 +2,6 @@
   "last_logid": 17313453,
   "recent_events": [
     {
-      "logid": 17313275,
-      "title": "User:Qianqiu910",
-      "account_name": "Qianqiu910",
-      "timestamp": "2026-12-28T14:13:10Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Qianqiu910"
-    },
-    {
-      "logid": 17313281,
-      "title": "User:Jaiwanderer",
-      "account_name": "Jaiwanderer",
-      "timestamp": "2026-12-28T14:16:03Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jaiwanderer"
-    },
-    {
-      "logid": 17313289,
-      "title": "User:Yuyu321718",
-      "account_name": "Yuyu321718",
-      "timestamp": "2026-12-28T14:17:46Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yuyu321718"
-    },
-    {
       "logid": 17313300,
       "title": "User:游走边缘",
       "account_name": "游走边缘",
@@ -148,15 +121,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T10:39:44.911040+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-28T10:54:42.154540+00:00",
       "result": "normal",
@@ -327,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 16
+    },
+    {
+      "at": "2026-12-28T15:39:45.655002+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
