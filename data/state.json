@@ -1,33 +1,6 @@
 {
-  "last_logid": 17311097,
+  "last_logid": 17311148,
   "recent_events": [
-    {
-      "logid": 17310926,
-      "title": "User:MB123321",
-      "account_name": "MB123321",
-      "timestamp": "2026-12-28T08:06:33Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "MB123321"
-    },
-    {
-      "logid": 17310939,
-      "title": "User:Stlamzh801002",
-      "account_name": "Stlamzh801002",
-      "timestamp": "2026-12-28T08:13:28Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Stlamzh801002"
-    },
-    {
-      "logid": 17310945,
-      "title": "User:Heytouch",
-      "account_name": "Heytouch",
-      "timestamp": "2026-12-28T08:16:09Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Heytouch"
-    },
     {
       "logid": 17310984,
       "title": "User:Abei-wu",
@@ -99,19 +72,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Sonicmaklm"
+    },
+    {
+      "logid": 17311148,
+      "title": "User:Reneuse",
+      "account_name": "Reneuse",
+      "timestamp": "2026-12-28T09:26:28Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Reneuse"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T04:39:47.012953+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 7
-    },
     {
       "at": "2026-12-28T04:54:45.204874+00:00",
       "result": "normal",
@@ -282,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-28T09:39:44.454575+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3307,6 +3289,10 @@
     "17311097": {
       "title": "User:Sonicmaklm",
       "timestamp": "2026-12-28T09:12:33Z"
+    },
+    "17311148": {
+      "title": "User:Reneuse",
+      "timestamp": "2026-12-28T09:26:28Z"
     }
   }
 }
