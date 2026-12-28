@@ -1,42 +1,6 @@
 {
-  "last_logid": 17307444,
+  "last_logid": 17307494,
   "recent_events": [
-    {
-      "logid": 17307304,
-      "title": "User:Yinyi.cn",
-      "account_name": "Yinyi.cn",
-      "timestamp": "2026-12-28T02:54:04Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yinyi.cn"
-    },
-    {
-      "logid": 17307306,
-      "title": "User:CelesteSternlieb",
-      "account_name": "CelesteSternlieb",
-      "timestamp": "2026-12-28T02:56:11Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "CelesteSternlieb"
-    },
-    {
-      "logid": 17307312,
-      "title": "User:CelestineSternlieb",
-      "account_name": "CelestineSternlieb",
-      "timestamp": "2026-12-28T03:01:12Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "CelestineSternlieb"
-    },
-    {
-      "logid": 17307320,
-      "title": "User:Dnmdtdsyglm",
-      "account_name": "Dnmdtdsyglm",
-      "timestamp": "2026-12-28T03:04:36Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Dnmdtdsyglm"
-    },
     {
       "logid": 17307328,
       "title": "User:S1040624",
@@ -108,19 +72,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "AndyL2026"
+    },
+    {
+      "logid": 17307494,
+      "title": "User:Vjbk123",
+      "account_name": "Vjbk123",
+      "timestamp": "2026-12-28T04:19:23Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Vjbk123"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T23:24:45.622365+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-27T23:39:47.452550+00:00",
       "result": "normal",
@@ -291,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
+    },
+    {
+      "at": "2026-12-28T04:24:55.591082+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3136,6 +3109,10 @@
     "17307444": {
       "title": "User:AndyL2026",
       "timestamp": "2026-12-28T03:57:19Z"
+    },
+    "17307494": {
+      "title": "User:Vjbk123",
+      "timestamp": "2026-12-28T04:19:23Z"
     }
   }
 }
