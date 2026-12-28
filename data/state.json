@@ -1,5 +1,5 @@
 {
-  "last_logid": 17307023,
+  "last_logid": 17307058,
   "recent_events": [
     {
       "logid": 17307018,
@@ -18,19 +18,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "JohnC076"
+    },
+    {
+      "logid": 17307051,
+      "title": "User:Sunlijia",
+      "account_name": "Sunlijia",
+      "timestamp": "2026-12-28T00:40:54Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Sunlijia"
+    },
+    {
+      "logid": 17307055,
+      "title": "User:Jack Dang CHN",
+      "account_name": "Jack Dang CHN",
+      "timestamp": "2026-12-28T00:46:47Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jack Dang CHN"
+    },
+    {
+      "logid": 17307058,
+      "title": "User:默然哦哦",
+      "account_name": "默然哦哦",
+      "timestamp": "2026-12-28T00:47:09Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "默然哦哦"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T19:54:47.658587+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 3
-    },
     {
       "at": "2026-12-27T20:09:47.222731+00:00",
       "result": "normal",
@@ -201,6 +219,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 2
+    },
+    {
+      "at": "2026-12-28T00:54:48.198032+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 5
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -2918,6 +2945,18 @@
     "17307023": {
       "title": "User:JohnC076",
       "timestamp": "2026-12-28T00:17:38Z"
+    },
+    "17307051": {
+      "title": "User:Sunlijia",
+      "timestamp": "2026-12-28T00:40:54Z"
+    },
+    "17307055": {
+      "title": "User:Jack Dang CHN",
+      "timestamp": "2026-12-28T00:46:47Z"
+    },
+    "17307058": {
+      "title": "User:默然哦哦",
+      "timestamp": "2026-12-28T00:47:09Z"
     }
   }
 }
