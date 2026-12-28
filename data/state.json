@@ -1,33 +1,6 @@
 {
-  "last_logid": 17307633,
+  "last_logid": 17307659,
   "recent_events": [
-    {
-      "logid": 17307531,
-      "title": "User:M46012002",
-      "account_name": "M46012002",
-      "timestamp": "2026-12-28T04:52:44Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "M46012002"
-    },
-    {
-      "logid": 17307536,
-      "title": "User:Fernando Barbosa Belina",
-      "account_name": "Fernando Barbosa Belina",
-      "timestamp": "2026-12-28T04:55:34Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Fernando Barbosa Belina"
-    },
-    {
-      "logid": 17307543,
-      "title": "User:PJ80171",
-      "account_name": "PJ80171",
-      "timestamp": "2026-12-28T05:04:32Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "PJ80171"
-    },
     {
       "logid": 17307555,
       "title": "User:LEEFUCHA",
@@ -81,19 +54,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "曾宥鈞本鈞"
+    },
+    {
+      "logid": 17307654,
+      "title": "User:Weiwuzhuyizhe",
+      "account_name": "Weiwuzhuyizhe",
+      "timestamp": "2026-12-28T06:20:01Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Weiwuzhuyizhe"
+    },
+    {
+      "logid": 17307657,
+      "title": "User:Lorenwind",
+      "account_name": "Lorenwind",
+      "timestamp": "2026-12-28T06:20:15Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Lorenwind"
+    },
+    {
+      "logid": 17307659,
+      "title": "User:C8H16O2",
+      "account_name": "C8H16O2",
+      "timestamp": "2026-12-28T06:20:31Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "C8H16O2"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T01:25:01.534150+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-28T01:39:45.106679+00:00",
       "result": "normal",
@@ -261,6 +252,15 @@
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
+    },
+    {
+      "at": "2026-12-28T06:24:47.003331+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
@@ -3157,6 +3157,18 @@
     "17307633": {
       "title": "User:曾宥鈞本鈞",
       "timestamp": "2026-12-28T06:05:36Z"
+    },
+    "17307654": {
+      "title": "User:Weiwuzhuyizhe",
+      "timestamp": "2026-12-28T06:20:01Z"
+    },
+    "17307657": {
+      "title": "User:Lorenwind",
+      "timestamp": "2026-12-28T06:20:15Z"
+    },
+    "17307659": {
+      "title": "User:C8H16O2",
+      "timestamp": "2026-12-28T06:20:31Z"
     }
   }
 }
