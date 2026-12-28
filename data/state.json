@@ -1,42 +1,6 @@
 {
-  "last_logid": 17312828,
+  "last_logid": 17312843,
   "recent_events": [
-    {
-      "logid": 17312159,
-      "title": "User:Jack wsw",
-      "account_name": "Jack wsw",
-      "timestamp": "2026-12-28T11:05:57Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jack wsw"
-    },
-    {
-      "logid": 17312167,
-      "title": "User:DHXDFV",
-      "account_name": "DHXDFV",
-      "timestamp": "2026-12-28T11:07:19Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "DHXDFV"
-    },
-    {
-      "logid": 17312172,
-      "title": "User:Gibsonwu0927",
-      "account_name": "Gibsonwu0927",
-      "timestamp": "2026-12-28T11:09:31Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Gibsonwu0927"
-    },
-    {
-      "logid": 17312193,
-      "title": "User:Dejinhe725",
-      "account_name": "Dejinhe725",
-      "timestamp": "2026-12-28T11:15:23Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Dejinhe725"
-    },
     {
       "logid": 17312221,
       "title": "User:Shengjie123",
@@ -135,19 +99,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Ddl343"
+    },
+    {
+      "logid": 17312843,
+      "title": "User:就是一隻狸狐",
+      "account_name": "就是一隻狸狐",
+      "timestamp": "2026-12-28T12:31:14Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "就是一隻狸狐"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T07:39:43.718896+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 18
-    },
     {
       "at": "2026-12-28T07:54:46.335743+00:00",
       "result": "normal",
@@ -318,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 15
+    },
+    {
+      "at": "2026-12-28T12:39:45.073789+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3451,6 +3424,10 @@
     "17312828": {
       "title": "User:Ddl343",
       "timestamp": "2026-12-28T12:23:23Z"
+    },
+    "17312843": {
+      "title": "User:就是一隻狸狐",
+      "timestamp": "2026-12-28T12:31:14Z"
     }
   }
 }
