@@ -1,15 +1,6 @@
 {
-  "last_logid": 17313875,
+  "last_logid": 17313905,
   "recent_events": [
-    {
-      "logid": 17313812,
-      "title": "User:吴炜华",
-      "account_name": "吴炜华",
-      "timestamp": "2026-12-28T18:42:56Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "吴炜华"
-    },
     {
       "logid": 17313855,
       "title": "User:Sandrone111",
@@ -27,19 +18,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "田螺君"
+    },
+    {
+      "logid": 17313905,
+      "title": "User:Ljqljqj943",
+      "account_name": "Ljqljqj943",
+      "timestamp": "2026-12-28T20:00:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ljqljqj943"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T15:09:43.168687+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2026-12-28T15:24:50.967788+00:00",
       "result": "normal",
@@ -207,6 +198,15 @@
       "result": "normal",
       "new_events": 0,
       "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 3
+    },
+    {
+      "at": "2026-12-28T20:09:44.583168+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 3
@@ -3579,6 +3579,10 @@
     "17313875": {
       "title": "User:田螺君",
       "timestamp": "2026-12-28T19:24:36Z"
+    },
+    "17313905": {
+      "title": "User:Ljqljqj943",
+      "timestamp": "2026-12-28T20:00:42Z"
     }
   }
 }
