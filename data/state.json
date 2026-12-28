@@ -1,24 +1,6 @@
 {
-  "last_logid": 17307587,
+  "last_logid": 17307604,
   "recent_events": [
-    {
-      "logid": 17307507,
-      "title": "User:Mr.Deadslowfish",
-      "account_name": "Mr.Deadslowfish",
-      "timestamp": "2026-12-28T04:26:27Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Mr.Deadslowfish"
-    },
-    {
-      "logid": 17307515,
-      "title": "User:帕青安",
-      "account_name": "帕青安",
-      "timestamp": "2026-12-28T04:34:31Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "帕青安"
-    },
     {
       "logid": 17307531,
       "title": "User:M46012002",
@@ -81,19 +63,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "西門文森"
+    },
+    {
+      "logid": 17307604,
+      "title": "User:Cheeypz",
+      "account_name": "Cheeypz",
+      "timestamp": "2026-12-28T05:39:45Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Cheeypz"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T00:54:48.198032+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 5
-    },
     {
       "at": "2026-12-28T01:09:48.755451+00:00",
       "result": "normal",
@@ -264,6 +246,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-28T05:54:53.732457+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 8
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3149,6 +3140,10 @@
     "17307587": {
       "title": "User:西門文森",
       "timestamp": "2026-12-28T05:33:45Z"
+    },
+    "17307604": {
+      "title": "User:Cheeypz",
+      "timestamp": "2026-12-28T05:39:45Z"
     }
   }
 }
