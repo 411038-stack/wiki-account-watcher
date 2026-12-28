@@ -1,42 +1,6 @@
 {
-  "last_logid": 17313453,
+  "last_logid": 17313561,
   "recent_events": [
-    {
-      "logid": 17313300,
-      "title": "User:游走边缘",
-      "account_name": "游走边缘",
-      "timestamp": "2026-12-28T14:20:38Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "游走边缘"
-    },
-    {
-      "logid": 17313303,
-      "title": "User:Wsjnbill",
-      "account_name": "Wsjnbill",
-      "timestamp": "2026-12-28T14:22:36Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wsjnbill"
-    },
-    {
-      "logid": 17313316,
-      "title": "User:锦堂春雪",
-      "account_name": "锦堂春雪",
-      "timestamp": "2026-12-28T14:25:36Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "锦堂春雪"
-    },
-    {
-      "logid": 17313328,
-      "title": "User:Terryhung1121",
-      "account_name": "Terryhung1121",
-      "timestamp": "2026-12-28T14:30:08Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Terryhung1121"
-    },
     {
       "logid": 17313344,
       "title": "User:Rozenchao",
@@ -117,19 +81,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Artyom67"
+    },
+    {
+      "logid": 17313512,
+      "title": "User:Littlebacacat",
+      "account_name": "Littlebacacat",
+      "timestamp": "2026-12-28T15:47:26Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Littlebacacat"
+    },
+    {
+      "logid": 17313548,
+      "title": "User:Babayo1990",
+      "account_name": "Babayo1990",
+      "timestamp": "2026-12-28T15:50:20Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Babayo1990"
+    },
+    {
+      "logid": 17313555,
+      "title": "User:谷子谷子",
+      "account_name": "谷子谷子",
+      "timestamp": "2026-12-28T15:51:45Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "谷子谷子"
+    },
+    {
+      "logid": 17313561,
+      "title": "User:NOBODYISTHERE123",
+      "account_name": "NOBODYISTHERE123",
+      "timestamp": "2026-12-28T15:53:39Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "NOBODYISTHERE123"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T10:54:42.154540+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 10
-    },
     {
       "at": "2026-12-28T11:09:46.852114+00:00",
       "result": "normal",
@@ -297,6 +288,15 @@
       "result": "normal",
       "new_events": 0,
       "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
+    },
+    {
+      "at": "2026-12-28T15:54:59.401342+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
@@ -3561,6 +3561,22 @@
     "17313453": {
       "title": "User:Artyom67",
       "timestamp": "2026-12-28T15:24:13Z"
+    },
+    "17313512": {
+      "title": "User:Littlebacacat",
+      "timestamp": "2026-12-28T15:47:26Z"
+    },
+    "17313548": {
+      "title": "User:Babayo1990",
+      "timestamp": "2026-12-28T15:50:20Z"
+    },
+    "17313555": {
+      "title": "User:谷子谷子",
+      "timestamp": "2026-12-28T15:51:45Z"
+    },
+    "17313561": {
+      "title": "User:NOBODYISTHERE123",
+      "timestamp": "2026-12-28T15:53:39Z"
     }
   }
 }
