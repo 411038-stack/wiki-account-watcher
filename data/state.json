@@ -1,15 +1,6 @@
 {
-  "last_logid": 17311009,
+  "last_logid": 17311084,
   "recent_events": [
-    {
-      "logid": 17310860,
-      "title": "User:15725775757sj",
-      "account_name": "15725775757sj",
-      "timestamp": "2026-12-28T07:37:00Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "15725775757sj"
-    },
     {
       "logid": 17310885,
       "title": "User:李李1818",
@@ -99,19 +90,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Yupinfu1028"
+    },
+    {
+      "logid": 17311040,
+      "title": "User:Wilidot",
+      "account_name": "Wilidot",
+      "timestamp": "2026-12-28T08:55:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wilidot"
+    },
+    {
+      "logid": 17311064,
+      "title": "User:WT1017",
+      "account_name": "WT1017",
+      "timestamp": "2026-12-28T08:58:48Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "WT1017"
+    },
+    {
+      "logid": 17311083,
+      "title": "User:CF11111111",
+      "account_name": "CF11111111",
+      "timestamp": "2026-12-28T09:04:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "CF11111111"
+    },
+    {
+      "logid": 17311084,
+      "title": "User:Dhisbjsk",
+      "account_name": "Dhisbjsk",
+      "timestamp": "2026-12-28T09:04:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Dhisbjsk"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T04:09:47.181095+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-28T04:24:55.591082+00:00",
       "result": "normal",
@@ -282,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-28T09:09:45.067775+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3287,6 +3314,22 @@
     "17311009": {
       "title": "User:Yupinfu1028",
       "timestamp": "2026-12-28T08:42:00Z"
+    },
+    "17311040": {
+      "title": "User:Wilidot",
+      "timestamp": "2026-12-28T08:55:13Z"
+    },
+    "17311064": {
+      "title": "User:WT1017",
+      "timestamp": "2026-12-28T08:58:48Z"
+    },
+    "17311083": {
+      "title": "User:CF11111111",
+      "timestamp": "2026-12-28T09:04:42Z"
+    },
+    "17311084": {
+      "title": "User:Dhisbjsk",
+      "timestamp": "2026-12-28T09:04:42Z"
     }
   }
 }
