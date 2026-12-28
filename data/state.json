@@ -1,15 +1,6 @@
 {
-  "last_logid": 17307277,
+  "last_logid": 17307304,
   "recent_events": [
-    {
-      "logid": 17307141,
-      "title": "User:G116-hl",
-      "account_name": "G116-hl",
-      "timestamp": "2026-12-28T01:30:11Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "G116-hl"
-    },
     {
       "logid": 17307150,
       "title": "User:萌萌的善仔",
@@ -99,19 +90,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Enr1vius"
+    },
+    {
+      "logid": 17307293,
+      "title": "User:Shikiming",
+      "account_name": "Shikiming",
+      "timestamp": "2026-12-28T02:45:19Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Shikiming"
+    },
+    {
+      "logid": 17307296,
+      "title": "User:RuRuYeh",
+      "account_name": "RuRuYeh",
+      "timestamp": "2026-12-28T02:48:56Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "RuRuYeh"
+    },
+    {
+      "logid": 17307304,
+      "title": "User:Yinyi.cn",
+      "account_name": "Yinyi.cn",
+      "timestamp": "2026-12-28T02:54:04Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yinyi.cn"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T21:54:43.791941+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 5
-    },
     {
       "at": "2026-12-27T22:09:42.600833+00:00",
       "result": "normal",
@@ -282,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-28T02:54:44.580305+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3071,6 +3089,18 @@
     "17307277": {
       "title": "User:Enr1vius",
       "timestamp": "2026-12-28T02:37:24Z"
+    },
+    "17307293": {
+      "title": "User:Shikiming",
+      "timestamp": "2026-12-28T02:45:19Z"
+    },
+    "17307296": {
+      "title": "User:RuRuYeh",
+      "timestamp": "2026-12-28T02:48:56Z"
+    },
+    "17307304": {
+      "title": "User:Yinyi.cn",
+      "timestamp": "2026-12-28T02:54:04Z"
     }
   }
 }
