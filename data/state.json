@@ -1,33 +1,6 @@
 {
-  "last_logid": 17313565,
+  "last_logid": 17313605,
   "recent_events": [
-    {
-      "logid": 17313369,
-      "title": "User:Heroshang",
-      "account_name": "Heroshang",
-      "timestamp": "2026-12-28T14:49:53Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Heroshang"
-    },
-    {
-      "logid": 17313371,
-      "title": "User:GUOOD",
-      "account_name": "GUOOD",
-      "timestamp": "2026-12-28T14:51:30Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "GUOOD"
-    },
-    {
-      "logid": 17313377,
-      "title": "User:Pippaaa12",
-      "account_name": "Pippaaa12",
-      "timestamp": "2026-12-28T14:54:23Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Pippaaa12"
-    },
     {
       "logid": 17313404,
       "title": "User:Wjkejdjd",
@@ -108,19 +81,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Caramel el el"
+    },
+    {
+      "logid": 17313591,
+      "title": "User:Lz831110",
+      "account_name": "Lz831110",
+      "timestamp": "2026-12-28T16:09:56Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Lz831110"
+    },
+    {
+      "logid": 17313595,
+      "title": "User:黑色信封",
+      "account_name": "黑色信封",
+      "timestamp": "2026-12-28T16:16:44Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "黑色信封"
+    },
+    {
+      "logid": 17313605,
+      "title": "User:Moliyuu",
+      "account_name": "Moliyuu",
+      "timestamp": "2026-12-28T16:23:31Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Moliyuu"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T11:24:45.753928+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-28T11:39:46.964575+00:00",
       "result": "normal",
@@ -288,6 +279,15 @@
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
+    },
+    {
+      "at": "2026-12-28T16:24:48.346872+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
@@ -3572,6 +3572,18 @@
     "17313565": {
       "title": "User:Caramel el el",
       "timestamp": "2026-12-28T16:00:00Z"
+    },
+    "17313591": {
+      "title": "User:Lz831110",
+      "timestamp": "2026-12-28T16:09:56Z"
+    },
+    "17313595": {
+      "title": "User:黑色信封",
+      "timestamp": "2026-12-28T16:16:44Z"
+    },
+    "17313605": {
+      "title": "User:Moliyuu",
+      "timestamp": "2026-12-28T16:23:31Z"
     }
   }
 }
