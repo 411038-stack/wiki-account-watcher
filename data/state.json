@@ -1,24 +1,6 @@
 {
-  "last_logid": 17307109,
+  "last_logid": 17307157,
   "recent_events": [
-    {
-      "logid": 17307018,
-      "title": "User:Iroyan",
-      "account_name": "Iroyan",
-      "timestamp": "2026-12-28T00:15:25Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Iroyan"
-    },
-    {
-      "logid": 17307023,
-      "title": "User:JohnC076",
-      "account_name": "JohnC076",
-      "timestamp": "2026-12-28T00:17:38Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "JohnC076"
-    },
     {
       "logid": 17307051,
       "title": "User:Sunlijia",
@@ -81,19 +63,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Laughingchen"
+    },
+    {
+      "logid": 17307141,
+      "title": "User:G116-hl",
+      "account_name": "G116-hl",
+      "timestamp": "2026-12-28T01:30:11Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "G116-hl"
+    },
+    {
+      "logid": 17307150,
+      "title": "User:萌萌的善仔",
+      "account_name": "萌萌的善仔",
+      "timestamp": "2026-12-28T01:36:37Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "萌萌的善仔"
+    },
+    {
+      "logid": 17307157,
+      "title": "User:Mike Fantasia",
+      "account_name": "Mike Fantasia",
+      "timestamp": "2026-12-28T01:39:01Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Mike Fantasia"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T20:39:46.156923+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 1
-    },
     {
       "at": "2026-12-27T20:54:43.236271+00:00",
       "result": "normal",
@@ -264,6 +264,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-28T01:39:45.106679+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 10
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3009,6 +3018,18 @@
     "17307109": {
       "title": "User:Laughingchen",
       "timestamp": "2026-12-28T01:15:57Z"
+    },
+    "17307141": {
+      "title": "User:G116-hl",
+      "timestamp": "2026-12-28T01:30:11Z"
+    },
+    "17307150": {
+      "title": "User:萌萌的善仔",
+      "timestamp": "2026-12-28T01:36:37Z"
+    },
+    "17307157": {
+      "title": "User:Mike Fantasia",
+      "timestamp": "2026-12-28T01:39:01Z"
     }
   }
 }
