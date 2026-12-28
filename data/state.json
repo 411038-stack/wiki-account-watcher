@@ -1,15 +1,6 @@
 {
-  "last_logid": 17313605,
+  "last_logid": 17313638,
   "recent_events": [
-    {
-      "logid": 17313453,
-      "title": "User:Artyom67",
-      "account_name": "Artyom67",
-      "timestamp": "2026-12-28T15:24:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Artyom67"
-    },
     {
       "logid": 17313512,
       "title": "User:Littlebacacat",
@@ -81,19 +72,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Moliyuu"
+    },
+    {
+      "logid": 17313636,
+      "title": "User:Liaoxin0809",
+      "account_name": "Liaoxin0809",
+      "timestamp": "2026-12-28T16:50:27Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Liaoxin0809"
+    },
+    {
+      "logid": 17313638,
+      "title": "User:王锤锤",
+      "account_name": "王锤锤",
+      "timestamp": "2026-12-28T16:51:30Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "王锤锤"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T11:54:49.233949+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-28T12:09:45.380088+00:00",
       "result": "normal",
@@ -264,6 +264,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-28T16:55:05.800062+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 10
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3557,6 +3566,14 @@
     "17313605": {
       "title": "User:Moliyuu",
       "timestamp": "2026-12-28T16:23:31Z"
+    },
+    "17313636": {
+      "title": "User:Liaoxin0809",
+      "timestamp": "2026-12-28T16:50:27Z"
+    },
+    "17313638": {
+      "title": "User:王锤锤",
+      "timestamp": "2026-12-28T16:51:30Z"
     }
   }
 }
