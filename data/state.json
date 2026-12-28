@@ -1,15 +1,6 @@
 {
-  "last_logid": 17307543,
+  "last_logid": 17307568,
   "recent_events": [
-    {
-      "logid": 17307444,
-      "title": "User:AndyL2026",
-      "account_name": "AndyL2026",
-      "timestamp": "2026-12-28T03:57:19Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "AndyL2026"
-    },
     {
       "logid": 17307494,
       "title": "User:Vjbk123",
@@ -63,19 +54,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "PJ80171"
+    },
+    {
+      "logid": 17307555,
+      "title": "User:LEEFUCHA",
+      "account_name": "LEEFUCHA",
+      "timestamp": "2026-12-28T05:14:12Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "LEEFUCHA"
+    },
+    {
+      "logid": 17307568,
+      "title": "User:FDGRainD",
+      "account_name": "FDGRainD",
+      "timestamp": "2026-12-28T05:20:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "FDGRainD"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T00:24:48.659818+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 3
-    },
     {
       "at": "2026-12-28T00:39:44.802416+00:00",
       "result": "normal",
@@ -246,6 +246,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 7
+    },
+    {
+      "at": "2026-12-28T05:24:45.801080+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 8
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3115,6 +3124,14 @@
     "17307543": {
       "title": "User:PJ80171",
       "timestamp": "2026-12-28T05:04:32Z"
+    },
+    "17307555": {
+      "title": "User:LEEFUCHA",
+      "timestamp": "2026-12-28T05:14:12Z"
+    },
+    "17307568": {
+      "title": "User:FDGRainD",
+      "timestamp": "2026-12-28T05:20:13Z"
     }
   }
 }
