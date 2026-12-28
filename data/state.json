@@ -1,5 +1,5 @@
 {
-  "last_logid": 17307604,
+  "last_logid": 17307633,
   "recent_events": [
     {
       "logid": 17307531,
@@ -72,19 +72,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Cheeypz"
+    },
+    {
+      "logid": 17307633,
+      "title": "User:曾宥鈞本鈞",
+      "account_name": "曾宥鈞本鈞",
+      "timestamp": "2026-12-28T06:05:36Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "曾宥鈞本鈞"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T01:09:48.755451+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 7
-    },
     {
       "at": "2026-12-28T01:25:01.534150+00:00",
       "result": "normal",
@@ -255,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 8
+    },
+    {
+      "at": "2026-12-28T06:09:47.177819+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3144,6 +3153,10 @@
     "17307604": {
       "title": "User:Cheeypz",
       "timestamp": "2026-12-28T05:39:45Z"
+    },
+    "17307633": {
+      "title": "User:曾宥鈞本鈞",
+      "timestamp": "2026-12-28T06:05:36Z"
     }
   }
 }
