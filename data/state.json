@@ -1,15 +1,6 @@
 {
-  "last_logid": 17307531,
+  "last_logid": 17307543,
   "recent_events": [
-    {
-      "logid": 17307388,
-      "title": "User:HCR-GEO",
-      "account_name": "HCR-GEO",
-      "timestamp": "2026-12-28T03:35:36Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "HCR-GEO"
-    },
     {
       "logid": 17307444,
       "title": "User:AndyL2026",
@@ -54,19 +45,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "M46012002"
+    },
+    {
+      "logid": 17307536,
+      "title": "User:Fernando Barbosa Belina",
+      "account_name": "Fernando Barbosa Belina",
+      "timestamp": "2026-12-28T04:55:34Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Fernando Barbosa Belina"
+    },
+    {
+      "logid": 17307543,
+      "title": "User:PJ80171",
+      "account_name": "PJ80171",
+      "timestamp": "2026-12-28T05:04:32Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "PJ80171"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T00:09:44.582522+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 1
-    },
     {
       "at": "2026-12-28T00:24:48.659818+00:00",
       "result": "normal",
@@ -237,6 +237,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 6
+    },
+    {
+      "at": "2026-12-28T05:09:47.476524+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 7
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3098,6 +3107,14 @@
     "17307531": {
       "title": "User:M46012002",
       "timestamp": "2026-12-28T04:52:44Z"
+    },
+    "17307536": {
+      "title": "User:Fernando Barbosa Belina",
+      "timestamp": "2026-12-28T04:55:34Z"
+    },
+    "17307543": {
+      "title": "User:PJ80171",
+      "timestamp": "2026-12-28T05:04:32Z"
     }
   }
 }
