@@ -1,42 +1,6 @@
 {
-  "last_logid": 17310926,
+  "last_logid": 17310945,
   "recent_events": [
-    {
-      "logid": 17310749,
-      "title": "User:Zdenek0927",
-      "account_name": "Zdenek0927",
-      "timestamp": "2026-12-28T06:50:28Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zdenek0927"
-    },
-    {
-      "logid": 17310760,
-      "title": "User:王梓骅",
-      "account_name": "王梓骅",
-      "timestamp": "2026-12-28T06:58:52Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "王梓骅"
-    },
-    {
-      "logid": 17310771,
-      "title": "User:Mountaineer-B12",
-      "account_name": "Mountaineer-B12",
-      "timestamp": "2026-12-28T07:04:10Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Mountaineer-B12"
-    },
-    {
-      "logid": 17310773,
-      "title": "User:葉家瀚",
-      "account_name": "葉家瀚",
-      "timestamp": "2026-12-28T07:04:11Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "葉家瀚"
-    },
     {
       "logid": 17310824,
       "title": "User:HahaHa haHahaHa haHa hHahHaHH",
@@ -135,19 +99,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "MB123321"
+    },
+    {
+      "logid": 17310939,
+      "title": "User:Stlamzh801002",
+      "account_name": "Stlamzh801002",
+      "timestamp": "2026-12-28T08:13:28Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Stlamzh801002"
+    },
+    {
+      "logid": 17310945,
+      "title": "User:Heytouch",
+      "account_name": "Heytouch",
+      "timestamp": "2026-12-28T08:16:09Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Heytouch"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T03:24:48.045298+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 17
-    },
     {
       "at": "2026-12-28T03:39:43.991255+00:00",
       "result": "normal",
@@ -318,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 15
+    },
+    {
+      "at": "2026-12-28T08:24:47.413888+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3303,6 +3285,14 @@
     "17310926": {
       "title": "User:MB123321",
       "timestamp": "2026-12-28T08:06:33Z"
+    },
+    "17310939": {
+      "title": "User:Stlamzh801002",
+      "timestamp": "2026-12-28T08:13:28Z"
+    },
+    "17310945": {
+      "title": "User:Heytouch",
+      "timestamp": "2026-12-28T08:16:09Z"
     }
   }
 }
