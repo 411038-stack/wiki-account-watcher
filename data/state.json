@@ -1,5 +1,5 @@
 {
-  "last_logid": 17313736,
+  "last_logid": 17313764,
   "recent_events": [
     {
       "logid": 17313636,
@@ -117,19 +117,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Bpetalphantom"
+    },
+    {
+      "logid": 17313764,
+      "title": "User:Futuanshanren",
+      "account_name": "Futuanshanren",
+      "timestamp": "2026-12-28T18:07:44Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Futuanshanren"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T13:09:48.742459+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 17
-    },
     {
       "at": "2026-12-28T13:24:48.109879+00:00",
       "result": "normal",
@@ -300,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-28T18:09:49.363831+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3645,6 +3654,10 @@
     "17313736": {
       "title": "User:Bpetalphantom",
       "timestamp": "2026-12-28T17:50:30Z"
+    },
+    "17313764": {
+      "title": "User:Futuanshanren",
+      "timestamp": "2026-12-28T18:07:44Z"
     }
   }
 }
