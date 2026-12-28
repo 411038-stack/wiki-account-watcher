@@ -1,33 +1,6 @@
 {
-  "last_logid": 17313377,
+  "last_logid": 17313407,
   "recent_events": [
-    {
-      "logid": 17313034,
-      "title": "User:Chacne07",
-      "account_name": "Chacne07",
-      "timestamp": "2026-12-28T13:35:44Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Chacne07"
-    },
-    {
-      "logid": 17313039,
-      "title": "User:Liyufan1212",
-      "account_name": "Liyufan1212",
-      "timestamp": "2026-12-28T13:41:01Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Liyufan1212"
-    },
-    {
-      "logid": 17313059,
-      "title": "User:TSZHOISAAC",
-      "account_name": "TSZHOISAAC",
-      "timestamp": "2026-12-28T13:47:39Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "TSZHOISAAC"
-    },
     {
       "logid": 17313113,
       "title": "User:123fghuty",
@@ -144,19 +117,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Pippaaa12"
+    },
+    {
+      "logid": 17313404,
+      "title": "User:Wjkejdjd",
+      "account_name": "Wjkejdjd",
+      "timestamp": "2026-12-28T15:05:39Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wjkejdjd"
+    },
+    {
+      "logid": 17313407,
+      "title": "User:Mobekko2",
+      "account_name": "Mobekko2",
+      "timestamp": "2026-12-28T15:06:05Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Mobekko2"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T10:09:48.868409+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-28T10:24:45.645811+00:00",
       "result": "normal",
@@ -327,6 +309,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 16
+    },
+    {
+      "at": "2026-12-28T15:09:43.168687+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 15
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3572,6 +3563,14 @@
     "17313377": {
       "title": "User:Pippaaa12",
       "timestamp": "2026-12-28T14:54:23Z"
+    },
+    "17313404": {
+      "title": "User:Wjkejdjd",
+      "timestamp": "2026-12-28T15:05:39Z"
+    },
+    "17313407": {
+      "title": "User:Mobekko2",
+      "timestamp": "2026-12-28T15:06:05Z"
     }
   }
 }
