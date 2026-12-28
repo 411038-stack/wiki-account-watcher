@@ -1,5 +1,5 @@
 {
-  "last_logid": 17310945,
+  "last_logid": 17310984,
   "recent_events": [
     {
       "logid": 17310824,
@@ -117,19 +117,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Heytouch"
+    },
+    {
+      "logid": 17310984,
+      "title": "User:Abei-wu",
+      "account_name": "Abei-wu",
+      "timestamp": "2026-12-28T08:29:07Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Abei-wu"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T03:39:43.991255+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 17
-    },
     {
       "at": "2026-12-28T03:54:45.422768+00:00",
       "result": "normal",
@@ -300,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-28T08:39:44.171108+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3293,6 +3302,10 @@
     "17310945": {
       "title": "User:Heytouch",
       "timestamp": "2026-12-28T08:16:09Z"
+    },
+    "17310984": {
+      "title": "User:Abei-wu",
+      "timestamp": "2026-12-28T08:29:07Z"
     }
   }
 }
