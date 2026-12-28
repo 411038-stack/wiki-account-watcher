@@ -1,24 +1,6 @@
 {
-  "last_logid": 17311201,
+  "last_logid": 17311220,
   "recent_events": [
-    {
-      "logid": 17311005,
-      "title": "User:Lhao 01",
-      "account_name": "Lhao 01",
-      "timestamp": "2026-12-28T08:40:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Lhao 01"
-    },
-    {
-      "logid": 17311009,
-      "title": "User:Yupinfu1028",
-      "account_name": "Yupinfu1028",
-      "timestamp": "2026-12-28T08:42:00Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yupinfu1028"
-    },
     {
       "logid": 17311040,
       "title": "User:Wilidot",
@@ -99,19 +81,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "邮箱箱箱"
+    },
+    {
+      "logid": 17311210,
+      "title": "User:Linyking96188",
+      "account_name": "Linyking96188",
+      "timestamp": "2026-12-28T09:58:36Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Linyking96188"
+    },
+    {
+      "logid": 17311218,
+      "title": "User:Raymond jn",
+      "account_name": "Raymond jn",
+      "timestamp": "2026-12-28T10:06:38Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Raymond jn"
+    },
+    {
+      "logid": 17311220,
+      "title": "User:计算机睡觉睡觉",
+      "account_name": "计算机睡觉睡觉",
+      "timestamp": "2026-12-28T10:07:52Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "计算机睡觉睡觉"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T05:09:47.476524+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 7
-    },
     {
       "at": "2026-12-28T05:24:45.801080+00:00",
       "result": "normal",
@@ -282,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-28T10:09:48.868409+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3323,6 +3332,18 @@
     "17311201": {
       "title": "User:邮箱箱箱",
       "timestamp": "2026-12-28T09:53:57Z"
+    },
+    "17311210": {
+      "title": "User:Linyking96188",
+      "timestamp": "2026-12-28T09:58:36Z"
+    },
+    "17311218": {
+      "title": "User:Raymond jn",
+      "timestamp": "2026-12-28T10:06:38Z"
+    },
+    "17311220": {
+      "title": "User:计算机睡觉睡觉",
+      "timestamp": "2026-12-28T10:07:52Z"
     }
   }
 }
