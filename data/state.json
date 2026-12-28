@@ -2,42 +2,6 @@
   "last_logid": 17313661,
   "recent_events": [
     {
-      "logid": 17313548,
-      "title": "User:Babayo1990",
-      "account_name": "Babayo1990",
-      "timestamp": "2026-12-28T15:50:20Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Babayo1990"
-    },
-    {
-      "logid": 17313555,
-      "title": "User:谷子谷子",
-      "account_name": "谷子谷子",
-      "timestamp": "2026-12-28T15:51:45Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "谷子谷子"
-    },
-    {
-      "logid": 17313561,
-      "title": "User:NOBODYISTHERE123",
-      "account_name": "NOBODYISTHERE123",
-      "timestamp": "2026-12-28T15:53:39Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "NOBODYISTHERE123"
-    },
-    {
-      "logid": 17313565,
-      "title": "User:Caramel el el",
-      "account_name": "Caramel el el",
-      "timestamp": "2026-12-28T16:00:00Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Caramel el el"
-    },
-    {
       "logid": 17313591,
       "title": "User:Lz831110",
       "account_name": "Lz831110",
@@ -103,15 +67,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T12:24:45.550894+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2026-12-28T12:39:45.073789+00:00",
       "result": "normal",
@@ -282,6 +237,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-28T17:25:00.168602+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 7
     }
   ],
   "legacy_v20_sent_alerts": {
