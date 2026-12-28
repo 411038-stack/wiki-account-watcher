@@ -1,5 +1,5 @@
 {
-  "last_logid": 17310773,
+  "last_logid": 17310830,
   "recent_events": [
     {
       "logid": 17307633,
@@ -117,19 +117,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "葉家瀚"
+    },
+    {
+      "logid": 17310824,
+      "title": "User:HahaHa haHahaHa haHa hHahHaHH",
+      "account_name": "HahaHa haHahaHa haHa hHahHaHH",
+      "timestamp": "2026-12-28T07:22:32Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "HahaHa haHahaHa haHa hHahHaHH"
+    },
+    {
+      "logid": 17310827,
+      "title": "User:Inès Marchand",
+      "account_name": "Inès Marchand",
+      "timestamp": "2026-12-28T07:23:29Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Inès Marchand"
+    },
+    {
+      "logid": 17310830,
+      "title": "User:MolzShi",
+      "account_name": "MolzShi",
+      "timestamp": "2026-12-28T07:24:27Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "MolzShi"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T02:24:43.028622+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-28T02:39:46.082719+00:00",
       "result": "normal",
@@ -300,6 +318,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-28T07:25:01.461271+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 16
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3241,6 +3268,18 @@
     "17310773": {
       "title": "User:葉家瀚",
       "timestamp": "2026-12-28T07:04:11Z"
+    },
+    "17310824": {
+      "title": "User:HahaHa haHahaHa haHa hHahHaHH",
+      "timestamp": "2026-12-28T07:22:32Z"
+    },
+    "17310827": {
+      "title": "User:Inès Marchand",
+      "timestamp": "2026-12-28T07:23:29Z"
+    },
+    "17310830": {
+      "title": "User:MolzShi",
+      "timestamp": "2026-12-28T07:24:27Z"
     }
   }
 }
