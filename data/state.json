@@ -1,15 +1,6 @@
 {
-  "last_logid": 17312843,
+  "last_logid": 17312933,
   "recent_events": [
-    {
-      "logid": 17312221,
-      "title": "User:Shengjie123",
-      "account_name": "Shengjie123",
-      "timestamp": "2026-12-28T11:21:54Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Shengjie123"
-    },
     {
       "logid": 17312698,
       "title": "User:Neonyght",
@@ -108,19 +99,64 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "就是一隻狸狐"
+    },
+    {
+      "logid": 17312897,
+      "title": "User:Aijsbxgs",
+      "account_name": "Aijsbxgs",
+      "timestamp": "2026-12-28T12:45:57Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Aijsbxgs"
+    },
+    {
+      "logid": 17312906,
+      "title": "User:Sihsgksbwh",
+      "account_name": "Sihsgksbwh",
+      "timestamp": "2026-12-28T12:46:36Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Sihsgksbwh"
+    },
+    {
+      "logid": 17312915,
+      "title": "User:Zhoulix",
+      "account_name": "Zhoulix",
+      "timestamp": "2026-12-28T12:49:35Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zhoulix"
+    },
+    {
+      "logid": 17312918,
+      "title": "User:Shongshu",
+      "account_name": "Shongshu",
+      "timestamp": "2026-12-28T12:50:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Shongshu"
+    },
+    {
+      "logid": 17312931,
+      "title": "User:Pettitte046",
+      "account_name": "Pettitte046",
+      "timestamp": "2026-12-28T12:54:24Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Pettitte046"
+    },
+    {
+      "logid": 17312933,
+      "title": "User:AlinayG",
+      "account_name": "AlinayG",
+      "timestamp": "2026-12-28T12:54:34Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "AlinayG"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T07:54:46.335743+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 16
-    },
     {
       "at": "2026-12-28T08:09:43.342195+00:00",
       "result": "normal",
@@ -291,6 +327,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
+    },
+    {
+      "at": "2026-12-28T12:54:47.762142+00:00",
+      "result": "normal",
+      "new_events": 6,
+      "eligible_events": 6,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 17
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3428,6 +3473,30 @@
     "17312843": {
       "title": "User:就是一隻狸狐",
       "timestamp": "2026-12-28T12:31:14Z"
+    },
+    "17312897": {
+      "title": "User:Aijsbxgs",
+      "timestamp": "2026-12-28T12:45:57Z"
+    },
+    "17312906": {
+      "title": "User:Sihsgksbwh",
+      "timestamp": "2026-12-28T12:46:36Z"
+    },
+    "17312915": {
+      "title": "User:Zhoulix",
+      "timestamp": "2026-12-28T12:49:35Z"
+    },
+    "17312918": {
+      "title": "User:Shongshu",
+      "timestamp": "2026-12-28T12:50:51Z"
+    },
+    "17312931": {
+      "title": "User:Pettitte046",
+      "timestamp": "2026-12-28T12:54:24Z"
+    },
+    "17312933": {
+      "title": "User:AlinayG",
+      "timestamp": "2026-12-28T12:54:34Z"
     }
   }
 }
