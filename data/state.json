@@ -1,24 +1,6 @@
 {
-  "last_logid": 17312933,
+  "last_logid": 17312970,
   "recent_events": [
-    {
-      "logid": 17312698,
-      "title": "User:Neonyght",
-      "account_name": "Neonyght",
-      "timestamp": "2026-12-28T11:35:57Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Neonyght"
-    },
-    {
-      "logid": 17312709,
-      "title": "User:玫瑰水手",
-      "account_name": "玫瑰水手",
-      "timestamp": "2026-12-28T11:42:24Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "玫瑰水手"
-    },
     {
       "logid": 17312724,
       "title": "User:落叶生根",
@@ -153,19 +135,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "AlinayG"
+    },
+    {
+      "logid": 17312963,
+      "title": "User:Wyanjie264",
+      "account_name": "Wyanjie264",
+      "timestamp": "2026-12-28T13:06:19Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wyanjie264"
+    },
+    {
+      "logid": 17312970,
+      "title": "User:黃宣殷",
+      "account_name": "黃宣殷",
+      "timestamp": "2026-12-28T13:09:21Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "黃宣殷"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T08:09:43.342195+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2026-12-28T08:24:47.413888+00:00",
       "result": "normal",
@@ -333,6 +324,15 @@
       "result": "normal",
       "new_events": 6,
       "eligible_events": 6,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 17
+    },
+    {
+      "at": "2026-12-28T13:09:48.742459+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 17
@@ -3497,6 +3497,14 @@
     "17312933": {
       "title": "User:AlinayG",
       "timestamp": "2026-12-28T12:54:34Z"
+    },
+    "17312963": {
+      "title": "User:Wyanjie264",
+      "timestamp": "2026-12-28T13:06:19Z"
+    },
+    "17312970": {
+      "title": "User:黃宣殷",
+      "timestamp": "2026-12-28T13:09:21Z"
     }
   }
 }
