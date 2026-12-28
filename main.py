@@ -64,7 +64,7 @@ S.headers.update({"User-Agent": USER_AGENT})
 
 RULE_PAGE = "User:Foxy.bot/名稱過濾器"
 CACHE_FILE = STATE_FILE.parent / "name_filter_cache.json"
-REFRESH_HOURS = 0.25
+REFRESH_HOURS = 6
 MAX_RULE_LENGTH = 200
 REGEX_TIMEOUT_SECONDS = 0.05
 
@@ -336,7 +336,7 @@ def name_filter_notice(account_name, timestamp, matched):
                        for c in str(value))
     lines = [
         "== Wiki Account Watcher：出現疑似破壞者 ==",
-        "* 帳號名稱：已省略",
+        "* 帳號名稱：{{no ping|" + literal(account_name) + "}}",
         "* 建立時間：" + literal(timestamp or "未提供"),
         "以下僅表示名稱符合設定的文字規則，不代表帳號違規、屬於某個 LTA 或與其他帳號有關。",
     ]
