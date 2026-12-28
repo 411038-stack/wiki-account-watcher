@@ -1,15 +1,6 @@
 {
-  "last_logid": 17307659,
+  "last_logid": 17310710,
   "recent_events": [
-    {
-      "logid": 17307555,
-      "title": "User:LEEFUCHA",
-      "account_name": "LEEFUCHA",
-      "timestamp": "2026-12-28T05:14:12Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "LEEFUCHA"
-    },
     {
       "logid": 17307568,
       "title": "User:FDGRainD",
@@ -81,19 +72,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "C8H16O2"
+    },
+    {
+      "logid": 17310697,
+      "title": "User:Polilfy",
+      "account_name": "Polilfy",
+      "timestamp": "2026-12-28T06:32:04Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Polilfy"
+    },
+    {
+      "logid": 17310710,
+      "title": "User:ETUFNAWIHS",
+      "account_name": "ETUFNAWIHS",
+      "timestamp": "2026-12-28T06:36:05Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "ETUFNAWIHS"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T01:39:45.106679+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 10
-    },
     {
       "at": "2026-12-28T01:54:46.439203+00:00",
       "result": "normal",
@@ -264,6 +264,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-28T06:39:47.231610+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 10
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3169,6 +3178,14 @@
     "17307659": {
       "title": "User:C8H16O2",
       "timestamp": "2026-12-28T06:20:31Z"
+    },
+    "17310697": {
+      "title": "User:Polilfy",
+      "timestamp": "2026-12-28T06:32:04Z"
+    },
+    "17310710": {
+      "title": "User:ETUFNAWIHS",
+      "timestamp": "2026-12-28T06:36:05Z"
     }
   }
 }
