@@ -1,15 +1,6 @@
 {
-  "last_logid": 17307328,
+  "last_logid": 17307350,
   "recent_events": [
-    {
-      "logid": 17307200,
-      "title": "User:Liu1cun",
-      "account_name": "Liu1cun",
-      "timestamp": "2026-12-28T01:58:37Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Liu1cun"
-    },
     {
       "logid": 17307209,
       "title": "User:Whereareyoumylove",
@@ -135,19 +126,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "S1040624"
+    },
+    {
+      "logid": 17307346,
+      "title": "User:寻双",
+      "account_name": "寻双",
+      "timestamp": "2026-12-28T03:17:50Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "寻双"
+    },
+    {
+      "logid": 17307348,
+      "title": "User:Flame1975",
+      "account_name": "Flame1975",
+      "timestamp": "2026-12-28T03:17:54Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Flame1975"
+    },
+    {
+      "logid": 17307350,
+      "title": "User:Lc22853262",
+      "account_name": "Lc22853262",
+      "timestamp": "2026-12-28T03:18:11Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Lc22853262"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T22:24:45.685740+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-27T22:39:45.371402+00:00",
       "result": "normal",
@@ -318,6 +327,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 15
+    },
+    {
+      "at": "2026-12-28T03:24:48.045298+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 17
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3135,6 +3153,18 @@
     "17307328": {
       "title": "User:S1040624",
       "timestamp": "2026-12-28T03:06:53Z"
+    },
+    "17307346": {
+      "title": "User:寻双",
+      "timestamp": "2026-12-28T03:17:50Z"
+    },
+    "17307348": {
+      "title": "User:Flame1975",
+      "timestamp": "2026-12-28T03:17:54Z"
+    },
+    "17307350": {
+      "title": "User:Lc22853262",
+      "timestamp": "2026-12-28T03:18:11Z"
     }
   }
 }
