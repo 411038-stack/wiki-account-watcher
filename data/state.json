@@ -1,24 +1,6 @@
 {
-  "last_logid": 17313783,
+  "last_logid": 17313812,
   "recent_events": [
-    {
-      "logid": 17313691,
-      "title": "User:Cjkao1",
-      "account_name": "Cjkao1",
-      "timestamp": "2026-12-28T17:26:23Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Cjkao1"
-    },
-    {
-      "logid": 17313702,
-      "title": "User:Googh6h",
-      "account_name": "Googh6h",
-      "timestamp": "2026-12-28T17:32:26Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Googh6h"
-    },
     {
       "logid": 17313708,
       "title": "User:Dushuairen",
@@ -108,19 +90,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Joyecho5716"
+    },
+    {
+      "logid": 17313812,
+      "title": "User:吴炜华",
+      "account_name": "吴炜华",
+      "timestamp": "2026-12-28T18:42:56Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "吴炜华"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T13:54:44.411850+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-28T14:09:48.264332+00:00",
       "result": "normal",
@@ -291,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
+    },
+    {
+      "at": "2026-12-28T18:55:02.384097+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3648,6 +3639,10 @@
     "17313783": {
       "title": "User:Joyecho5716",
       "timestamp": "2026-12-28T18:25:36Z"
+    },
+    "17313812": {
+      "title": "User:吴炜华",
+      "timestamp": "2026-12-28T18:42:56Z"
     }
   }
 }
