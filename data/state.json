@@ -1,24 +1,6 @@
 {
-  "last_logid": 17312780,
+  "last_logid": 17312828,
   "recent_events": [
-    {
-      "logid": 17311762,
-      "title": "User:Godh3r",
-      "account_name": "Godh3r",
-      "timestamp": "2026-12-28T10:53:57Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Godh3r"
-    },
-    {
-      "logid": 17312130,
-      "title": "User:朱璨",
-      "account_name": "朱璨",
-      "timestamp": "2026-12-28T10:58:07Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "朱璨"
-    },
     {
       "logid": 17312159,
       "title": "User:Jack wsw",
@@ -126,19 +108,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "張皓雲 白帝燭龍"
+    },
+    {
+      "logid": 17312798,
+      "title": "User:青阳景明",
+      "account_name": "青阳景明",
+      "timestamp": "2026-12-28T12:10:38Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "青阳景明"
+    },
+    {
+      "logid": 17312820,
+      "title": "User:Jhxt99",
+      "account_name": "Jhxt99",
+      "timestamp": "2026-12-28T12:20:56Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jhxt99"
+    },
+    {
+      "logid": 17312828,
+      "title": "User:Ddl343",
+      "account_name": "Ddl343",
+      "timestamp": "2026-12-28T12:23:23Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ddl343"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T07:25:01.461271+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 16
-    },
     {
       "at": "2026-12-28T07:39:43.718896+00:00",
       "result": "normal",
@@ -309,6 +309,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 14
+    },
+    {
+      "at": "2026-12-28T12:24:45.550894+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 15
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3430,6 +3439,18 @@
     "17312780": {
       "title": "User:張皓雲 白帝燭龍",
       "timestamp": "2026-12-28T12:07:09Z"
+    },
+    "17312798": {
+      "title": "User:青阳景明",
+      "timestamp": "2026-12-28T12:10:38Z"
+    },
+    "17312820": {
+      "title": "User:Jhxt99",
+      "timestamp": "2026-12-28T12:20:56Z"
+    },
+    "17312828": {
+      "title": "User:Ddl343",
+      "timestamp": "2026-12-28T12:23:23Z"
     }
   }
 }
