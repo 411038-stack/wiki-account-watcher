@@ -341,7 +341,10 @@ def name_filter_notice(account_name, timestamp, matched):
         "以下僅表示名稱符合設定的文字規則，不代表帳號違規、屬於某個 LTA 或與其他帳號有關。",
     ]
     for cat in matched:
-        lines.append("* 規則分類：" + literal(cat["category_name"])
+        category_name = cat["category_name"]
+        if category_name.startswith("[[") and category_name.endswith("]]"):
+            category_name = category_name[2:-2]
+        lines.append("* 規則分類：" + literal(category_name)
                      + "（ID：" + literal(cat["category_id"]) + "）")
         lines.append("** 優先級：" + literal(cat["priority"]))
         for method in ("keywords", "exact", "regex"):
