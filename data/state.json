@@ -1,33 +1,6 @@
 {
-  "last_logid": 17307157,
+  "last_logid": 17307209,
   "recent_events": [
-    {
-      "logid": 17307051,
-      "title": "User:Sunlijia",
-      "account_name": "Sunlijia",
-      "timestamp": "2026-12-28T00:40:54Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Sunlijia"
-    },
-    {
-      "logid": 17307055,
-      "title": "User:Jack Dang CHN",
-      "account_name": "Jack Dang CHN",
-      "timestamp": "2026-12-28T00:46:47Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jack Dang CHN"
-    },
-    {
-      "logid": 17307058,
-      "title": "User:默然哦哦",
-      "account_name": "默然哦哦",
-      "timestamp": "2026-12-28T00:47:09Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "默然哦哦"
-    },
     {
       "logid": 17307082,
       "title": "User:Yeswift",
@@ -90,19 +63,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Mike Fantasia"
+    },
+    {
+      "logid": 17307200,
+      "title": "User:Liu1cun",
+      "account_name": "Liu1cun",
+      "timestamp": "2026-12-28T01:58:37Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Liu1cun"
+    },
+    {
+      "logid": 17307209,
+      "title": "User:Whereareyoumylove",
+      "account_name": "Whereareyoumylove",
+      "timestamp": "2026-12-28T02:06:39Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Whereareyoumylove"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-27T21:09:48.140154+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 3
-    },
     {
       "at": "2026-12-27T21:24:44.111390+00:00",
       "result": "normal",
@@ -273,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2026-12-28T02:10:01.897050+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3030,6 +3021,14 @@
     "17307157": {
       "title": "User:Mike Fantasia",
       "timestamp": "2026-12-28T01:39:01Z"
+    },
+    "17307200": {
+      "title": "User:Liu1cun",
+      "timestamp": "2026-12-28T01:58:37Z"
+    },
+    "17307209": {
+      "title": "User:Whereareyoumylove",
+      "timestamp": "2026-12-28T02:06:39Z"
     }
   }
 }
