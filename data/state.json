@@ -1,5 +1,5 @@
 {
-  "last_logid": 17317820,
+  "last_logid": 17317837,
   "recent_events": [
     {
       "logid": 17317820,
@@ -9,19 +9,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "陈默123"
+    },
+    {
+      "logid": 17317828,
+      "title": "User:Sayatiniko1330",
+      "account_name": "Sayatiniko1330",
+      "timestamp": "2026-12-29T20:04:02Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Sayatiniko1330"
+    },
+    {
+      "logid": 17317837,
+      "title": "User:Yloggg",
+      "account_name": "Yloggg",
+      "timestamp": "2026-12-29T20:08:41Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yloggg"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T15:09:47.676025+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-29T15:24:46.167336+00:00",
       "result": "normal",
@@ -192,6 +201,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 1
+    },
+    {
+      "at": "2026-12-29T20:09:49.496705+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 3
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4305,6 +4323,14 @@
     "17317820": {
       "title": "User:陈默123",
       "timestamp": "2026-12-29T19:52:35Z"
+    },
+    "17317828": {
+      "title": "User:Sayatiniko1330",
+      "timestamp": "2026-12-29T20:04:02Z"
+    },
+    "17317837": {
+      "title": "User:Yloggg",
+      "timestamp": "2026-12-29T20:08:41Z"
     }
   }
 }
