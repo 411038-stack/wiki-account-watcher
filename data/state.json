@@ -1,5 +1,5 @@
 {
-  "last_logid": 17314667,
+  "last_logid": 17314693,
   "recent_events": [
     {
       "logid": 17314580,
@@ -99,19 +99,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Kyinwong91"
+    },
+    {
+      "logid": 17314686,
+      "title": "User:就是一隻狸狸",
+      "account_name": "就是一隻狸狸",
+      "timestamp": "2026-12-29T03:19:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "就是一隻狸狸"
+    },
+    {
+      "logid": 17314693,
+      "title": "User:Null607",
+      "account_name": "Null607",
+      "timestamp": "2026-12-29T03:23:00Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Null607"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T22:25:01.868184+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 6
-    },
     {
       "at": "2026-12-28T22:40:06.033176+00:00",
       "result": "normal",
@@ -282,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-29T03:24:59.324728+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3811,6 +3829,14 @@
     "17314667": {
       "title": "User:Kyinwong91",
       "timestamp": "2026-12-29T03:08:51Z"
+    },
+    "17314686": {
+      "title": "User:就是一隻狸狸",
+      "timestamp": "2026-12-29T03:19:22Z"
+    },
+    "17314693": {
+      "title": "User:Null607",
+      "timestamp": "2026-12-29T03:23:00Z"
     }
   }
 }
