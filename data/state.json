@@ -2,15 +2,6 @@
   "last_logid": 17317680,
   "recent_events": [
     {
-      "logid": 17317673,
-      "title": "User:琴弦舞",
-      "account_name": "琴弦舞",
-      "timestamp": "2026-12-29T18:15:56Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "琴弦舞"
-    },
-    {
       "logid": 17317675,
       "title": "User:Jess G1985",
       "account_name": "Jess G1985",
@@ -31,15 +22,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T14:39:48.353351+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 18
-    },
     {
       "at": "2026-12-29T14:54:47.410767+00:00",
       "result": "normal",
@@ -210,6 +192,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 3
+    },
+    {
+      "at": "2026-12-29T19:40:04.035491+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 2
     }
   ],
   "legacy_v20_sent_alerts": {
