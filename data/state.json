@@ -1,33 +1,6 @@
 {
-  "last_logid": 17317569,
+  "last_logid": 17317602,
   "recent_events": [
-    {
-      "logid": 17317428,
-      "title": "User:Duan010827",
-      "account_name": "Duan010827",
-      "timestamp": "2026-12-29T15:36:50Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Duan010827"
-    },
-    {
-      "logid": 17317432,
-      "title": "User:Agotc",
-      "account_name": "Agotc",
-      "timestamp": "2026-12-29T15:40:49Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Agotc"
-    },
-    {
-      "logid": 17317436,
-      "title": "User:Dgzn123",
-      "account_name": "Dgzn123",
-      "timestamp": "2026-12-29T15:42:03Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Dgzn123"
-    },
     {
       "logid": 17317482,
       "title": "User:Xiaoc3905",
@@ -99,19 +72,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Moyu066"
+    },
+    {
+      "logid": 17317602,
+      "title": "User:Dragonking3951",
+      "account_name": "Dragonking3951",
+      "timestamp": "2026-12-29T17:09:37Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Dragonking3951"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T12:09:44.606554+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-29T12:24:46.909285+00:00",
       "result": "normal",
@@ -282,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-29T17:09:44.078662+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4359,6 +4341,10 @@
     "17317569": {
       "title": "User:Moyu066",
       "timestamp": "2026-12-29T16:52:44Z"
+    },
+    "17317602": {
+      "title": "User:Dragonking3951",
+      "timestamp": "2026-12-29T17:09:37Z"
     }
   }
 }
