@@ -1,33 +1,6 @@
 {
-  "last_logid": 17315450,
+  "last_logid": 17315468,
   "recent_events": [
-    {
-      "logid": 17315264,
-      "title": "User:Simon917813",
-      "account_name": "Simon917813",
-      "timestamp": "2026-12-29T08:24:53Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Simon917813"
-    },
-    {
-      "logid": 17315277,
-      "title": "User:Leichina",
-      "account_name": "Leichina",
-      "timestamp": "2026-12-29T08:32:08Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Leichina"
-    },
-    {
-      "logid": 17315279,
-      "title": "User:Pokicat",
-      "account_name": "Pokicat",
-      "timestamp": "2026-12-29T08:32:56Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Pokicat"
-    },
     {
       "logid": 17315301,
       "title": "User:Furrettimmy",
@@ -144,19 +117,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "退回高手"
+    },
+    {
+      "logid": 17315458,
+      "title": "User:无须臾居",
+      "account_name": "无须臾居",
+      "timestamp": "2026-12-29T09:44:21Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "无须臾居"
+    },
+    {
+      "logid": 17315464,
+      "title": "User:Theone56854",
+      "account_name": "Theone56854",
+      "timestamp": "2026-12-29T09:48:12Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Theone56854"
+    },
+    {
+      "logid": 17315468,
+      "title": "User:LAWRENCE424",
+      "account_name": "LAWRENCE424",
+      "timestamp": "2026-12-29T09:50:10Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "LAWRENCE424"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T04:39:50.193906+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2026-12-29T04:54:42.233447+00:00",
       "result": "normal",
@@ -324,6 +315,15 @@
       "result": "normal",
       "new_events": 4,
       "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 16
+    },
+    {
+      "at": "2026-12-29T09:55:02.083284+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 16
@@ -4136,6 +4136,18 @@
     "17315450": {
       "title": "User:退回高手",
       "timestamp": "2026-12-29T09:39:19Z"
+    },
+    "17315458": {
+      "title": "User:无须臾居",
+      "timestamp": "2026-12-29T09:44:21Z"
+    },
+    "17315464": {
+      "title": "User:Theone56854",
+      "timestamp": "2026-12-29T09:48:12Z"
+    },
+    "17315468": {
+      "title": "User:LAWRENCE424",
+      "timestamp": "2026-12-29T09:50:10Z"
     }
   }
 }
