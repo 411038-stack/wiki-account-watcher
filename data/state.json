@@ -1,15 +1,6 @@
 {
-  "last_logid": 17314320,
+  "last_logid": 17314346,
   "recent_events": [
-    {
-      "logid": 17314246,
-      "title": "User:Kevinyu35",
-      "account_name": "Kevinyu35",
-      "timestamp": "2026-12-28T23:36:51Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Kevinyu35"
-    },
     {
       "logid": 17314264,
       "title": "User:S56894210",
@@ -72,19 +63,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Ssiluk"
+    },
+    {
+      "logid": 17314334,
+      "title": "User:Pavarozhen",
+      "account_name": "Pavarozhen",
+      "timestamp": "2026-12-29T00:58:10Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Pavarozhen"
+    },
+    {
+      "logid": 17314342,
+      "title": "User:胡大胡666",
+      "account_name": "胡大胡666",
+      "timestamp": "2026-12-29T01:00:17Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "胡大胡666"
+    },
+    {
+      "logid": 17314346,
+      "title": "User:王熠君",
+      "account_name": "王熠君",
+      "timestamp": "2026-12-29T01:01:10Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "王熠君"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T20:09:44.583168+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 3
-    },
     {
       "at": "2026-12-28T20:25:02.105327+00:00",
       "result": "normal",
@@ -255,6 +264,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-29T01:09:45.076770+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 10
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3700,6 +3718,18 @@
     "17314320": {
       "title": "User:Ssiluk",
       "timestamp": "2026-12-29T00:43:16Z"
+    },
+    "17314334": {
+      "title": "User:Pavarozhen",
+      "timestamp": "2026-12-29T00:58:10Z"
+    },
+    "17314342": {
+      "title": "User:胡大胡666",
+      "timestamp": "2026-12-29T01:00:17Z"
+    },
+    "17314346": {
+      "title": "User:王熠君",
+      "timestamp": "2026-12-29T01:01:10Z"
     }
   }
 }
