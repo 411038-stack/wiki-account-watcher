@@ -1,24 +1,6 @@
 {
-  "last_logid": 17314875,
+  "last_logid": 17314931,
   "recent_events": [
-    {
-      "logid": 17314763,
-      "title": "User:Rz666",
-      "account_name": "Rz666",
-      "timestamp": "2026-12-29T03:56:12Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Rz666"
-    },
-    {
-      "logid": 17314771,
-      "title": "User:Dickson Yap",
-      "account_name": "Dickson Yap",
-      "timestamp": "2026-12-29T04:03:09Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Dickson Yap"
-    },
     {
       "logid": 17314785,
       "title": "User:Yaxiu910",
@@ -99,19 +81,64 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Robntealnte"
+    },
+    {
+      "logid": 17314906,
+      "title": "User:Ferahe",
+      "account_name": "Ferahe",
+      "timestamp": "2026-12-29T05:10:35Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ferahe"
+    },
+    {
+      "logid": 17314908,
+      "title": "User:Zuozongli",
+      "account_name": "Zuozongli",
+      "timestamp": "2026-12-29T05:11:21Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zuozongli"
+    },
+    {
+      "logid": 17314910,
+      "title": "User:HoyBond",
+      "account_name": "HoyBond",
+      "timestamp": "2026-12-29T05:11:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "HoyBond"
+    },
+    {
+      "logid": 17314914,
+      "title": "User:Wxq0305",
+      "account_name": "Wxq0305",
+      "timestamp": "2026-12-29T05:16:15Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wxq0305"
+    },
+    {
+      "logid": 17314924,
+      "title": "User:李义龙",
+      "account_name": "李义龙",
+      "timestamp": "2026-12-29T05:20:34Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "李义龙"
+    },
+    {
+      "logid": 17314931,
+      "title": "User:想和爱莉姓爱",
+      "account_name": "想和爱莉姓爱",
+      "timestamp": "2026-12-29T05:24:04Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "想和爱莉姓爱"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T00:24:46.870025+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 8
-    },
     {
       "at": "2026-12-29T00:39:45.865073+00:00",
       "result": "normal",
@@ -282,6 +309,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-29T05:24:46.591832+00:00",
+      "result": "normal",
+      "new_events": 6,
+      "eligible_events": 6,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 15
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3887,6 +3923,30 @@
     "17314875": {
       "title": "User:Robntealnte",
       "timestamp": "2026-12-29T04:47:50Z"
+    },
+    "17314906": {
+      "title": "User:Ferahe",
+      "timestamp": "2026-12-29T05:10:35Z"
+    },
+    "17314908": {
+      "title": "User:Zuozongli",
+      "timestamp": "2026-12-29T05:11:21Z"
+    },
+    "17314910": {
+      "title": "User:HoyBond",
+      "timestamp": "2026-12-29T05:11:22Z"
+    },
+    "17314914": {
+      "title": "User:Wxq0305",
+      "timestamp": "2026-12-29T05:16:15Z"
+    },
+    "17314924": {
+      "title": "User:李义龙",
+      "timestamp": "2026-12-29T05:20:34Z"
+    },
+    "17314931": {
+      "title": "User:想和爱莉姓爱",
+      "timestamp": "2026-12-29T05:24:04Z"
     }
   }
 }
