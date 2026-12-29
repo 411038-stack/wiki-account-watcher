@@ -1,24 +1,6 @@
 {
-  "last_logid": 17315390,
+  "last_logid": 17315450,
   "recent_events": [
-    {
-      "logid": 17315235,
-      "title": "User:丰田车吃的",
-      "account_name": "丰田车吃的",
-      "timestamp": "2026-12-29T08:07:00Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "丰田车吃的"
-    },
-    {
-      "logid": 17315250,
-      "title": "User:Changan Chen",
-      "account_name": "Changan Chen",
-      "timestamp": "2026-12-29T08:14:30Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Changan Chen"
-    },
     {
       "logid": 17315264,
       "title": "User:Simon917813",
@@ -126,19 +108,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "XXParzival0316"
+    },
+    {
+      "logid": 17315415,
+      "title": "User:WikauthorTW",
+      "account_name": "WikauthorTW",
+      "timestamp": "2026-12-29T09:31:20Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "WikauthorTW"
+    },
+    {
+      "logid": 17315420,
+      "title": "User:CeappleC",
+      "account_name": "CeappleC",
+      "timestamp": "2026-12-29T09:33:12Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "CeappleC"
+    },
+    {
+      "logid": 17315425,
+      "title": "User:Bookiano",
+      "account_name": "Bookiano",
+      "timestamp": "2026-12-29T09:34:58Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Bookiano"
+    },
+    {
+      "logid": 17315450,
+      "title": "User:退回高手",
+      "account_name": "退回高手",
+      "timestamp": "2026-12-29T09:39:19Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "退回高手"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T04:24:44.049960+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 17
-    },
     {
       "at": "2026-12-29T04:39:50.193906+00:00",
       "result": "normal",
@@ -309,6 +318,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 14
+    },
+    {
+      "at": "2026-12-29T09:40:00.767094+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 16
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4102,6 +4120,22 @@
     "17315390": {
       "title": "User:XXParzival0316",
       "timestamp": "2026-12-29T09:21:29Z"
+    },
+    "17315415": {
+      "title": "User:WikauthorTW",
+      "timestamp": "2026-12-29T09:31:20Z"
+    },
+    "17315420": {
+      "title": "User:CeappleC",
+      "timestamp": "2026-12-29T09:33:12Z"
+    },
+    "17315425": {
+      "title": "User:Bookiano",
+      "timestamp": "2026-12-29T09:34:58Z"
+    },
+    "17315450": {
+      "title": "User:退回高手",
+      "timestamp": "2026-12-29T09:39:19Z"
     }
   }
 }
