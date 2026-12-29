@@ -1,15 +1,6 @@
 {
-  "last_logid": 17314541,
+  "last_logid": 17314580,
   "recent_events": [
-    {
-      "logid": 17314320,
-      "title": "User:Ssiluk",
-      "account_name": "Ssiluk",
-      "timestamp": "2026-12-29T00:43:16Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ssiluk"
-    },
     {
       "logid": 17314334,
       "title": "User:Pavarozhen",
@@ -99,19 +90,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Guangning Ju"
+    },
+    {
+      "logid": 17314580,
+      "title": "User:Hshhhhhh",
+      "account_name": "Hshhhhhh",
+      "timestamp": "2026-12-29T02:07:44Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Hshhhhhh"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T21:09:44.497620+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-28T21:24:48.101439+00:00",
       "result": "normal",
@@ -279,6 +270,15 @@
       "result": "normal",
       "new_events": 2,
       "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
+    },
+    {
+      "at": "2026-12-29T02:09:43.141851+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
@@ -3767,6 +3767,10 @@
     "17314541": {
       "title": "User:Guangning Ju",
       "timestamp": "2026-12-29T01:48:08Z"
+    },
+    "17314580": {
+      "title": "User:Hshhhhhh",
+      "timestamp": "2026-12-29T02:07:44Z"
     }
   }
 }
