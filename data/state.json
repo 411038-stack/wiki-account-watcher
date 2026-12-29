@@ -1,51 +1,6 @@
 {
-  "last_logid": 17315191,
+  "last_logid": 17315250,
   "recent_events": [
-    {
-      "logid": 17315050,
-      "title": "User:Postman Jack",
-      "account_name": "Postman Jack",
-      "timestamp": "2026-12-29T06:41:23Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Postman Jack"
-    },
-    {
-      "logid": 17315060,
-      "title": "User:GuidoCyo",
-      "account_name": "GuidoCyo",
-      "timestamp": "2026-12-29T06:52:42Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "GuidoCyo"
-    },
-    {
-      "logid": 17315074,
-      "title": "User:OuJY",
-      "account_name": "OuJY",
-      "timestamp": "2026-12-29T07:03:12Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "OuJY"
-    },
-    {
-      "logid": 17315076,
-      "title": "User:五月的晴天",
-      "account_name": "五月的晴天",
-      "timestamp": "2026-12-29T07:03:36Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "五月的晴天"
-    },
-    {
-      "logid": 17315080,
-      "title": "User:Songmengya",
-      "account_name": "Songmengya",
-      "timestamp": "2026-12-29T07:04:34Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Songmengya"
-    },
     {
       "logid": 17315085,
       "title": "User:3265325692l",
@@ -153,19 +108,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Winson Zeng"
+    },
+    {
+      "logid": 17315221,
+      "title": "User:老鼠爱吃知识起司",
+      "account_name": "老鼠爱吃知识起司",
+      "timestamp": "2026-12-29T08:00:38Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "老鼠爱吃知识起司"
+    },
+    {
+      "logid": 17315235,
+      "title": "User:丰田车吃的",
+      "account_name": "丰田车吃的",
+      "timestamp": "2026-12-29T08:07:00Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "丰田车吃的"
+    },
+    {
+      "logid": 17315250,
+      "title": "User:Changan Chen",
+      "account_name": "Changan Chen",
+      "timestamp": "2026-12-29T08:14:30Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Changan Chen"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T03:10:04.611120+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-29T03:24:59.324728+00:00",
       "result": "normal",
@@ -336,6 +309,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 17
+    },
+    {
+      "at": "2026-12-29T08:24:45.296933+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 15
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4069,6 +4051,18 @@
     "17315191": {
       "title": "User:Winson Zeng",
       "timestamp": "2026-12-29T07:49:41Z"
+    },
+    "17315221": {
+      "title": "User:老鼠爱吃知识起司",
+      "timestamp": "2026-12-29T08:00:38Z"
+    },
+    "17315235": {
+      "title": "User:丰田车吃的",
+      "timestamp": "2026-12-29T08:07:00Z"
+    },
+    "17315250": {
+      "title": "User:Changan Chen",
+      "timestamp": "2026-12-29T08:14:30Z"
     }
   }
 }
