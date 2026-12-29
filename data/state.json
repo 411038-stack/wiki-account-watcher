@@ -1,42 +1,6 @@
 {
-  "last_logid": 17314989,
+  "last_logid": 17314992,
   "recent_events": [
-    {
-      "logid": 17314861,
-      "title": "User:Jun626821",
-      "account_name": "Jun626821",
-      "timestamp": "2026-12-29T04:38:33Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jun626821"
-    },
-    {
-      "logid": 17314865,
-      "title": "User:天才甜菜",
-      "account_name": "天才甜菜",
-      "timestamp": "2026-12-29T04:40:55Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "天才甜菜"
-    },
-    {
-      "logid": 17314870,
-      "title": "User:Octopus1841",
-      "account_name": "Octopus1841",
-      "timestamp": "2026-12-29T04:42:27Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Octopus1841"
-    },
-    {
-      "logid": 17314875,
-      "title": "User:Robntealnte",
-      "account_name": "Robntealnte",
-      "timestamp": "2026-12-29T04:47:50Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Robntealnte"
-    },
     {
       "logid": 17314906,
       "title": "User:Ferahe",
@@ -144,19 +108,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "MenMenDaXia"
+    },
+    {
+      "logid": 17314992,
+      "title": "User:Liyuxi0",
+      "account_name": "Liyuxi0",
+      "timestamp": "2026-12-29T05:55:46Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Liyuxi0"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T01:09:45.076770+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 10
-    },
     {
       "at": "2026-12-29T01:24:56.268335+00:00",
       "result": "normal",
@@ -327,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 16
+    },
+    {
+      "at": "2026-12-29T06:09:49.580568+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3980,6 +3953,10 @@
     "17314989": {
       "title": "User:MenMenDaXia",
       "timestamp": "2026-12-29T05:54:37Z"
+    },
+    "17314992": {
+      "title": "User:Liyuxi0",
+      "timestamp": "2026-12-29T05:55:46Z"
     }
   }
 }
