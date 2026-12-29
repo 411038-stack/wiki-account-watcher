@@ -1,5 +1,5 @@
 {
-  "last_logid": 17317837,
+  "last_logid": 17317850,
   "recent_events": [
     {
       "logid": 17317820,
@@ -27,19 +27,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Yloggg"
+    },
+    {
+      "logid": 17317850,
+      "title": "User:我愛若潼",
+      "account_name": "我愛若潼",
+      "timestamp": "2026-12-29T20:16:06Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "我愛若潼"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T15:24:46.167336+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-29T15:39:47.067961+00:00",
       "result": "normal",
@@ -210,6 +210,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 3
+    },
+    {
+      "at": "2026-12-29T20:24:43.353946+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 4
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4331,6 +4340,10 @@
     "17317837": {
       "title": "User:Yloggg",
       "timestamp": "2026-12-29T20:08:41Z"
+    },
+    "17317850": {
+      "title": "User:我愛若潼",
+      "timestamp": "2026-12-29T20:16:06Z"
     }
   }
 }
