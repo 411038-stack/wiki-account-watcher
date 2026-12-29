@@ -1,15 +1,6 @@
 {
-  "last_logid": 17314295,
+  "last_logid": 17314320,
   "recent_events": [
-    {
-      "logid": 17314242,
-      "title": "User:Xitler8964",
-      "account_name": "Xitler8964",
-      "timestamp": "2026-12-28T23:34:45Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Xitler8964"
-    },
     {
       "logid": 17314246,
       "title": "User:Kevinyu35",
@@ -72,19 +63,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "國際波蘭球"
+    },
+    {
+      "logid": 17314320,
+      "title": "User:Ssiluk",
+      "account_name": "Ssiluk",
+      "timestamp": "2026-12-29T00:43:16Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ssiluk"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T19:54:44.807815+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 3
-    },
     {
       "at": "2026-12-28T20:09:44.583168+00:00",
       "result": "normal",
@@ -255,6 +246,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 8
+    },
+    {
+      "at": "2026-12-29T00:54:45.917884+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3696,6 +3696,10 @@
     "17314295": {
       "title": "User:國際波蘭球",
       "timestamp": "2026-12-29T00:19:20Z"
+    },
+    "17314320": {
+      "title": "User:Ssiluk",
+      "timestamp": "2026-12-29T00:43:16Z"
     }
   }
 }
