@@ -1,42 +1,6 @@
 {
-  "last_logid": 17314861,
+  "last_logid": 17314875,
   "recent_events": [
-    {
-      "logid": 17314693,
-      "title": "User:Null607",
-      "account_name": "Null607",
-      "timestamp": "2026-12-29T03:23:00Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Null607"
-    },
-    {
-      "logid": 17314705,
-      "title": "User:歐姵君",
-      "account_name": "歐姵君",
-      "timestamp": "2026-12-29T03:27:48Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "歐姵君"
-    },
-    {
-      "logid": 17314711,
-      "title": "User:Dingdom2024",
-      "account_name": "Dingdom2024",
-      "timestamp": "2026-12-29T03:29:30Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Dingdom2024"
-    },
-    {
-      "logid": 17314725,
-      "title": "User:Kira7227",
-      "account_name": "Kira7227",
-      "timestamp": "2026-12-29T03:33:16Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Kira7227"
-    },
     {
       "logid": 17314732,
       "title": "User:Kawahchan",
@@ -135,19 +99,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Jun626821"
+    },
+    {
+      "logid": 17314865,
+      "title": "User:天才甜菜",
+      "account_name": "天才甜菜",
+      "timestamp": "2026-12-29T04:40:55Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "天才甜菜"
+    },
+    {
+      "logid": 17314870,
+      "title": "User:Octopus1841",
+      "account_name": "Octopus1841",
+      "timestamp": "2026-12-29T04:42:27Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Octopus1841"
+    },
+    {
+      "logid": 17314875,
+      "title": "User:Robntealnte",
+      "account_name": "Robntealnte",
+      "timestamp": "2026-12-29T04:47:50Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Robntealnte"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T23:54:46.750311+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 2
-    },
     {
       "at": "2026-12-29T00:09:46.431242+00:00",
       "result": "normal",
@@ -318,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 15
+    },
+    {
+      "at": "2026-12-29T04:54:42.233447+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3911,6 +3902,18 @@
     "17314861": {
       "title": "User:Jun626821",
       "timestamp": "2026-12-29T04:38:33Z"
+    },
+    "17314865": {
+      "title": "User:天才甜菜",
+      "timestamp": "2026-12-29T04:40:55Z"
+    },
+    "17314870": {
+      "title": "User:Octopus1841",
+      "timestamp": "2026-12-29T04:42:27Z"
+    },
+    "17314875": {
+      "title": "User:Robntealnte",
+      "timestamp": "2026-12-29T04:47:50Z"
     }
   }
 }
