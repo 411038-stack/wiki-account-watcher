@@ -1,24 +1,6 @@
 {
-  "last_logid": 17317895,
+  "last_logid": 17317924,
   "recent_events": [
-    {
-      "logid": 17317837,
-      "title": "User:Yloggg",
-      "account_name": "Yloggg",
-      "timestamp": "2026-12-29T20:08:41Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yloggg"
-    },
-    {
-      "logid": 17317850,
-      "title": "User:我愛若潼",
-      "account_name": "我愛若潼",
-      "timestamp": "2026-12-29T20:16:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "我愛若潼"
-    },
     {
       "logid": 17317864,
       "title": "User:黑玫墨斯",
@@ -36,19 +18,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "JieGieGie"
+    },
+    {
+      "logid": 17317919,
+      "title": "User:Eannad",
+      "account_name": "Eannad",
+      "timestamp": "2026-12-29T21:31:16Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Eannad"
+    },
+    {
+      "logid": 17317924,
+      "title": "User:Chuan12345",
+      "account_name": "Chuan12345",
+      "timestamp": "2026-12-29T21:33:58Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Chuan12345"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T16:39:45.147838+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-29T16:54:44.313340+00:00",
       "result": "normal",
@@ -216,6 +207,15 @@
       "result": "normal",
       "new_events": 0,
       "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 4
+    },
+    {
+      "at": "2026-12-29T21:39:46.782932+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 4
@@ -4352,6 +4352,14 @@
     "17317895": {
       "title": "User:JieGieGie",
       "timestamp": "2026-12-29T21:04:02Z"
+    },
+    "17317919": {
+      "title": "User:Eannad",
+      "timestamp": "2026-12-29T21:31:16Z"
+    },
+    "17317924": {
+      "title": "User:Chuan12345",
+      "timestamp": "2026-12-29T21:33:58Z"
     }
   }
 }
