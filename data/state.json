@@ -1,42 +1,6 @@
 {
-  "last_logid": 17315685,
+  "last_logid": 17316184,
   "recent_events": [
-    {
-      "logid": 17315425,
-      "title": "User:Bookiano",
-      "account_name": "Bookiano",
-      "timestamp": "2026-12-29T09:34:58Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Bookiano"
-    },
-    {
-      "logid": 17315450,
-      "title": "User:退回高手",
-      "account_name": "退回高手",
-      "timestamp": "2026-12-29T09:39:19Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "退回高手"
-    },
-    {
-      "logid": 17315458,
-      "title": "User:无须臾居",
-      "account_name": "无须臾居",
-      "timestamp": "2026-12-29T09:44:21Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "无须臾居"
-    },
-    {
-      "logid": 17315464,
-      "title": "User:Theone56854",
-      "account_name": "Theone56854",
-      "timestamp": "2026-12-29T09:48:12Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Theone56854"
-    },
     {
       "logid": 17315468,
       "title": "User:LAWRENCE424",
@@ -90,19 +54,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Redmoon00009"
+    },
+    {
+      "logid": 17316184,
+      "title": "User:LIMSCHYUAN",
+      "account_name": "LIMSCHYUAN",
+      "timestamp": "2026-12-29T10:54:59Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "LIMSCHYUAN"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T05:54:44.959039+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 16
-    },
     {
       "at": "2026-12-29T06:09:49.580568+00:00",
       "result": "normal",
@@ -273,6 +237,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2026-12-29T11:09:44.829349+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 7
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4114,6 +4087,10 @@
     "17315685": {
       "title": "User:Redmoon00009",
       "timestamp": "2026-12-29T10:50:48Z"
+    },
+    "17316184": {
+      "title": "User:LIMSCHYUAN",
+      "timestamp": "2026-12-29T10:54:59Z"
     }
   }
 }
