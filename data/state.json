@@ -1,15 +1,6 @@
 {
-  "last_logid": 17314693,
+  "last_logid": 17314732,
   "recent_events": [
-    {
-      "logid": 17314580,
-      "title": "User:Hshhhhhh",
-      "account_name": "Hshhhhhh",
-      "timestamp": "2026-12-29T02:07:44Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Hshhhhhh"
-    },
     {
       "logid": 17314612,
       "title": "User:Kurthurgo",
@@ -117,19 +108,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Null607"
+    },
+    {
+      "logid": 17314705,
+      "title": "User:歐姵君",
+      "account_name": "歐姵君",
+      "timestamp": "2026-12-29T03:27:48Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "歐姵君"
+    },
+    {
+      "logid": 17314711,
+      "title": "User:Dingdom2024",
+      "account_name": "Dingdom2024",
+      "timestamp": "2026-12-29T03:29:30Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Dingdom2024"
+    },
+    {
+      "logid": 17314725,
+      "title": "User:Kira7227",
+      "account_name": "Kira7227",
+      "timestamp": "2026-12-29T03:33:16Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Kira7227"
+    },
+    {
+      "logid": 17314732,
+      "title": "User:Kawahchan",
+      "account_name": "Kawahchan",
+      "timestamp": "2026-12-29T03:35:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Kawahchan"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T22:40:06.033176+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-28T22:54:46.959085+00:00",
       "result": "normal",
@@ -300,6 +318,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-29T03:39:46.745170+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 16
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3837,6 +3864,22 @@
     "17314693": {
       "title": "User:Null607",
       "timestamp": "2026-12-29T03:23:00Z"
+    },
+    "17314705": {
+      "title": "User:歐姵君",
+      "timestamp": "2026-12-29T03:27:48Z"
+    },
+    "17314711": {
+      "title": "User:Dingdom2024",
+      "timestamp": "2026-12-29T03:29:30Z"
+    },
+    "17314725": {
+      "title": "User:Kira7227",
+      "timestamp": "2026-12-29T03:33:16Z"
+    },
+    "17314732": {
+      "title": "User:Kawahchan",
+      "timestamp": "2026-12-29T03:35:53Z"
     }
   }
 }
