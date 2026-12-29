@@ -1,33 +1,6 @@
 {
-  "last_logid": 17317362,
+  "last_logid": 17317376,
   "recent_events": [
-    {
-      "logid": 17316991,
-      "title": "User:Ybczuishuai",
-      "account_name": "Ybczuishuai",
-      "timestamp": "2026-12-29T13:52:55Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ybczuishuai"
-    },
-    {
-      "logid": 17317012,
-      "title": "User:鄭侑陞",
-      "account_name": "鄭侑陞",
-      "timestamp": "2026-12-29T13:58:29Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "鄭侑陞"
-    },
-    {
-      "logid": 17317016,
-      "title": "User:Gaij135",
-      "account_name": "Gaij135",
-      "timestamp": "2026-12-29T14:00:52Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Gaij135"
-    },
     {
       "logid": 17317089,
       "title": "User:Judyanchors",
@@ -99,19 +72,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Tym3875423021"
+    },
+    {
+      "logid": 17317365,
+      "title": "User:YukiMarginalia",
+      "account_name": "YukiMarginalia",
+      "timestamp": "2026-12-29T15:10:04Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "YukiMarginalia"
+    },
+    {
+      "logid": 17317369,
+      "title": "User:TITANARMY",
+      "account_name": "TITANARMY",
+      "timestamp": "2026-12-29T15:11:35Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "TITANARMY"
+    },
+    {
+      "logid": 17317376,
+      "title": "User:NorthStarXyz",
+      "account_name": "NorthStarXyz",
+      "timestamp": "2026-12-29T15:15:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "NorthStarXyz"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T10:24:47.503796+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-29T10:39:56.630392+00:00",
       "result": "normal",
@@ -276,6 +267,15 @@
     },
     {
       "at": "2026-12-29T15:09:47.676025+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
+    },
+    {
+      "at": "2026-12-29T15:24:46.167336+00:00",
       "result": "normal",
       "new_events": 3,
       "eligible_events": 3,
@@ -4295,6 +4295,18 @@
     "17317362": {
       "title": "User:Tym3875423021",
       "timestamp": "2026-12-29T15:09:20Z"
+    },
+    "17317365": {
+      "title": "User:YukiMarginalia",
+      "timestamp": "2026-12-29T15:10:04Z"
+    },
+    "17317369": {
+      "title": "User:TITANARMY",
+      "timestamp": "2026-12-29T15:11:35Z"
+    },
+    "17317376": {
+      "title": "User:NorthStarXyz",
+      "timestamp": "2026-12-29T15:15:22Z"
     }
   }
 }
