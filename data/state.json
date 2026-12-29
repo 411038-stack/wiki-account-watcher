@@ -1,69 +1,6 @@
 {
-  "last_logid": 17315320,
+  "last_logid": 17315357,
   "recent_events": [
-    {
-      "logid": 17315148,
-      "title": "User:飞行员塔塔",
-      "account_name": "飞行员塔塔",
-      "timestamp": "2026-12-29T07:37:56Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "飞行员塔塔"
-    },
-    {
-      "logid": 17315151,
-      "title": "User:TANG YUNXIANG",
-      "account_name": "TANG YUNXIANG",
-      "timestamp": "2026-12-29T07:38:53Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "TANG YUNXIANG"
-    },
-    {
-      "logid": 17315155,
-      "title": "User:News Gone",
-      "account_name": "News Gone",
-      "timestamp": "2026-12-29T07:40:17Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "News Gone"
-    },
-    {
-      "logid": 17315165,
-      "title": "User:Seven7cx",
-      "account_name": "Seven7cx",
-      "timestamp": "2026-12-29T07:45:01Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Seven7cx"
-    },
-    {
-      "logid": 17315175,
-      "title": "User:Asterous666",
-      "account_name": "Asterous666",
-      "timestamp": "2026-12-29T07:48:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Asterous666"
-    },
-    {
-      "logid": 17315183,
-      "title": "User:USAMRDCMr.G",
-      "account_name": "USAMRDCMr.G",
-      "timestamp": "2026-12-29T07:49:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "USAMRDCMr.G"
-    },
-    {
-      "logid": 17315191,
-      "title": "User:Winson Zeng",
-      "account_name": "Winson Zeng",
-      "timestamp": "2026-12-29T07:49:41Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Winson Zeng"
-    },
     {
       "logid": 17315221,
       "title": "User:老鼠爱吃知识起司",
@@ -153,19 +90,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "NOOBC12307"
+    },
+    {
+      "logid": 17315342,
+      "title": "User:XinYu98",
+      "account_name": "XinYu98",
+      "timestamp": "2026-12-29T08:58:16Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "XinYu98"
+    },
+    {
+      "logid": 17315348,
+      "title": "User:Bvwd",
+      "account_name": "Bvwd",
+      "timestamp": "2026-12-29T09:02:32Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Bvwd"
+    },
+    {
+      "logid": 17315357,
+      "title": "User:Luojia217",
+      "account_name": "Luojia217",
+      "timestamp": "2026-12-29T09:08:16Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Luojia217"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T03:54:49.440563+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 17
-    },
     {
       "at": "2026-12-29T04:09:47.137669+00:00",
       "result": "normal",
@@ -336,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 17
+    },
+    {
+      "at": "2026-12-29T09:09:55.640651+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4109,6 +4073,18 @@
     "17315320": {
       "title": "User:NOOBC12307",
       "timestamp": "2026-12-29T08:51:29Z"
+    },
+    "17315342": {
+      "title": "User:XinYu98",
+      "timestamp": "2026-12-29T08:58:16Z"
+    },
+    "17315348": {
+      "title": "User:Bvwd",
+      "timestamp": "2026-12-29T09:02:32Z"
+    },
+    "17315357": {
+      "title": "User:Luojia217",
+      "timestamp": "2026-12-29T09:08:16Z"
     }
   }
 }
