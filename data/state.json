@@ -1,15 +1,6 @@
 {
-  "last_logid": 17315357,
+  "last_logid": 17315390,
   "recent_events": [
-    {
-      "logid": 17315221,
-      "title": "User:老鼠爱吃知识起司",
-      "account_name": "老鼠爱吃知识起司",
-      "timestamp": "2026-12-29T08:00:38Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "老鼠爱吃知识起司"
-    },
     {
       "logid": 17315235,
       "title": "User:丰田车吃的",
@@ -117,19 +108,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Luojia217"
+    },
+    {
+      "logid": 17315371,
+      "title": "User:Llzx.liulian",
+      "account_name": "Llzx.liulian",
+      "timestamp": "2026-12-29T09:14:03Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Llzx.liulian"
+    },
+    {
+      "logid": 17315390,
+      "title": "User:XXParzival0316",
+      "account_name": "XXParzival0316",
+      "timestamp": "2026-12-29T09:21:29Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "XXParzival0316"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T04:09:47.137669+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 16
-    },
     {
       "at": "2026-12-29T04:24:44.049960+00:00",
       "result": "normal",
@@ -300,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-29T09:24:48.118186+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4085,6 +4094,14 @@
     "17315357": {
       "title": "User:Luojia217",
       "timestamp": "2026-12-29T09:08:16Z"
+    },
+    "17315371": {
+      "title": "User:Llzx.liulian",
+      "timestamp": "2026-12-29T09:14:03Z"
+    },
+    "17315390": {
+      "title": "User:XXParzival0316",
+      "timestamp": "2026-12-29T09:21:29Z"
     }
   }
 }
