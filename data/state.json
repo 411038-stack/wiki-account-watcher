@@ -1,15 +1,6 @@
 {
-  "last_logid": 17317602,
+  "last_logid": 17317621,
   "recent_events": [
-    {
-      "logid": 17317482,
-      "title": "User:Xiaoc3905",
-      "account_name": "Xiaoc3905",
-      "timestamp": "2026-12-29T16:04:19Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Xiaoc3905"
-    },
     {
       "logid": 17317507,
       "title": "User:XINLI1205",
@@ -81,19 +72,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Dragonking3951"
+    },
+    {
+      "logid": 17317621,
+      "title": "User:Jcheng1017",
+      "account_name": "Jcheng1017",
+      "timestamp": "2026-12-29T17:24:23Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jcheng1017"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T12:24:46.909285+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-29T12:39:49.175032+00:00",
       "result": "normal",
@@ -258,6 +249,15 @@
     },
     {
       "at": "2026-12-29T17:09:44.078662+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
+    },
+    {
+      "at": "2026-12-29T17:24:46.032101+00:00",
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
@@ -4345,6 +4345,10 @@
     "17317602": {
       "title": "User:Dragonking3951",
       "timestamp": "2026-12-29T17:09:37Z"
+    },
+    "17317621": {
+      "title": "User:Jcheng1017",
+      "timestamp": "2026-12-29T17:24:23Z"
     }
   }
 }
