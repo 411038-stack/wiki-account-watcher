@@ -1,36 +1,18 @@
 {
-  "last_logid": 17317680,
+  "last_logid": 17317820,
   "recent_events": [
     {
-      "logid": 17317675,
-      "title": "User:Jess G1985",
-      "account_name": "Jess G1985",
-      "timestamp": "2026-12-29T18:20:55Z",
+      "logid": 17317820,
+      "title": "User:陈默123",
+      "account_name": "陈默123",
+      "timestamp": "2026-12-29T19:52:35Z",
       "event_type": "newusers",
       "event_action": "create",
-      "log_user": "Jess G1985"
-    },
-    {
-      "logid": 17317680,
-      "title": "User:Acetochlor",
-      "account_name": "Acetochlor",
-      "timestamp": "2026-12-29T18:24:04Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Acetochlor"
+      "log_user": "陈默123"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T14:54:47.410767+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-29T15:09:47.676025+00:00",
       "result": "normal",
@@ -201,6 +183,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 2
+    },
+    {
+      "at": "2026-12-29T19:55:07.068339+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 1
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4310,6 +4301,10 @@
     "17317680": {
       "title": "User:Acetochlor",
       "timestamp": "2026-12-29T18:24:04Z"
+    },
+    "17317820": {
+      "title": "User:陈默123",
+      "timestamp": "2026-12-29T19:52:35Z"
     }
   }
 }
