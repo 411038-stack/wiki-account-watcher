@@ -1,24 +1,6 @@
 {
-  "last_logid": 17317542,
+  "last_logid": 17317569,
   "recent_events": [
-    {
-      "logid": 17317407,
-      "title": "User:Qingyouss",
-      "account_name": "Qingyouss",
-      "timestamp": "2026-12-29T15:27:56Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Qingyouss"
-    },
-    {
-      "logid": 17317416,
-      "title": "User:Finn530369",
-      "account_name": "Finn530369",
-      "timestamp": "2026-12-29T15:32:56Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Finn530369"
-    },
     {
       "logid": 17317428,
       "title": "User:Duan010827",
@@ -99,19 +81,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Knight9288"
+    },
+    {
+      "logid": 17317549,
+      "title": "User:Astakun1",
+      "account_name": "Astakun1",
+      "timestamp": "2026-12-29T16:45:06Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Astakun1"
+    },
+    {
+      "logid": 17317569,
+      "title": "User:Moyu066",
+      "account_name": "Moyu066",
+      "timestamp": "2026-12-29T16:52:44Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Moyu066"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T11:54:45.331630+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 10
-    },
     {
       "at": "2026-12-29T12:09:44.606554+00:00",
       "result": "normal",
@@ -279,6 +270,15 @@
       "result": "normal",
       "new_events": 3,
       "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
+    },
+    {
+      "at": "2026-12-29T16:54:44.313340+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
@@ -4351,6 +4351,14 @@
     "17317542": {
       "title": "User:Knight9288",
       "timestamp": "2026-12-29T16:38:24Z"
+    },
+    "17317549": {
+      "title": "User:Astakun1",
+      "timestamp": "2026-12-29T16:45:06Z"
+    },
+    "17317569": {
+      "title": "User:Moyu066",
+      "timestamp": "2026-12-29T16:52:44Z"
     }
   }
 }
