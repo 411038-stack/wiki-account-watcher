@@ -1,15 +1,6 @@
 {
-  "last_logid": 17316721,
+  "last_logid": 17316779,
   "recent_events": [
-    {
-      "logid": 17316598,
-      "title": "User:ChenJustin",
-      "account_name": "ChenJustin",
-      "timestamp": "2026-12-29T11:14:26Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "ChenJustin"
-    },
     {
       "logid": 17316628,
       "title": "User:龚天",
@@ -117,19 +108,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Daniello12345"
+    },
+    {
+      "logid": 17316743,
+      "title": "User:Luochengqing",
+      "account_name": "Luochengqing",
+      "timestamp": "2026-12-29T12:28:45Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Luochengqing"
+    },
+    {
+      "logid": 17316768,
+      "title": "User:Chengaeng",
+      "account_name": "Chengaeng",
+      "timestamp": "2026-12-29T12:36:06Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Chengaeng"
+    },
+    {
+      "logid": 17316779,
+      "title": "User:Goexz",
+      "account_name": "Goexz",
+      "timestamp": "2026-12-29T12:38:45Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Goexz"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T07:24:47.214829+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 10
-    },
     {
       "at": "2026-12-29T07:39:46.943175+00:00",
       "result": "normal",
@@ -300,6 +309,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-29T12:39:49.175032+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 15
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4197,6 +4215,18 @@
     "17316721": {
       "title": "User:Daniello12345",
       "timestamp": "2026-12-29T12:17:25Z"
+    },
+    "17316743": {
+      "title": "User:Luochengqing",
+      "timestamp": "2026-12-29T12:28:45Z"
+    },
+    "17316768": {
+      "title": "User:Chengaeng",
+      "timestamp": "2026-12-29T12:36:06Z"
+    },
+    "17316779": {
+      "title": "User:Goexz",
+      "timestamp": "2026-12-29T12:38:45Z"
     }
   }
 }
