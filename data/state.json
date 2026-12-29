@@ -1,15 +1,6 @@
 {
-  "last_logid": 17318071,
+  "last_logid": 17318079,
   "recent_events": [
-    {
-      "logid": 17317997,
-      "title": "User:Ppppbird",
-      "account_name": "Ppppbird",
-      "timestamp": "2026-12-29T22:34:01Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ppppbird"
-    },
     {
       "logid": 17318052,
       "title": "User:A782944078",
@@ -36,19 +27,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Redray1112"
+    },
+    {
+      "logid": 17318079,
+      "title": "User:傅雲堂",
+      "account_name": "傅雲堂",
+      "timestamp": "2026-12-29T23:52:01Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "傅雲堂"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T18:55:05.210901+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 5
-    },
     {
       "at": "2026-12-29T19:09:49.168796+00:00",
       "result": "normal",
@@ -213,6 +204,15 @@
     },
     {
       "at": "2026-12-29T23:39:44.811918+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 4
+    },
+    {
+      "at": "2026-12-29T23:54:50.271212+00:00",
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
@@ -4380,6 +4380,10 @@
     "17318071": {
       "title": "User:Redray1112",
       "timestamp": "2026-12-29T23:37:50Z"
+    },
+    "17318079": {
+      "title": "User:傅雲堂",
+      "timestamp": "2026-12-29T23:52:01Z"
     }
   }
 }
