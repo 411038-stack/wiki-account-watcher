@@ -1,15 +1,6 @@
 {
-  "last_logid": 17314580,
+  "last_logid": 17314616,
   "recent_events": [
-    {
-      "logid": 17314365,
-      "title": "User:王佳昌",
-      "account_name": "王佳昌",
-      "timestamp": "2026-12-29T01:15:55Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "王佳昌"
-    },
     {
       "logid": 17314395,
       "title": "User:ShuyShu yShuShSS",
@@ -72,19 +63,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Hshhhhhh"
+    },
+    {
+      "logid": 17314612,
+      "title": "User:Kurthurgo",
+      "account_name": "Kurthurgo",
+      "timestamp": "2026-12-29T02:28:19Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Kurthurgo"
+    },
+    {
+      "logid": 17314616,
+      "title": "User:Stellzlulu",
+      "account_name": "Stellzlulu",
+      "timestamp": "2026-12-29T02:35:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Stellzlulu"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T21:39:43.065225+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 6
-    },
     {
       "at": "2026-12-28T21:54:46.609955+00:00",
       "result": "normal",
@@ -255,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 8
+    },
+    {
+      "at": "2026-12-29T02:39:45.691985+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3744,6 +3753,14 @@
     "17314580": {
       "title": "User:Hshhhhhh",
       "timestamp": "2026-12-29T02:07:44Z"
+    },
+    "17314612": {
+      "title": "User:Kurthurgo",
+      "timestamp": "2026-12-29T02:28:19Z"
+    },
+    "17314616": {
+      "title": "User:Stellzlulu",
+      "timestamp": "2026-12-29T02:35:22Z"
     }
   }
 }
