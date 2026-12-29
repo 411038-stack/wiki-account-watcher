@@ -1,15 +1,6 @@
 {
-  "last_logid": 17316598,
+  "last_logid": 17316645,
   "recent_events": [
-    {
-      "logid": 17315518,
-      "title": "User:BlueWhale1216",
-      "account_name": "BlueWhale1216",
-      "timestamp": "2026-12-29T10:18:35Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "BlueWhale1216"
-    },
     {
       "logid": 17315571,
       "title": "User:FergusPuppy",
@@ -45,19 +36,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "ChenJustin"
+    },
+    {
+      "logid": 17316628,
+      "title": "User:龚天",
+      "account_name": "龚天",
+      "timestamp": "2026-12-29T11:33:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "龚天"
+    },
+    {
+      "logid": 17316632,
+      "title": "User:Renamed user 3512ecbcd66d048bc936b48f40b27364",
+      "account_name": "Renamed user 3512ecbcd66d048bc936b48f40b27364",
+      "timestamp": "2026-12-29T11:34:16Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Renamed user 3512ecbcd66d048bc936b48f40b27364"
+    },
+    {
+      "logid": 17316633,
+      "title": "User:Ymzhaopsy",
+      "account_name": "Ymzhaopsy",
+      "timestamp": "2026-12-29T11:34:16Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ymzhaopsy"
+    },
+    {
+      "logid": 17316643,
+      "title": "User:文启星",
+      "account_name": "文启星",
+      "timestamp": "2026-12-29T11:38:18Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "文启星"
+    },
+    {
+      "logid": 17316645,
+      "title": "User:523348704lh",
+      "account_name": "523348704lh",
+      "timestamp": "2026-12-29T11:38:41Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "523348704lh"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T06:24:44.976367+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-29T06:40:01.068142+00:00",
       "result": "normal",
@@ -228,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 5
+    },
+    {
+      "at": "2026-12-29T11:39:44.505259+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4077,6 +4113,26 @@
     "17316598": {
       "title": "User:ChenJustin",
       "timestamp": "2026-12-29T11:14:26Z"
+    },
+    "17316628": {
+      "title": "User:龚天",
+      "timestamp": "2026-12-29T11:33:22Z"
+    },
+    "17316632": {
+      "title": "User:Renamed user 3512ecbcd66d048bc936b48f40b27364",
+      "timestamp": "2026-12-29T11:34:16Z"
+    },
+    "17316633": {
+      "title": "User:Ymzhaopsy",
+      "timestamp": "2026-12-29T11:34:16Z"
+    },
+    "17316643": {
+      "title": "User:文启星",
+      "timestamp": "2026-12-29T11:38:18Z"
+    },
+    "17316645": {
+      "title": "User:523348704lh",
+      "timestamp": "2026-12-29T11:38:41Z"
     }
   }
 }
