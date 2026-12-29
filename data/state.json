@@ -1,24 +1,6 @@
 {
-  "last_logid": 17314968,
+  "last_logid": 17314989,
   "recent_events": [
-    {
-      "logid": 17314815,
-      "title": "User:Hongru Zhao",
-      "account_name": "Hongru Zhao",
-      "timestamp": "2026-12-29T04:23:25Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Hongru Zhao"
-    },
-    {
-      "logid": 17314819,
-      "title": "User:Wenchiuhsieh",
-      "account_name": "Wenchiuhsieh",
-      "timestamp": "2026-12-29T04:24:35Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wenchiuhsieh"
-    },
     {
       "logid": 17314861,
       "title": "User:Jun626821",
@@ -153,19 +135,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Cdb58"
+    },
+    {
+      "logid": 17314989,
+      "title": "User:MenMenDaXia",
+      "account_name": "MenMenDaXia",
+      "timestamp": "2026-12-29T05:54:37Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "MenMenDaXia"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T00:54:45.917884+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-29T01:09:45.076770+00:00",
       "result": "normal",
@@ -336,6 +318,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 17
+    },
+    {
+      "at": "2026-12-29T05:54:44.959039+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 16
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3985,6 +3976,10 @@
     "17314968": {
       "title": "User:Cdb58",
       "timestamp": "2026-12-29T05:37:09Z"
+    },
+    "17314989": {
+      "title": "User:MenMenDaXia",
+      "timestamp": "2026-12-29T05:54:37Z"
     }
   }
 }
