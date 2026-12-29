@@ -1,5 +1,5 @@
 {
-  "last_logid": 17314246,
+  "last_logid": 17314277,
   "recent_events": [
     {
       "logid": 17314242,
@@ -18,19 +18,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Kevinyu35"
+    },
+    {
+      "logid": 17314264,
+      "title": "User:S56894210",
+      "account_name": "S56894210",
+      "timestamp": "2026-12-28T23:56:55Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "S56894210"
+    },
+    {
+      "logid": 17314266,
+      "title": "User:Muyang317",
+      "account_name": "Muyang317",
+      "timestamp": "2026-12-28T23:58:31Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Muyang317"
+    },
+    {
+      "logid": 17314277,
+      "title": "User:Waxtea",
+      "account_name": "Waxtea",
+      "timestamp": "2026-12-29T00:08:59Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Waxtea"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T19:09:45.072591+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 5
-    },
     {
       "at": "2026-12-28T19:24:46.940895+00:00",
       "result": "normal",
@@ -201,6 +219,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 2
+    },
+    {
+      "at": "2026-12-29T00:09:46.431242+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 5
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3618,6 +3645,18 @@
     "17314246": {
       "title": "User:Kevinyu35",
       "timestamp": "2026-12-28T23:36:51Z"
+    },
+    "17314264": {
+      "title": "User:S56894210",
+      "timestamp": "2026-12-28T23:56:55Z"
+    },
+    "17314266": {
+      "title": "User:Muyang317",
+      "timestamp": "2026-12-28T23:58:31Z"
+    },
+    "17314277": {
+      "title": "User:Waxtea",
+      "timestamp": "2026-12-29T00:08:59Z"
     }
   }
 }
