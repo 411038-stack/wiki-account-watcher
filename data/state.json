@@ -1,42 +1,6 @@
 {
-  "last_logid": 17314365,
+  "last_logid": 17314410,
   "recent_events": [
-    {
-      "logid": 17314277,
-      "title": "User:Waxtea",
-      "account_name": "Waxtea",
-      "timestamp": "2026-12-29T00:08:59Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Waxtea"
-    },
-    {
-      "logid": 17314284,
-      "title": "User:⑥正汐",
-      "account_name": "⑥正汐",
-      "timestamp": "2026-12-29T00:14:28Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "⑥正汐"
-    },
-    {
-      "logid": 17314286,
-      "title": "User:Dylan cove",
-      "account_name": "Dylan cove",
-      "timestamp": "2026-12-29T00:15:03Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Dylan cove"
-    },
-    {
-      "logid": 17314295,
-      "title": "User:國際波蘭球",
-      "account_name": "國際波蘭球",
-      "timestamp": "2026-12-29T00:19:20Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "國際波蘭球"
-    },
     {
       "logid": 17314320,
       "title": "User:Ssiluk",
@@ -81,19 +45,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "王佳昌"
+    },
+    {
+      "logid": 17314395,
+      "title": "User:ShuyShu yShuShSS",
+      "account_name": "ShuyShu yShuShSS",
+      "timestamp": "2026-12-29T01:29:19Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "ShuyShu yShuShSS"
+    },
+    {
+      "logid": 17314399,
+      "title": "User:Nick 0514",
+      "account_name": "Nick 0514",
+      "timestamp": "2026-12-29T01:30:21Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Nick 0514"
+    },
+    {
+      "logid": 17314407,
+      "title": "User:E78-en",
+      "account_name": "E78-en",
+      "timestamp": "2026-12-29T01:31:10Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "E78-en"
+    },
+    {
+      "logid": 17314410,
+      "title": "User:Jamesjiang0627",
+      "account_name": "Jamesjiang0627",
+      "timestamp": "2026-12-29T01:31:15Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jamesjiang0627"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T20:39:46.573962+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-28T20:54:46.830047+00:00",
       "result": "normal",
@@ -261,6 +252,15 @@
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
+    },
+    {
+      "at": "2026-12-29T01:39:44.819836+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
@@ -3725,6 +3725,22 @@
     "17314365": {
       "title": "User:王佳昌",
       "timestamp": "2026-12-29T01:15:55Z"
+    },
+    "17314395": {
+      "title": "User:ShuyShu yShuShSS",
+      "timestamp": "2026-12-29T01:29:19Z"
+    },
+    "17314399": {
+      "title": "User:Nick 0514",
+      "timestamp": "2026-12-29T01:30:21Z"
+    },
+    "17314407": {
+      "title": "User:E78-en",
+      "timestamp": "2026-12-29T01:31:10Z"
+    },
+    "17314410": {
+      "title": "User:Jamesjiang0627",
+      "timestamp": "2026-12-29T01:31:15Z"
     }
   }
 }
