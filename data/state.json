@@ -1,24 +1,6 @@
 {
-  "last_logid": 17315060,
+  "last_logid": 17315087,
   "recent_events": [
-    {
-      "logid": 17314966,
-      "title": "User:Vicki Lolo",
-      "account_name": "Vicki Lolo",
-      "timestamp": "2026-12-29T05:36:55Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Vicki Lolo"
-    },
-    {
-      "logid": 17314968,
-      "title": "User:Cdb58",
-      "account_name": "Cdb58",
-      "timestamp": "2026-12-29T05:37:09Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Cdb58"
-    },
     {
       "logid": 17314989,
       "title": "User:MenMenDaXia",
@@ -72,19 +54,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "GuidoCyo"
+    },
+    {
+      "logid": 17315074,
+      "title": "User:OuJY",
+      "account_name": "OuJY",
+      "timestamp": "2026-12-29T07:03:12Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "OuJY"
+    },
+    {
+      "logid": 17315076,
+      "title": "User:五月的晴天",
+      "account_name": "五月的晴天",
+      "timestamp": "2026-12-29T07:03:36Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "五月的晴天"
+    },
+    {
+      "logid": 17315080,
+      "title": "User:Songmengya",
+      "account_name": "Songmengya",
+      "timestamp": "2026-12-29T07:04:34Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Songmengya"
+    },
+    {
+      "logid": 17315085,
+      "title": "User:3265325692l",
+      "account_name": "3265325692l",
+      "timestamp": "2026-12-29T07:06:48Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "3265325692l"
+    },
+    {
+      "logid": 17315087,
+      "title": "User:李洛薇",
+      "account_name": "李洛薇",
+      "timestamp": "2026-12-29T07:07:17Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "李洛薇"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T02:09:43.141851+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-29T02:24:47.489325+00:00",
       "result": "normal",
@@ -255,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 8
+    },
+    {
+      "at": "2026-12-29T07:09:49.240131+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3928,6 +3955,26 @@
     "17315060": {
       "title": "User:GuidoCyo",
       "timestamp": "2026-12-29T06:52:42Z"
+    },
+    "17315074": {
+      "title": "User:OuJY",
+      "timestamp": "2026-12-29T07:03:12Z"
+    },
+    "17315076": {
+      "title": "User:五月的晴天",
+      "timestamp": "2026-12-29T07:03:36Z"
+    },
+    "17315080": {
+      "title": "User:Songmengya",
+      "timestamp": "2026-12-29T07:04:34Z"
+    },
+    "17315085": {
+      "title": "User:3265325692l",
+      "timestamp": "2026-12-29T07:06:48Z"
+    },
+    "17315087": {
+      "title": "User:李洛薇",
+      "timestamp": "2026-12-29T07:07:17Z"
     }
   }
 }
