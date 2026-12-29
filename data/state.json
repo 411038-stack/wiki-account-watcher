@@ -1,24 +1,6 @@
 {
-  "last_logid": 17315250,
+  "last_logid": 17315279,
   "recent_events": [
-    {
-      "logid": 17315085,
-      "title": "User:3265325692l",
-      "account_name": "3265325692l",
-      "timestamp": "2026-12-29T07:06:48Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "3265325692l"
-    },
-    {
-      "logid": 17315087,
-      "title": "User:李洛薇",
-      "account_name": "李洛薇",
-      "timestamp": "2026-12-29T07:07:17Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "李洛薇"
-    },
     {
       "logid": 17315121,
       "title": "User:OooUroborus",
@@ -135,19 +117,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Changan Chen"
+    },
+    {
+      "logid": 17315264,
+      "title": "User:Simon917813",
+      "account_name": "Simon917813",
+      "timestamp": "2026-12-29T08:24:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Simon917813"
+    },
+    {
+      "logid": 17315277,
+      "title": "User:Leichina",
+      "account_name": "Leichina",
+      "timestamp": "2026-12-29T08:32:08Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Leichina"
+    },
+    {
+      "logid": 17315279,
+      "title": "User:Pokicat",
+      "account_name": "Pokicat",
+      "timestamp": "2026-12-29T08:32:56Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Pokicat"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T03:24:59.324728+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-29T03:39:46.745170+00:00",
       "result": "normal",
@@ -318,6 +318,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 15
+    },
+    {
+      "at": "2026-12-29T08:39:45.328192+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 16
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4063,6 +4072,18 @@
     "17315250": {
       "title": "User:Changan Chen",
       "timestamp": "2026-12-29T08:14:30Z"
+    },
+    "17315264": {
+      "title": "User:Simon917813",
+      "timestamp": "2026-12-29T08:24:53Z"
+    },
+    "17315277": {
+      "title": "User:Leichina",
+      "timestamp": "2026-12-29T08:32:08Z"
+    },
+    "17315279": {
+      "title": "User:Pokicat",
+      "timestamp": "2026-12-29T08:32:56Z"
     }
   }
 }
