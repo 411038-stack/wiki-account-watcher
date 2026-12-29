@@ -1,51 +1,6 @@
 {
-  "last_logid": 17317203,
+  "last_logid": 17317362,
   "recent_events": [
-    {
-      "logid": 17316950,
-      "title": "User:Bergi9466",
-      "account_name": "Bergi9466",
-      "timestamp": "2026-12-29T13:43:17Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Bergi9466"
-    },
-    {
-      "logid": 17316955,
-      "title": "User:Hhisbjkxj",
-      "account_name": "Hhisbjkxj",
-      "timestamp": "2026-12-29T13:43:27Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Hhisbjkxj"
-    },
-    {
-      "logid": 17316964,
-      "title": "User:HcHng",
-      "account_name": "HcHng",
-      "timestamp": "2026-12-29T13:45:20Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "HcHng"
-    },
-    {
-      "logid": 17316966,
-      "title": "User:Chenshiqi17",
-      "account_name": "Chenshiqi17",
-      "timestamp": "2026-12-29T13:45:37Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Chenshiqi17"
-    },
-    {
-      "logid": 17316968,
-      "title": "User:SGYMKOYO",
-      "account_name": "SGYMKOYO",
-      "timestamp": "2026-12-29T13:46:17Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "SGYMKOYO"
-    },
     {
       "logid": 17316991,
       "title": "User:Ybczuishuai",
@@ -117,19 +72,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Tacker.Smith"
+    },
+    {
+      "logid": 17317337,
+      "title": "User:777Mohammedbb",
+      "account_name": "777Mohammedbb",
+      "timestamp": "2026-12-29T14:57:47Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "777Mohammedbb"
+    },
+    {
+      "logid": 17317355,
+      "title": "User:蕭啟國",
+      "account_name": "蕭啟國",
+      "timestamp": "2026-12-29T15:06:46Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "蕭啟國"
+    },
+    {
+      "logid": 17317362,
+      "title": "User:Tym3875423021",
+      "account_name": "Tym3875423021",
+      "timestamp": "2026-12-29T15:09:20Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Tym3875423021"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T10:09:48.718979+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2026-12-29T10:24:47.503796+00:00",
       "result": "normal",
@@ -300,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-29T15:09:47.676025+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4301,6 +4283,18 @@
     "17317203": {
       "title": "User:Tacker.Smith",
       "timestamp": "2026-12-29T14:39:09Z"
+    },
+    "17317337": {
+      "title": "User:777Mohammedbb",
+      "timestamp": "2026-12-29T14:57:47Z"
+    },
+    "17317355": {
+      "title": "User:蕭啟國",
+      "timestamp": "2026-12-29T15:06:46Z"
+    },
+    "17317362": {
+      "title": "User:Tym3875423021",
+      "timestamp": "2026-12-29T15:09:20Z"
     }
   }
 }
