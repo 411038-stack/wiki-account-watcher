@@ -1,33 +1,6 @@
 {
-  "last_logid": 17315518,
+  "last_logid": 17315685,
   "recent_events": [
-    {
-      "logid": 17315390,
-      "title": "User:XXParzival0316",
-      "account_name": "XXParzival0316",
-      "timestamp": "2026-12-29T09:21:29Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "XXParzival0316"
-    },
-    {
-      "logid": 17315415,
-      "title": "User:WikauthorTW",
-      "account_name": "WikauthorTW",
-      "timestamp": "2026-12-29T09:31:20Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "WikauthorTW"
-    },
-    {
-      "logid": 17315420,
-      "title": "User:CeappleC",
-      "account_name": "CeappleC",
-      "timestamp": "2026-12-29T09:33:12Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "CeappleC"
-    },
     {
       "logid": 17315425,
       "title": "User:Bookiano",
@@ -99,19 +72,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "BlueWhale1216"
+    },
+    {
+      "logid": 17315571,
+      "title": "User:FergusPuppy",
+      "account_name": "FergusPuppy",
+      "timestamp": "2026-12-29T10:46:37Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "FergusPuppy"
+    },
+    {
+      "logid": 17315685,
+      "title": "User:Redmoon00009",
+      "account_name": "Redmoon00009",
+      "timestamp": "2026-12-29T10:50:48Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Redmoon00009"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T05:39:45.894665+00:00",
-      "result": "normal",
-      "new_events": 5,
-      "eligible_events": 5,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 17
-    },
     {
       "at": "2026-12-29T05:54:44.959039+00:00",
       "result": "normal",
@@ -282,6 +264,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-29T10:54:55.385410+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 10
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4115,6 +4106,14 @@
     "17315518": {
       "title": "User:BlueWhale1216",
       "timestamp": "2026-12-29T10:18:35Z"
+    },
+    "17315571": {
+      "title": "User:FergusPuppy",
+      "timestamp": "2026-12-29T10:46:37Z"
+    },
+    "17315685": {
+      "title": "User:Redmoon00009",
+      "timestamp": "2026-12-29T10:50:48Z"
     }
   }
 }
