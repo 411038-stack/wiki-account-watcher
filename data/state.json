@@ -1,5 +1,5 @@
 {
-  "last_logid": 17317924,
+  "last_logid": 17317933,
   "recent_events": [
     {
       "logid": 17317864,
@@ -36,19 +36,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Chuan12345"
+    },
+    {
+      "logid": 17317933,
+      "title": "User:陈恩邦",
+      "account_name": "陈恩邦",
+      "timestamp": "2026-12-29T21:42:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "陈恩邦"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T16:54:44.313340+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-29T17:09:44.078662+00:00",
       "result": "normal",
@@ -219,6 +219,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 4
+    },
+    {
+      "at": "2026-12-29T21:54:47.333592+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 5
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4360,6 +4369,10 @@
     "17317924": {
       "title": "User:Chuan12345",
       "timestamp": "2026-12-29T21:33:58Z"
+    },
+    "17317933": {
+      "title": "User:陈恩邦",
+      "timestamp": "2026-12-29T21:42:42Z"
     }
   }
 }
