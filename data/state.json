@@ -1,5 +1,5 @@
 {
-  "last_logid": 17317933,
+  "last_logid": 17317997,
   "recent_events": [
     {
       "logid": 17317919,
@@ -27,19 +27,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "陈恩邦"
+    },
+    {
+      "logid": 17317997,
+      "title": "User:Ppppbird",
+      "account_name": "Ppppbird",
+      "timestamp": "2026-12-29T22:34:01Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ppppbird"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T17:40:16.041444+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-29T17:54:44.019484+00:00",
       "result": "normal",
@@ -210,6 +210,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 3
+    },
+    {
+      "at": "2026-12-29T22:39:43.086275+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 4
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4355,6 +4364,10 @@
     "17317933": {
       "title": "User:陈恩邦",
       "timestamp": "2026-12-29T21:42:42Z"
+    },
+    "17317997": {
+      "title": "User:Ppppbird",
+      "timestamp": "2026-12-29T22:34:01Z"
     }
   }
 }
