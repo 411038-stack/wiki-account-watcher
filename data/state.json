@@ -2,51 +2,6 @@
   "last_logid": 17317203,
   "recent_events": [
     {
-      "logid": 17316913,
-      "title": "User:Lins158",
-      "account_name": "Lins158",
-      "timestamp": "2026-12-29T13:22:40Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Lins158"
-    },
-    {
-      "logid": 17316916,
-      "title": "User:Shigechangsheng",
-      "account_name": "Shigechangsheng",
-      "timestamp": "2026-12-29T13:23:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Shigechangsheng"
-    },
-    {
-      "logid": 17316919,
-      "title": "User:欲渡",
-      "account_name": "欲渡",
-      "timestamp": "2026-12-29T13:24:23Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "欲渡"
-    },
-    {
-      "logid": 17316923,
-      "title": "User:Tgen7895",
-      "account_name": "Tgen7895",
-      "timestamp": "2026-12-29T13:27:17Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Tgen7895"
-    },
-    {
-      "logid": 17316926,
-      "title": "User:去叭番茄小薯片",
-      "account_name": "去叭番茄小薯片",
-      "timestamp": "2026-12-29T13:28:15Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "去叭番茄小薯片"
-    },
-    {
       "logid": 17316950,
       "title": "User:Bergi9466",
       "account_name": "Bergi9466",
@@ -166,15 +121,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T09:55:02.083284+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 16
-    },
     {
       "at": "2026-12-29T10:09:48.718979+00:00",
       "result": "normal",
@@ -345,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 18
+    },
+    {
+      "at": "2026-12-29T14:54:47.410767+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
