@@ -1,42 +1,6 @@
 {
-  "last_logid": 17314992,
+  "last_logid": 17315036,
   "recent_events": [
-    {
-      "logid": 17314906,
-      "title": "User:Ferahe",
-      "account_name": "Ferahe",
-      "timestamp": "2026-12-29T05:10:35Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ferahe"
-    },
-    {
-      "logid": 17314908,
-      "title": "User:Zuozongli",
-      "account_name": "Zuozongli",
-      "timestamp": "2026-12-29T05:11:21Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zuozongli"
-    },
-    {
-      "logid": 17314910,
-      "title": "User:HoyBond",
-      "account_name": "HoyBond",
-      "timestamp": "2026-12-29T05:11:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "HoyBond"
-    },
-    {
-      "logid": 17314914,
-      "title": "User:Wxq0305",
-      "account_name": "Wxq0305",
-      "timestamp": "2026-12-29T05:16:15Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wxq0305"
-    },
     {
       "logid": 17314924,
       "title": "User:李义龙",
@@ -117,19 +81,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Liyuxi0"
+    },
+    {
+      "logid": 17315032,
+      "title": "User:2j4286",
+      "account_name": "2j4286",
+      "timestamp": "2026-12-29T06:25:14Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "2j4286"
+    },
+    {
+      "logid": 17315036,
+      "title": "User:残响无应",
+      "account_name": "残响无应",
+      "timestamp": "2026-12-29T06:26:26Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "残响无应"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T01:39:44.819836+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-29T01:54:43.377083+00:00",
       "result": "normal",
@@ -300,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-29T06:40:01.068142+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3957,6 +3939,14 @@
     "17314992": {
       "title": "User:Liyuxi0",
       "timestamp": "2026-12-29T05:55:46Z"
+    },
+    "17315032": {
+      "title": "User:2j4286",
+      "timestamp": "2026-12-29T06:25:14Z"
+    },
+    "17315036": {
+      "title": "User:残响无应",
+      "timestamp": "2026-12-29T06:26:26Z"
     }
   }
 }
