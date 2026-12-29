@@ -1,33 +1,6 @@
 {
-  "last_logid": 17314819,
+  "last_logid": 17314861,
   "recent_events": [
-    {
-      "logid": 17314665,
-      "title": "User:文昭",
-      "account_name": "文昭",
-      "timestamp": "2026-12-29T03:08:45Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "文昭"
-    },
-    {
-      "logid": 17314667,
-      "title": "User:Kyinwong91",
-      "account_name": "Kyinwong91",
-      "timestamp": "2026-12-29T03:08:51Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Kyinwong91"
-    },
-    {
-      "logid": 17314686,
-      "title": "User:就是一隻狸狸",
-      "account_name": "就是一隻狸狸",
-      "timestamp": "2026-12-29T03:19:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "就是一隻狸狸"
-    },
     {
       "logid": 17314693,
       "title": "User:Null607",
@@ -153,19 +126,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Wenchiuhsieh"
+    },
+    {
+      "logid": 17314861,
+      "title": "User:Jun626821",
+      "account_name": "Jun626821",
+      "timestamp": "2026-12-29T04:38:33Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jun626821"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T23:39:44.555261+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 2
-    },
     {
       "at": "2026-12-28T23:54:46.750311+00:00",
       "result": "normal",
@@ -336,6 +309,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 17
+    },
+    {
+      "at": "2026-12-29T04:39:50.193906+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 15
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3925,6 +3907,10 @@
     "17314819": {
       "title": "User:Wenchiuhsieh",
       "timestamp": "2026-12-29T04:24:35Z"
+    },
+    "17314861": {
+      "title": "User:Jun626821",
+      "timestamp": "2026-12-29T04:38:33Z"
     }
   }
 }
