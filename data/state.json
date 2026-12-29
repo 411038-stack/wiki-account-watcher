@@ -1,5 +1,5 @@
 {
-  "last_logid": 17317850,
+  "last_logid": 17317864,
   "recent_events": [
     {
       "logid": 17317820,
@@ -36,19 +36,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "我愛若潼"
+    },
+    {
+      "logid": 17317864,
+      "title": "User:黑玫墨斯",
+      "account_name": "黑玫墨斯",
+      "timestamp": "2026-12-29T20:35:23Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "黑玫墨斯"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T15:39:47.067961+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-29T15:54:45.318008+00:00",
       "result": "normal",
@@ -219,6 +219,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 4
+    },
+    {
+      "at": "2026-12-29T20:39:45.032041+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 5
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4344,6 +4353,10 @@
     "17317850": {
       "title": "User:我愛若潼",
       "timestamp": "2026-12-29T20:16:06Z"
+    },
+    "17317864": {
+      "title": "User:黑玫墨斯",
+      "timestamp": "2026-12-29T20:35:23Z"
     }
   }
 }
