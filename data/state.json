@@ -1,24 +1,6 @@
 {
-  "last_logid": 17314346,
+  "last_logid": 17314365,
   "recent_events": [
-    {
-      "logid": 17314264,
-      "title": "User:S56894210",
-      "account_name": "S56894210",
-      "timestamp": "2026-12-28T23:56:55Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "S56894210"
-    },
-    {
-      "logid": 17314266,
-      "title": "User:Muyang317",
-      "account_name": "Muyang317",
-      "timestamp": "2026-12-28T23:58:31Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Muyang317"
-    },
     {
       "logid": 17314277,
       "title": "User:Waxtea",
@@ -90,19 +72,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "王熠君"
+    },
+    {
+      "logid": 17314365,
+      "title": "User:王佳昌",
+      "account_name": "王佳昌",
+      "timestamp": "2026-12-29T01:15:55Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "王佳昌"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T20:25:02.105327+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-28T20:39:46.573962+00:00",
       "result": "normal",
@@ -273,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2026-12-29T01:24:56.268335+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3730,6 +3721,10 @@
     "17314346": {
       "title": "User:王熠君",
       "timestamp": "2026-12-29T01:01:10Z"
+    },
+    "17314365": {
+      "title": "User:王佳昌",
+      "timestamp": "2026-12-29T01:15:55Z"
     }
   }
 }
