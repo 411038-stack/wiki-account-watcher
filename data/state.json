@@ -1,33 +1,6 @@
 {
-  "last_logid": 17315279,
+  "last_logid": 17315320,
   "recent_events": [
-    {
-      "logid": 17315121,
-      "title": "User:OooUroborus",
-      "account_name": "OooUroborus",
-      "timestamp": "2026-12-29T07:24:21Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "OooUroborus"
-    },
-    {
-      "logid": 17315129,
-      "title": "User:Sizuki-Alice",
-      "account_name": "Sizuki-Alice",
-      "timestamp": "2026-12-29T07:29:42Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Sizuki-Alice"
-    },
-    {
-      "logid": 17315139,
-      "title": "User:PlumWhisper",
-      "account_name": "PlumWhisper",
-      "timestamp": "2026-12-29T07:33:34Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "PlumWhisper"
-    },
     {
       "logid": 17315148,
       "title": "User:飞行员塔塔",
@@ -144,19 +117,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Pokicat"
+    },
+    {
+      "logid": 17315301,
+      "title": "User:Furrettimmy",
+      "account_name": "Furrettimmy",
+      "timestamp": "2026-12-29T08:42:49Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Furrettimmy"
+    },
+    {
+      "logid": 17315305,
+      "title": "User:Amazing3050",
+      "account_name": "Amazing3050",
+      "timestamp": "2026-12-29T08:43:59Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Amazing3050"
+    },
+    {
+      "logid": 17315311,
+      "title": "User:Godbaba",
+      "account_name": "Godbaba",
+      "timestamp": "2026-12-29T08:45:58Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Godbaba"
+    },
+    {
+      "logid": 17315320,
+      "title": "User:NOOBC12307",
+      "account_name": "NOOBC12307",
+      "timestamp": "2026-12-29T08:51:29Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "NOOBC12307"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T03:39:46.745170+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 16
-    },
     {
       "at": "2026-12-29T03:54:49.440563+00:00",
       "result": "normal",
@@ -327,6 +327,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 16
+    },
+    {
+      "at": "2026-12-29T08:54:45.734123+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 17
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4084,6 +4093,22 @@
     "17315279": {
       "title": "User:Pokicat",
       "timestamp": "2026-12-29T08:32:56Z"
+    },
+    "17315301": {
+      "title": "User:Furrettimmy",
+      "timestamp": "2026-12-29T08:42:49Z"
+    },
+    "17315305": {
+      "title": "User:Amazing3050",
+      "timestamp": "2026-12-29T08:43:59Z"
+    },
+    "17315311": {
+      "title": "User:Godbaba",
+      "timestamp": "2026-12-29T08:45:58Z"
+    },
+    "17315320": {
+      "title": "User:NOOBC12307",
+      "timestamp": "2026-12-29T08:51:29Z"
     }
   }
 }
