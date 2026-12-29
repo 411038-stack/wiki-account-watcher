@@ -1,42 +1,6 @@
 {
-  "last_logid": 17314616,
+  "last_logid": 17314643,
   "recent_events": [
-    {
-      "logid": 17314395,
-      "title": "User:ShuyShu yShuShSS",
-      "account_name": "ShuyShu yShuShSS",
-      "timestamp": "2026-12-29T01:29:19Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "ShuyShu yShuShSS"
-    },
-    {
-      "logid": 17314399,
-      "title": "User:Nick 0514",
-      "account_name": "Nick 0514",
-      "timestamp": "2026-12-29T01:30:21Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Nick 0514"
-    },
-    {
-      "logid": 17314407,
-      "title": "User:E78-en",
-      "account_name": "E78-en",
-      "timestamp": "2026-12-29T01:31:10Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "E78-en"
-    },
-    {
-      "logid": 17314410,
-      "title": "User:Jamesjiang0627",
-      "account_name": "Jamesjiang0627",
-      "timestamp": "2026-12-29T01:31:15Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jamesjiang0627"
-    },
     {
       "logid": 17314539,
       "title": "User:122HH",
@@ -81,19 +45,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Stellzlulu"
+    },
+    {
+      "logid": 17314623,
+      "title": "User:BaobaoKuo",
+      "account_name": "BaobaoKuo",
+      "timestamp": "2026-12-29T02:40:09Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "BaobaoKuo"
+    },
+    {
+      "logid": 17314629,
+      "title": "User:Louisymsun",
+      "account_name": "Louisymsun",
+      "timestamp": "2026-12-29T02:44:20Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Louisymsun"
+    },
+    {
+      "logid": 17314636,
+      "title": "User:Alexlhc",
+      "account_name": "Alexlhc",
+      "timestamp": "2026-12-29T02:47:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Alexlhc"
+    },
+    {
+      "logid": 17314639,
+      "title": "User:東和居家",
+      "account_name": "東和居家",
+      "timestamp": "2026-12-29T02:49:09Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "東和居家"
+    },
+    {
+      "logid": 17314643,
+      "title": "User:Q3387772447",
+      "account_name": "Q3387772447",
+      "timestamp": "2026-12-29T02:53:43Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Q3387772447"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T21:54:46.609955+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 5
-    },
     {
       "at": "2026-12-28T22:09:48.279425+00:00",
       "result": "normal",
@@ -264,6 +264,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-29T02:54:44.399593+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 10
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3761,6 +3770,26 @@
     "17314616": {
       "title": "User:Stellzlulu",
       "timestamp": "2026-12-29T02:35:22Z"
+    },
+    "17314623": {
+      "title": "User:BaobaoKuo",
+      "timestamp": "2026-12-29T02:40:09Z"
+    },
+    "17314629": {
+      "title": "User:Louisymsun",
+      "timestamp": "2026-12-29T02:44:20Z"
+    },
+    "17314636": {
+      "title": "User:Alexlhc",
+      "timestamp": "2026-12-29T02:47:22Z"
+    },
+    "17314639": {
+      "title": "User:東和居家",
+      "timestamp": "2026-12-29T02:49:09Z"
+    },
+    "17314643": {
+      "title": "User:Q3387772447",
+      "timestamp": "2026-12-29T02:53:43Z"
     }
   }
 }
