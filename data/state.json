@@ -1,5 +1,5 @@
 {
-  "last_logid": 17316645,
+  "last_logid": 17316664,
   "recent_events": [
     {
       "logid": 17315571,
@@ -81,19 +81,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "523348704lh"
+    },
+    {
+      "logid": 17316664,
+      "title": "User:Zhangjunj",
+      "account_name": "Zhangjunj",
+      "timestamp": "2026-12-29T11:49:26Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zhangjunj"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T06:40:01.068142+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-29T06:55:03.454068+00:00",
       "result": "normal",
@@ -264,6 +264,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-29T11:54:45.331630+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 10
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4133,6 +4142,10 @@
     "17316645": {
       "title": "User:523348704lh",
       "timestamp": "2026-12-29T11:38:41Z"
+    },
+    "17316664": {
+      "title": "User:Zhangjunj",
+      "timestamp": "2026-12-29T11:49:26Z"
     }
   }
 }
