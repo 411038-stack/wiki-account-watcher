@@ -1,15 +1,6 @@
 {
-  "last_logid": 17317651,
+  "last_logid": 17317680,
   "recent_events": [
-    {
-      "logid": 17317569,
-      "title": "User:Moyu066",
-      "account_name": "Moyu066",
-      "timestamp": "2026-12-29T16:52:44Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Moyu066"
-    },
     {
       "logid": 17317602,
       "title": "User:Dragonking3951",
@@ -54,19 +45,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Syljuice"
+    },
+    {
+      "logid": 17317673,
+      "title": "User:琴弦舞",
+      "account_name": "琴弦舞",
+      "timestamp": "2026-12-29T18:15:56Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "琴弦舞"
+    },
+    {
+      "logid": 17317675,
+      "title": "User:Jess G1985",
+      "account_name": "Jess G1985",
+      "timestamp": "2026-12-29T18:20:55Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jess G1985"
+    },
+    {
+      "logid": 17317680,
+      "title": "User:Acetochlor",
+      "account_name": "Acetochlor",
+      "timestamp": "2026-12-29T18:24:04Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Acetochlor"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T13:24:47.310701+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 17
-    },
     {
       "at": "2026-12-29T13:39:59.171971+00:00",
       "result": "normal",
@@ -237,6 +246,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 6
+    },
+    {
+      "at": "2026-12-29T18:24:44.606501+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 8
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4334,6 +4352,18 @@
     "17317651": {
       "title": "User:Syljuice",
       "timestamp": "2026-12-29T17:51:49Z"
+    },
+    "17317673": {
+      "title": "User:琴弦舞",
+      "timestamp": "2026-12-29T18:15:56Z"
+    },
+    "17317675": {
+      "title": "User:Jess G1985",
+      "timestamp": "2026-12-29T18:20:55Z"
+    },
+    "17317680": {
+      "title": "User:Acetochlor",
+      "timestamp": "2026-12-29T18:24:04Z"
     }
   }
 }
