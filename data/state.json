@@ -1,24 +1,6 @@
 {
-  "last_logid": 17317631,
+  "last_logid": 17317651,
   "recent_events": [
-    {
-      "logid": 17317514,
-      "title": "User:Zdl8629888",
-      "account_name": "Zdl8629888",
-      "timestamp": "2026-12-29T16:21:54Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zdl8629888"
-    },
-    {
-      "logid": 17317519,
-      "title": "User:Hill deng",
-      "account_name": "Hill deng",
-      "timestamp": "2026-12-29T16:24:58Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Hill deng"
-    },
     {
       "logid": 17317540,
       "title": "User:True2X",
@@ -81,19 +63,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "蔡辰享"
+    },
+    {
+      "logid": 17317649,
+      "title": "User:周知11",
+      "account_name": "周知11",
+      "timestamp": "2026-12-29T17:49:49Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "周知11"
+    },
+    {
+      "logid": 17317651,
+      "title": "User:Syljuice",
+      "account_name": "Syljuice",
+      "timestamp": "2026-12-29T17:51:49Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Syljuice"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T12:54:45.051071+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 16
-    },
     {
       "at": "2026-12-29T13:09:48.856466+00:00",
       "result": "normal",
@@ -261,6 +252,15 @@
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
+    },
+    {
+      "at": "2026-12-29T17:54:44.019484+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
@@ -4353,6 +4353,14 @@
     "17317631": {
       "title": "User:蔡辰享",
       "timestamp": "2026-12-29T17:30:22Z"
+    },
+    "17317649": {
+      "title": "User:周知11",
+      "timestamp": "2026-12-29T17:49:49Z"
+    },
+    "17317651": {
+      "title": "User:Syljuice",
+      "timestamp": "2026-12-29T17:51:49Z"
     }
   }
 }
