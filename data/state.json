@@ -1,24 +1,6 @@
 {
-  "last_logid": 17314643,
+  "last_logid": 17314667,
   "recent_events": [
-    {
-      "logid": 17314539,
-      "title": "User:122HH",
-      "account_name": "122HH",
-      "timestamp": "2026-12-29T01:47:53Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "122HH"
-    },
-    {
-      "logid": 17314541,
-      "title": "User:Guangning Ju",
-      "account_name": "Guangning Ju",
-      "timestamp": "2026-12-29T01:48:08Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Guangning Ju"
-    },
     {
       "logid": 17314580,
       "title": "User:Hshhhhhh",
@@ -90,19 +72,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Q3387772447"
+    },
+    {
+      "logid": 17314661,
+      "title": "User:Dennycoco",
+      "account_name": "Dennycoco",
+      "timestamp": "2026-12-29T03:04:29Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Dennycoco"
+    },
+    {
+      "logid": 17314665,
+      "title": "User:文昭",
+      "account_name": "文昭",
+      "timestamp": "2026-12-29T03:08:45Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "文昭"
+    },
+    {
+      "logid": 17314667,
+      "title": "User:Kyinwong91",
+      "account_name": "Kyinwong91",
+      "timestamp": "2026-12-29T03:08:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Kyinwong91"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-28T22:09:48.279425+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 7
-    },
     {
       "at": "2026-12-28T22:25:01.868184+00:00",
       "result": "normal",
@@ -273,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2026-12-29T03:10:04.611120+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3790,6 +3799,18 @@
     "17314643": {
       "title": "User:Q3387772447",
       "timestamp": "2026-12-29T02:53:43Z"
+    },
+    "17314661": {
+      "title": "User:Dennycoco",
+      "timestamp": "2026-12-29T03:04:29Z"
+    },
+    "17314665": {
+      "title": "User:文昭",
+      "timestamp": "2026-12-29T03:08:45Z"
+    },
+    "17314667": {
+      "title": "User:Kyinwong91",
+      "timestamp": "2026-12-29T03:08:51Z"
     }
   }
 }
