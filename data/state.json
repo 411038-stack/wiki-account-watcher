@@ -1,5 +1,5 @@
 {
-  "last_logid": 17316838,
+  "last_logid": 17316919,
   "recent_events": [
     {
       "logid": 17316697,
@@ -117,19 +117,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "HYY666"
+    },
+    {
+      "logid": 17316890,
+      "title": "User:KK202antiRaston",
+      "account_name": "KK202antiRaston",
+      "timestamp": "2026-12-29T13:11:43Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "KK202antiRaston"
+    },
+    {
+      "logid": 17316913,
+      "title": "User:Lins158",
+      "account_name": "Lins158",
+      "timestamp": "2026-12-29T13:22:40Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Lins158"
+    },
+    {
+      "logid": 17316916,
+      "title": "User:Shigechangsheng",
+      "account_name": "Shigechangsheng",
+      "timestamp": "2026-12-29T13:23:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Shigechangsheng"
+    },
+    {
+      "logid": 17316919,
+      "title": "User:欲渡",
+      "account_name": "欲渡",
+      "timestamp": "2026-12-29T13:24:23Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "欲渡"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T08:24:45.296933+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2026-12-29T08:39:45.328192+00:00",
       "result": "normal",
@@ -300,6 +327,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-29T13:24:47.310701+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 17
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4225,6 +4261,22 @@
     "17316838": {
       "title": "User:HYY666",
       "timestamp": "2026-12-29T12:53:22Z"
+    },
+    "17316890": {
+      "title": "User:KK202antiRaston",
+      "timestamp": "2026-12-29T13:11:43Z"
+    },
+    "17316913": {
+      "title": "User:Lins158",
+      "timestamp": "2026-12-29T13:22:40Z"
+    },
+    "17316916": {
+      "title": "User:Shigechangsheng",
+      "timestamp": "2026-12-29T13:23:22Z"
+    },
+    "17316919": {
+      "title": "User:欲渡",
+      "timestamp": "2026-12-29T13:24:23Z"
     }
   }
 }
