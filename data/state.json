@@ -1,60 +1,6 @@
 {
-  "last_logid": 17316919,
+  "last_logid": 17316926,
   "recent_events": [
-    {
-      "logid": 17316697,
-      "title": "User:Rainstorm12314",
-      "account_name": "Rainstorm12314",
-      "timestamp": "2026-12-29T12:06:34Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Rainstorm12314"
-    },
-    {
-      "logid": 17316701,
-      "title": "User:Zhangniancj",
-      "account_name": "Zhangniancj",
-      "timestamp": "2026-12-29T12:07:42Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zhangniancj"
-    },
-    {
-      "logid": 17316707,
-      "title": "User:우호",
-      "account_name": "우호",
-      "timestamp": "2026-12-29T12:10:05Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "우호"
-    },
-    {
-      "logid": 17316710,
-      "title": "User:Gregchiu",
-      "account_name": "Gregchiu",
-      "timestamp": "2026-12-29T12:10:25Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Gregchiu"
-    },
-    {
-      "logid": 17316719,
-      "title": "User:幸运星245",
-      "account_name": "幸运星245",
-      "timestamp": "2026-12-29T12:16:59Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "幸运星245"
-    },
-    {
-      "logid": 17316721,
-      "title": "User:Daniello12345",
-      "account_name": "Daniello12345",
-      "timestamp": "2026-12-29T12:17:25Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Daniello12345"
-    },
     {
       "logid": 17316743,
       "title": "User:Luochengqing",
@@ -153,19 +99,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "欲渡"
+    },
+    {
+      "logid": 17316923,
+      "title": "User:Tgen7895",
+      "account_name": "Tgen7895",
+      "timestamp": "2026-12-29T13:27:17Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Tgen7895"
+    },
+    {
+      "logid": 17316926,
+      "title": "User:去叭番茄小薯片",
+      "account_name": "去叭番茄小薯片",
+      "timestamp": "2026-12-29T13:28:15Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "去叭番茄小薯片"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T08:39:45.328192+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 16
-    },
     {
       "at": "2026-12-29T08:54:45.734123+00:00",
       "result": "normal",
@@ -336,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 17
+    },
+    {
+      "at": "2026-12-29T13:39:59.171971+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4277,6 +4241,14 @@
     "17316919": {
       "title": "User:欲渡",
       "timestamp": "2026-12-29T13:24:23Z"
+    },
+    "17316923": {
+      "title": "User:Tgen7895",
+      "timestamp": "2026-12-29T13:27:17Z"
+    },
+    "17316926": {
+      "title": "User:去叭番茄小薯片",
+      "timestamp": "2026-12-29T13:28:15Z"
     }
   }
 }
