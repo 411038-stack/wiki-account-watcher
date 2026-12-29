@@ -2,15 +2,6 @@
   "last_logid": 17317680,
   "recent_events": [
     {
-      "logid": 17317651,
-      "title": "User:Syljuice",
-      "account_name": "Syljuice",
-      "timestamp": "2026-12-29T17:51:49Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Syljuice"
-    },
-    {
       "logid": 17317673,
       "title": "User:琴弦舞",
       "account_name": "琴弦舞",
@@ -40,15 +31,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T14:25:06.171676+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2026-12-29T14:39:48.353351+00:00",
       "result": "normal",
@@ -219,6 +201,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 5
+    },
+    {
+      "at": "2026-12-29T19:24:44.131970+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 3
     }
   ],
   "legacy_v20_sent_alerts": {
