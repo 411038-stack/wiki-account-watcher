@@ -1,5 +1,5 @@
 {
-  "last_logid": 17315121,
+  "last_logid": 17315151,
   "recent_events": [
     {
       "logid": 17315032,
@@ -90,19 +90,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "OooUroborus"
+    },
+    {
+      "logid": 17315129,
+      "title": "User:Sizuki-Alice",
+      "account_name": "Sizuki-Alice",
+      "timestamp": "2026-12-29T07:29:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Sizuki-Alice"
+    },
+    {
+      "logid": 17315139,
+      "title": "User:PlumWhisper",
+      "account_name": "PlumWhisper",
+      "timestamp": "2026-12-29T07:33:34Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "PlumWhisper"
+    },
+    {
+      "logid": 17315148,
+      "title": "User:飞行员塔塔",
+      "account_name": "飞行员塔塔",
+      "timestamp": "2026-12-29T07:37:56Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "飞行员塔塔"
+    },
+    {
+      "logid": 17315151,
+      "title": "User:TANG YUNXIANG",
+      "account_name": "TANG YUNXIANG",
+      "timestamp": "2026-12-29T07:38:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "TANG YUNXIANG"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T02:39:45.691985+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-29T02:54:44.399593+00:00",
       "result": "normal",
@@ -273,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2026-12-29T07:39:46.943175+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3970,6 +4006,22 @@
     "17315121": {
       "title": "User:OooUroborus",
       "timestamp": "2026-12-29T07:24:21Z"
+    },
+    "17315129": {
+      "title": "User:Sizuki-Alice",
+      "timestamp": "2026-12-29T07:29:42Z"
+    },
+    "17315139": {
+      "title": "User:PlumWhisper",
+      "timestamp": "2026-12-29T07:33:34Z"
+    },
+    "17315148": {
+      "title": "User:飞行员塔塔",
+      "timestamp": "2026-12-29T07:37:56Z"
+    },
+    "17315151": {
+      "title": "User:TANG YUNXIANG",
+      "timestamp": "2026-12-29T07:38:53Z"
     }
   }
 }
