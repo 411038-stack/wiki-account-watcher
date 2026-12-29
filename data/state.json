@@ -1,51 +1,6 @@
 {
-  "last_logid": 17317514,
+  "last_logid": 17317542,
   "recent_events": [
-    {
-      "logid": 17317355,
-      "title": "User:蕭啟國",
-      "account_name": "蕭啟國",
-      "timestamp": "2026-12-29T15:06:46Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "蕭啟國"
-    },
-    {
-      "logid": 17317362,
-      "title": "User:Tym3875423021",
-      "account_name": "Tym3875423021",
-      "timestamp": "2026-12-29T15:09:20Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Tym3875423021"
-    },
-    {
-      "logid": 17317365,
-      "title": "User:YukiMarginalia",
-      "account_name": "YukiMarginalia",
-      "timestamp": "2026-12-29T15:10:04Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "YukiMarginalia"
-    },
-    {
-      "logid": 17317369,
-      "title": "User:TITANARMY",
-      "account_name": "TITANARMY",
-      "timestamp": "2026-12-29T15:11:35Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "TITANARMY"
-    },
-    {
-      "logid": 17317376,
-      "title": "User:NorthStarXyz",
-      "account_name": "NorthStarXyz",
-      "timestamp": "2026-12-29T15:15:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "NorthStarXyz"
-    },
     {
       "logid": 17317407,
       "title": "User:Qingyouss",
@@ -117,19 +72,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Zdl8629888"
+    },
+    {
+      "logid": 17317519,
+      "title": "User:Hill deng",
+      "account_name": "Hill deng",
+      "timestamp": "2026-12-29T16:24:58Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Hill deng"
+    },
+    {
+      "logid": 17317540,
+      "title": "User:True2X",
+      "account_name": "True2X",
+      "timestamp": "2026-12-29T16:38:16Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "True2X"
+    },
+    {
+      "logid": 17317542,
+      "title": "User:Knight9288",
+      "account_name": "Knight9288",
+      "timestamp": "2026-12-29T16:38:24Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Knight9288"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T11:39:44.505259+00:00",
-      "result": "normal",
-      "new_events": 5,
-      "eligible_events": 5,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-29T11:54:45.331630+00:00",
       "result": "normal",
@@ -300,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-29T16:39:45.147838+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4357,6 +4339,18 @@
     "17317514": {
       "title": "User:Zdl8629888",
       "timestamp": "2026-12-29T16:21:54Z"
+    },
+    "17317519": {
+      "title": "User:Hill deng",
+      "timestamp": "2026-12-29T16:24:58Z"
+    },
+    "17317540": {
+      "title": "User:True2X",
+      "timestamp": "2026-12-29T16:38:16Z"
+    },
+    "17317542": {
+      "title": "User:Knight9288",
+      "timestamp": "2026-12-29T16:38:24Z"
     }
   }
 }
