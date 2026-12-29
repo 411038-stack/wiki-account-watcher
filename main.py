@@ -75,6 +75,9 @@ except ImportError:
 
 HEADERS = ["分類 ID", "分類名稱", "分類類型", "分類啟用",
            "規則啟用", "比對方式", "比對內容", "優先級"]
+EXCLUSION_HEADERS = [
+    "排除 ID", "排除啟用", "適用分類 ID", "比對方式", "排除內容", "備註"
+]
 METHODS = {"keywords", "exact", "regex"}
 PRIORITIES = {"normal", "high"}
 
@@ -96,6 +99,105 @@ def _split_cells(line, marker):
     if line.startswith(marker):
         line = line[len(marker):]
     return [_strip_cell(x) for x in re.split(r"\s*\|\|\s*", line)]
+
+
+def parse_exclusion_table(wikitext, category_ids):
+    """Parse the optional exclusion table; reject malformed present sections."""
+    heading = "== 排除名單 =="
+    if heading not in wikitext:
+        return []
+
+    section = wikitext.split(heading, 1)[1]
+    next_heading = re.search(r"(?m)^==[^=].*?==\s*$", section)
+    if next_heading:
+        section = section[:next_heading.start()]
+
+    start = section.find("{|")
+    if start < 0:
+        raise ValueError("排除名單區段缺少表格")
+    end = section.find("|}", start)
+    if end < 0:
+        raise ValueError("排除名單表格未正確結束")
+
+    table = section[start:end + 2]
+    rows, current, header = [], None, None
+    for raw in table.splitlines():
+        line = raw.strip()
+        if not line or line.startswith("{|") or line.startswith("|}"):
+            continue
+        if line.startswith("|-"):
+            if current is not None:
+                rows.append(current)
+                current = None
+        elif line.startswith("!"):
+            if header is None:
+                header = [
+                    _strip_cell(x)
+                    for x in re.split(r"\s*!!\s*", line[1:].strip())
+                ]
+        elif line.startswith("|"):
+            cells = _split_cells(line, "|")
+            if current is None:
+                current = cells
+            else:
+                current.extend(cells)
+
+    if current is not None:
+        rows.append(current)
+
+    if header != EXCLUSION_HEADERS:
+        raise ValueError(
+            "排除名單欄位順序必須是：" + "、".join(EXCLUSION_HEADERS)
+        )
+
+    category_ids = set(category_ids)
+    exclusions, seen_ids = [], set()
+    for row_number, cells in enumerate(rows, start=1):
+        if len(cells) != len(EXCLUSION_HEADERS):
+            raise ValueError(f"第 {row_number} 筆排除規則欄位數錯誤")
+
+        item = dict(zip(EXCLUSION_HEADERS, cells))
+        exclusion_id = item["排除 ID"].strip()
+        enabled = item["排除啟用"].strip().upper()
+        scope = item["適用分類 ID"].strip()
+        method = item["比對方式"].strip().casefold()
+        content = item["排除內容"].strip()
+
+        if not exclusion_id:
+            raise ValueError(f"第 {row_number} 筆排除規則缺少排除 ID")
+        if exclusion_id in seen_ids:
+            raise ValueError(f"排除 ID 重複：{exclusion_id}")
+        seen_ids.add(exclusion_id)
+        if enabled not in {"YES", "NO"}:
+            raise ValueError(f"排除規則 {exclusion_id} 的啟用欄位只能是 YES 或 NO")
+        if scope != "ALL" and scope not in category_ids:
+            raise ValueError(f"排除規則 {exclusion_id} 指定了不存在的分類：{scope}")
+        if method not in METHODS:
+            raise ValueError(f"排除規則 {exclusion_id} 的比對方式無效：{method}")
+        if not content or len(content) > MAX_RULE_LENGTH:
+            raise ValueError(f"排除規則 {exclusion_id} 的內容為空或超過 {MAX_RULE_LENGTH} 字")
+
+        if method == "regex" and enabled == "YES":
+            if safe_regex is None:
+                raise ValueError(
+                    f"排除規則 {exclusion_id} 使用 regex，但未安裝 regex 套件"
+                )
+            try:
+                safe_regex.compile(content, safe_regex.IGNORECASE)
+            except Exception as exc:
+                raise ValueError(
+                    f"排除規則 {exclusion_id} 的 regex 無效：{exc}"
+                ) from exc
+
+        exclusions.append({
+            "exclusion_id": exclusion_id,
+            "enabled": enabled,
+            "scope": scope,
+            "method": method,
+            "content": content,
+            "note": item["備註"].strip(),
+        })
+    return exclusions
 
 
 def parse_rule_page(wikitext):
@@ -177,7 +279,14 @@ def parse_rule_page(wikitext):
                 print(f"[NAME-FILTER-WARN] skip invalid regex row {row_number}: {exc}")
                 continue
         rules.append(rule)
-    return {"categories": list(categories.values()), "rules": rules}
+    exclusions = parse_exclusion_table(
+        wikitext, {category["category_id"] for category in categories.values()}
+    )
+    return {
+        "categories": list(categories.values()),
+        "rules": rules,
+        "exclusions": exclusions,
+    }
 
 
 def _read_page(api_call):
@@ -196,7 +305,9 @@ def _read_page(api_call):
 def _valid_cache(data):
     if not isinstance(data, dict):
         return False
-    if not isinstance(data.get("rules"), list) or not isinstance(data.get("categories"), list):
+    if (not isinstance(data.get("rules"), list)
+        or not isinstance(data.get("categories"), list)
+        or not isinstance(data.get("exclusions"), list)):
         return False
     try:
         refreshed = data["refreshed_at"]
@@ -215,6 +326,7 @@ def _valid_cache(data):
             or category["category_type"] not in {"LTA", "GENERAL"}
             or not isinstance(category["enabled"], bool)):
             return False
+    category_ids = {category["category_id"] for category in data["categories"]}
     for rule in data["rules"]:
         if not isinstance(rule, dict) or not required_rule.issubset(rule):
             return False
@@ -225,6 +337,36 @@ def _valid_cache(data):
             or not rule["content"] or len(rule["content"]) > MAX_RULE_LENGTH
             or not isinstance(rule["row"], int)):
             return False
+
+    required_exclusion = {
+        "exclusion_id", "enabled", "scope", "method", "content", "note"
+    }
+    seen_exclusion_ids = set()
+    for exclusion in data["exclusions"]:
+        if (not isinstance(exclusion, dict)
+            or not required_exclusion.issubset(exclusion)):
+            return False
+        exclusion_id = exclusion["exclusion_id"]
+        if (not isinstance(exclusion_id, str) or not exclusion_id
+            or exclusion_id in seen_exclusion_ids):
+            return False
+        seen_exclusion_ids.add(exclusion_id)
+        if (exclusion["enabled"] not in {"YES", "NO"}
+            or (exclusion["scope"] != "ALL"
+                and exclusion["scope"] not in category_ids)
+            or exclusion["method"] not in METHODS
+            or not isinstance(exclusion["content"], str)
+            or not exclusion["content"]
+            or len(exclusion["content"]) > MAX_RULE_LENGTH
+            or not isinstance(exclusion["note"], str)):
+            return False
+        if exclusion["method"] == "regex" and exclusion["enabled"] == "YES":
+            if safe_regex is None:
+                return False
+            try:
+                safe_regex.compile(exclusion["content"], safe_regex.IGNORECASE)
+            except Exception:
+                return False
     return True
 
 
@@ -238,8 +380,12 @@ def _load_cache():
 
 def _save_cache(parsed):
     CACHE_FILE.parent.mkdir(parents=True, exist_ok=True)
-    payload = {"refreshed_at": utcnow().isoformat(),
-               "categories": parsed["categories"], "rules": parsed["rules"]}
+    payload = {
+        "refreshed_at": utcnow().isoformat(),
+        "categories": parsed["categories"],
+        "rules": parsed["rules"],
+        "exclusions": parsed["exclusions"],
+    }
     temp = CACHE_FILE.with_suffix(".tmp")
     temp.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     temp.replace(CACHE_FILE)
@@ -259,7 +405,7 @@ def get_rules(api_call):
     try:
         parsed = _read_page(api_call)
         fresh = _save_cache(parsed)
-        print(f"[NAME-FILTER] refreshed; categories={len(parsed['categories'])}; rules={len(parsed['rules'])}; cache={CACHE_FILE}")
+        print(f"[NAME-FILTER] refreshed; categories={len(parsed['categories'])}; rules={len(parsed['rules'])}; exclusions={len(parsed['exclusions'])}; cache={CACHE_FILE}")
         return fresh
     except Exception as exc:
         if cached:
@@ -310,8 +456,23 @@ def _matches(rule, original, normalized):
 
 def find_matches(account_name, config):
     normalized = normalize_name(account_name)
+    exclusions = config.get("exclusions", [])
+
+    # Exclusions are evaluated before ordinary rules.
+    excluded_categories = set()
+    for exclusion in exclusions:
+        if exclusion.get("enabled") != "YES":
+            continue
+        if not _matches(exclusion, account_name, normalized):
+            continue
+        if exclusion.get("scope") == "ALL":
+            return []
+        excluded_categories.add(exclusion["scope"])
+
     grouped = {}
     for rule in config["rules"]:
+        if rule["category_id"] in excluded_categories:
+            continue
         if not _matches(rule, account_name, normalized):
             continue
         item = grouped.setdefault(rule["category_id"], {
@@ -324,8 +485,14 @@ def find_matches(account_name, config):
         if rule["priority"] == "high":
             item["priority"] = "high"
         item["matched_rules"][rule["method"]].append(rule["content"])
-    return sorted(grouped.values(),
-                  key=lambda x: (0 if x["priority"] == "high" else 1, x["category_id"]))
+
+    return sorted(
+        grouped.values(),
+        key=lambda x: (
+            0 if x["priority"] == "high" else 1,
+            x["category_id"]
+        )
+    )
 
 
 
