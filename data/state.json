@@ -1,15 +1,6 @@
 {
-  "last_logid": 17316664,
+  "last_logid": 17316701,
   "recent_events": [
-    {
-      "logid": 17315571,
-      "title": "User:FergusPuppy",
-      "account_name": "FergusPuppy",
-      "timestamp": "2026-12-29T10:46:37Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "FergusPuppy"
-    },
     {
       "logid": 17315685,
       "title": "User:Redmoon00009",
@@ -90,19 +81,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Zhangjunj"
+    },
+    {
+      "logid": 17316697,
+      "title": "User:Rainstorm12314",
+      "account_name": "Rainstorm12314",
+      "timestamp": "2026-12-29T12:06:34Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Rainstorm12314"
+    },
+    {
+      "logid": 17316701,
+      "title": "User:Zhangniancj",
+      "account_name": "Zhangniancj",
+      "timestamp": "2026-12-29T12:07:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zhangniancj"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T06:55:03.454068+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 8
-    },
     {
       "at": "2026-12-29T07:09:49.240131+00:00",
       "result": "normal",
@@ -273,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2026-12-29T12:09:44.606554+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4146,6 +4155,14 @@
     "17316664": {
       "title": "User:Zhangjunj",
       "timestamp": "2026-12-29T11:49:26Z"
+    },
+    "17316697": {
+      "title": "User:Rainstorm12314",
+      "timestamp": "2026-12-29T12:06:34Z"
+    },
+    "17316701": {
+      "title": "User:Zhangniancj",
+      "timestamp": "2026-12-29T12:07:42Z"
     }
   }
 }
