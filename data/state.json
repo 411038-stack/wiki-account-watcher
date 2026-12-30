@@ -1,15 +1,6 @@
 {
-  "last_logid": 17318710,
+  "last_logid": 17318742,
   "recent_events": [
-    {
-      "logid": 17318599,
-      "title": "User:Gegulong",
-      "account_name": "Gegulong",
-      "timestamp": "2026-12-30T05:14:44Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Gegulong"
-    },
     {
       "logid": 17318610,
       "title": "User:Zmh0393",
@@ -108,19 +99,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Jessie0205-Third"
+    },
+    {
+      "logid": 17318718,
+      "title": "User:Robocop 48",
+      "account_name": "Robocop 48",
+      "timestamp": "2026-12-30T06:26:50Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Robocop 48"
+    },
+    {
+      "logid": 17318742,
+      "title": "User:BapKlonely",
+      "account_name": "BapKlonely",
+      "timestamp": "2026-12-30T06:37:28Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "BapKlonely"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T01:39:46.288527+00:00",
-      "result": "normal",
-      "new_events": 6,
-      "eligible_events": 6,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-30T01:54:44.711838+00:00",
       "result": "normal",
@@ -291,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
+    },
+    {
+      "at": "2026-12-30T06:39:44.313980+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4684,6 +4693,14 @@
     "17318710": {
       "title": "User:Jessie0205-Third",
       "timestamp": "2026-12-30T06:22:44Z"
+    },
+    "17318718": {
+      "title": "User:Robocop 48",
+      "timestamp": "2026-12-30T06:26:50Z"
+    },
+    "17318742": {
+      "title": "User:BapKlonely",
+      "timestamp": "2026-12-30T06:37:28Z"
     }
   }
 }
