@@ -1,24 +1,6 @@
 {
-  "last_logid": 17320409,
+  "last_logid": 17320437,
   "recent_events": [
-    {
-      "logid": 17320264,
-      "title": "User:Qiyifeng",
-      "account_name": "Qiyifeng",
-      "timestamp": "2026-12-30T15:51:07Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Qiyifeng"
-    },
-    {
-      "logid": 17320275,
-      "title": "User:Klyted0",
-      "account_name": "Klyted0",
-      "timestamp": "2026-12-30T15:54:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Klyted0"
-    },
     {
       "logid": 17320317,
       "title": "User:Yin Yang Kong",
@@ -90,19 +72,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "肥肥鸡"
+    },
+    {
+      "logid": 17320437,
+      "title": "User:KLee86",
+      "account_name": "KLee86",
+      "timestamp": "2026-12-30T17:23:29Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "KLee86"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T12:24:44.350997+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-30T12:39:48.016258+00:00",
       "result": "normal",
@@ -273,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2026-12-30T17:24:46.983585+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4982,6 +4973,10 @@
     "17320409": {
       "title": "User:肥肥鸡",
       "timestamp": "2026-12-30T17:00:16Z"
+    },
+    "17320437": {
+      "title": "User:KLee86",
+      "timestamp": "2026-12-30T17:23:29Z"
     }
   }
 }
