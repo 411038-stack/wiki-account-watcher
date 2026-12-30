@@ -1,5 +1,5 @@
 {
-  "last_logid": 17318089,
+  "last_logid": 17318136,
   "recent_events": [
     {
       "logid": 17318071,
@@ -36,19 +36,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Tang0723"
+    },
+    {
+      "logid": 17318131,
+      "title": "User:Elwinyang",
+      "account_name": "Elwinyang",
+      "timestamp": "2026-12-30T00:46:05Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Elwinyang"
+    },
+    {
+      "logid": 17318136,
+      "title": "User:TIANYANG1992",
+      "account_name": "TIANYANG1992",
+      "timestamp": "2026-12-30T00:52:48Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "TIANYANG1992"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T19:55:07.068339+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 1
-    },
     {
       "at": "2026-12-29T20:09:49.496705+00:00",
       "result": "normal",
@@ -219,6 +228,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 4
+    },
+    {
+      "at": "2026-12-30T00:54:44.420043+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 6
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4392,6 +4410,14 @@
     "17318089": {
       "title": "User:Tang0723",
       "timestamp": "2026-12-30T00:00:12Z"
+    },
+    "17318131": {
+      "title": "User:Elwinyang",
+      "timestamp": "2026-12-30T00:46:05Z"
+    },
+    "17318136": {
+      "title": "User:TIANYANG1992",
+      "timestamp": "2026-12-30T00:52:48Z"
     }
   }
 }
