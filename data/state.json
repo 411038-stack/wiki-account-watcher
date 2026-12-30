@@ -1,24 +1,6 @@
 {
-  "last_logid": 17320520,
+  "last_logid": 17320542,
   "recent_events": [
-    {
-      "logid": 17320437,
-      "title": "User:KLee86",
-      "account_name": "KLee86",
-      "timestamp": "2026-12-30T17:23:29Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "KLee86"
-    },
-    {
-      "logid": 17320450,
-      "title": "User:Pp1rt",
-      "account_name": "Pp1rt",
-      "timestamp": "2026-12-30T17:35:59Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Pp1rt"
-    },
     {
       "logid": 17320506,
       "title": "User:LaÆ",
@@ -45,19 +27,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Atlas112358"
+    },
+    {
+      "logid": 17320542,
+      "title": "User:Tomzhu7",
+      "account_name": "Tomzhu7",
+      "timestamp": "2026-12-30T18:40:27Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Tomzhu7"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T13:54:51.229797+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-30T14:09:43.746562+00:00",
       "result": "normal",
@@ -228,6 +210,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 5
+    },
+    {
+      "at": "2026-12-30T19:09:59.579140+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 4
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4957,6 +4948,10 @@
     "17320520": {
       "title": "User:Atlas112358",
       "timestamp": "2026-12-30T18:23:14Z"
+    },
+    "17320542": {
+      "title": "User:Tomzhu7",
+      "timestamp": "2026-12-30T18:40:27Z"
     }
   }
 }
