@@ -1,33 +1,6 @@
 {
-  "last_logid": 17320038,
+  "last_logid": 17320131,
   "recent_events": [
-    {
-      "logid": 17319895,
-      "title": "User:Feng411",
-      "account_name": "Feng411",
-      "timestamp": "2026-12-30T13:43:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Feng411"
-    },
-    {
-      "logid": 17319903,
-      "title": "User:Wangshuchen",
-      "account_name": "Wangshuchen",
-      "timestamp": "2026-12-30T13:46:26Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wangshuchen"
-    },
-    {
-      "logid": 17319910,
-      "title": "User:Jcmj0816",
-      "account_name": "Jcmj0816",
-      "timestamp": "2026-12-30T13:49:27Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jcmj0816"
-    },
     {
       "logid": 17319920,
       "title": "User:Mieruko2027",
@@ -81,19 +54,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "蔡夜櫻"
+    },
+    {
+      "logid": 17320081,
+      "title": "User:HarryHu1208",
+      "account_name": "HarryHu1208",
+      "timestamp": "2026-12-30T14:56:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "HarryHu1208"
+    },
+    {
+      "logid": 17320086,
+      "title": "User:Bigwave Media",
+      "account_name": "Bigwave Media",
+      "timestamp": "2026-12-30T14:59:01Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Bigwave Media"
+    },
+    {
+      "logid": 17320131,
+      "title": "User:Xu0528",
+      "account_name": "Xu0528",
+      "timestamp": "2026-12-30T15:08:31Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Xu0528"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T10:09:48.327912+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 8
-    },
     {
       "at": "2026-12-30T10:24:44.546672+00:00",
       "result": "normal",
@@ -261,6 +252,15 @@
       "result": "normal",
       "new_events": 0,
       "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
+    },
+    {
+      "at": "2026-12-30T15:09:43.384925+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
@@ -4901,6 +4901,18 @@
     "17320038": {
       "title": "User:蔡夜櫻",
       "timestamp": "2026-12-30T14:37:54Z"
+    },
+    "17320081": {
+      "title": "User:HarryHu1208",
+      "timestamp": "2026-12-30T14:56:51Z"
+    },
+    "17320086": {
+      "title": "User:Bigwave Media",
+      "timestamp": "2026-12-30T14:59:01Z"
+    },
+    "17320131": {
+      "title": "User:Xu0528",
+      "timestamp": "2026-12-30T15:08:31Z"
     }
   }
 }
