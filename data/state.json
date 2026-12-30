@@ -1,15 +1,6 @@
 {
-  "last_logid": 17318244,
+  "last_logid": 17318276,
   "recent_events": [
-    {
-      "logid": 17318136,
-      "title": "User:TIANYANG1992",
-      "account_name": "TIANYANG1992",
-      "timestamp": "2026-12-30T00:52:48Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "TIANYANG1992"
-    },
     {
       "logid": 17318164,
       "title": "User:Liz112077",
@@ -90,19 +81,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Shi kong yi xue"
+    },
+    {
+      "logid": 17318254,
+      "title": "User:HKhanbro",
+      "account_name": "HKhanbro",
+      "timestamp": "2026-12-30T02:11:37Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "HKhanbro"
+    },
+    {
+      "logid": 17318267,
+      "title": "User:FeLai",
+      "account_name": "FeLai",
+      "timestamp": "2026-12-30T02:21:15Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "FeLai"
+    },
+    {
+      "logid": 17318270,
+      "title": "User:Tutu0815",
+      "account_name": "Tutu0815",
+      "timestamp": "2026-12-30T02:22:44Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Tutu0815"
+    },
+    {
+      "logid": 17318274,
+      "title": "User:Christin in Christ",
+      "account_name": "Christin in Christ",
+      "timestamp": "2026-12-30T02:23:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Christin in Christ"
+    },
+    {
+      "logid": 17318276,
+      "title": "User:Tutu070815",
+      "account_name": "Tutu070815",
+      "timestamp": "2026-12-30T02:24:41Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Tutu070815"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T21:25:09.388907+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-29T21:39:46.782932+00:00",
       "result": "normal",
@@ -273,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2026-12-30T02:24:45.571525+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4490,6 +4526,26 @@
     "17318244": {
       "title": "User:Shi kong yi xue",
       "timestamp": "2026-12-30T02:05:31Z"
+    },
+    "17318254": {
+      "title": "User:HKhanbro",
+      "timestamp": "2026-12-30T02:11:37Z"
+    },
+    "17318267": {
+      "title": "User:FeLai",
+      "timestamp": "2026-12-30T02:21:15Z"
+    },
+    "17318270": {
+      "title": "User:Tutu0815",
+      "timestamp": "2026-12-30T02:22:44Z"
+    },
+    "17318274": {
+      "title": "User:Christin in Christ",
+      "timestamp": "2026-12-30T02:23:53Z"
+    },
+    "17318276": {
+      "title": "User:Tutu070815",
+      "timestamp": "2026-12-30T02:24:41Z"
     }
   }
 }
