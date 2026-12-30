@@ -2,24 +2,6 @@
   "last_logid": 17319188,
   "recent_events": [
     {
-      "logid": 17319055,
-      "title": "User:URWRONG777",
-      "account_name": "URWRONG777",
-      "timestamp": "2026-12-30T09:20:04Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "URWRONG777"
-    },
-    {
-      "logid": 17319067,
-      "title": "User:Q72kn",
-      "account_name": "Q72kn",
-      "timestamp": "2026-12-30T09:27:12Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Q72kn"
-    },
-    {
       "logid": 17319138,
       "title": "User:LiLilililili112344",
       "account_name": "LiLilililili112344",
@@ -40,15 +22,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T05:39:47.479128+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-30T05:54:45.481899+00:00",
       "result": "normal",
@@ -219,6 +192,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 4
+    },
+    {
+      "at": "2026-12-30T10:54:44.930520+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 2
     }
   ],
   "legacy_v20_sent_alerts": {
