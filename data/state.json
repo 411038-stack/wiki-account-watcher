@@ -1,24 +1,6 @@
 {
-  "last_logid": 17318568,
+  "last_logid": 17318575,
   "recent_events": [
-    {
-      "logid": 17318422,
-      "title": "User:Dusong777",
-      "account_name": "Dusong777",
-      "timestamp": "2026-12-30T03:38:59Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Dusong777"
-    },
-    {
-      "logid": 17318433,
-      "title": "User:赫默",
-      "account_name": "赫默",
-      "timestamp": "2026-12-30T03:41:21Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "赫默"
-    },
     {
       "logid": 17318454,
       "title": "User:GaojieLens",
@@ -135,19 +117,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "NLPtitan"
+    },
+    {
+      "logid": 17318571,
+      "title": "User:Jones16596",
+      "account_name": "Jones16596",
+      "timestamp": "2026-12-30T04:55:03Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jones16596"
+    },
+    {
+      "logid": 17318575,
+      "title": "User:Nicakiko",
+      "account_name": "Nicakiko",
+      "timestamp": "2026-12-30T04:55:38Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Nicakiko"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T00:09:44.208080+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 6
-    },
     {
       "at": "2026-12-30T00:24:44.978457+00:00",
       "result": "normal",
@@ -315,6 +306,15 @@
       "result": "normal",
       "new_events": 3,
       "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 15
+    },
+    {
+      "at": "2026-12-30T05:09:49.059465+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 15
@@ -4655,6 +4655,14 @@
     "17318568": {
       "title": "User:NLPtitan",
       "timestamp": "2026-12-30T04:54:41Z"
+    },
+    "17318571": {
+      "title": "User:Jones16596",
+      "timestamp": "2026-12-30T04:55:03Z"
+    },
+    "17318575": {
+      "title": "User:Nicakiko",
+      "timestamp": "2026-12-30T04:55:38Z"
     }
   }
 }
