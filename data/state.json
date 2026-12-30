@@ -2,15 +2,6 @@
   "last_logid": 17319188,
   "recent_events": [
     {
-      "logid": 17319040,
-      "title": "User:安娜正",
-      "account_name": "安娜正",
-      "timestamp": "2026-12-30T09:11:56Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "安娜正"
-    },
-    {
       "logid": 17319055,
       "title": "User:URWRONG777",
       "account_name": "URWRONG777",
@@ -49,15 +40,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T05:24:56.484972+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-30T05:39:47.479128+00:00",
       "result": "normal",
@@ -228,6 +210,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 5
+    },
+    {
+      "at": "2026-12-30T10:39:45.147025+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 4
     }
   ],
   "legacy_v20_sent_alerts": {
