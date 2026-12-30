@@ -1,5 +1,5 @@
 {
-  "last_logid": 17319560,
+  "last_logid": 17319585,
   "recent_events": [
     {
       "logid": 17319188,
@@ -45,19 +45,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Vecece"
+    },
+    {
+      "logid": 17319569,
+      "title": "User:Fuigui wang",
+      "account_name": "Fuigui wang",
+      "timestamp": "2026-12-30T11:32:07Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Fuigui wang"
+    },
+    {
+      "logid": 17319573,
+      "title": "User:Ojbkai",
+      "account_name": "Ojbkai",
+      "timestamp": "2026-12-30T11:33:09Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ojbkai"
+    },
+    {
+      "logid": 17319575,
+      "title": "User:Hans597799",
+      "account_name": "Hans597799",
+      "timestamp": "2026-12-30T11:35:23Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Hans597799"
+    },
+    {
+      "logid": 17319585,
+      "title": "User:Kin5049",
+      "account_name": "Kin5049",
+      "timestamp": "2026-12-30T11:39:03Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Kin5049"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T06:24:49.201092+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-30T06:39:44.313980+00:00",
       "result": "normal",
@@ -228,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 5
+    },
+    {
+      "at": "2026-12-30T11:39:45.347541+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4749,6 +4785,22 @@
     "17319560": {
       "title": "User:Vecece",
       "timestamp": "2026-12-30T11:25:02Z"
+    },
+    "17319569": {
+      "title": "User:Fuigui wang",
+      "timestamp": "2026-12-30T11:32:07Z"
+    },
+    "17319573": {
+      "title": "User:Ojbkai",
+      "timestamp": "2026-12-30T11:33:09Z"
+    },
+    "17319575": {
+      "title": "User:Hans597799",
+      "timestamp": "2026-12-30T11:35:23Z"
+    },
+    "17319585": {
+      "title": "User:Kin5049",
+      "timestamp": "2026-12-30T11:39:03Z"
     }
   }
 }
