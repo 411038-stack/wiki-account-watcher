@@ -1,42 +1,6 @@
 {
-  "last_logid": 17318633,
+  "last_logid": 17318649,
   "recent_events": [
-    {
-      "logid": 17318503,
-      "title": "User:蒋承洋",
-      "account_name": "蒋承洋",
-      "timestamp": "2026-12-30T04:20:46Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "蒋承洋"
-    },
-    {
-      "logid": 17318514,
-      "title": "User:Gaoqian666888",
-      "account_name": "Gaoqian666888",
-      "timestamp": "2026-12-30T04:27:50Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Gaoqian666888"
-    },
-    {
-      "logid": 17318519,
-      "title": "User:筱桉",
-      "account_name": "筱桉",
-      "timestamp": "2026-12-30T04:30:57Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "筱桉"
-    },
-    {
-      "logid": 17318524,
-      "title": "User:Destneye",
-      "account_name": "Destneye",
-      "timestamp": "2026-12-30T04:31:51Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Destneye"
-    },
     {
       "logid": 17318561,
       "title": "User:Daxian0309",
@@ -126,19 +90,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Dcbhjq"
+    },
+    {
+      "logid": 17318649,
+      "title": "User:Lotusopen16899",
+      "account_name": "Lotusopen16899",
+      "timestamp": "2026-12-30T05:46:56Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Lotusopen16899"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T00:54:44.420043+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 6
-    },
     {
       "at": "2026-12-30T01:09:46.580679+00:00",
       "result": "normal",
@@ -309,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 14
+    },
+    {
+      "at": "2026-12-30T05:54:45.481899+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4674,6 +4647,10 @@
     "17318633": {
       "title": "User:Dcbhjq",
       "timestamp": "2026-12-30T05:39:07Z"
+    },
+    "17318649": {
+      "title": "User:Lotusopen16899",
+      "timestamp": "2026-12-30T05:46:56Z"
     }
   }
 }
