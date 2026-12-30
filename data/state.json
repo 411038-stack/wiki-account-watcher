@@ -1,15 +1,6 @@
 {
-  "last_logid": 17320630,
+  "last_logid": 17320658,
   "recent_events": [
-    {
-      "logid": 17320506,
-      "title": "User:LaÆ",
-      "account_name": "LaÆ",
-      "timestamp": "2026-12-30T18:15:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "LaÆ"
-    },
     {
       "logid": 17320517,
       "title": "User:Noelle Cheung",
@@ -54,19 +45,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Yqq1209"
+    },
+    {
+      "logid": 17320658,
+      "title": "User:Sjiang6148",
+      "account_name": "Sjiang6148",
+      "timestamp": "2026-12-30T19:37:48Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Sjiang6148"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T14:24:46.148514+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-30T14:39:49.915594+00:00",
       "result": "normal",
@@ -234,6 +225,15 @@
       "result": "normal",
       "new_events": 2,
       "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 6
+    },
+    {
+      "at": "2026-12-30T19:39:45.565610+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 6
@@ -4978,6 +4978,10 @@
     "17320630": {
       "title": "User:Yqq1209",
       "timestamp": "2026-12-30T19:16:01Z"
+    },
+    "17320658": {
+      "title": "User:Sjiang6148",
+      "timestamp": "2026-12-30T19:37:48Z"
     }
   }
 }
