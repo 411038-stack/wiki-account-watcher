@@ -1,5 +1,5 @@
 {
-  "last_logid": 17318079,
+  "last_logid": 17318089,
   "recent_events": [
     {
       "logid": 17318052,
@@ -36,19 +36,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "傅雲堂"
+    },
+    {
+      "logid": 17318086,
+      "title": "User:YC-111",
+      "account_name": "YC-111",
+      "timestamp": "2026-12-29T23:57:47Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "YC-111"
+    },
+    {
+      "logid": 17318089,
+      "title": "User:Tang0723",
+      "account_name": "Tang0723",
+      "timestamp": "2026-12-30T00:00:12Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Tang0723"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T19:09:49.168796+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 5
-    },
     {
       "at": "2026-12-29T19:24:44.131970+00:00",
       "result": "normal",
@@ -219,6 +228,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 4
+    },
+    {
+      "at": "2026-12-30T00:09:44.208080+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 6
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4384,6 +4402,14 @@
     "17318079": {
       "title": "User:傅雲堂",
       "timestamp": "2026-12-29T23:52:01Z"
+    },
+    "17318086": {
+      "title": "User:YC-111",
+      "timestamp": "2026-12-29T23:57:47Z"
+    },
+    "17318089": {
+      "title": "User:Tang0723",
+      "timestamp": "2026-12-30T00:00:12Z"
     }
   }
 }
