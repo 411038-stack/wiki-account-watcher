@@ -1,24 +1,6 @@
 {
-  "last_logid": 17320317,
+  "last_logid": 17320348,
   "recent_events": [
-    {
-      "logid": 17320081,
-      "title": "User:HarryHu1208",
-      "account_name": "HarryHu1208",
-      "timestamp": "2026-12-30T14:56:51Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "HarryHu1208"
-    },
-    {
-      "logid": 17320086,
-      "title": "User:Bigwave Media",
-      "account_name": "Bigwave Media",
-      "timestamp": "2026-12-30T14:59:01Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Bigwave Media"
-    },
     {
       "logid": 17320131,
       "title": "User:Xu0528",
@@ -99,19 +81,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Yin Yang Kong"
+    },
+    {
+      "logid": 17320327,
+      "title": "User:Wegrowth",
+      "account_name": "Wegrowth",
+      "timestamp": "2026-12-30T16:10:56Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wegrowth"
+    },
+    {
+      "logid": 17320342,
+      "title": "User:Wolf Dragon Kun",
+      "account_name": "Wolf Dragon Kun",
+      "timestamp": "2026-12-30T16:16:55Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wolf Dragon Kun"
+    },
+    {
+      "logid": 17320348,
+      "title": "User:Chen0gen",
+      "account_name": "Chen0gen",
+      "timestamp": "2026-12-30T16:21:40Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Chen0gen"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T11:25:07.202485+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 5
-    },
     {
       "at": "2026-12-30T11:39:45.347541+00:00",
       "result": "normal",
@@ -282,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-30T16:24:45.034147+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4963,6 +4972,18 @@
     "17320317": {
       "title": "User:Yin Yang Kong",
       "timestamp": "2026-12-30T16:06:40Z"
+    },
+    "17320327": {
+      "title": "User:Wegrowth",
+      "timestamp": "2026-12-30T16:10:56Z"
+    },
+    "17320342": {
+      "title": "User:Wolf Dragon Kun",
+      "timestamp": "2026-12-30T16:16:55Z"
+    },
+    "17320348": {
+      "title": "User:Chen0gen",
+      "timestamp": "2026-12-30T16:21:40Z"
     }
   }
 }
