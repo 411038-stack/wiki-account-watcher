@@ -1,24 +1,6 @@
 {
-  "last_logid": 17318881,
+  "last_logid": 17318944,
   "recent_events": [
-    {
-      "logid": 17318774,
-      "title": "User:Maybelline unopened",
-      "account_name": "Maybelline unopened",
-      "timestamp": "2026-12-30T06:56:46Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Maybelline unopened"
-    },
-    {
-      "logid": 17318792,
-      "title": "User:林國王",
-      "account_name": "林國王",
-      "timestamp": "2026-12-30T07:01:48Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "林國王"
-    },
     {
       "logid": 17318844,
       "title": "User:Zhenghaoran",
@@ -81,19 +63,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "FXYYDS"
+    },
+    {
+      "logid": 17318921,
+      "title": "User:Mikeshaohan98",
+      "account_name": "Mikeshaohan98",
+      "timestamp": "2026-12-30T08:15:10Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Mikeshaohan98"
+    },
+    {
+      "logid": 17318924,
+      "title": "User:Fionflying",
+      "account_name": "Fionflying",
+      "timestamp": "2026-12-30T08:15:39Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Fionflying"
+    },
+    {
+      "logid": 17318925,
+      "title": "User:成梓弘",
+      "account_name": "成梓弘",
+      "timestamp": "2026-12-30T08:15:39Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "成梓弘"
+    },
+    {
+      "logid": 17318944,
+      "title": "User:Cacacalos",
+      "account_name": "Cacacalos",
+      "timestamp": "2026-12-30T08:24:03Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Cacacalos"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T03:09:45.698899+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-30T03:24:48.941983+00:00",
       "result": "normal",
@@ -264,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-30T08:24:45.738710+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4705,6 +4723,22 @@
     "17318881": {
       "title": "User:FXYYDS",
       "timestamp": "2026-12-30T07:54:27Z"
+    },
+    "17318921": {
+      "title": "User:Mikeshaohan98",
+      "timestamp": "2026-12-30T08:15:10Z"
+    },
+    "17318924": {
+      "title": "User:Fionflying",
+      "timestamp": "2026-12-30T08:15:39Z"
+    },
+    "17318925": {
+      "title": "User:成梓弘",
+      "timestamp": "2026-12-30T08:15:39Z"
+    },
+    "17318944": {
+      "title": "User:Cacacalos",
+      "timestamp": "2026-12-30T08:24:03Z"
     }
   }
 }
