@@ -1,33 +1,6 @@
 {
-  "last_logid": 17319055,
+  "last_logid": 17319067,
   "recent_events": [
-    {
-      "logid": 17318921,
-      "title": "User:Mikeshaohan98",
-      "account_name": "Mikeshaohan98",
-      "timestamp": "2026-12-30T08:15:10Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Mikeshaohan98"
-    },
-    {
-      "logid": 17318924,
-      "title": "User:Fionflying",
-      "account_name": "Fionflying",
-      "timestamp": "2026-12-30T08:15:39Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Fionflying"
-    },
-    {
-      "logid": 17318925,
-      "title": "User:成梓弘",
-      "account_name": "成梓弘",
-      "timestamp": "2026-12-30T08:15:39Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "成梓弘"
-    },
     {
       "logid": 17318944,
       "title": "User:Cacacalos",
@@ -117,19 +90,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "URWRONG777"
+    },
+    {
+      "logid": 17319067,
+      "title": "User:Q72kn",
+      "account_name": "Q72kn",
+      "timestamp": "2026-12-30T09:27:12Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Q72kn"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T04:24:46.649411+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-30T04:39:45.623517+00:00",
       "result": "normal",
@@ -300,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-30T09:39:43.889380+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4793,6 +4775,10 @@
     "17319055": {
       "title": "User:URWRONG777",
       "timestamp": "2026-12-30T09:20:04Z"
+    },
+    "17319067": {
+      "title": "User:Q72kn",
+      "timestamp": "2026-12-30T09:27:12Z"
     }
   }
 }
