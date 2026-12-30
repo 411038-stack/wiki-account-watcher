@@ -1,33 +1,6 @@
 {
-  "last_logid": 17319016,
+  "last_logid": 17319055,
   "recent_events": [
-    {
-      "logid": 17318874,
-      "title": "User:24HCSk101",
-      "account_name": "24HCSk101",
-      "timestamp": "2026-12-30T07:51:21Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "24HCSk101"
-    },
-    {
-      "logid": 17318878,
-      "title": "User:KrisCheung11",
-      "account_name": "KrisCheung11",
-      "timestamp": "2026-12-30T07:52:33Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "KrisCheung11"
-    },
-    {
-      "logid": 17318881,
-      "title": "User:FXYYDS",
-      "account_name": "FXYYDS",
-      "timestamp": "2026-12-30T07:54:27Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "FXYYDS"
-    },
     {
       "logid": 17318921,
       "title": "User:Mikeshaohan98",
@@ -126,19 +99,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Japanprincess"
+    },
+    {
+      "logid": 17319040,
+      "title": "User:安娜正",
+      "account_name": "安娜正",
+      "timestamp": "2026-12-30T09:11:56Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "安娜正"
+    },
+    {
+      "logid": 17319055,
+      "title": "User:URWRONG777",
+      "account_name": "URWRONG777",
+      "timestamp": "2026-12-30T09:20:04Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "URWRONG777"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T04:09:48.573511+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 16
-    },
     {
       "at": "2026-12-30T04:24:46.649411+00:00",
       "result": "normal",
@@ -309,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 14
+    },
+    {
+      "at": "2026-12-30T09:24:47.019735+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4794,6 +4785,14 @@
     "17319016": {
       "title": "User:Japanprincess",
       "timestamp": "2026-12-30T09:01:33Z"
+    },
+    "17319040": {
+      "title": "User:安娜正",
+      "timestamp": "2026-12-30T09:11:56Z"
+    },
+    "17319055": {
+      "title": "User:URWRONG777",
+      "timestamp": "2026-12-30T09:20:04Z"
     }
   }
 }
