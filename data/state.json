@@ -2,24 +2,6 @@
   "last_logid": 17318881,
   "recent_events": [
     {
-      "logid": 17318742,
-      "title": "User:BapKlonely",
-      "account_name": "BapKlonely",
-      "timestamp": "2026-12-30T06:37:28Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "BapKlonely"
-    },
-    {
-      "logid": 17318752,
-      "title": "User:Sam16666",
-      "account_name": "Sam16666",
-      "timestamp": "2026-12-30T06:45:58Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Sam16666"
-    },
-    {
       "logid": 17318774,
       "title": "User:Maybelline unopened",
       "account_name": "Maybelline unopened",
@@ -103,15 +85,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T02:54:45.909443+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-30T03:09:45.698899+00:00",
       "result": "normal",
@@ -282,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-30T08:09:48.144617+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
