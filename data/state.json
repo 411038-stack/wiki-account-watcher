@@ -1,42 +1,6 @@
 {
-  "last_logid": 17318503,
+  "last_logid": 17318524,
   "recent_events": [
-    {
-      "logid": 17318352,
-      "title": "User:CinemaBro",
-      "account_name": "CinemaBro",
-      "timestamp": "2026-12-30T03:11:52Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "CinemaBro"
-    },
-    {
-      "logid": 17318354,
-      "title": "User:Dongzi Ma",
-      "account_name": "Dongzi Ma",
-      "timestamp": "2026-12-30T03:12:20Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Dongzi Ma"
-    },
-    {
-      "logid": 17318357,
-      "title": "User:Spring226",
-      "account_name": "Spring226",
-      "timestamp": "2026-12-30T03:13:55Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Spring226"
-    },
-    {
-      "logid": 17318368,
-      "title": "User:Yummycompu",
-      "account_name": "Yummycompu",
-      "timestamp": "2026-12-30T03:18:44Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yummycompu"
-    },
     {
       "logid": 17318377,
       "title": "User:Huanghaozhi",
@@ -126,19 +90,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "蒋承洋"
+    },
+    {
+      "logid": 17318514,
+      "title": "User:Gaoqian666888",
+      "account_name": "Gaoqian666888",
+      "timestamp": "2026-12-30T04:27:50Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Gaoqian666888"
+    },
+    {
+      "logid": 17318519,
+      "title": "User:筱桉",
+      "account_name": "筱桉",
+      "timestamp": "2026-12-30T04:30:57Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "筱桉"
+    },
+    {
+      "logid": 17318524,
+      "title": "User:Destneye",
+      "account_name": "Destneye",
+      "timestamp": "2026-12-30T04:31:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Destneye"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T23:39:44.811918+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-29T23:54:50.271212+00:00",
       "result": "normal",
@@ -309,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 14
+    },
+    {
+      "at": "2026-12-30T04:39:45.623517+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4622,6 +4613,18 @@
     "17318503": {
       "title": "User:蒋承洋",
       "timestamp": "2026-12-30T04:20:46Z"
+    },
+    "17318514": {
+      "title": "User:Gaoqian666888",
+      "timestamp": "2026-12-30T04:27:50Z"
+    },
+    "17318519": {
+      "title": "User:筱桉",
+      "timestamp": "2026-12-30T04:30:57Z"
+    },
+    "17318524": {
+      "title": "User:Destneye",
+      "timestamp": "2026-12-30T04:31:51Z"
     }
   }
 }
