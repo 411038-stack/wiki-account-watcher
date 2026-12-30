@@ -1,33 +1,6 @@
 {
-  "last_logid": 17318742,
+  "last_logid": 17318752,
   "recent_events": [
-    {
-      "logid": 17318610,
-      "title": "User:Zmh0393",
-      "account_name": "Zmh0393",
-      "timestamp": "2026-12-30T05:27:01Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zmh0393"
-    },
-    {
-      "logid": 17318620,
-      "title": "User:闲鱼不咸",
-      "account_name": "闲鱼不咸",
-      "timestamp": "2026-12-30T05:30:49Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "闲鱼不咸"
-    },
-    {
-      "logid": 17318624,
-      "title": "User:Havefun.buzz",
-      "account_name": "Havefun.buzz",
-      "timestamp": "2026-12-30T05:33:35Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Havefun.buzz"
-    },
     {
       "logid": 17318633,
       "title": "User:Dcbhjq",
@@ -117,19 +90,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "BapKlonely"
+    },
+    {
+      "logid": 17318752,
+      "title": "User:Sam16666",
+      "account_name": "Sam16666",
+      "timestamp": "2026-12-30T06:45:58Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Sam16666"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T01:54:44.711838+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-30T02:09:44.178707+00:00",
       "result": "normal",
@@ -300,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-30T06:54:45.821338+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4701,6 +4683,10 @@
     "17318742": {
       "title": "User:BapKlonely",
       "timestamp": "2026-12-30T06:37:28Z"
+    },
+    "17318752": {
+      "title": "User:Sam16666",
+      "timestamp": "2026-12-30T06:45:58Z"
     }
   }
 }
