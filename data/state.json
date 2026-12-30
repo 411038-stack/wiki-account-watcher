@@ -1,15 +1,6 @@
 {
-  "last_logid": 17318327,
+  "last_logid": 17318377,
   "recent_events": [
-    {
-      "logid": 17318236,
-      "title": "User:Dylan1099",
-      "account_name": "Dylan1099",
-      "timestamp": "2026-12-30T02:02:07Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Dylan1099"
-    },
     {
       "logid": 17318244,
       "title": "User:Shi kong yi xue",
@@ -108,19 +99,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Ming 6778"
+    },
+    {
+      "logid": 17318352,
+      "title": "User:CinemaBro",
+      "account_name": "CinemaBro",
+      "timestamp": "2026-12-30T03:11:52Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "CinemaBro"
+    },
+    {
+      "logid": 17318354,
+      "title": "User:Dongzi Ma",
+      "account_name": "Dongzi Ma",
+      "timestamp": "2026-12-30T03:12:20Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Dongzi Ma"
+    },
+    {
+      "logid": 17318357,
+      "title": "User:Spring226",
+      "account_name": "Spring226",
+      "timestamp": "2026-12-30T03:13:55Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Spring226"
+    },
+    {
+      "logid": 17318368,
+      "title": "User:Yummycompu",
+      "account_name": "Yummycompu",
+      "timestamp": "2026-12-30T03:18:44Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yummycompu"
+    },
+    {
+      "logid": 17318377,
+      "title": "User:Huanghaozhi",
+      "account_name": "Huanghaozhi",
+      "timestamp": "2026-12-30T03:22:25Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Huanghaozhi"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T22:24:44.502642+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 3
-    },
     {
       "at": "2026-12-29T22:39:43.086275+00:00",
       "result": "normal",
@@ -291,6 +318,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
+    },
+    {
+      "at": "2026-12-30T03:24:48.941983+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 16
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4548,6 +4584,26 @@
     "17318327": {
       "title": "User:Ming 6778",
       "timestamp": "2026-12-30T02:55:00Z"
+    },
+    "17318352": {
+      "title": "User:CinemaBro",
+      "timestamp": "2026-12-30T03:11:52Z"
+    },
+    "17318354": {
+      "title": "User:Dongzi Ma",
+      "timestamp": "2026-12-30T03:12:20Z"
+    },
+    "17318357": {
+      "title": "User:Spring226",
+      "timestamp": "2026-12-30T03:13:55Z"
+    },
+    "17318368": {
+      "title": "User:Yummycompu",
+      "timestamp": "2026-12-30T03:18:44Z"
+    },
+    "17318377": {
+      "title": "User:Huanghaozhi",
+      "timestamp": "2026-12-30T03:22:25Z"
     }
   }
 }
