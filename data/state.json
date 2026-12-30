@@ -1,24 +1,6 @@
 {
-  "last_logid": 17318752,
+  "last_logid": 17318792,
   "recent_events": [
-    {
-      "logid": 17318633,
-      "title": "User:Dcbhjq",
-      "account_name": "Dcbhjq",
-      "timestamp": "2026-12-30T05:39:07Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Dcbhjq"
-    },
-    {
-      "logid": 17318649,
-      "title": "User:Lotusopen16899",
-      "account_name": "Lotusopen16899",
-      "timestamp": "2026-12-30T05:46:56Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Lotusopen16899"
-    },
     {
       "logid": 17318659,
       "title": "User:Aason chan",
@@ -99,19 +81,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Sam16666"
+    },
+    {
+      "logid": 17318774,
+      "title": "User:Maybelline unopened",
+      "account_name": "Maybelline unopened",
+      "timestamp": "2026-12-30T06:56:46Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Maybelline unopened"
+    },
+    {
+      "logid": 17318792,
+      "title": "User:林國王",
+      "account_name": "林國王",
+      "timestamp": "2026-12-30T07:01:48Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "林國王"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T02:09:44.178707+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 10
-    },
     {
       "at": "2026-12-30T02:24:45.571525+00:00",
       "result": "normal",
@@ -279,6 +270,15 @@
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
+    },
+    {
+      "at": "2026-12-30T07:09:43.164340+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
@@ -4687,6 +4687,14 @@
     "17318752": {
       "title": "User:Sam16666",
       "timestamp": "2026-12-30T06:45:58Z"
+    },
+    "17318774": {
+      "title": "User:Maybelline unopened",
+      "timestamp": "2026-12-30T06:56:46Z"
+    },
+    "17318792": {
+      "title": "User:林國王",
+      "timestamp": "2026-12-30T07:01:48Z"
     }
   }
 }
