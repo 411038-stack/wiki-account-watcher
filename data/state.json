@@ -1,15 +1,6 @@
 {
-  "last_logid": 17320275,
+  "last_logid": 17320317,
   "recent_events": [
-    {
-      "logid": 17320038,
-      "title": "User:蔡夜櫻",
-      "account_name": "蔡夜櫻",
-      "timestamp": "2026-12-30T14:37:54Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "蔡夜櫻"
-    },
     {
       "logid": 17320081,
       "title": "User:HarryHu1208",
@@ -99,19 +90,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Klyted0"
+    },
+    {
+      "logid": 17320317,
+      "title": "User:Yin Yang Kong",
+      "account_name": "Yin Yang Kong",
+      "timestamp": "2026-12-30T16:06:40Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yin Yang Kong"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T11:09:48.883765+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 5
-    },
     {
       "at": "2026-12-30T11:25:07.202485+00:00",
       "result": "normal",
@@ -279,6 +270,15 @@
       "result": "normal",
       "new_events": 3,
       "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
+    },
+    {
+      "at": "2026-12-30T16:09:46.004713+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
@@ -4959,6 +4959,10 @@
     "17320275": {
       "title": "User:Klyted0",
       "timestamp": "2026-12-30T15:54:06Z"
+    },
+    "17320317": {
+      "title": "User:Yin Yang Kong",
+      "timestamp": "2026-12-30T16:06:40Z"
     }
   }
 }
