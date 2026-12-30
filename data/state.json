@@ -1,42 +1,6 @@
 {
-  "last_logid": 17318995,
+  "last_logid": 17319016,
   "recent_events": [
-    {
-      "logid": 17318844,
-      "title": "User:Zhenghaoran",
-      "account_name": "Zhenghaoran",
-      "timestamp": "2026-12-30T07:35:40Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zhenghaoran"
-    },
-    {
-      "logid": 17318847,
-      "title": "User:WMJ051020",
-      "account_name": "WMJ051020",
-      "timestamp": "2026-12-30T07:36:33Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "WMJ051020"
-    },
-    {
-      "logid": 17318855,
-      "title": "User:SunHuiling",
-      "account_name": "SunHuiling",
-      "timestamp": "2026-12-30T07:38:50Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "SunHuiling"
-    },
-    {
-      "logid": 17318862,
-      "title": "User:張杏如",
-      "account_name": "張杏如",
-      "timestamp": "2026-12-30T07:43:37Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "張杏如"
-    },
     {
       "logid": 17318874,
       "title": "User:24HCSk101",
@@ -153,19 +117,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Lucas mingzhen"
+    },
+    {
+      "logid": 17319016,
+      "title": "User:Japanprincess",
+      "account_name": "Japanprincess",
+      "timestamp": "2026-12-30T09:01:33Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Japanprincess"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T03:54:46.211368+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-30T04:09:48.573511+00:00",
       "result": "normal",
@@ -336,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 17
+    },
+    {
+      "at": "2026-12-30T09:09:43.475902+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4817,6 +4790,10 @@
     "17318995": {
       "title": "User:Lucas mingzhen",
       "timestamp": "2026-12-30T08:53:51Z"
+    },
+    "17319016": {
+      "title": "User:Japanprincess",
+      "timestamp": "2026-12-30T09:01:33Z"
     }
   }
 }
