@@ -1,5 +1,5 @@
 {
-  "last_logid": 17319860,
+  "last_logid": 17319910,
   "recent_events": [
     {
       "logid": 17319715,
@@ -81,19 +81,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Cj6rul u06"
+    },
+    {
+      "logid": 17319895,
+      "title": "User:Feng411",
+      "account_name": "Feng411",
+      "timestamp": "2026-12-30T13:43:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Feng411"
+    },
+    {
+      "logid": 17319903,
+      "title": "User:Wangshuchen",
+      "account_name": "Wangshuchen",
+      "timestamp": "2026-12-30T13:46:26Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wangshuchen"
+    },
+    {
+      "logid": 17319910,
+      "title": "User:Jcmj0816",
+      "account_name": "Jcmj0816",
+      "timestamp": "2026-12-30T13:49:27Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jcmj0816"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T08:54:48.175148+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 17
-    },
     {
       "at": "2026-12-30T09:09:43.475902+00:00",
       "result": "normal",
@@ -264,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-30T13:54:51.229797+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4865,6 +4892,18 @@
     "17319860": {
       "title": "User:Cj6rul u06",
       "timestamp": "2026-12-30T13:32:17Z"
+    },
+    "17319895": {
+      "title": "User:Feng411",
+      "timestamp": "2026-12-30T13:43:13Z"
+    },
+    "17319903": {
+      "title": "User:Wangshuchen",
+      "timestamp": "2026-12-30T13:46:26Z"
+    },
+    "17319910": {
+      "title": "User:Jcmj0816",
+      "timestamp": "2026-12-30T13:49:27Z"
     }
   }
 }
