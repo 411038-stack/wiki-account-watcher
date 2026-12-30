@@ -1,15 +1,6 @@
 {
-  "last_logid": 17319528,
+  "last_logid": 17319560,
   "recent_events": [
-    {
-      "logid": 17319138,
-      "title": "User:LiLilililili112344",
-      "account_name": "LiLilililili112344",
-      "timestamp": "2026-12-30T09:58:41Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "LiLilililili112344"
-    },
     {
       "logid": 17319188,
       "title": "User:GC19770707",
@@ -45,19 +36,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Littleredbean"
+    },
+    {
+      "logid": 17319560,
+      "title": "User:Vecece",
+      "account_name": "Vecece",
+      "timestamp": "2026-12-30T11:25:02Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Vecece"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T06:09:45.728685+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2026-12-30T06:24:49.201092+00:00",
       "result": "normal",
@@ -225,6 +216,15 @@
       "result": "normal",
       "new_events": 3,
       "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 5
+    },
+    {
+      "at": "2026-12-30T11:25:07.202485+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 5
@@ -4745,6 +4745,10 @@
     "17319528": {
       "title": "User:Littleredbean",
       "timestamp": "2026-12-30T11:08:18Z"
+    },
+    "17319560": {
+      "title": "User:Vecece",
+      "timestamp": "2026-12-30T11:25:02Z"
     }
   }
 }
