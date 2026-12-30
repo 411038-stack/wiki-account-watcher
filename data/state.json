@@ -1,15 +1,6 @@
 {
-  "last_logid": 17319993,
+  "last_logid": 17320038,
   "recent_events": [
-    {
-      "logid": 17319810,
-      "title": "User:Yuanhangbei",
-      "account_name": "Yuanhangbei",
-      "timestamp": "2026-12-30T13:05:51Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yuanhangbei"
-    },
     {
       "logid": 17319845,
       "title": "User:Sunnan746",
@@ -108,19 +99,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "DaiYuH"
+    },
+    {
+      "logid": 17320038,
+      "title": "User:蔡夜櫻",
+      "account_name": "蔡夜櫻",
+      "timestamp": "2026-12-30T14:37:54Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "蔡夜櫻"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T09:39:43.889380+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-30T09:54:48.736235+00:00",
       "result": "normal",
@@ -288,6 +279,15 @@
       "result": "normal",
       "new_events": 2,
       "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
+    },
+    {
+      "at": "2026-12-30T14:39:49.915594+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
@@ -4924,6 +4924,10 @@
     "17319993": {
       "title": "User:DaiYuH",
       "timestamp": "2026-12-30T14:20:51Z"
+    },
+    "17320038": {
+      "title": "User:蔡夜櫻",
+      "timestamp": "2026-12-30T14:37:54Z"
     }
   }
 }
