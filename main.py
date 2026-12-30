@@ -18,7 +18,7 @@ import requests
 # Configuration
 # ============================================================
 
-VERSION = "3.0.0"
+VERSION = "3.0.1"
 API_URL = "https://zh.wikipedia.org/w/api.php"
 
 USER_AGENT = os.getenv(
@@ -499,8 +499,13 @@ def find_matches(account_name, config):
 def name_filter_notice(account_name, timestamp, matched):
     """Report a literal rule match, never an account identity or violation."""
     def literal(value):
-        return "".join(f"&#{ord(c)};" if c in "[]{}<>|&'~\n\r" else c
-                       for c in str(value))
+        # Show rule text exactly as written without numeric character
+        # references (&#...;), which AbuseFilter 323 blocks. <nowiki>
+        # stops wikitext interpretation; a zero-width space after "<"
+        # prevents the value itself from closing the nowiki tag.
+        text = str(value).replace("\r", " ").replace("\n", " ")
+        text = text.replace("<", "<\u200b")
+        return "<nowiki>" + text + "</nowiki>"
     lines = [
         "== Wiki Account Watcher：出現疑似破壞者 ==",
         "* 帳號名稱：{{Unping|" + account_name + "}}",
