@@ -2,24 +2,6 @@
   "last_logid": 17320450,
   "recent_events": [
     {
-      "logid": 17320348,
-      "title": "User:Chen0gen",
-      "account_name": "Chen0gen",
-      "timestamp": "2026-12-30T16:21:40Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Chen0gen"
-    },
-    {
-      "logid": 17320373,
-      "title": "User:风宫石子",
-      "account_name": "风宫石子",
-      "timestamp": "2026-12-30T16:30:58Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "风宫石子"
-    },
-    {
       "logid": 17320390,
       "title": "User:Beyondog",
       "account_name": "Beyondog",
@@ -67,15 +49,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T12:54:45.879985+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-30T13:09:47.904347+00:00",
       "result": "normal",
@@ -246,6 +219,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 7
+    },
+    {
+      "at": "2026-12-30T17:54:44.653226+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 5
     }
   ],
   "legacy_v20_sent_alerts": {
