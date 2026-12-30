@@ -1,33 +1,6 @@
 {
-  "last_logid": 17318136,
+  "last_logid": 17318164,
   "recent_events": [
-    {
-      "logid": 17318079,
-      "title": "User:傅雲堂",
-      "account_name": "傅雲堂",
-      "timestamp": "2026-12-29T23:52:01Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "傅雲堂"
-    },
-    {
-      "logid": 17318086,
-      "title": "User:YC-111",
-      "account_name": "YC-111",
-      "timestamp": "2026-12-29T23:57:47Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "YC-111"
-    },
-    {
-      "logid": 17318089,
-      "title": "User:Tang0723",
-      "account_name": "Tang0723",
-      "timestamp": "2026-12-30T00:00:12Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Tang0723"
-    },
     {
       "logid": 17318131,
       "title": "User:Elwinyang",
@@ -45,19 +18,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "TIANYANG1992"
+    },
+    {
+      "logid": 17318164,
+      "title": "User:Liz112077",
+      "account_name": "Liz112077",
+      "timestamp": "2026-12-30T01:24:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Liz112077"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T20:24:43.353946+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-29T20:39:45.032041+00:00",
       "result": "normal",
@@ -228,6 +201,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 5
+    },
+    {
+      "at": "2026-12-30T01:24:48.980578+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 3
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4409,6 +4391,10 @@
     "17318136": {
       "title": "User:TIANYANG1992",
       "timestamp": "2026-12-30T00:52:48Z"
+    },
+    "17318164": {
+      "title": "User:Liz112077",
+      "timestamp": "2026-12-30T01:24:22Z"
     }
   }
 }
