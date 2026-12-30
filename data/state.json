@@ -1,15 +1,6 @@
 {
-  "last_logid": 17319845,
+  "last_logid": 17319860,
   "recent_events": [
-    {
-      "logid": 17319653,
-      "title": "User:Kailin Mai",
-      "account_name": "Kailin Mai",
-      "timestamp": "2026-12-30T12:09:09Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Kailin Mai"
-    },
     {
       "logid": 17319715,
       "title": "User:Www1119758",
@@ -72,19 +63,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Sunnan746"
+    },
+    {
+      "logid": 17319850,
+      "title": "User:ONthemoon42",
+      "account_name": "ONthemoon42",
+      "timestamp": "2026-12-30T13:26:17Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "ONthemoon42"
+    },
+    {
+      "logid": 17319860,
+      "title": "User:Cj6rul u06",
+      "account_name": "Cj6rul u06",
+      "timestamp": "2026-12-30T13:32:17Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Cj6rul u06"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T08:39:45.759695+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-30T08:54:48.175148+00:00",
       "result": "normal",
@@ -255,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 8
+    },
+    {
+      "at": "2026-12-30T13:39:45.648811+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4848,6 +4857,14 @@
     "17319845": {
       "title": "User:Sunnan746",
       "timestamp": "2026-12-30T13:23:09Z"
+    },
+    "17319850": {
+      "title": "User:ONthemoon42",
+      "timestamp": "2026-12-30T13:26:17Z"
+    },
+    "17319860": {
+      "title": "User:Cj6rul u06",
+      "timestamp": "2026-12-30T13:32:17Z"
     }
   }
 }
