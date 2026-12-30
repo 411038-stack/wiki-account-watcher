@@ -1,51 +1,6 @@
 {
-  "last_logid": 17318792,
+  "last_logid": 17318855,
   "recent_events": [
-    {
-      "logid": 17318659,
-      "title": "User:Aason chan",
-      "account_name": "Aason chan",
-      "timestamp": "2026-12-30T05:56:16Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Aason chan"
-    },
-    {
-      "logid": 17318665,
-      "title": "User:Tanalice141016",
-      "account_name": "Tanalice141016",
-      "timestamp": "2026-12-30T06:01:25Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Tanalice141016"
-    },
-    {
-      "logid": 17318667,
-      "title": "User:Garmin yyy",
-      "account_name": "Garmin yyy",
-      "timestamp": "2026-12-30T06:02:47Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Garmin yyy"
-    },
-    {
-      "logid": 17318672,
-      "title": "User:Lqq224",
-      "account_name": "Lqq224",
-      "timestamp": "2026-12-30T06:04:48Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Lqq224"
-    },
-    {
-      "logid": 17318684,
-      "title": "User:LBCAyaka",
-      "account_name": "LBCAyaka",
-      "timestamp": "2026-12-30T06:11:23Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "LBCAyaka"
-    },
     {
       "logid": 17318710,
       "title": "User:Jessie0205-Third",
@@ -99,19 +54,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "林國王"
+    },
+    {
+      "logid": 17318844,
+      "title": "User:Zhenghaoran",
+      "account_name": "Zhenghaoran",
+      "timestamp": "2026-12-30T07:35:40Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zhenghaoran"
+    },
+    {
+      "logid": 17318847,
+      "title": "User:WMJ051020",
+      "account_name": "WMJ051020",
+      "timestamp": "2026-12-30T07:36:33Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "WMJ051020"
+    },
+    {
+      "logid": 17318855,
+      "title": "User:SunHuiling",
+      "account_name": "SunHuiling",
+      "timestamp": "2026-12-30T07:38:50Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "SunHuiling"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T02:24:45.571525+00:00",
-      "result": "normal",
-      "new_events": 5,
-      "eligible_events": 5,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-30T02:39:44.049431+00:00",
       "result": "normal",
@@ -282,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-30T07:39:48.290969+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4695,6 +4677,18 @@
     "17318792": {
       "title": "User:林國王",
       "timestamp": "2026-12-30T07:01:48Z"
+    },
+    "17318844": {
+      "title": "User:Zhenghaoran",
+      "timestamp": "2026-12-30T07:35:40Z"
+    },
+    "17318847": {
+      "title": "User:WMJ051020",
+      "timestamp": "2026-12-30T07:36:33Z"
+    },
+    "17318855": {
+      "title": "User:SunHuiling",
+      "timestamp": "2026-12-30T07:38:50Z"
     }
   }
 }
