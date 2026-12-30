@@ -1,341 +1,233 @@
 {
-  "last_logid": 17314968,
+  "last_logid": 17318136,
   "recent_events": [
     {
-      "logid": 17314815,
-      "title": "User:Hongru Zhao",
-      "account_name": "Hongru Zhao",
-      "timestamp": "2026-12-29T04:23:25Z",
+      "logid": 17318079,
+      "title": "User:傅雲堂",
+      "account_name": "傅雲堂",
+      "timestamp": "2026-12-29T23:52:01Z",
       "event_type": "newusers",
       "event_action": "create",
-      "log_user": "Hongru Zhao"
+      "log_user": "傅雲堂"
     },
     {
-      "logid": 17314819,
-      "title": "User:Wenchiuhsieh",
-      "account_name": "Wenchiuhsieh",
-      "timestamp": "2026-12-29T04:24:35Z",
+      "logid": 17318086,
+      "title": "User:YC-111",
+      "account_name": "YC-111",
+      "timestamp": "2026-12-29T23:57:47Z",
       "event_type": "newusers",
       "event_action": "create",
-      "log_user": "Wenchiuhsieh"
+      "log_user": "YC-111"
     },
     {
-      "logid": 17314861,
-      "title": "User:Jun626821",
-      "account_name": "Jun626821",
-      "timestamp": "2026-12-29T04:38:33Z",
+      "logid": 17318089,
+      "title": "User:Tang0723",
+      "account_name": "Tang0723",
+      "timestamp": "2026-12-30T00:00:12Z",
       "event_type": "newusers",
       "event_action": "create",
-      "log_user": "Jun626821"
+      "log_user": "Tang0723"
     },
     {
-      "logid": 17314865,
-      "title": "User:天才甜菜",
-      "account_name": "天才甜菜",
-      "timestamp": "2026-12-29T04:40:55Z",
+      "logid": 17318131,
+      "title": "User:Elwinyang",
+      "account_name": "Elwinyang",
+      "timestamp": "2026-12-30T00:46:05Z",
       "event_type": "newusers",
       "event_action": "create",
-      "log_user": "天才甜菜"
+      "log_user": "Elwinyang"
     },
     {
-      "logid": 17314870,
-      "title": "User:Octopus1841",
-      "account_name": "Octopus1841",
-      "timestamp": "2026-12-29T04:42:27Z",
+      "logid": 17318136,
+      "title": "User:TIANYANG1992",
+      "account_name": "TIANYANG1992",
+      "timestamp": "2026-12-30T00:52:48Z",
       "event_type": "newusers",
       "event_action": "create",
-      "log_user": "Octopus1841"
-    },
-    {
-      "logid": 17314875,
-      "title": "User:Robntealnte",
-      "account_name": "Robntealnte",
-      "timestamp": "2026-12-29T04:47:50Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Robntealnte"
-    },
-    {
-      "logid": 17314906,
-      "title": "User:Ferahe",
-      "account_name": "Ferahe",
-      "timestamp": "2026-12-29T05:10:35Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ferahe"
-    },
-    {
-      "logid": 17314908,
-      "title": "User:Zuozongli",
-      "account_name": "Zuozongli",
-      "timestamp": "2026-12-29T05:11:21Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zuozongli"
-    },
-    {
-      "logid": 17314910,
-      "title": "User:HoyBond",
-      "account_name": "HoyBond",
-      "timestamp": "2026-12-29T05:11:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "HoyBond"
-    },
-    {
-      "logid": 17314914,
-      "title": "User:Wxq0305",
-      "account_name": "Wxq0305",
-      "timestamp": "2026-12-29T05:16:15Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wxq0305"
-    },
-    {
-      "logid": 17314924,
-      "title": "User:李义龙",
-      "account_name": "李义龙",
-      "timestamp": "2026-12-29T05:20:34Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "李义龙"
-    },
-    {
-      "logid": 17314931,
-      "title": "User:想和爱莉姓爱",
-      "account_name": "想和爱莉姓爱",
-      "timestamp": "2026-12-29T05:24:04Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "想和爱莉姓爱"
-    },
-    {
-      "logid": 17314937,
-      "title": "User:HiBye11",
-      "account_name": "HiBye11",
-      "timestamp": "2026-12-29T05:27:27Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "HiBye11"
-    },
-    {
-      "logid": 17314944,
-      "title": "User:Abc79cba",
-      "account_name": "Abc79cba",
-      "timestamp": "2026-12-29T05:31:54Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Abc79cba"
-    },
-    {
-      "logid": 17314947,
-      "title": "User:Jolly9573",
-      "account_name": "Jolly9573",
-      "timestamp": "2026-12-29T05:32:12Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jolly9573"
-    },
-    {
-      "logid": 17314966,
-      "title": "User:Vicki Lolo",
-      "account_name": "Vicki Lolo",
-      "timestamp": "2026-12-29T05:36:55Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Vicki Lolo"
-    },
-    {
-      "logid": 17314968,
-      "title": "User:Cdb58",
-      "account_name": "Cdb58",
-      "timestamp": "2026-12-29T05:37:09Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Cdb58"
+      "log_user": "TIANYANG1992"
     }
   ],
   "alerts": {},
   "run_history": [
     {
-      "at": "2026-12-29T00:54:45.917884+00:00",
+      "at": "2026-12-29T20:24:43.353946+00:00",
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
-      "retained_events": 9
+      "retained_events": 4
     },
     {
-      "at": "2026-12-29T01:09:45.076770+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 10
-    },
-    {
-      "at": "2026-12-29T01:24:56.268335+00:00",
+      "at": "2026-12-29T20:39:45.032041+00:00",
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
-      "retained_events": 9
+      "retained_events": 5
     },
     {
-      "at": "2026-12-29T01:39:44.819836+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
-    {
-      "at": "2026-12-29T01:54:43.377083+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
-    {
-      "at": "2026-12-29T02:09:43.141851+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
-    {
-      "at": "2026-12-29T02:24:47.489325+00:00",
+      "at": "2026-12-29T20:54:43.959167+00:00",
       "result": "normal",
       "new_events": 0,
       "eligible_events": 0,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
-      "retained_events": 8
+      "retained_events": 5
     },
     {
-      "at": "2026-12-29T02:39:45.691985+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
-    {
-      "at": "2026-12-29T02:54:44.399593+00:00",
-      "result": "normal",
-      "new_events": 5,
-      "eligible_events": 5,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 10
-    },
-    {
-      "at": "2026-12-29T03:10:04.611120+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
-    {
-      "at": "2026-12-29T03:24:59.324728+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
-    {
-      "at": "2026-12-29T03:39:46.745170+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 16
-    },
-    {
-      "at": "2026-12-29T03:54:49.440563+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 17
-    },
-    {
-      "at": "2026-12-29T04:09:47.137669+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 16
-    },
-    {
-      "at": "2026-12-29T04:24:44.049960+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 17
-    },
-    {
-      "at": "2026-12-29T04:39:50.193906+00:00",
+      "at": "2026-12-29T21:10:04.773859+00:00",
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
-      "retained_events": 15
+      "retained_events": 6
     },
     {
-      "at": "2026-12-29T04:54:42.233447+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
-    {
-      "at": "2026-12-29T05:09:50.353249+00:00",
+      "at": "2026-12-29T21:25:09.388907+00:00",
       "result": "normal",
       "new_events": 0,
       "eligible_events": 0,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
-      "retained_events": 11
+      "retained_events": 4
     },
     {
-      "at": "2026-12-29T05:24:46.591832+00:00",
+      "at": "2026-12-29T21:39:46.782932+00:00",
       "result": "normal",
-      "new_events": 6,
-      "eligible_events": 6,
+      "new_events": 2,
+      "eligible_events": 2,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
-      "retained_events": 15
+      "retained_events": 4
     },
     {
-      "at": "2026-12-29T05:39:45.894665+00:00",
+      "at": "2026-12-29T21:54:47.333592+00:00",
       "result": "normal",
-      "new_events": 5,
-      "eligible_events": 5,
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
-      "retained_events": 17
+      "retained_events": 5
+    },
+    {
+      "at": "2026-12-29T22:09:46.230099+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 4
+    },
+    {
+      "at": "2026-12-29T22:24:44.502642+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 3
+    },
+    {
+      "at": "2026-12-29T22:39:43.086275+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 4
+    },
+    {
+      "at": "2026-12-29T22:54:43.196692+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 2
+    },
+    {
+      "at": "2026-12-29T23:09:46.516023+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 1
+    },
+    {
+      "at": "2026-12-29T23:25:06.523597+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 3
+    },
+    {
+      "at": "2026-12-29T23:39:44.811918+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 4
+    },
+    {
+      "at": "2026-12-29T23:54:50.271212+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 4
+    },
+    {
+      "at": "2026-12-30T00:09:44.208080+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 6
+    },
+    {
+      "at": "2026-12-30T00:24:44.978457+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 6
+    },
+    {
+      "at": "2026-12-30T00:40:01.773440+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 4
+    },
+    {
+      "at": "2026-12-30T00:54:44.420043+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 6
+    },
+    {
+      "at": "2026-12-30T01:09:46.580679+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 5
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -3985,6 +3877,538 @@
     "17314968": {
       "title": "User:Cdb58",
       "timestamp": "2026-12-29T05:37:09Z"
+    },
+    "17314989": {
+      "title": "User:MenMenDaXia",
+      "timestamp": "2026-12-29T05:54:37Z"
+    },
+    "17314992": {
+      "title": "User:Liyuxi0",
+      "timestamp": "2026-12-29T05:55:46Z"
+    },
+    "17315032": {
+      "title": "User:2j4286",
+      "timestamp": "2026-12-29T06:25:14Z"
+    },
+    "17315036": {
+      "title": "User:残响无应",
+      "timestamp": "2026-12-29T06:26:26Z"
+    },
+    "17315050": {
+      "title": "User:Postman Jack",
+      "timestamp": "2026-12-29T06:41:23Z"
+    },
+    "17315060": {
+      "title": "User:GuidoCyo",
+      "timestamp": "2026-12-29T06:52:42Z"
+    },
+    "17315074": {
+      "title": "User:OuJY",
+      "timestamp": "2026-12-29T07:03:12Z"
+    },
+    "17315076": {
+      "title": "User:五月的晴天",
+      "timestamp": "2026-12-29T07:03:36Z"
+    },
+    "17315080": {
+      "title": "User:Songmengya",
+      "timestamp": "2026-12-29T07:04:34Z"
+    },
+    "17315085": {
+      "title": "User:3265325692l",
+      "timestamp": "2026-12-29T07:06:48Z"
+    },
+    "17315087": {
+      "title": "User:李洛薇",
+      "timestamp": "2026-12-29T07:07:17Z"
+    },
+    "17315121": {
+      "title": "User:OooUroborus",
+      "timestamp": "2026-12-29T07:24:21Z"
+    },
+    "17315129": {
+      "title": "User:Sizuki-Alice",
+      "timestamp": "2026-12-29T07:29:42Z"
+    },
+    "17315139": {
+      "title": "User:PlumWhisper",
+      "timestamp": "2026-12-29T07:33:34Z"
+    },
+    "17315148": {
+      "title": "User:飞行员塔塔",
+      "timestamp": "2026-12-29T07:37:56Z"
+    },
+    "17315151": {
+      "title": "User:TANG YUNXIANG",
+      "timestamp": "2026-12-29T07:38:53Z"
+    },
+    "17315155": {
+      "title": "User:News Gone",
+      "timestamp": "2026-12-29T07:40:17Z"
+    },
+    "17315165": {
+      "title": "User:Seven7cx",
+      "timestamp": "2026-12-29T07:45:01Z"
+    },
+    "17315175": {
+      "title": "User:Asterous666",
+      "timestamp": "2026-12-29T07:48:13Z"
+    },
+    "17315183": {
+      "title": "User:USAMRDCMr.G",
+      "timestamp": "2026-12-29T07:49:06Z"
+    },
+    "17315191": {
+      "title": "User:Winson Zeng",
+      "timestamp": "2026-12-29T07:49:41Z"
+    },
+    "17315221": {
+      "title": "User:老鼠爱吃知识起司",
+      "timestamp": "2026-12-29T08:00:38Z"
+    },
+    "17315235": {
+      "title": "User:丰田车吃的",
+      "timestamp": "2026-12-29T08:07:00Z"
+    },
+    "17315250": {
+      "title": "User:Changan Chen",
+      "timestamp": "2026-12-29T08:14:30Z"
+    },
+    "17315264": {
+      "title": "User:Simon917813",
+      "timestamp": "2026-12-29T08:24:53Z"
+    },
+    "17315277": {
+      "title": "User:Leichina",
+      "timestamp": "2026-12-29T08:32:08Z"
+    },
+    "17315279": {
+      "title": "User:Pokicat",
+      "timestamp": "2026-12-29T08:32:56Z"
+    },
+    "17315301": {
+      "title": "User:Furrettimmy",
+      "timestamp": "2026-12-29T08:42:49Z"
+    },
+    "17315305": {
+      "title": "User:Amazing3050",
+      "timestamp": "2026-12-29T08:43:59Z"
+    },
+    "17315311": {
+      "title": "User:Godbaba",
+      "timestamp": "2026-12-29T08:45:58Z"
+    },
+    "17315320": {
+      "title": "User:NOOBC12307",
+      "timestamp": "2026-12-29T08:51:29Z"
+    },
+    "17315342": {
+      "title": "User:XinYu98",
+      "timestamp": "2026-12-29T08:58:16Z"
+    },
+    "17315348": {
+      "title": "User:Bvwd",
+      "timestamp": "2026-12-29T09:02:32Z"
+    },
+    "17315357": {
+      "title": "User:Luojia217",
+      "timestamp": "2026-12-29T09:08:16Z"
+    },
+    "17315371": {
+      "title": "User:Llzx.liulian",
+      "timestamp": "2026-12-29T09:14:03Z"
+    },
+    "17315390": {
+      "title": "User:XXParzival0316",
+      "timestamp": "2026-12-29T09:21:29Z"
+    },
+    "17315415": {
+      "title": "User:WikauthorTW",
+      "timestamp": "2026-12-29T09:31:20Z"
+    },
+    "17315420": {
+      "title": "User:CeappleC",
+      "timestamp": "2026-12-29T09:33:12Z"
+    },
+    "17315425": {
+      "title": "User:Bookiano",
+      "timestamp": "2026-12-29T09:34:58Z"
+    },
+    "17315450": {
+      "title": "User:退回高手",
+      "timestamp": "2026-12-29T09:39:19Z"
+    },
+    "17315458": {
+      "title": "User:无须臾居",
+      "timestamp": "2026-12-29T09:44:21Z"
+    },
+    "17315464": {
+      "title": "User:Theone56854",
+      "timestamp": "2026-12-29T09:48:12Z"
+    },
+    "17315468": {
+      "title": "User:LAWRENCE424",
+      "timestamp": "2026-12-29T09:50:10Z"
+    },
+    "17315485": {
+      "title": "User:Evol325",
+      "timestamp": "2026-12-29T09:56:49Z"
+    },
+    "17315487": {
+      "title": "User:Kiitsunagano",
+      "timestamp": "2026-12-29T09:59:12Z"
+    },
+    "17315518": {
+      "title": "User:BlueWhale1216",
+      "timestamp": "2026-12-29T10:18:35Z"
+    },
+    "17315571": {
+      "title": "User:FergusPuppy",
+      "timestamp": "2026-12-29T10:46:37Z"
+    },
+    "17315685": {
+      "title": "User:Redmoon00009",
+      "timestamp": "2026-12-29T10:50:48Z"
+    },
+    "17316184": {
+      "title": "User:LIMSCHYUAN",
+      "timestamp": "2026-12-29T10:54:59Z"
+    },
+    "17316598": {
+      "title": "User:ChenJustin",
+      "timestamp": "2026-12-29T11:14:26Z"
+    },
+    "17316628": {
+      "title": "User:龚天",
+      "timestamp": "2026-12-29T11:33:22Z"
+    },
+    "17316632": {
+      "title": "User:Renamed user 3512ecbcd66d048bc936b48f40b27364",
+      "timestamp": "2026-12-29T11:34:16Z"
+    },
+    "17316633": {
+      "title": "User:Ymzhaopsy",
+      "timestamp": "2026-12-29T11:34:16Z"
+    },
+    "17316643": {
+      "title": "User:文启星",
+      "timestamp": "2026-12-29T11:38:18Z"
+    },
+    "17316645": {
+      "title": "User:523348704lh",
+      "timestamp": "2026-12-29T11:38:41Z"
+    },
+    "17316664": {
+      "title": "User:Zhangjunj",
+      "timestamp": "2026-12-29T11:49:26Z"
+    },
+    "17316697": {
+      "title": "User:Rainstorm12314",
+      "timestamp": "2026-12-29T12:06:34Z"
+    },
+    "17316701": {
+      "title": "User:Zhangniancj",
+      "timestamp": "2026-12-29T12:07:42Z"
+    },
+    "17316707": {
+      "title": "User:우호",
+      "timestamp": "2026-12-29T12:10:05Z"
+    },
+    "17316710": {
+      "title": "User:Gregchiu",
+      "timestamp": "2026-12-29T12:10:25Z"
+    },
+    "17316719": {
+      "title": "User:幸运星245",
+      "timestamp": "2026-12-29T12:16:59Z"
+    },
+    "17316721": {
+      "title": "User:Daniello12345",
+      "timestamp": "2026-12-29T12:17:25Z"
+    },
+    "17316743": {
+      "title": "User:Luochengqing",
+      "timestamp": "2026-12-29T12:28:45Z"
+    },
+    "17316768": {
+      "title": "User:Chengaeng",
+      "timestamp": "2026-12-29T12:36:06Z"
+    },
+    "17316779": {
+      "title": "User:Goexz",
+      "timestamp": "2026-12-29T12:38:45Z"
+    },
+    "17316786": {
+      "title": "User:大怡吖",
+      "timestamp": "2026-12-29T12:40:27Z"
+    },
+    "17316803": {
+      "title": "User:LangManDeDingYi",
+      "timestamp": "2026-12-29T12:49:08Z"
+    },
+    "17316827": {
+      "title": "User:樱野飞碟",
+      "timestamp": "2026-12-29T12:49:55Z"
+    },
+    "17316838": {
+      "title": "User:HYY666",
+      "timestamp": "2026-12-29T12:53:22Z"
+    },
+    "17316890": {
+      "title": "User:KK202antiRaston",
+      "timestamp": "2026-12-29T13:11:43Z"
+    },
+    "17316913": {
+      "title": "User:Lins158",
+      "timestamp": "2026-12-29T13:22:40Z"
+    },
+    "17316916": {
+      "title": "User:Shigechangsheng",
+      "timestamp": "2026-12-29T13:23:22Z"
+    },
+    "17316919": {
+      "title": "User:欲渡",
+      "timestamp": "2026-12-29T13:24:23Z"
+    },
+    "17316923": {
+      "title": "User:Tgen7895",
+      "timestamp": "2026-12-29T13:27:17Z"
+    },
+    "17316926": {
+      "title": "User:去叭番茄小薯片",
+      "timestamp": "2026-12-29T13:28:15Z"
+    },
+    "17316950": {
+      "title": "User:Bergi9466",
+      "timestamp": "2026-12-29T13:43:17Z"
+    },
+    "17316955": {
+      "title": "User:Hhisbjkxj",
+      "timestamp": "2026-12-29T13:43:27Z"
+    },
+    "17316964": {
+      "title": "User:HcHng",
+      "timestamp": "2026-12-29T13:45:20Z"
+    },
+    "17316966": {
+      "title": "User:Chenshiqi17",
+      "timestamp": "2026-12-29T13:45:37Z"
+    },
+    "17316968": {
+      "title": "User:SGYMKOYO",
+      "timestamp": "2026-12-29T13:46:17Z"
+    },
+    "17316991": {
+      "title": "User:Ybczuishuai",
+      "timestamp": "2026-12-29T13:52:55Z"
+    },
+    "17317012": {
+      "title": "User:鄭侑陞",
+      "timestamp": "2026-12-29T13:58:29Z"
+    },
+    "17317016": {
+      "title": "User:Gaij135",
+      "timestamp": "2026-12-29T14:00:52Z"
+    },
+    "17317089": {
+      "title": "User:Judyanchors",
+      "timestamp": "2026-12-29T14:23:01Z"
+    },
+    "17317094": {
+      "title": "User:Zhengfeiyang",
+      "timestamp": "2026-12-29T14:25:33Z"
+    },
+    "17317129": {
+      "title": "User:Real32457581",
+      "timestamp": "2026-12-29T14:28:36Z"
+    },
+    "17317191": {
+      "title": "User:Morphiussssssss 96",
+      "timestamp": "2026-12-29T14:34:51Z"
+    },
+    "17317203": {
+      "title": "User:Tacker.Smith",
+      "timestamp": "2026-12-29T14:39:09Z"
+    },
+    "17317337": {
+      "title": "User:777Mohammedbb",
+      "timestamp": "2026-12-29T14:57:47Z"
+    },
+    "17317355": {
+      "title": "User:蕭啟國",
+      "timestamp": "2026-12-29T15:06:46Z"
+    },
+    "17317362": {
+      "title": "User:Tym3875423021",
+      "timestamp": "2026-12-29T15:09:20Z"
+    },
+    "17317365": {
+      "title": "User:YukiMarginalia",
+      "timestamp": "2026-12-29T15:10:04Z"
+    },
+    "17317369": {
+      "title": "User:TITANARMY",
+      "timestamp": "2026-12-29T15:11:35Z"
+    },
+    "17317376": {
+      "title": "User:NorthStarXyz",
+      "timestamp": "2026-12-29T15:15:22Z"
+    },
+    "17317407": {
+      "title": "User:Qingyouss",
+      "timestamp": "2026-12-29T15:27:56Z"
+    },
+    "17317416": {
+      "title": "User:Finn530369",
+      "timestamp": "2026-12-29T15:32:56Z"
+    },
+    "17317428": {
+      "title": "User:Duan010827",
+      "timestamp": "2026-12-29T15:36:50Z"
+    },
+    "17317432": {
+      "title": "User:Agotc",
+      "timestamp": "2026-12-29T15:40:49Z"
+    },
+    "17317436": {
+      "title": "User:Dgzn123",
+      "timestamp": "2026-12-29T15:42:03Z"
+    },
+    "17317482": {
+      "title": "User:Xiaoc3905",
+      "timestamp": "2026-12-29T16:04:19Z"
+    },
+    "17317507": {
+      "title": "User:XINLI1205",
+      "timestamp": "2026-12-29T16:12:24Z"
+    },
+    "17317514": {
+      "title": "User:Zdl8629888",
+      "timestamp": "2026-12-29T16:21:54Z"
+    },
+    "17317519": {
+      "title": "User:Hill deng",
+      "timestamp": "2026-12-29T16:24:58Z"
+    },
+    "17317540": {
+      "title": "User:True2X",
+      "timestamp": "2026-12-29T16:38:16Z"
+    },
+    "17317542": {
+      "title": "User:Knight9288",
+      "timestamp": "2026-12-29T16:38:24Z"
+    },
+    "17317549": {
+      "title": "User:Astakun1",
+      "timestamp": "2026-12-29T16:45:06Z"
+    },
+    "17317569": {
+      "title": "User:Moyu066",
+      "timestamp": "2026-12-29T16:52:44Z"
+    },
+    "17317602": {
+      "title": "User:Dragonking3951",
+      "timestamp": "2026-12-29T17:09:37Z"
+    },
+    "17317621": {
+      "title": "User:Jcheng1017",
+      "timestamp": "2026-12-29T17:24:23Z"
+    },
+    "17317631": {
+      "title": "User:蔡辰享",
+      "timestamp": "2026-12-29T17:30:22Z"
+    },
+    "17317649": {
+      "title": "User:周知11",
+      "timestamp": "2026-12-29T17:49:49Z"
+    },
+    "17317651": {
+      "title": "User:Syljuice",
+      "timestamp": "2026-12-29T17:51:49Z"
+    },
+    "17317673": {
+      "title": "User:琴弦舞",
+      "timestamp": "2026-12-29T18:15:56Z"
+    },
+    "17317675": {
+      "title": "User:Jess G1985",
+      "timestamp": "2026-12-29T18:20:55Z"
+    },
+    "17317680": {
+      "title": "User:Acetochlor",
+      "timestamp": "2026-12-29T18:24:04Z"
+    },
+    "17317820": {
+      "title": "User:陈默123",
+      "timestamp": "2026-12-29T19:52:35Z"
+    },
+    "17317828": {
+      "title": "User:Sayatiniko1330",
+      "timestamp": "2026-12-29T20:04:02Z"
+    },
+    "17317837": {
+      "title": "User:Yloggg",
+      "timestamp": "2026-12-29T20:08:41Z"
+    },
+    "17317850": {
+      "title": "User:我愛若潼",
+      "timestamp": "2026-12-29T20:16:06Z"
+    },
+    "17317864": {
+      "title": "User:黑玫墨斯",
+      "timestamp": "2026-12-29T20:35:23Z"
+    },
+    "17317895": {
+      "title": "User:JieGieGie",
+      "timestamp": "2026-12-29T21:04:02Z"
+    },
+    "17317919": {
+      "title": "User:Eannad",
+      "timestamp": "2026-12-29T21:31:16Z"
+    },
+    "17317924": {
+      "title": "User:Chuan12345",
+      "timestamp": "2026-12-29T21:33:58Z"
+    },
+    "17317933": {
+      "title": "User:陈恩邦",
+      "timestamp": "2026-12-29T21:42:42Z"
+    },
+    "17317997": {
+      "title": "User:Ppppbird",
+      "timestamp": "2026-12-29T22:34:01Z"
+    },
+    "17318052": {
+      "title": "User:A782944078",
+      "timestamp": "2026-12-29T23:13:59Z"
+    },
+    "17318055": {
+      "title": "User:影123",
+      "timestamp": "2026-12-29T23:18:41Z"
+    },
+    "17318071": {
+      "title": "User:Redray1112",
+      "timestamp": "2026-12-29T23:37:50Z"
+    },
+    "17318079": {
+      "title": "User:傅雲堂",
+      "timestamp": "2026-12-29T23:52:01Z"
+    },
+    "17318086": {
+      "title": "User:YC-111",
+      "timestamp": "2026-12-29T23:57:47Z"
+    },
+    "17318089": {
+      "title": "User:Tang0723",
+      "timestamp": "2026-12-30T00:00:12Z"
+    },
+    "17318131": {
+      "title": "User:Elwinyang",
+      "timestamp": "2026-12-30T00:46:05Z"
+    },
+    "17318136": {
+      "title": "User:TIANYANG1992",
+      "timestamp": "2026-12-30T00:52:48Z"
     }
   }
 }
