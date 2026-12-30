@@ -1,5 +1,5 @@
 {
-  "last_logid": 17320777,
+  "last_logid": 17320829,
   "recent_events": [
     {
       "logid": 17320777,
@@ -9,19 +9,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "SalSa lSaS"
+    },
+    {
+      "logid": 17320829,
+      "title": "User:Redredredne",
+      "account_name": "Redredredne",
+      "timestamp": "2026-12-30T22:39:39Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Redredredne"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T17:24:46.983585+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-30T17:39:44.426911+00:00",
       "result": "normal",
@@ -192,6 +192,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 1
+    },
+    {
+      "at": "2026-12-30T22:40:07.939883+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 2
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4953,6 +4962,10 @@
     "17320777": {
       "title": "User:SalSa lSaS",
       "timestamp": "2026-12-30T21:49:48Z"
+    },
+    "17320829": {
+      "title": "User:Redredredne",
+      "timestamp": "2026-12-30T22:39:39Z"
     }
   }
 }
