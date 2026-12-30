@@ -1,42 +1,6 @@
 {
-  "last_logid": 17319810,
+  "last_logid": 17319845,
   "recent_events": [
-    {
-      "logid": 17319609,
-      "title": "User:環境破壞者",
-      "account_name": "環境破壞者",
-      "timestamp": "2026-12-30T11:53:11Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "環境破壞者"
-    },
-    {
-      "logid": 17319611,
-      "title": "User:賴孤鷹",
-      "account_name": "賴孤鷹",
-      "timestamp": "2026-12-30T11:53:52Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "賴孤鷹"
-    },
-    {
-      "logid": 17319613,
-      "title": "User:Ch4pasWoo",
-      "account_name": "Ch4pasWoo",
-      "timestamp": "2026-12-30T11:54:56Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ch4pasWoo"
-    },
-    {
-      "logid": 17319628,
-      "title": "User:User20261230",
-      "account_name": "User20261230",
-      "timestamp": "2026-12-30T12:01:18Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "User20261230"
-    },
     {
       "logid": 17319653,
       "title": "User:Kailin Mai",
@@ -99,19 +63,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Yuanhangbei"
+    },
+    {
+      "logid": 17319845,
+      "title": "User:Sunnan746",
+      "account_name": "Sunnan746",
+      "timestamp": "2026-12-30T13:23:09Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Sunnan746"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T08:24:45.738710+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-30T08:39:45.759695+00:00",
       "result": "normal",
@@ -282,6 +246,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-30T13:24:43.983556+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 8
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4871,6 +4844,10 @@
     "17319810": {
       "title": "User:Yuanhangbei",
       "timestamp": "2026-12-30T13:05:51Z"
+    },
+    "17319845": {
+      "title": "User:Sunnan746",
+      "timestamp": "2026-12-30T13:23:09Z"
     }
   }
 }
