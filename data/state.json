@@ -1,33 +1,6 @@
 {
-  "last_logid": 17320131,
+  "last_logid": 17320160,
   "recent_events": [
-    {
-      "logid": 17319920,
-      "title": "User:Mieruko2027",
-      "account_name": "Mieruko2027",
-      "timestamp": "2026-12-30T13:55:09Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Mieruko2027"
-    },
-    {
-      "logid": 17319927,
-      "title": "User:Mint Antiseptic",
-      "account_name": "Mint Antiseptic",
-      "timestamp": "2026-12-30T13:58:25Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Mint Antiseptic"
-    },
-    {
-      "logid": 17319930,
-      "title": "User:Celina F1",
-      "account_name": "Celina F1",
-      "timestamp": "2026-12-30T13:59:04Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Celina F1"
-    },
     {
       "logid": 17319968,
       "title": "User:Victorteng2727",
@@ -81,19 +54,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Xu0528"
+    },
+    {
+      "logid": 17320151,
+      "title": "User:Mizuwater233",
+      "account_name": "Mizuwater233",
+      "timestamp": "2026-12-30T15:16:52Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Mizuwater233"
+    },
+    {
+      "logid": 17320156,
+      "title": "User:Darkerll888",
+      "account_name": "Darkerll888",
+      "timestamp": "2026-12-30T15:20:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Darkerll888"
+    },
+    {
+      "logid": 17320160,
+      "title": "User:林智群",
+      "account_name": "林智群",
+      "timestamp": "2026-12-30T15:21:10Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "林智群"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T10:24:44.546672+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 5
-    },
     {
       "at": "2026-12-30T10:39:45.147025+00:00",
       "result": "normal",
@@ -258,6 +249,15 @@
     },
     {
       "at": "2026-12-30T15:09:43.384925+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
+    },
+    {
+      "at": "2026-12-30T15:24:49.427034+00:00",
       "result": "normal",
       "new_events": 3,
       "eligible_events": 3,
@@ -4913,6 +4913,18 @@
     "17320131": {
       "title": "User:Xu0528",
       "timestamp": "2026-12-30T15:08:31Z"
+    },
+    "17320151": {
+      "title": "User:Mizuwater233",
+      "timestamp": "2026-12-30T15:16:52Z"
+    },
+    "17320156": {
+      "title": "User:Darkerll888",
+      "timestamp": "2026-12-30T15:20:53Z"
+    },
+    "17320160": {
+      "title": "User:林智群",
+      "timestamp": "2026-12-30T15:21:10Z"
     }
   }
 }
