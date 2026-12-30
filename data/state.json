@@ -1,24 +1,6 @@
 {
-  "last_logid": 17320450,
+  "last_logid": 17320520,
   "recent_events": [
-    {
-      "logid": 17320405,
-      "title": "User:Curiseiya",
-      "account_name": "Curiseiya",
-      "timestamp": "2026-12-30T16:57:47Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Curiseiya"
-    },
-    {
-      "logid": 17320409,
-      "title": "User:肥肥鸡",
-      "account_name": "肥肥鸡",
-      "timestamp": "2026-12-30T17:00:16Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "肥肥鸡"
-    },
     {
       "logid": 17320437,
       "title": "User:KLee86",
@@ -36,19 +18,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Pp1rt"
+    },
+    {
+      "logid": 17320506,
+      "title": "User:LaÆ",
+      "account_name": "LaÆ",
+      "timestamp": "2026-12-30T18:15:06Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "LaÆ"
+    },
+    {
+      "logid": 17320517,
+      "title": "User:Noelle Cheung",
+      "account_name": "Noelle Cheung",
+      "timestamp": "2026-12-30T18:21:41Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Noelle Cheung"
+    },
+    {
+      "logid": 17320520,
+      "title": "User:Atlas112358",
+      "account_name": "Atlas112358",
+      "timestamp": "2026-12-30T18:23:14Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Atlas112358"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T13:24:43.983556+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 8
-    },
     {
       "at": "2026-12-30T13:39:45.648811+00:00",
       "result": "normal",
@@ -219,6 +219,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 4
+    },
+    {
+      "at": "2026-12-30T18:24:47.584248+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 5
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4936,6 +4945,18 @@
     "17320450": {
       "title": "User:Pp1rt",
       "timestamp": "2026-12-30T17:35:59Z"
+    },
+    "17320506": {
+      "title": "User:LaÆ",
+      "timestamp": "2026-12-30T18:15:06Z"
+    },
+    "17320517": {
+      "title": "User:Noelle Cheung",
+      "timestamp": "2026-12-30T18:21:41Z"
+    },
+    "17320520": {
+      "title": "User:Atlas112358",
+      "timestamp": "2026-12-30T18:23:14Z"
     }
   }
 }
