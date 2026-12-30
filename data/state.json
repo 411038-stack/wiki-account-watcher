@@ -2,33 +2,6 @@
   "last_logid": 17320038,
   "recent_events": [
     {
-      "logid": 17319845,
-      "title": "User:Sunnan746",
-      "account_name": "Sunnan746",
-      "timestamp": "2026-12-30T13:23:09Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Sunnan746"
-    },
-    {
-      "logid": 17319850,
-      "title": "User:ONthemoon42",
-      "account_name": "ONthemoon42",
-      "timestamp": "2026-12-30T13:26:17Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "ONthemoon42"
-    },
-    {
-      "logid": 17319860,
-      "title": "User:Cj6rul u06",
-      "account_name": "Cj6rul u06",
-      "timestamp": "2026-12-30T13:32:17Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Cj6rul u06"
-    },
-    {
       "logid": 17319895,
       "title": "User:Feng411",
       "account_name": "Feng411",
@@ -112,15 +85,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T09:54:48.736235+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 8
-    },
     {
       "at": "2026-12-30T10:09:48.327912+00:00",
       "result": "normal",
@@ -291,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
+    },
+    {
+      "at": "2026-12-30T14:54:49.181636+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
