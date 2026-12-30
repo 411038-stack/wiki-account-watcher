@@ -1,24 +1,6 @@
 {
-  "last_logid": 17320348,
+  "last_logid": 17320373,
   "recent_events": [
-    {
-      "logid": 17320131,
-      "title": "User:Xu0528",
-      "account_name": "Xu0528",
-      "timestamp": "2026-12-30T15:08:31Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Xu0528"
-    },
-    {
-      "logid": 17320151,
-      "title": "User:Mizuwater233",
-      "account_name": "Mizuwater233",
-      "timestamp": "2026-12-30T15:16:52Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Mizuwater233"
-    },
     {
       "logid": 17320156,
       "title": "User:Darkerll888",
@@ -108,19 +90,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Chen0gen"
+    },
+    {
+      "logid": 17320373,
+      "title": "User:风宫石子",
+      "account_name": "风宫石子",
+      "timestamp": "2026-12-30T16:30:58Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "风宫石子"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T11:39:45.347541+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-30T11:54:47.462431+00:00",
       "result": "normal",
@@ -291,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
+    },
+    {
+      "at": "2026-12-30T16:39:50.677891+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4984,6 +4975,10 @@
     "17320348": {
       "title": "User:Chen0gen",
       "timestamp": "2026-12-30T16:21:40Z"
+    },
+    "17320373": {
+      "title": "User:风宫石子",
+      "timestamp": "2026-12-30T16:30:58Z"
     }
   }
 }
