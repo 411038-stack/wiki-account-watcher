@@ -1,15 +1,6 @@
 {
-  "last_logid": 17320160,
+  "last_logid": 17320220,
   "recent_events": [
-    {
-      "logid": 17319968,
-      "title": "User:Victorteng2727",
-      "account_name": "Victorteng2727",
-      "timestamp": "2026-12-30T14:10:02Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Victorteng2727"
-    },
     {
       "logid": 17319993,
       "title": "User:DaiYuH",
@@ -81,19 +72,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "林智群"
+    },
+    {
+      "logid": 17320220,
+      "title": "User:Dexas Lapland",
+      "account_name": "Dexas Lapland",
+      "timestamp": "2026-12-30T15:36:01Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Dexas Lapland"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T10:39:45.147025+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-30T10:54:44.930520+00:00",
       "result": "normal",
@@ -261,6 +252,15 @@
       "result": "normal",
       "new_events": 3,
       "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
+    },
+    {
+      "at": "2026-12-30T15:39:45.941827+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
@@ -4925,6 +4925,10 @@
     "17320160": {
       "title": "User:林智群",
       "timestamp": "2026-12-30T15:21:10Z"
+    },
+    "17320220": {
+      "title": "User:Dexas Lapland",
+      "timestamp": "2026-12-30T15:36:01Z"
     }
   }
 }
