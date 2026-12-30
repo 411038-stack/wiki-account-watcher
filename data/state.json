@@ -1,5 +1,5 @@
 {
-  "last_logid": 17318944,
+  "last_logid": 17318961,
   "recent_events": [
     {
       "logid": 17318844,
@@ -99,19 +99,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Cacacalos"
+    },
+    {
+      "logid": 17318947,
+      "title": "User:Koluse0985",
+      "account_name": "Koluse0985",
+      "timestamp": "2026-12-30T08:25:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Koluse0985"
+    },
+    {
+      "logid": 17318951,
+      "title": "User:Mershine",
+      "account_name": "Mershine",
+      "timestamp": "2026-12-30T08:29:38Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Mershine"
+    },
+    {
+      "logid": 17318961,
+      "title": "User:62t2asd",
+      "account_name": "62t2asd",
+      "timestamp": "2026-12-30T08:36:35Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "62t2asd"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T03:24:48.941983+00:00",
-      "result": "normal",
-      "new_events": 5,
-      "eligible_events": 5,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 16
-    },
     {
       "at": "2026-12-30T03:39:45.046917+00:00",
       "result": "normal",
@@ -282,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-30T08:39:45.759695+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4739,6 +4766,18 @@
     "17318944": {
       "title": "User:Cacacalos",
       "timestamp": "2026-12-30T08:24:03Z"
+    },
+    "17318947": {
+      "title": "User:Koluse0985",
+      "timestamp": "2026-12-30T08:25:51Z"
+    },
+    "17318951": {
+      "title": "User:Mershine",
+      "timestamp": "2026-12-30T08:29:38Z"
+    },
+    "17318961": {
+      "title": "User:62t2asd",
+      "timestamp": "2026-12-30T08:36:35Z"
     }
   }
 }
