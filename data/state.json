@@ -1,15 +1,6 @@
 {
-  "last_logid": 17318599,
+  "last_logid": 17318633,
   "recent_events": [
-    {
-      "logid": 17318479,
-      "title": "User:Moicreator",
-      "account_name": "Moicreator",
-      "timestamp": "2026-12-30T04:06:11Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Moicreator"
-    },
     {
       "logid": 17318503,
       "title": "User:蒋承洋",
@@ -99,19 +90,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Gegulong"
+    },
+    {
+      "logid": 17318610,
+      "title": "User:Zmh0393",
+      "account_name": "Zmh0393",
+      "timestamp": "2026-12-30T05:27:01Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zmh0393"
+    },
+    {
+      "logid": 17318620,
+      "title": "User:闲鱼不咸",
+      "account_name": "闲鱼不咸",
+      "timestamp": "2026-12-30T05:30:49Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "闲鱼不咸"
+    },
+    {
+      "logid": 17318624,
+      "title": "User:Havefun.buzz",
+      "account_name": "Havefun.buzz",
+      "timestamp": "2026-12-30T05:33:35Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Havefun.buzz"
+    },
+    {
+      "logid": 17318633,
+      "title": "User:Dcbhjq",
+      "account_name": "Dcbhjq",
+      "timestamp": "2026-12-30T05:39:07Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Dcbhjq"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T00:40:01.773440+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-30T00:54:44.420043+00:00",
       "result": "normal",
@@ -282,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-30T05:39:47.479128+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4631,6 +4658,22 @@
     "17318599": {
       "title": "User:Gegulong",
       "timestamp": "2026-12-30T05:14:44Z"
+    },
+    "17318610": {
+      "title": "User:Zmh0393",
+      "timestamp": "2026-12-30T05:27:01Z"
+    },
+    "17318620": {
+      "title": "User:闲鱼不咸",
+      "timestamp": "2026-12-30T05:30:49Z"
+    },
+    "17318624": {
+      "title": "User:Havefun.buzz",
+      "timestamp": "2026-12-30T05:33:35Z"
+    },
+    "17318633": {
+      "title": "User:Dcbhjq",
+      "timestamp": "2026-12-30T05:39:07Z"
     }
   }
 }
