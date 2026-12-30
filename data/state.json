@@ -1,5 +1,5 @@
 {
-  "last_logid": 17318649,
+  "last_logid": 17318672,
   "recent_events": [
     {
       "logid": 17318561,
@@ -99,19 +99,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Lotusopen16899"
+    },
+    {
+      "logid": 17318659,
+      "title": "User:Aason chan",
+      "account_name": "Aason chan",
+      "timestamp": "2026-12-30T05:56:16Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Aason chan"
+    },
+    {
+      "logid": 17318665,
+      "title": "User:Tanalice141016",
+      "account_name": "Tanalice141016",
+      "timestamp": "2026-12-30T06:01:25Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Tanalice141016"
+    },
+    {
+      "logid": 17318667,
+      "title": "User:Garmin yyy",
+      "account_name": "Garmin yyy",
+      "timestamp": "2026-12-30T06:02:47Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Garmin yyy"
+    },
+    {
+      "logid": 17318672,
+      "title": "User:Lqq224",
+      "account_name": "Lqq224",
+      "timestamp": "2026-12-30T06:04:48Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Lqq224"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T01:09:46.580679+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 5
-    },
     {
       "at": "2026-12-30T01:24:48.980578+00:00",
       "result": "normal",
@@ -282,6 +309,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-30T06:09:45.728685+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 15
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4651,6 +4687,22 @@
     "17318649": {
       "title": "User:Lotusopen16899",
       "timestamp": "2026-12-30T05:46:56Z"
+    },
+    "17318659": {
+      "title": "User:Aason chan",
+      "timestamp": "2026-12-30T05:56:16Z"
+    },
+    "17318665": {
+      "title": "User:Tanalice141016",
+      "timestamp": "2026-12-30T06:01:25Z"
+    },
+    "17318667": {
+      "title": "User:Garmin yyy",
+      "timestamp": "2026-12-30T06:02:47Z"
+    },
+    "17318672": {
+      "title": "User:Lqq224",
+      "timestamp": "2026-12-30T06:04:48Z"
     }
   }
 }
