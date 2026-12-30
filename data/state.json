@@ -1,15 +1,6 @@
 {
-  "last_logid": 17319585,
+  "last_logid": 17319611,
   "recent_events": [
-    {
-      "logid": 17319188,
-      "title": "User:GC19770707",
-      "account_name": "GC19770707",
-      "timestamp": "2026-12-30T10:19:51Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "GC19770707"
-    },
     {
       "logid": 17319463,
       "title": "User:Clarence1230",
@@ -81,19 +72,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Kin5049"
+    },
+    {
+      "logid": 17319588,
+      "title": "User:Chyemingwon1993",
+      "account_name": "Chyemingwon1993",
+      "timestamp": "2026-12-30T11:44:28Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Chyemingwon1993"
+    },
+    {
+      "logid": 17319591,
+      "title": "User:Lebron sunshine",
+      "account_name": "Lebron sunshine",
+      "timestamp": "2026-12-30T11:45:14Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Lebron sunshine"
+    },
+    {
+      "logid": 17319609,
+      "title": "User:環境破壞者",
+      "account_name": "環境破壞者",
+      "timestamp": "2026-12-30T11:53:11Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "環境破壞者"
+    },
+    {
+      "logid": 17319611,
+      "title": "User:賴孤鷹",
+      "account_name": "賴孤鷹",
+      "timestamp": "2026-12-30T11:53:52Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "賴孤鷹"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T06:39:44.313980+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-30T06:54:45.821338+00:00",
       "result": "normal",
@@ -264,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-30T11:54:47.462431+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4801,6 +4828,22 @@
     "17319585": {
       "title": "User:Kin5049",
       "timestamp": "2026-12-30T11:39:03Z"
+    },
+    "17319588": {
+      "title": "User:Chyemingwon1993",
+      "timestamp": "2026-12-30T11:44:28Z"
+    },
+    "17319591": {
+      "title": "User:Lebron sunshine",
+      "timestamp": "2026-12-30T11:45:14Z"
+    },
+    "17319609": {
+      "title": "User:環境破壞者",
+      "timestamp": "2026-12-30T11:53:11Z"
+    },
+    "17319611": {
+      "title": "User:賴孤鷹",
+      "timestamp": "2026-12-30T11:53:52Z"
     }
   }
 }
