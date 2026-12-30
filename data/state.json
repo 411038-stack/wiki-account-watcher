@@ -1,33 +1,6 @@
 {
-  "last_logid": 17320437,
+  "last_logid": 17320450,
   "recent_events": [
-    {
-      "logid": 17320317,
-      "title": "User:Yin Yang Kong",
-      "account_name": "Yin Yang Kong",
-      "timestamp": "2026-12-30T16:06:40Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yin Yang Kong"
-    },
-    {
-      "logid": 17320327,
-      "title": "User:Wegrowth",
-      "account_name": "Wegrowth",
-      "timestamp": "2026-12-30T16:10:56Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wegrowth"
-    },
-    {
-      "logid": 17320342,
-      "title": "User:Wolf Dragon Kun",
-      "account_name": "Wolf Dragon Kun",
-      "timestamp": "2026-12-30T16:16:55Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wolf Dragon Kun"
-    },
     {
       "logid": 17320348,
       "title": "User:Chen0gen",
@@ -81,19 +54,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "KLee86"
+    },
+    {
+      "logid": 17320450,
+      "title": "User:Pp1rt",
+      "account_name": "Pp1rt",
+      "timestamp": "2026-12-30T17:35:59Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Pp1rt"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T12:39:48.016258+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-30T12:54:45.879985+00:00",
       "result": "normal",
@@ -264,6 +237,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-30T17:39:44.426911+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 7
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4977,6 +4959,10 @@
     "17320437": {
       "title": "User:KLee86",
       "timestamp": "2026-12-30T17:23:29Z"
+    },
+    "17320450": {
+      "title": "User:Pp1rt",
+      "timestamp": "2026-12-30T17:35:59Z"
     }
   }
 }
