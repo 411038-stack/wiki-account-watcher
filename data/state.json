@@ -1,42 +1,6 @@
 {
-  "last_logid": 17319138,
+  "last_logid": 17319188,
   "recent_events": [
-    {
-      "logid": 17318988,
-      "title": "User:Shou2kan",
-      "account_name": "Shou2kan",
-      "timestamp": "2026-12-30T08:50:28Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Shou2kan"
-    },
-    {
-      "logid": 17318991,
-      "title": "User:Mr1otus",
-      "account_name": "Mr1otus",
-      "timestamp": "2026-12-30T08:51:38Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Mr1otus"
-    },
-    {
-      "logid": 17318995,
-      "title": "User:Lucas mingzhen",
-      "account_name": "Lucas mingzhen",
-      "timestamp": "2026-12-30T08:53:51Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Lucas mingzhen"
-    },
-    {
-      "logid": 17319016,
-      "title": "User:Japanprincess",
-      "account_name": "Japanprincess",
-      "timestamp": "2026-12-30T09:01:33Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Japanprincess"
-    },
     {
       "logid": 17319040,
       "title": "User:安娜正",
@@ -72,19 +36,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "LiLilililili112344"
+    },
+    {
+      "logid": 17319188,
+      "title": "User:GC19770707",
+      "account_name": "GC19770707",
+      "timestamp": "2026-12-30T10:19:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "GC19770707"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T05:09:49.059465+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2026-12-30T05:24:56.484972+00:00",
       "result": "normal",
@@ -255,6 +219,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 8
+    },
+    {
+      "at": "2026-12-30T10:24:44.546672+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 5
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4756,6 +4729,10 @@
     "17319138": {
       "title": "User:LiLilililili112344",
       "timestamp": "2026-12-30T09:58:41Z"
+    },
+    "17319188": {
+      "title": "User:GC19770707",
+      "timestamp": "2026-12-30T10:19:51Z"
     }
   }
 }
