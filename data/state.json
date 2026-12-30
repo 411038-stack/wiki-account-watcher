@@ -1,60 +1,6 @@
 {
-  "last_logid": 17318283,
+  "last_logid": 17318319,
   "recent_events": [
-    {
-      "logid": 17318164,
-      "title": "User:Liz112077",
-      "account_name": "Liz112077",
-      "timestamp": "2026-12-30T01:24:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Liz112077"
-    },
-    {
-      "logid": 17318167,
-      "title": "User:Adan yr",
-      "account_name": "Adan yr",
-      "timestamp": "2026-12-30T01:24:50Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Adan yr"
-    },
-    {
-      "logid": 17318171,
-      "title": "User:Xiaoxiazs",
-      "account_name": "Xiaoxiazs",
-      "timestamp": "2026-12-30T01:30:14Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Xiaoxiazs"
-    },
-    {
-      "logid": 17318175,
-      "title": "User:Otakumin",
-      "account_name": "Otakumin",
-      "timestamp": "2026-12-30T01:30:43Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Otakumin"
-    },
-    {
-      "logid": 17318178,
-      "title": "User:StephenJames726",
-      "account_name": "StephenJames726",
-      "timestamp": "2026-12-30T01:31:45Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "StephenJames726"
-    },
-    {
-      "logid": 17318180,
-      "title": "User:H0935227984",
-      "account_name": "H0935227984",
-      "timestamp": "2026-12-30T01:31:48Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "H0935227984"
-    },
     {
       "logid": 17318188,
       "title": "User:Wenqyang",
@@ -135,19 +81,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "EMMENDER"
+    },
+    {
+      "logid": 17318307,
+      "title": "User:Hgup12138",
+      "account_name": "Hgup12138",
+      "timestamp": "2026-12-30T02:46:16Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Hgup12138"
+    },
+    {
+      "logid": 17318314,
+      "title": "User:Mengxi1314",
+      "account_name": "Mengxi1314",
+      "timestamp": "2026-12-30T02:50:11Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Mengxi1314"
+    },
+    {
+      "logid": 17318319,
+      "title": "User:環彩羽0923",
+      "account_name": "環彩羽0923",
+      "timestamp": "2026-12-30T02:51:32Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "環彩羽0923"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T21:54:47.333592+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 5
-    },
     {
       "at": "2026-12-29T22:09:46.230099+00:00",
       "result": "normal",
@@ -318,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 15
+    },
+    {
+      "at": "2026-12-30T02:54:45.909443+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4559,6 +4532,18 @@
     "17318283": {
       "title": "User:EMMENDER",
       "timestamp": "2026-12-30T02:30:25Z"
+    },
+    "17318307": {
+      "title": "User:Hgup12138",
+      "timestamp": "2026-12-30T02:46:16Z"
+    },
+    "17318314": {
+      "title": "User:Mengxi1314",
+      "timestamp": "2026-12-30T02:50:11Z"
+    },
+    "17318319": {
+      "title": "User:環彩羽0923",
+      "timestamp": "2026-12-30T02:51:32Z"
     }
   }
 }
