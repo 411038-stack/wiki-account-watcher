@@ -2,15 +2,6 @@
   "last_logid": 17318136,
   "recent_events": [
     {
-      "logid": 17318071,
-      "title": "User:Redray1112",
-      "account_name": "Redray1112",
-      "timestamp": "2026-12-29T23:37:50Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Redray1112"
-    },
-    {
       "logid": 17318079,
       "title": "User:傅雲堂",
       "account_name": "傅雲堂",
@@ -58,15 +49,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T20:09:49.496705+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 3
-    },
     {
       "at": "2026-12-29T20:24:43.353946+00:00",
       "result": "normal",
@@ -237,6 +219,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 6
+    },
+    {
+      "at": "2026-12-30T01:09:46.580679+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 5
     }
   ],
   "legacy_v20_sent_alerts": {
