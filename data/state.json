@@ -1,15 +1,6 @@
 {
-  "last_logid": 17318524,
+  "last_logid": 17318568,
   "recent_events": [
-    {
-      "logid": 17318377,
-      "title": "User:Huanghaozhi",
-      "account_name": "Huanghaozhi",
-      "timestamp": "2026-12-30T03:22:25Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Huanghaozhi"
-    },
     {
       "logid": 17318422,
       "title": "User:Dusong777",
@@ -117,19 +108,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Destneye"
+    },
+    {
+      "logid": 17318561,
+      "title": "User:Daxian0309",
+      "account_name": "Daxian0309",
+      "timestamp": "2026-12-30T04:51:49Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Daxian0309"
+    },
+    {
+      "logid": 17318563,
+      "title": "User:信封",
+      "account_name": "信封",
+      "timestamp": "2026-12-30T04:52:00Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "信封"
+    },
+    {
+      "logid": 17318568,
+      "title": "User:NLPtitan",
+      "account_name": "NLPtitan",
+      "timestamp": "2026-12-30T04:54:41Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "NLPtitan"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-29T23:54:50.271212+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-30T00:09:44.208080+00:00",
       "result": "normal",
@@ -300,6 +309,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-30T04:54:45.731810+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 15
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4625,6 +4643,18 @@
     "17318524": {
       "title": "User:Destneye",
       "timestamp": "2026-12-30T04:31:51Z"
+    },
+    "17318561": {
+      "title": "User:Daxian0309",
+      "timestamp": "2026-12-30T04:51:49Z"
+    },
+    "17318563": {
+      "title": "User:信封",
+      "timestamp": "2026-12-30T04:52:00Z"
+    },
+    "17318568": {
+      "title": "User:NLPtitan",
+      "timestamp": "2026-12-30T04:54:41Z"
     }
   }
 }
