@@ -1,33 +1,6 @@
 {
-  "last_logid": 17323050,
+  "last_logid": 17323083,
   "recent_events": [
-    {
-      "logid": 17322910,
-      "title": "User:Asdbnmlll",
-      "account_name": "Asdbnmlll",
-      "timestamp": "2026-12-31T13:25:31Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Asdbnmlll"
-    },
-    {
-      "logid": 17322912,
-      "title": "User:Pbh0925",
-      "account_name": "Pbh0925",
-      "timestamp": "2026-12-31T13:25:42Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Pbh0925"
-    },
-    {
-      "logid": 17322916,
-      "title": "User:Guochunchun",
-      "account_name": "Guochunchun",
-      "timestamp": "2026-12-31T13:27:00Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Guochunchun"
-    },
     {
       "logid": 17322942,
       "title": "User:Latisha101",
@@ -99,19 +72,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "青羽流星"
+    },
+    {
+      "logid": 17323066,
+      "title": "User:AM1283",
+      "account_name": "AM1283",
+      "timestamp": "2026-12-31T14:40:01Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "AM1283"
+    },
+    {
+      "logid": 17323083,
+      "title": "User:Benkiyu",
+      "account_name": "Benkiyu",
+      "timestamp": "2026-12-31T14:46:27Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Benkiyu"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T09:54:45.748279+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 8
-    },
     {
       "at": "2026-12-31T10:09:39.892847+00:00",
       "result": "normal",
@@ -282,6 +264,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-31T14:54:41.328247+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 10
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5343,6 +5334,14 @@
     "17323050": {
       "title": "User:青羽流星",
       "timestamp": "2026-12-31T14:30:09Z"
+    },
+    "17323066": {
+      "title": "User:AM1283",
+      "timestamp": "2026-12-31T14:40:01Z"
+    },
+    "17323083": {
+      "title": "User:Benkiyu",
+      "timestamp": "2026-12-31T14:46:27Z"
     }
   }
 }
