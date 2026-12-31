@@ -1,24 +1,6 @@
 {
-  "last_logid": 17321079,
+  "last_logid": 17321163,
   "recent_events": [
-    {
-      "logid": 17320948,
-      "title": "User:雾屿2010",
-      "account_name": "雾屿2010",
-      "timestamp": "2026-12-31T00:29:51Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "雾屿2010"
-    },
-    {
-      "logid": 17320962,
-      "title": "User:Zhangshuheng",
-      "account_name": "Zhangshuheng",
-      "timestamp": "2026-12-31T00:41:40Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zhangshuheng"
-    },
     {
       "logid": 17320987,
       "title": "User:Howradlew",
@@ -63,19 +45,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "QIANwinner"
+    },
+    {
+      "logid": 17321109,
+      "title": "User:輸入名字",
+      "account_name": "輸入名字",
+      "timestamp": "2026-12-31T01:47:26Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "輸入名字"
+    },
+    {
+      "logid": 17321132,
+      "title": "User:Zxcvbnmklop",
+      "account_name": "Zxcvbnmklop",
+      "timestamp": "2026-12-31T01:58:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zxcvbnmklop"
+    },
+    {
+      "logid": 17321159,
+      "title": "User:Guowei2212",
+      "account_name": "Guowei2212",
+      "timestamp": "2026-12-31T02:04:08Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Guowei2212"
+    },
+    {
+      "logid": 17321163,
+      "title": "User:閩客族群",
+      "account_name": "閩客族群",
+      "timestamp": "2026-12-31T02:04:16Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "閩客族群"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T20:54:47.195878+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-30T21:09:46.164713+00:00",
       "result": "normal",
@@ -246,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 7
+    },
+    {
+      "at": "2026-12-31T02:09:43.809592+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5047,6 +5065,22 @@
     "17321079": {
       "title": "User:QIANwinner",
       "timestamp": "2026-12-31T01:32:52Z"
+    },
+    "17321109": {
+      "title": "User:輸入名字",
+      "timestamp": "2026-12-31T01:47:26Z"
+    },
+    "17321132": {
+      "title": "User:Zxcvbnmklop",
+      "timestamp": "2026-12-31T01:58:51Z"
+    },
+    "17321159": {
+      "title": "User:Guowei2212",
+      "timestamp": "2026-12-31T02:04:08Z"
+    },
+    "17321163": {
+      "title": "User:閩客族群",
+      "timestamp": "2026-12-31T02:04:16Z"
     }
   }
 }
