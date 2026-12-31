@@ -2,33 +2,6 @@
   "last_logid": 17323531,
   "recent_events": [
     {
-      "logid": 17323464,
-      "title": "User:Kazetake",
-      "account_name": "Kazetake",
-      "timestamp": "2026-12-31T18:09:24Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Kazetake"
-    },
-    {
-      "logid": 17323474,
-      "title": "User:Dingdingdayali",
-      "account_name": "Dingdingdayali",
-      "timestamp": "2026-12-31T18:18:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Dingdingdayali"
-    },
-    {
-      "logid": 17323476,
-      "title": "User:Hjm554",
-      "account_name": "Hjm554",
-      "timestamp": "2026-12-31T18:18:38Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Hjm554"
-    },
-    {
       "logid": 17323494,
       "title": "User:Vanilla～kaka",
       "account_name": "Vanilla～kaka",
@@ -58,15 +31,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T14:39:41.852371+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-31T14:54:41.328247+00:00",
       "result": "normal",
@@ -237,6 +201,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 6
+    },
+    {
+      "at": "2026-12-31T19:39:42.726053+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 3
     }
   ],
   "legacy_v20_sent_alerts": {
