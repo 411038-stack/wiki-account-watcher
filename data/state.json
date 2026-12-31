@@ -1,33 +1,6 @@
 {
-  "last_logid": 17322604,
+  "last_logid": 17322642,
   "recent_events": [
-    {
-      "logid": 17322192,
-      "title": "User:Linxi07111",
-      "account_name": "Linxi07111",
-      "timestamp": "2026-12-31T10:21:03Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Linxi07111"
-    },
-    {
-      "logid": 17322205,
-      "title": "User:Nanallyowo",
-      "account_name": "Nanallyowo",
-      "timestamp": "2026-12-31T10:24:01Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Nanallyowo"
-    },
-    {
-      "logid": 17322219,
-      "title": "User:Sjshs",
-      "account_name": "Sjshs",
-      "timestamp": "2026-12-31T10:32:18Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Sjshs"
-    },
     {
       "logid": 17322260,
       "title": "User:Zhu2136161773zhu",
@@ -117,19 +90,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "啾研院"
+    },
+    {
+      "logid": 17322629,
+      "title": "User:Lixianglixiang",
+      "account_name": "Lixianglixiang",
+      "timestamp": "2026-12-31T11:40:36Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Lixianglixiang"
+    },
+    {
+      "logid": 17322642,
+      "title": "User:KeonigseggCCX",
+      "account_name": "KeonigseggCCX",
+      "timestamp": "2026-12-31T11:49:07Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "KeonigseggCCX"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T06:54:47.464628+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-31T07:09:46.734943+00:00",
       "result": "normal",
@@ -300,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-31T11:54:46.166485+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5333,6 +5324,14 @@
     "17322604": {
       "title": "User:啾研院",
       "timestamp": "2026-12-31T11:27:03Z"
+    },
+    "17322629": {
+      "title": "User:Lixianglixiang",
+      "timestamp": "2026-12-31T11:40:36Z"
+    },
+    "17322642": {
+      "title": "User:KeonigseggCCX",
+      "timestamp": "2026-12-31T11:49:07Z"
     }
   }
 }
