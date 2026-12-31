@@ -1,15 +1,6 @@
 {
-  "last_logid": 17323317,
+  "last_logid": 17323358,
   "recent_events": [
-    {
-      "logid": 17323197,
-      "title": "User:吉館大",
-      "account_name": "吉館大",
-      "timestamp": "2026-12-31T15:46:07Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "吉館大"
-    },
     {
       "logid": 17323233,
       "title": "User:Hahapeople",
@@ -72,19 +63,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "姿姿淇"
+    },
+    {
+      "logid": 17323326,
+      "title": "User:Ffyrufjfhfhgf",
+      "account_name": "Ffyrufjfhfhgf",
+      "timestamp": "2026-12-31T16:56:25Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ffyrufjfhfhgf"
+    },
+    {
+      "logid": 17323358,
+      "title": "User:Ralot23",
+      "account_name": "Ralot23",
+      "timestamp": "2026-12-31T17:06:48Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ralot23"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T12:09:44.753298+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-31T12:24:43.195683+00:00",
       "result": "normal",
@@ -255,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 8
+    },
+    {
+      "at": "2026-12-31T17:09:44.993444+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5228,6 +5237,14 @@
     "17323317": {
       "title": "User:姿姿淇",
       "timestamp": "2026-12-31T16:52:53Z"
+    },
+    "17323326": {
+      "title": "User:Ffyrufjfhfhgf",
+      "timestamp": "2026-12-31T16:56:25Z"
+    },
+    "17323358": {
+      "title": "User:Ralot23",
+      "timestamp": "2026-12-31T17:06:48Z"
     }
   }
 }
