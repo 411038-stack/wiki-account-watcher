@@ -1,15 +1,6 @@
 {
-  "last_logid": 17323233,
+  "last_logid": 17323275,
   "recent_events": [
-    {
-      "logid": 17323099,
-      "title": "User:8左边的白马6",
-      "account_name": "8左边的白马6",
-      "timestamp": "2026-12-31T14:55:27Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "8左边的白马6"
-    },
     {
       "logid": 17323126,
       "title": "User:Liam Carter liam",
@@ -81,19 +72,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Hahapeople"
+    },
+    {
+      "logid": 17323247,
+      "title": "User:67.67ya",
+      "account_name": "67.67ya",
+      "timestamp": "2026-12-31T16:14:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "67.67ya"
+    },
+    {
+      "logid": 17323251,
+      "title": "User:Slaveisis",
+      "account_name": "Slaveisis",
+      "timestamp": "2026-12-31T16:15:49Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Slaveisis"
+    },
+    {
+      "logid": 17323253,
+      "title": "User:TCworkshop",
+      "account_name": "TCworkshop",
+      "timestamp": "2026-12-31T16:16:35Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "TCworkshop"
+    },
+    {
+      "logid": 17323275,
+      "title": "User:廖禹棠",
+      "account_name": "廖禹棠",
+      "timestamp": "2026-12-31T16:20:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "廖禹棠"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T11:24:57.511944+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2026-12-31T11:39:47.344024+00:00",
       "result": "normal",
@@ -264,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-31T16:24:57.432322+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5213,6 +5240,22 @@
     "17323233": {
       "title": "User:Hahapeople",
       "timestamp": "2026-12-31T16:03:26Z"
+    },
+    "17323247": {
+      "title": "User:67.67ya",
+      "timestamp": "2026-12-31T16:14:53Z"
+    },
+    "17323251": {
+      "title": "User:Slaveisis",
+      "timestamp": "2026-12-31T16:15:49Z"
+    },
+    "17323253": {
+      "title": "User:TCworkshop",
+      "timestamp": "2026-12-31T16:16:35Z"
+    },
+    "17323275": {
+      "title": "User:廖禹棠",
+      "timestamp": "2026-12-31T16:20:42Z"
     }
   }
 }
