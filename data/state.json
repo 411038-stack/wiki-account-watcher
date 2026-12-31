@@ -1,5 +1,5 @@
 {
-  "last_logid": 17323631,
+  "last_logid": 17323651,
   "recent_events": [
     {
       "logid": 17323626,
@@ -18,19 +18,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "XZ2512"
+    },
+    {
+      "logid": 17323642,
+      "title": "User:Awbaozi",
+      "account_name": "Awbaozi",
+      "timestamp": "2026-12-31T21:02:15Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Awbaozi"
+    },
+    {
+      "logid": 17323651,
+      "title": "User:道阻且长",
+      "account_name": "道阻且长",
+      "timestamp": "2026-12-31T21:08:25Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "道阻且长"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T16:09:39.971484+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-31T16:24:57.432322+00:00",
       "result": "normal",
@@ -201,6 +210,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 2
+    },
+    {
+      "at": "2026-12-31T21:09:43.526403+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 4
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5230,6 +5248,14 @@
     "17323631": {
       "title": "User:XZ2512",
       "timestamp": "2026-12-31T20:41:45Z"
+    },
+    "17323642": {
+      "title": "User:Awbaozi",
+      "timestamp": "2026-12-31T21:02:15Z"
+    },
+    "17323651": {
+      "title": "User:道阻且长",
+      "timestamp": "2026-12-31T21:08:25Z"
     }
   }
 }
