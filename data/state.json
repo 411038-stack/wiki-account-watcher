@@ -2,15 +2,6 @@
   "last_logid": 17323705,
   "recent_events": [
     {
-      "logid": 17323651,
-      "title": "User:道阻且长",
-      "account_name": "道阻且长",
-      "timestamp": "2026-12-31T21:08:25Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "道阻且长"
-    },
-    {
       "logid": 17323692,
       "title": "User:Xlinin",
       "account_name": "Xlinin",
@@ -31,15 +22,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T17:39:43.420149+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 7
-    },
     {
       "at": "2026-12-31T17:54:40.252085+00:00",
       "result": "normal",
@@ -210,6 +192,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 3
+    },
+    {
+      "at": "2026-12-31T22:39:42.205582+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 2
     }
   ],
   "legacy_v20_sent_alerts": {
