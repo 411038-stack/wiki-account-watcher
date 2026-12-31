@@ -1,15 +1,6 @@
 {
-  "last_logid": 17323423,
+  "last_logid": 17323443,
   "recent_events": [
-    {
-      "logid": 17323275,
-      "title": "User:廖禹棠",
-      "account_name": "廖禹棠",
-      "timestamp": "2026-12-31T16:20:42Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "廖禹棠"
-    },
     {
       "logid": 17323309,
       "title": "User:哦哦安",
@@ -63,19 +54,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Zjhaxy223344"
+    },
+    {
+      "logid": 17323443,
+      "title": "User:Eric's Hub",
+      "account_name": "Eric's Hub",
+      "timestamp": "2026-12-31T17:50:16Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Eric's Hub"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T12:54:43.154072+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-31T13:09:45.618641+00:00",
       "result": "normal",
@@ -240,6 +231,15 @@
     },
     {
       "at": "2026-12-31T17:39:43.420149+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 7
+    },
+    {
+      "at": "2026-12-31T17:54:40.252085+00:00",
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
@@ -5235,6 +5235,10 @@
     "17323423": {
       "title": "User:Zjhaxy223344",
       "timestamp": "2026-12-31T17:36:01Z"
+    },
+    "17323443": {
+      "title": "User:Eric's Hub",
+      "timestamp": "2026-12-31T17:50:16Z"
     }
   }
 }
