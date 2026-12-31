@@ -2,33 +2,6 @@
   "last_logid": 17322756,
   "recent_events": [
     {
-      "logid": 17322550,
-      "title": "User:Vividfox",
-      "account_name": "Vividfox",
-      "timestamp": "2026-12-31T11:05:31Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Vividfox"
-    },
-    {
-      "logid": 17322567,
-      "title": "User:荀湖賢",
-      "account_name": "荀湖賢",
-      "timestamp": "2026-12-31T11:13:08Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "荀湖賢"
-    },
-    {
-      "logid": 17322573,
-      "title": "User:Aichizhouzi",
-      "account_name": "Aichizhouzi",
-      "timestamp": "2026-12-31T11:15:35Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Aichizhouzi"
-    },
-    {
       "logid": 17322604,
       "title": "User:啾研院",
       "account_name": "啾研院",
@@ -103,15 +76,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T07:39:45.180571+00:00",
-      "result": "normal",
-      "new_events": 5,
-      "eligible_events": 5,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 20
-    },
     {
       "at": "2026-12-31T07:54:45.177819+00:00",
       "result": "normal",
@@ -282,6 +246,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-31T12:39:44.382625+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 8
     }
   ],
   "legacy_v20_sent_alerts": {
