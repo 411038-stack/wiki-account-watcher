@@ -2,78 +2,6 @@
   "last_logid": 17322122,
   "recent_events": [
     {
-      "logid": 17321979,
-      "title": "User:Takhk903",
-      "account_name": "Takhk903",
-      "timestamp": "2026-12-31T08:23:39Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Takhk903"
-    },
-    {
-      "logid": 17321987,
-      "title": "User:EthanVale1999",
-      "account_name": "EthanVale1999",
-      "timestamp": "2026-12-31T08:25:50Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "EthanVale1999"
-    },
-    {
-      "logid": 17321990,
-      "title": "User:IUF0IX",
-      "account_name": "IUF0IX",
-      "timestamp": "2026-12-31T08:26:15Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "IUF0IX"
-    },
-    {
-      "logid": 17321992,
-      "title": "User:Luojialuojia",
-      "account_name": "Luojialuojia",
-      "timestamp": "2026-12-31T08:26:21Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Luojialuojia"
-    },
-    {
-      "logid": 17321994,
-      "title": "User:炸裂本生燈",
-      "account_name": "炸裂本生燈",
-      "timestamp": "2026-12-31T08:29:44Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "炸裂本生燈"
-    },
-    {
-      "logid": 17321997,
-      "title": "User:Zihan-huang",
-      "account_name": "Zihan-huang",
-      "timestamp": "2026-12-31T08:30:43Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zihan-huang"
-    },
-    {
-      "logid": 17322000,
-      "title": "User:Fan123gg",
-      "account_name": "Fan123gg",
-      "timestamp": "2026-12-31T08:31:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Fan123gg"
-    },
-    {
-      "logid": 17322002,
-      "title": "User:OAlXIUF",
-      "account_name": "OAlXIUF",
-      "timestamp": "2026-12-31T08:31:56Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "OAlXIUF"
-    },
-    {
       "logid": 17322015,
       "title": "User:Keen2021",
       "account_name": "Keen2021",
@@ -148,15 +76,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T04:55:02.393720+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-31T05:09:46.862293+00:00",
       "result": "normal",
@@ -327,6 +246,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 16
+    },
+    {
+      "at": "2026-12-31T09:54:45.748279+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 8
     }
   ],
   "legacy_v20_sent_alerts": {
