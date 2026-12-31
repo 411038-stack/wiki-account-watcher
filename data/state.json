@@ -1,5 +1,5 @@
 {
-  "last_logid": 17321028,
+  "last_logid": 17321045,
   "recent_events": [
     {
       "logid": 17320929,
@@ -45,19 +45,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "G8ls29d2"
+    },
+    {
+      "logid": 17321045,
+      "title": "User:Colalawang",
+      "account_name": "Colalawang",
+      "timestamp": "2026-12-31T01:18:07Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Colalawang"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T20:24:46.293669+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 3
-    },
     {
       "at": "2026-12-30T20:40:04.381835+00:00",
       "result": "normal",
@@ -228,6 +228,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 5
+    },
+    {
+      "at": "2026-12-31T01:24:44.565960+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 6
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5017,6 +5026,10 @@
     "17321028": {
       "title": "User:G8ls29d2",
       "timestamp": "2026-12-31T01:09:08Z"
+    },
+    "17321045": {
+      "title": "User:Colalawang",
+      "timestamp": "2026-12-31T01:18:07Z"
     }
   }
 }
