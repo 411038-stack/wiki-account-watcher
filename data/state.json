@@ -1,15 +1,6 @@
 {
-  "last_logid": 17323149,
+  "last_logid": 17323165,
   "recent_events": [
-    {
-      "logid": 17322991,
-      "title": "User:Jbroger",
-      "account_name": "Jbroger",
-      "timestamp": "2026-12-31T14:08:04Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jbroger"
-    },
     {
       "logid": 17323047,
       "title": "User:Liukai3119",
@@ -99,19 +90,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Yuxian0228"
+    },
+    {
+      "logid": 17323165,
+      "title": "User:Guiltyuu",
+      "account_name": "Guiltyuu",
+      "timestamp": "2026-12-31T15:30:31Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Guiltyuu"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T10:39:42.219198+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-31T10:55:04.600622+00:00",
       "result": "normal",
@@ -279,6 +270,15 @@
       "result": "normal",
       "new_events": 5,
       "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
+    },
+    {
+      "at": "2026-12-31T15:39:46.665621+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
@@ -5375,6 +5375,10 @@
     "17323149": {
       "title": "User:Yuxian0228",
       "timestamp": "2026-12-31T15:19:27Z"
+    },
+    "17323165": {
+      "title": "User:Guiltyuu",
+      "timestamp": "2026-12-31T15:30:31Z"
     }
   }
 }
