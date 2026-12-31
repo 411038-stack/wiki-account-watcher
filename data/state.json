@@ -2,15 +2,6 @@
   "last_logid": 17323705,
   "recent_events": [
     {
-      "logid": 17323642,
-      "title": "User:Awbaozi",
-      "account_name": "Awbaozi",
-      "timestamp": "2026-12-31T21:02:15Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Awbaozi"
-    },
-    {
       "logid": 17323651,
       "title": "User:道阻且长",
       "account_name": "道阻且长",
@@ -40,15 +31,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T17:24:39.856209+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-31T17:39:43.420149+00:00",
       "result": "normal",
@@ -219,6 +201,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 4
+    },
+    {
+      "at": "2026-12-31T22:24:43.799205+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 3
     }
   ],
   "legacy_v20_sent_alerts": {
