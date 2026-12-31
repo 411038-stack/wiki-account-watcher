@@ -1,33 +1,6 @@
 {
-  "last_logid": 17322573,
+  "last_logid": 17322604,
   "recent_events": [
-    {
-      "logid": 17322167,
-      "title": "User:Uijffnvqq",
-      "account_name": "Uijffnvqq",
-      "timestamp": "2026-12-31T10:05:04Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Uijffnvqq"
-    },
-    {
-      "logid": 17322171,
-      "title": "User:MrWhiteB123",
-      "account_name": "MrWhiteB123",
-      "timestamp": "2026-12-31T10:06:53Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "MrWhiteB123"
-    },
-    {
-      "logid": 17322178,
-      "title": "User:Delihei123",
-      "account_name": "Delihei123",
-      "timestamp": "2026-12-31T10:13:39Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Delihei123"
-    },
     {
       "logid": 17322192,
       "title": "User:Linxi07111",
@@ -135,19 +108,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Aichizhouzi"
+    },
+    {
+      "logid": 17322604,
+      "title": "User:啾研院",
+      "account_name": "啾研院",
+      "timestamp": "2026-12-31T11:27:03Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "啾研院"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T06:39:45.367486+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-31T06:54:47.464628+00:00",
       "result": "normal",
@@ -318,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 15
+    },
+    {
+      "at": "2026-12-31T11:39:47.344024+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5347,6 +5329,10 @@
     "17322573": {
       "title": "User:Aichizhouzi",
       "timestamp": "2026-12-31T11:15:35Z"
+    },
+    "17322604": {
+      "title": "User:啾研院",
+      "timestamp": "2026-12-31T11:27:03Z"
     }
   }
 }
