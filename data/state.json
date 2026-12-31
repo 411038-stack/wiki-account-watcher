@@ -1,15 +1,6 @@
 {
-  "last_logid": 17323443,
+  "last_logid": 17323464,
   "recent_events": [
-    {
-      "logid": 17323309,
-      "title": "User:哦哦安",
-      "account_name": "哦哦安",
-      "timestamp": "2026-12-31T16:49:02Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "哦哦安"
-    },
     {
       "logid": 17323317,
       "title": "User:姿姿淇",
@@ -63,19 +54,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Eric's Hub"
+    },
+    {
+      "logid": 17323448,
+      "title": "User:SkyEtherscan",
+      "account_name": "SkyEtherscan",
+      "timestamp": "2026-12-31T17:55:41Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "SkyEtherscan"
+    },
+    {
+      "logid": 17323464,
+      "title": "User:Kazetake",
+      "account_name": "Kazetake",
+      "timestamp": "2026-12-31T18:09:24Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Kazetake"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T13:09:45.618641+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 10
-    },
     {
       "at": "2026-12-31T13:24:46.705938+00:00",
       "result": "normal",
@@ -246,6 +246,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 7
+    },
+    {
+      "at": "2026-12-31T18:09:44.018418+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 8
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5239,6 +5248,14 @@
     "17323443": {
       "title": "User:Eric's Hub",
       "timestamp": "2026-12-31T17:50:16Z"
+    },
+    "17323448": {
+      "title": "User:SkyEtherscan",
+      "timestamp": "2026-12-31T17:55:41Z"
+    },
+    "17323464": {
+      "title": "User:Kazetake",
+      "timestamp": "2026-12-31T18:09:24Z"
     }
   }
 }
