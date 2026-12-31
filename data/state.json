@@ -1,5 +1,5 @@
 {
-  "last_logid": 17323771,
+  "last_logid": 17323781,
   "recent_events": [
     {
       "logid": 17323771,
@@ -9,19 +9,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "小学生没写作业"
+    },
+    {
+      "logid": 17323781,
+      "title": "User:Miposhwx",
+      "account_name": "Miposhwx",
+      "timestamp": "2026-12-31T23:40:32Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Miposhwx"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T18:54:39.288324+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 7
-    },
     {
       "at": "2026-12-31T19:09:44.250436+00:00",
       "result": "normal",
@@ -192,6 +192,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 1
+    },
+    {
+      "at": "2026-12-31T23:54:43.692440+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 2
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5241,6 +5250,10 @@
     "17323771": {
       "title": "User:小学生没写作业",
       "timestamp": "2026-12-31T23:25:55Z"
+    },
+    "17323781": {
+      "title": "User:Miposhwx",
+      "timestamp": "2026-12-31T23:40:32Z"
     }
   }
 }
