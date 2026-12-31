@@ -1,24 +1,6 @@
 {
-  "last_logid": 17321242,
+  "last_logid": 17321278,
   "recent_events": [
-    {
-      "logid": 17321028,
-      "title": "User:G8ls29d2",
-      "account_name": "G8ls29d2",
-      "timestamp": "2026-12-31T01:09:08Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "G8ls29d2"
-    },
-    {
-      "logid": 17321045,
-      "title": "User:Colalawang",
-      "account_name": "Colalawang",
-      "timestamp": "2026-12-31T01:18:07Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Colalawang"
-    },
     {
       "logid": 17321075,
       "title": "User:Albrittainlindseyf",
@@ -117,19 +99,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "陳椰子"
+    },
+    {
+      "logid": 17321270,
+      "title": "User:Reed Biotech",
+      "account_name": "Reed Biotech",
+      "timestamp": "2026-12-31T02:31:00Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Reed Biotech"
+    },
+    {
+      "logid": 17321276,
+      "title": "User:Magicwaltz68",
+      "account_name": "Magicwaltz68",
+      "timestamp": "2026-12-31T02:36:04Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Magicwaltz68"
+    },
+    {
+      "logid": 17321278,
+      "title": "User:Kayaking0217",
+      "account_name": "Kayaking0217",
+      "timestamp": "2026-12-31T02:36:21Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Kayaking0217"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T21:24:55.367911+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 3
-    },
     {
       "at": "2026-12-30T21:39:45.158836+00:00",
       "result": "normal",
@@ -300,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-31T02:40:02.889289+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5137,6 +5146,18 @@
     "17321242": {
       "title": "User:陳椰子",
       "timestamp": "2026-12-31T02:23:31Z"
+    },
+    "17321270": {
+      "title": "User:Reed Biotech",
+      "timestamp": "2026-12-31T02:31:00Z"
+    },
+    "17321276": {
+      "title": "User:Magicwaltz68",
+      "timestamp": "2026-12-31T02:36:04Z"
+    },
+    "17321278": {
+      "title": "User:Kayaking0217",
+      "timestamp": "2026-12-31T02:36:21Z"
     }
   }
 }
