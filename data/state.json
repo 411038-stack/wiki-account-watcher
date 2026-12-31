@@ -1,15 +1,6 @@
 {
-  "last_logid": 17322273,
+  "last_logid": 17322550,
   "recent_events": [
-    {
-      "logid": 17322122,
-      "title": "User:Emmaiou",
-      "account_name": "Emmaiou",
-      "timestamp": "2026-12-31T09:38:29Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Emmaiou"
-    },
     {
       "logid": 17322167,
       "title": "User:Uijffnvqq",
@@ -99,19 +90,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Az7627"
+    },
+    {
+      "logid": 17322538,
+      "title": "User:POPOLIII987",
+      "account_name": "POPOLIII987",
+      "timestamp": "2026-12-31T10:58:26Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "POPOLIII987"
+    },
+    {
+      "logid": 17322544,
+      "title": "User:赵庆春",
+      "account_name": "赵庆春",
+      "timestamp": "2026-12-31T11:03:11Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "赵庆春"
+    },
+    {
+      "logid": 17322550,
+      "title": "User:Vividfox",
+      "account_name": "Vividfox",
+      "timestamp": "2026-12-31T11:05:31Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Vividfox"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T06:09:43.785705+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-31T06:24:47.701120+00:00",
       "result": "normal",
@@ -282,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2026-12-31T11:09:43.744483+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5291,6 +5309,18 @@
     "17322273": {
       "title": "User:Az7627",
       "timestamp": "2026-12-31T10:48:14Z"
+    },
+    "17322538": {
+      "title": "User:POPOLIII987",
+      "timestamp": "2026-12-31T10:58:26Z"
+    },
+    "17322544": {
+      "title": "User:赵庆春",
+      "timestamp": "2026-12-31T11:03:11Z"
+    },
+    "17322550": {
+      "title": "User:Vividfox",
+      "timestamp": "2026-12-31T11:05:31Z"
     }
   }
 }
