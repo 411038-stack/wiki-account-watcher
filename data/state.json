@@ -1,42 +1,6 @@
 {
-  "last_logid": 17321853,
+  "last_logid": 17321885,
   "recent_events": [
-    {
-      "logid": 17321689,
-      "title": "User:OAIXIUF",
-      "account_name": "OAIXIUF",
-      "timestamp": "2026-12-31T06:06:43Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "OAIXIUF"
-    },
-    {
-      "logid": 17321693,
-      "title": "User:Ccy166",
-      "account_name": "Ccy166",
-      "timestamp": "2026-12-31T06:08:40Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ccy166"
-    },
-    {
-      "logid": 17321698,
-      "title": "User:Like62",
-      "account_name": "Like62",
-      "timestamp": "2026-12-31T06:14:07Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Like62"
-    },
-    {
-      "logid": 17321703,
-      "title": "User:Sal5ensei",
-      "account_name": "Sal5ensei",
-      "timestamp": "2026-12-31T06:19:02Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Sal5ensei"
-    },
     {
       "logid": 17321708,
       "title": "User:CN-YUCHEN GUO",
@@ -171,19 +135,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "扎扎師騎寶馬"
+    },
+    {
+      "logid": 17321863,
+      "title": "User:Cdd2000x",
+      "account_name": "Cdd2000x",
+      "timestamp": "2026-12-31T07:27:54Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Cdd2000x"
+    },
+    {
+      "logid": 17321865,
+      "title": "User:IUFOAlX",
+      "account_name": "IUFOAlX",
+      "timestamp": "2026-12-31T07:28:10Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "IUFOAlX"
+    },
+    {
+      "logid": 17321868,
+      "title": "User:吕树的国产神机",
+      "account_name": "吕树的国产神机",
+      "timestamp": "2026-12-31T07:28:52Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "吕树的国产神机"
+    },
+    {
+      "logid": 17321872,
+      "title": "User:Equinox-Juer",
+      "account_name": "Equinox-Juer",
+      "timestamp": "2026-12-31T07:31:49Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Equinox-Juer"
+    },
+    {
+      "logid": 17321885,
+      "title": "User:Leyou2019",
+      "account_name": "Leyou2019",
+      "timestamp": "2026-12-31T07:36:07Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Leyou2019"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T02:40:02.889289+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2026-12-31T02:54:44.062198+00:00",
       "result": "normal",
@@ -354,6 +354,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 19
+    },
+    {
+      "at": "2026-12-31T07:39:45.180571+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 20
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5371,6 +5380,26 @@
     "17321853": {
       "title": "User:扎扎師騎寶馬",
       "timestamp": "2026-12-31T07:22:34Z"
+    },
+    "17321863": {
+      "title": "User:Cdd2000x",
+      "timestamp": "2026-12-31T07:27:54Z"
+    },
+    "17321865": {
+      "title": "User:IUFOAlX",
+      "timestamp": "2026-12-31T07:28:10Z"
+    },
+    "17321868": {
+      "title": "User:吕树的国产神机",
+      "timestamp": "2026-12-31T07:28:52Z"
+    },
+    "17321872": {
+      "title": "User:Equinox-Juer",
+      "timestamp": "2026-12-31T07:31:49Z"
+    },
+    "17321885": {
+      "title": "User:Leyou2019",
+      "timestamp": "2026-12-31T07:36:07Z"
     }
   }
 }
