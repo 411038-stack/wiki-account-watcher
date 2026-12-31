@@ -1,24 +1,6 @@
 {
-  "last_logid": 17321710,
+  "last_logid": 17321731,
   "recent_events": [
-    {
-      "logid": 17321599,
-      "title": "User:Hexiiiii",
-      "account_name": "Hexiiiii",
-      "timestamp": "2026-12-31T05:12:27Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Hexiiiii"
-    },
-    {
-      "logid": 17321607,
-      "title": "User:鮭魚卵小歐",
-      "account_name": "鮭魚卵小歐",
-      "timestamp": "2026-12-31T05:16:48Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "鮭魚卵小歐"
-    },
     {
       "logid": 17321627,
       "title": "User:Ary Trick",
@@ -135,19 +117,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Enqaz"
+    },
+    {
+      "logid": 17321731,
+      "title": "User:Yan Chuwei",
+      "account_name": "Yan Chuwei",
+      "timestamp": "2026-12-31T06:32:26Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yan Chuwei"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T01:24:44.565960+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 6
-    },
     {
       "at": "2026-12-31T01:40:03.104364+00:00",
       "result": "normal",
@@ -318,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 15
+    },
+    {
+      "at": "2026-12-31T06:39:45.367486+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5283,6 +5274,10 @@
     "17321710": {
       "title": "User:Enqaz",
       "timestamp": "2026-12-31T06:20:13Z"
+    },
+    "17321731": {
+      "title": "User:Yan Chuwei",
+      "timestamp": "2026-12-31T06:32:26Z"
     }
   }
 }
