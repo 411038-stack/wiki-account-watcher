@@ -1,15 +1,6 @@
 {
-  "last_logid": 17321163,
+  "last_logid": 17321242,
   "recent_events": [
-    {
-      "logid": 17320987,
-      "title": "User:Howradlew",
-      "account_name": "Howradlew",
-      "timestamp": "2026-12-31T00:53:07Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Howradlew"
-    },
     {
       "logid": 17321028,
       "title": "User:G8ls29d2",
@@ -81,19 +72,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "閩客族群"
+    },
+    {
+      "logid": 17321191,
+      "title": "User:Wong sie sung",
+      "account_name": "Wong sie sung",
+      "timestamp": "2026-12-31T02:10:33Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wong sie sung"
+    },
+    {
+      "logid": 17321202,
+      "title": "User:AlexDreemurr14",
+      "account_name": "AlexDreemurr14",
+      "timestamp": "2026-12-31T02:14:25Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "AlexDreemurr14"
+    },
+    {
+      "logid": 17321205,
+      "title": "User:Eric Wang TWTP",
+      "account_name": "Eric Wang TWTP",
+      "timestamp": "2026-12-31T02:16:58Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Eric Wang TWTP"
+    },
+    {
+      "logid": 17321233,
+      "title": "User:Liu6465665",
+      "account_name": "Liu6465665",
+      "timestamp": "2026-12-31T02:20:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Liu6465665"
+    },
+    {
+      "logid": 17321242,
+      "title": "User:陳椰子",
+      "account_name": "陳椰子",
+      "timestamp": "2026-12-31T02:23:31Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "陳椰子"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T21:09:46.164713+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 3
-    },
     {
       "at": "2026-12-30T21:24:55.367911+00:00",
       "result": "normal",
@@ -264,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-31T02:24:48.719647+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5081,6 +5117,26 @@
     "17321163": {
       "title": "User:閩客族群",
       "timestamp": "2026-12-31T02:04:16Z"
+    },
+    "17321191": {
+      "title": "User:Wong sie sung",
+      "timestamp": "2026-12-31T02:10:33Z"
+    },
+    "17321202": {
+      "title": "User:AlexDreemurr14",
+      "timestamp": "2026-12-31T02:14:25Z"
+    },
+    "17321205": {
+      "title": "User:Eric Wang TWTP",
+      "timestamp": "2026-12-31T02:16:58Z"
+    },
+    "17321233": {
+      "title": "User:Liu6465665",
+      "timestamp": "2026-12-31T02:20:42Z"
+    },
+    "17321242": {
+      "title": "User:陳椰子",
+      "timestamp": "2026-12-31T02:23:31Z"
     }
   }
 }
