@@ -1,24 +1,6 @@
 {
-  "last_logid": 17322171,
+  "last_logid": 17322205,
   "recent_events": [
-    {
-      "logid": 17322059,
-      "title": "User:诺霖",
-      "account_name": "诺霖",
-      "timestamp": "2026-12-31T08:55:16Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "诺霖"
-    },
-    {
-      "logid": 17322065,
-      "title": "User:Chamzp",
-      "account_name": "Chamzp",
-      "timestamp": "2026-12-31T09:00:18Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Chamzp"
-    },
     {
       "logid": 17322104,
       "title": "User:BananeBen",
@@ -54,19 +36,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "MrWhiteB123"
+    },
+    {
+      "logid": 17322178,
+      "title": "User:Delihei123",
+      "account_name": "Delihei123",
+      "timestamp": "2026-12-31T10:13:39Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Delihei123"
+    },
+    {
+      "logid": 17322192,
+      "title": "User:Linxi07111",
+      "account_name": "Linxi07111",
+      "timestamp": "2026-12-31T10:21:03Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Linxi07111"
+    },
+    {
+      "logid": 17322205,
+      "title": "User:Nanallyowo",
+      "account_name": "Nanallyowo",
+      "timestamp": "2026-12-31T10:24:01Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Nanallyowo"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T05:24:40.536472+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 8
-    },
     {
       "at": "2026-12-31T05:40:02.049181+00:00",
       "result": "normal",
@@ -237,6 +237,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 6
+    },
+    {
+      "at": "2026-12-31T10:24:46.940972+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 7
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5214,6 +5223,18 @@
     "17322171": {
       "title": "User:MrWhiteB123",
       "timestamp": "2026-12-31T10:06:53Z"
+    },
+    "17322178": {
+      "title": "User:Delihei123",
+      "timestamp": "2026-12-31T10:13:39Z"
+    },
+    "17322192": {
+      "title": "User:Linxi07111",
+      "timestamp": "2026-12-31T10:21:03Z"
+    },
+    "17322205": {
+      "title": "User:Nanallyowo",
+      "timestamp": "2026-12-31T10:24:01Z"
     }
   }
 }
