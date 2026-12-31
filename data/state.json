@@ -2,51 +2,6 @@
   "last_logid": 17323275,
   "recent_events": [
     {
-      "logid": 17323126,
-      "title": "User:Liam Carter liam",
-      "account_name": "Liam Carter liam",
-      "timestamp": "2026-12-31T15:11:53Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Liam Carter liam"
-    },
-    {
-      "logid": 17323129,
-      "title": "User:Nordvik304209",
-      "account_name": "Nordvik304209",
-      "timestamp": "2026-12-31T15:12:30Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Nordvik304209"
-    },
-    {
-      "logid": 17323133,
-      "title": "User:LouisLiu36",
-      "account_name": "LouisLiu36",
-      "timestamp": "2026-12-31T15:13:07Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "LouisLiu36"
-    },
-    {
-      "logid": 17323145,
-      "title": "User:苯苯酚酚的装醇",
-      "account_name": "苯苯酚酚的装醇",
-      "timestamp": "2026-12-31T15:19:18Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "苯苯酚酚的装醇"
-    },
-    {
-      "logid": 17323149,
-      "title": "User:Yuxian0228",
-      "account_name": "Yuxian0228",
-      "timestamp": "2026-12-31T15:19:27Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yuxian0228"
-    },
-    {
       "logid": 17323165,
       "title": "User:Guiltyuu",
       "account_name": "Guiltyuu",
@@ -112,15 +67,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T11:39:47.344024+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-31T11:54:46.166485+00:00",
       "result": "normal",
@@ -291,6 +237,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
+    },
+    {
+      "at": "2026-12-31T16:39:45.193413+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 7
     }
   ],
   "legacy_v20_sent_alerts": {
