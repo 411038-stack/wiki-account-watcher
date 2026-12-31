@@ -2,6 +2,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
+import functools
 import hashlib
 import json
 import os
@@ -18,7 +19,7 @@ import requests
 # Configuration
 # ============================================================
 
-VERSION = "3.0.1"
+VERSION = "3.0.2"
 API_URL = "https://zh.wikipedia.org/w/api.php"
 
 USER_AGENT = os.getenv(
@@ -72,6 +73,23 @@ try:
     import regex as safe_regex
 except ImportError:
     safe_regex = None
+
+REGEX_CANARIES = ("Alice", "王小明", "Bob 42")
+
+
+def compile_rule(content):
+    if not content:
+        raise ValueError("empty pattern")
+    if len(content) > MAX_RULE_LENGTH:
+        raise ValueError("pattern too long")
+    if safe_regex is None:
+        raise ValueError("regex package unavailable")
+    pattern = safe_regex.compile(content, safe_regex.IGNORECASE)
+    timeout = REGEX_TIMEOUT_SECONDS
+    if pattern.search("", timeout=timeout) or all(
+            pattern.search(name, timeout=timeout) for name in REGEX_CANARIES):
+        raise ValueError("pattern too broad")
+    return pattern
 
 HEADERS = ["分類 ID", "分類名稱", "分類類型", "分類啟用",
            "規則啟用", "比對方式", "比對內容", "優先級"]
@@ -178,16 +196,12 @@ def parse_exclusion_table(wikitext, category_ids):
             raise ValueError(f"排除規則 {exclusion_id} 的內容為空或超過 {MAX_RULE_LENGTH} 字")
 
         if method == "regex" and enabled == "YES":
-            if safe_regex is None:
-                raise ValueError(
-                    f"排除規則 {exclusion_id} 使用 regex，但未安裝 regex 套件"
-                )
             try:
-                safe_regex.compile(content, safe_regex.IGNORECASE)
+                compile_rule(content)
             except Exception as exc:
-                raise ValueError(
-                    f"排除規則 {exclusion_id} 的 regex 無效：{exc}"
-                ) from exc
+                print(f"[NAME-FILTER-WARN] skip exclusion {exclusion_id} "
+                      f"(row {row_number}): {exc}")
+                continue
 
         exclusions.append({
             "exclusion_id": exclusion_id,
@@ -271,12 +285,9 @@ def parse_rule_page(wikitext):
                 "priority": priority, "row": row_number}
         if method == "regex":
             try:
-                if safe_regex is None:
-                    print(f"[NAME-FILTER-WARN] regex unavailable; row {row_number} skipped")
-                    continue
-                safe_regex.compile(content, safe_regex.IGNORECASE)
+                compile_rule(content)
             except Exception as exc:
-                print(f"[NAME-FILTER-WARN] skip invalid regex row {row_number}: {exc}")
+                print(f"[NAME-FILTER-WARN] skip regex row {row_number}: {exc}")
                 continue
         rules.append(rule)
     exclusions = parse_exclusion_table(
@@ -432,6 +443,11 @@ def _keyword_parts(content):
     return [x.strip() for x in re.split(r"[、,，;\n]+", content) if x.strip()]
 
 
+@functools.lru_cache(maxsize=256)
+def _cached_compile(content):
+    return safe_regex.compile(content, safe_regex.IGNORECASE)
+
+
 def _matches(rule, original, normalized):
     method, content = rule["method"], rule["content"]
     if method == "keywords":
@@ -441,16 +457,18 @@ def _matches(rule, original, normalized):
         return bool(normalized) and normalize_name(content) == normalized
     if method == "regex":
         try:
-            if safe_regex:
-                pattern = safe_regex.compile(content, safe_regex.IGNORECASE)
-                return bool(pattern.search(original, timeout=REGEX_TIMEOUT_SECONDS)
-                            or pattern.search(normalized, timeout=REGEX_TIMEOUT_SECONDS))
-            print("[NAME-FILTER-WARN] regex package unavailable; regex rule skipped")
-            return False
+            if safe_regex is None:
+                print("[NAME-FILTER-WARN] regex package unavailable; "
+                      f"rule skipped: {content[:30]!r}")
+                return False
+            pattern = _cached_compile(content)
+            texts = (original,) if original == normalized else (original, normalized)
+            return any(pattern.search(text, timeout=REGEX_TIMEOUT_SECONDS)
+                       for text in texts)
         except TimeoutError:
-            print("[NAME-FILTER-WARN] regex timeout; skipped")
+            print(f"[NAME-FILTER-WARN] regex timeout: {content[:30]!r}")
         except Exception as exc:
-            print(f"[NAME-FILTER-WARN] regex error: {exc}")
+            print(f"[NAME-FILTER-WARN] regex error: {content[:30]!r}: {exc}")
     return False
 
 
