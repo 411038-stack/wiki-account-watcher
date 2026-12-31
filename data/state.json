@@ -1,24 +1,6 @@
 {
-  "last_logid": 17321278,
+  "last_logid": 17321312,
   "recent_events": [
-    {
-      "logid": 17321075,
-      "title": "User:Albrittainlindseyf",
-      "account_name": "Albrittainlindseyf",
-      "timestamp": "2026-12-31T01:32:00Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Albrittainlindseyf"
-    },
-    {
-      "logid": 17321079,
-      "title": "User:QIANwinner",
-      "account_name": "QIANwinner",
-      "timestamp": "2026-12-31T01:32:52Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "QIANwinner"
-    },
     {
       "logid": 17321109,
       "title": "User:輸入名字",
@@ -126,19 +108,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Kayaking0217"
+    },
+    {
+      "logid": 17321312,
+      "title": "User:Carlos sy lim",
+      "account_name": "Carlos sy lim",
+      "timestamp": "2026-12-31T02:45:50Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Carlos sy lim"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T21:39:45.158836+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 3
-    },
     {
       "at": "2026-12-30T21:54:46.934832+00:00",
       "result": "normal",
@@ -309,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 14
+    },
+    {
+      "at": "2026-12-31T02:54:44.062198+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5158,6 +5149,10 @@
     "17321278": {
       "title": "User:Kayaking0217",
       "timestamp": "2026-12-31T02:36:21Z"
+    },
+    "17321312": {
+      "title": "User:Carlos sy lim",
+      "timestamp": "2026-12-31T02:45:50Z"
     }
   }
 }
