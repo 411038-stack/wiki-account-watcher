@@ -1,33 +1,6 @@
 {
-  "last_logid": 17321457,
+  "last_logid": 17321464,
   "recent_events": [
-    {
-      "logid": 17321276,
-      "title": "User:Magicwaltz68",
-      "account_name": "Magicwaltz68",
-      "timestamp": "2026-12-31T02:36:04Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Magicwaltz68"
-    },
-    {
-      "logid": 17321278,
-      "title": "User:Kayaking0217",
-      "account_name": "Kayaking0217",
-      "timestamp": "2026-12-31T02:36:21Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Kayaking0217"
-    },
-    {
-      "logid": 17321312,
-      "title": "User:Carlos sy lim",
-      "account_name": "Carlos sy lim",
-      "timestamp": "2026-12-31T02:45:50Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Carlos sy lim"
-    },
     {
       "logid": 17321373,
       "title": "User:ぴんいあん",
@@ -81,19 +54,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Morrus"
+    },
+    {
+      "logid": 17321464,
+      "title": "User:Coco2277",
+      "account_name": "Coco2277",
+      "timestamp": "2026-12-31T03:57:11Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Coco2277"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T22:54:47.562102+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 2
-    },
     {
       "at": "2026-12-30T23:09:45.384780+00:00",
       "result": "normal",
@@ -264,6 +237,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-31T04:09:47.124283+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 7
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5141,6 +5123,10 @@
     "17321457": {
       "title": "User:Morrus",
       "timestamp": "2026-12-31T03:54:12Z"
+    },
+    "17321464": {
+      "title": "User:Coco2277",
+      "timestamp": "2026-12-31T03:57:11Z"
     }
   }
 }
