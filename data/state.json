@@ -1,24 +1,6 @@
 {
-  "last_logid": 17323476,
+  "last_logid": 17323494,
   "recent_events": [
-    {
-      "logid": 17323358,
-      "title": "User:Ralot23",
-      "account_name": "Ralot23",
-      "timestamp": "2026-12-31T17:06:48Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ralot23"
-    },
-    {
-      "logid": 17323370,
-      "title": "User:Viforn",
-      "account_name": "Viforn",
-      "timestamp": "2026-12-31T17:15:04Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Viforn"
-    },
     {
       "logid": 17323423,
       "title": "User:Zjhaxy223344",
@@ -72,19 +54,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Hjm554"
+    },
+    {
+      "logid": 17323494,
+      "title": "User:Vanilla～kaka",
+      "account_name": "Vanilla～kaka",
+      "timestamp": "2026-12-31T18:36:20Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Vanilla～kaka"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T13:39:44.941488+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-31T13:54:43.882768+00:00",
       "result": "normal",
@@ -255,6 +237,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 8
+    },
+    {
+      "at": "2026-12-31T18:39:46.781569+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 7
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5264,6 +5255,10 @@
     "17323476": {
       "title": "User:Hjm554",
       "timestamp": "2026-12-31T18:18:38Z"
+    },
+    "17323494": {
+      "title": "User:Vanilla～kaka",
+      "timestamp": "2026-12-31T18:36:20Z"
     }
   }
 }
