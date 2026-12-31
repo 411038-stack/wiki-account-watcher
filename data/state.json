@@ -1,15 +1,6 @@
 {
-  "last_logid": 17323651,
+  "last_logid": 17323692,
   "recent_events": [
-    {
-      "logid": 17323626,
-      "title": "User:SunFXY",
-      "account_name": "SunFXY",
-      "timestamp": "2026-12-31T20:32:34Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "SunFXY"
-    },
     {
       "logid": 17323631,
       "title": "User:XZ2512",
@@ -36,19 +27,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "道阻且长"
+    },
+    {
+      "logid": 17323692,
+      "title": "User:Xlinin",
+      "account_name": "Xlinin",
+      "timestamp": "2026-12-31T21:51:31Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Xlinin"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T16:54:47.505948+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 8
-    },
     {
       "at": "2026-12-31T17:09:44.993444+00:00",
       "result": "normal",
@@ -216,6 +207,15 @@
       "result": "normal",
       "new_events": 0,
       "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 4
+    },
+    {
+      "at": "2026-12-31T21:54:39.765891+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 4
@@ -5256,6 +5256,10 @@
     "17323651": {
       "title": "User:道阻且长",
       "timestamp": "2026-12-31T21:08:25Z"
+    },
+    "17323692": {
+      "title": "User:Xlinin",
+      "timestamp": "2026-12-31T21:51:31Z"
     }
   }
 }
