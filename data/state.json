@@ -1,15 +1,6 @@
 {
-  "last_logid": 17321607,
+  "last_logid": 17321645,
   "recent_events": [
-    {
-      "logid": 17321507,
-      "title": "User:Noob Doe",
-      "account_name": "Noob Doe",
-      "timestamp": "2026-12-31T04:18:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Noob Doe"
-    },
     {
       "logid": 17321512,
       "title": "User:Zg3mh",
@@ -72,19 +63,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "鮭魚卵小歐"
+    },
+    {
+      "logid": 17321627,
+      "title": "User:Ary Trick",
+      "account_name": "Ary Trick",
+      "timestamp": "2026-12-31T05:27:37Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ary Trick"
+    },
+    {
+      "logid": 17321638,
+      "title": "User:Fukuromachi2027",
+      "account_name": "Fukuromachi2027",
+      "timestamp": "2026-12-31T05:32:38Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Fukuromachi2027"
+    },
+    {
+      "logid": 17321643,
+      "title": "User:シン・蔡廋北",
+      "account_name": "シン・蔡廋北",
+      "timestamp": "2026-12-31T05:33:33Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "シン・蔡廋北"
+    },
+    {
+      "logid": 17321645,
+      "title": "User:Wjin0392",
+      "account_name": "Wjin0392",
+      "timestamp": "2026-12-31T05:34:11Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wjin0392"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T00:24:47.564970+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 2
-    },
     {
       "at": "2026-12-31T00:39:48.633098+00:00",
       "result": "normal",
@@ -255,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 8
+    },
+    {
+      "at": "2026-12-31T05:40:02.049181+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5168,6 +5195,22 @@
     "17321607": {
       "title": "User:鮭魚卵小歐",
       "timestamp": "2026-12-31T05:16:48Z"
+    },
+    "17321627": {
+      "title": "User:Ary Trick",
+      "timestamp": "2026-12-31T05:27:37Z"
+    },
+    "17321638": {
+      "title": "User:Fukuromachi2027",
+      "timestamp": "2026-12-31T05:32:38Z"
+    },
+    "17321643": {
+      "title": "User:シン・蔡廋北",
+      "timestamp": "2026-12-31T05:33:33Z"
+    },
+    "17321645": {
+      "title": "User:Wjin0392",
+      "timestamp": "2026-12-31T05:34:11Z"
     }
   }
 }
