@@ -1,15 +1,6 @@
 {
-  "last_logid": 17321045,
+  "last_logid": 17321079,
   "recent_events": [
-    {
-      "logid": 17320929,
-      "title": "User:攔路雨偏似雪花",
-      "account_name": "攔路雨偏似雪花",
-      "timestamp": "2026-12-31T00:16:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "攔路雨偏似雪花"
-    },
     {
       "logid": 17320948,
       "title": "User:雾屿2010",
@@ -54,19 +45,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Colalawang"
+    },
+    {
+      "logid": 17321075,
+      "title": "User:Albrittainlindseyf",
+      "account_name": "Albrittainlindseyf",
+      "timestamp": "2026-12-31T01:32:00Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Albrittainlindseyf"
+    },
+    {
+      "logid": 17321079,
+      "title": "User:QIANwinner",
+      "account_name": "QIANwinner",
+      "timestamp": "2026-12-31T01:32:52Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "QIANwinner"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T20:40:04.381835+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-30T20:54:47.195878+00:00",
       "result": "normal",
@@ -237,6 +237,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 6
+    },
+    {
+      "at": "2026-12-31T01:40:03.104364+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 7
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5030,6 +5039,14 @@
     "17321045": {
       "title": "User:Colalawang",
       "timestamp": "2026-12-31T01:18:07Z"
+    },
+    "17321075": {
+      "title": "User:Albrittainlindseyf",
+      "timestamp": "2026-12-31T01:32:00Z"
+    },
+    "17321079": {
+      "title": "User:QIANwinner",
+      "timestamp": "2026-12-31T01:32:52Z"
     }
   }
 }
