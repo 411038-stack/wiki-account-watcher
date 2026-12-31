@@ -1,5 +1,5 @@
 {
-  "last_logid": 17321464,
+  "last_logid": 17321514,
   "recent_events": [
     {
       "logid": 17321373,
@@ -63,19 +63,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Coco2277"
+    },
+    {
+      "logid": 17321507,
+      "title": "User:Noob Doe",
+      "account_name": "Noob Doe",
+      "timestamp": "2026-12-31T04:18:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Noob Doe"
+    },
+    {
+      "logid": 17321512,
+      "title": "User:Zg3mh",
+      "account_name": "Zg3mh",
+      "timestamp": "2026-12-31T04:20:52Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zg3mh"
+    },
+    {
+      "logid": 17321514,
+      "title": "User:Hongmin618",
+      "account_name": "Hongmin618",
+      "timestamp": "2026-12-31T04:21:49Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Hongmin618"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T23:09:45.384780+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 2
-    },
     {
       "at": "2026-12-30T23:24:45.805192+00:00",
       "result": "normal",
@@ -246,6 +264,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 7
+    },
+    {
+      "at": "2026-12-31T04:24:47.493286+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 10
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5127,6 +5154,18 @@
     "17321464": {
       "title": "User:Coco2277",
       "timestamp": "2026-12-31T03:57:11Z"
+    },
+    "17321507": {
+      "title": "User:Noob Doe",
+      "timestamp": "2026-12-31T04:18:13Z"
+    },
+    "17321512": {
+      "title": "User:Zg3mh",
+      "timestamp": "2026-12-31T04:20:52Z"
+    },
+    "17321514": {
+      "title": "User:Hongmin618",
+      "timestamp": "2026-12-31T04:21:49Z"
     }
   }
 }
