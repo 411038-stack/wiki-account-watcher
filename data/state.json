@@ -1,24 +1,6 @@
 {
-  "last_logid": 17323464,
+  "last_logid": 17323476,
   "recent_events": [
-    {
-      "logid": 17323317,
-      "title": "User:姿姿淇",
-      "account_name": "姿姿淇",
-      "timestamp": "2026-12-31T16:52:53Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "姿姿淇"
-    },
-    {
-      "logid": 17323326,
-      "title": "User:Ffyrufjfhfhgf",
-      "account_name": "Ffyrufjfhfhgf",
-      "timestamp": "2026-12-31T16:56:25Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ffyrufjfhfhgf"
-    },
     {
       "logid": 17323358,
       "title": "User:Ralot23",
@@ -72,19 +54,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Kazetake"
+    },
+    {
+      "logid": 17323474,
+      "title": "User:Dingdingdayali",
+      "account_name": "Dingdingdayali",
+      "timestamp": "2026-12-31T18:18:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Dingdingdayali"
+    },
+    {
+      "logid": 17323476,
+      "title": "User:Hjm554",
+      "account_name": "Hjm554",
+      "timestamp": "2026-12-31T18:18:38Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Hjm554"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T13:24:46.705938+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 10
-    },
     {
       "at": "2026-12-31T13:39:44.941488+00:00",
       "result": "normal",
@@ -249,6 +240,15 @@
     },
     {
       "at": "2026-12-31T18:09:44.018418+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 8
+    },
+    {
+      "at": "2026-12-31T18:24:41.442877+00:00",
       "result": "normal",
       "new_events": 2,
       "eligible_events": 2,
@@ -5256,6 +5256,14 @@
     "17323464": {
       "title": "User:Kazetake",
       "timestamp": "2026-12-31T18:09:24Z"
+    },
+    "17323474": {
+      "title": "User:Dingdingdayali",
+      "timestamp": "2026-12-31T18:18:13Z"
+    },
+    "17323476": {
+      "title": "User:Hjm554",
+      "timestamp": "2026-12-31T18:18:38Z"
     }
   }
 }
