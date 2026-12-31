@@ -2,15 +2,6 @@
   "last_logid": 17320903,
   "recent_events": [
     {
-      "logid": 17320829,
-      "title": "User:Redredredne",
-      "account_name": "Redredredne",
-      "timestamp": "2026-12-30T22:39:39Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Redredredne"
-    },
-    {
       "logid": 17320903,
       "title": "User:Jaenn0819",
       "account_name": "Jaenn0819",
@@ -22,15 +13,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T19:09:59.579140+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-30T19:24:45.449381+00:00",
       "result": "normal",
@@ -201,6 +183,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 2
+    },
+    {
+      "at": "2026-12-31T00:09:49.772264+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 1
     }
   ],
   "legacy_v20_sent_alerts": {
