@@ -1,5 +1,5 @@
 {
-  "last_logid": 17320948,
+  "last_logid": 17320987,
   "recent_events": [
     {
       "logid": 17320903,
@@ -27,19 +27,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "雾屿2010"
+    },
+    {
+      "logid": 17320962,
+      "title": "User:Zhangshuheng",
+      "account_name": "Zhangshuheng",
+      "timestamp": "2026-12-31T00:41:40Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zhangshuheng"
+    },
+    {
+      "logid": 17320987,
+      "title": "User:Howradlew",
+      "account_name": "Howradlew",
+      "timestamp": "2026-12-31T00:53:07Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Howradlew"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T19:54:44.152118+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-30T20:09:45.540713+00:00",
       "result": "normal",
@@ -210,6 +219,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 3
+    },
+    {
+      "at": "2026-12-31T00:54:48.544051+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 5
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4987,6 +5005,14 @@
     "17320948": {
       "title": "User:雾屿2010",
       "timestamp": "2026-12-31T00:29:51Z"
+    },
+    "17320962": {
+      "title": "User:Zhangshuheng",
+      "timestamp": "2026-12-31T00:41:40Z"
+    },
+    "17320987": {
+      "title": "User:Howradlew",
+      "timestamp": "2026-12-31T00:53:07Z"
     }
   }
 }
