@@ -1,15 +1,6 @@
 {
-  "last_logid": 17321777,
+  "last_logid": 17321807,
   "recent_events": [
-    {
-      "logid": 17321651,
-      "title": "User:A02146682",
-      "account_name": "A02146682",
-      "timestamp": "2026-12-31T05:41:33Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "A02146682"
-    },
     {
       "logid": 17321669,
       "title": "User:DD235",
@@ -117,19 +108,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Qingli33669"
+    },
+    {
+      "logid": 17321780,
+      "title": "User:梁剑",
+      "account_name": "梁剑",
+      "timestamp": "2026-12-31T06:55:21Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "梁剑"
+    },
+    {
+      "logid": 17321782,
+      "title": "User:嚴震泰",
+      "account_name": "嚴震泰",
+      "timestamp": "2026-12-31T06:56:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "嚴震泰"
+    },
+    {
+      "logid": 17321791,
+      "title": "User:Ngwingyu0711",
+      "account_name": "Ngwingyu0711",
+      "timestamp": "2026-12-31T07:03:15Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ngwingyu0711"
+    },
+    {
+      "logid": 17321798,
+      "title": "User:文案",
+      "account_name": "文案",
+      "timestamp": "2026-12-31T07:06:21Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "文案"
+    },
+    {
+      "logid": 17321807,
+      "title": "User:王里攮",
+      "account_name": "王里攮",
+      "timestamp": "2026-12-31T07:07:52Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "王里攮"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T02:09:43.809592+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-31T02:24:48.719647+00:00",
       "result": "normal",
@@ -300,6 +327,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-31T07:09:46.734943+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 17
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5281,6 +5317,26 @@
     "17321777": {
       "title": "User:Qingli33669",
       "timestamp": "2026-12-31T06:53:14Z"
+    },
+    "17321780": {
+      "title": "User:梁剑",
+      "timestamp": "2026-12-31T06:55:21Z"
+    },
+    "17321782": {
+      "title": "User:嚴震泰",
+      "timestamp": "2026-12-31T06:56:13Z"
+    },
+    "17321791": {
+      "title": "User:Ngwingyu0711",
+      "timestamp": "2026-12-31T07:03:15Z"
+    },
+    "17321798": {
+      "title": "User:文案",
+      "timestamp": "2026-12-31T07:06:21Z"
+    },
+    "17321807": {
+      "title": "User:王里攮",
+      "timestamp": "2026-12-31T07:07:52Z"
     }
   }
 }
