@@ -1,24 +1,6 @@
 {
-  "last_logid": 17323197,
+  "last_logid": 17323233,
   "recent_events": [
-    {
-      "logid": 17323066,
-      "title": "User:AM1283",
-      "account_name": "AM1283",
-      "timestamp": "2026-12-31T14:40:01Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "AM1283"
-    },
-    {
-      "logid": 17323083,
-      "title": "User:Benkiyu",
-      "account_name": "Benkiyu",
-      "timestamp": "2026-12-31T14:46:27Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Benkiyu"
-    },
     {
       "logid": 17323099,
       "title": "User:8左边的白马6",
@@ -90,19 +72,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "吉館大"
+    },
+    {
+      "logid": 17323233,
+      "title": "User:Hahapeople",
+      "account_name": "Hahapeople",
+      "timestamp": "2026-12-31T16:03:26Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Hahapeople"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T11:09:43.744483+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-31T11:24:57.511944+00:00",
       "result": "normal",
@@ -273,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2026-12-31T16:09:39.971484+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -287,162 +278,6 @@
   },
   "schema_version": 4,
   "name_filter_pending": {
-    "17297077": {
-      "title": "User:Whenever67",
-      "timestamp": "2026-12-24T16:02:20Z"
-    },
-    "17297096": {
-      "title": "User:戀愛的條件",
-      "timestamp": "2026-12-24T16:08:25Z"
-    },
-    "17297110": {
-      "title": "User:Wangxuchun5418",
-      "timestamp": "2026-12-24T16:15:41Z"
-    },
-    "17297114": {
-      "title": "User:Yyhovid916",
-      "timestamp": "2026-12-24T16:18:34Z"
-    },
-    "17297118": {
-      "title": "User:GLevanderTW",
-      "timestamp": "2026-12-24T16:19:22Z"
-    },
-    "17297153": {
-      "title": "User:Shining.guoguang",
-      "timestamp": "2026-12-24T16:33:51Z"
-    },
-    "17297164": {
-      "title": "User:Moliminor",
-      "timestamp": "2026-12-24T16:39:14Z"
-    },
-    "17297183": {
-      "title": "User:梁家河的维尼",
-      "timestamp": "2026-12-24T16:46:05Z"
-    },
-    "17297194": {
-      "title": "User:Wppp521",
-      "timestamp": "2026-12-24T16:52:27Z"
-    },
-    "17297199": {
-      "title": "User:7lllhznt",
-      "timestamp": "2026-12-24T16:54:44Z"
-    },
-    "17297212": {
-      "title": "User:Jiayuhang0824",
-      "timestamp": "2026-12-24T17:07:39Z"
-    },
-    "17297214": {
-      "title": "User:Goodweng",
-      "timestamp": "2026-12-24T17:08:44Z"
-    },
-    "17297243": {
-      "title": "User:TENRAY001",
-      "timestamp": "2026-12-24T17:25:58Z"
-    },
-    "17297246": {
-      "title": "User:Jugear",
-      "timestamp": "2026-12-24T17:28:54Z"
-    },
-    "17297248": {
-      "title": "User:Zzk3ll",
-      "timestamp": "2026-12-24T17:29:13Z"
-    },
-    "17297307": {
-      "title": "User:W3989",
-      "timestamp": "2026-12-24T18:15:07Z"
-    },
-    "17297321": {
-      "title": "User:Chenhaoli733",
-      "timestamp": "2026-12-24T18:24:14Z"
-    },
-    "17297335": {
-      "title": "User:Nelson1st9292",
-      "timestamp": "2026-12-24T18:30:46Z"
-    },
-    "17297343": {
-      "title": "User:Zkpxj",
-      "timestamp": "2026-12-24T18:32:32Z"
-    },
-    "17297352": {
-      "title": "User:否之",
-      "timestamp": "2026-12-24T18:34:43Z"
-    },
-    "17297360": {
-      "title": "User:Jian.h1983",
-      "timestamp": "2026-12-24T18:39:05Z"
-    },
-    "17297394": {
-      "title": "User:Lteeee",
-      "timestamp": "2026-12-24T18:58:09Z"
-    },
-    "17297447": {
-      "title": "User:DominicJang",
-      "timestamp": "2026-12-24T19:34:14Z"
-    },
-    "17297507": {
-      "title": "User:Cube179",
-      "timestamp": "2026-12-24T20:28:54Z"
-    },
-    "17297546": {
-      "title": "User:Mdancawch",
-      "timestamp": "2026-12-24T20:41:17Z"
-    },
-    "17297603": {
-      "title": "User:Falconpainter",
-      "timestamp": "2026-12-24T21:01:41Z"
-    },
-    "17297609": {
-      "title": "User:Penguinshuai",
-      "timestamp": "2026-12-24T21:06:35Z"
-    },
-    "17297641": {
-      "title": "User:賴皮熊",
-      "timestamp": "2026-12-24T21:44:08Z"
-    },
-    "17297657": {
-      "title": "User:LeiLeL",
-      "timestamp": "2026-12-24T21:59:55Z"
-    },
-    "17297690": {
-      "title": "User:Wang2022",
-      "timestamp": "2026-12-24T22:18:55Z"
-    },
-    "17297722": {
-      "title": "User:ZZrg t",
-      "timestamp": "2026-12-24T22:24:53Z"
-    },
-    "17297756": {
-      "title": "User:Doctordai2000",
-      "timestamp": "2026-12-24T22:44:33Z"
-    },
-    "17297765": {
-      "title": "User:Neo.Wu Ning",
-      "timestamp": "2026-12-24T22:53:39Z"
-    },
-    "17297833": {
-      "title": "User:Xx3248932489",
-      "timestamp": "2026-12-25T00:03:25Z"
-    },
-    "17297835": {
-      "title": "User:Wwjjska",
-      "timestamp": "2026-12-25T00:04:44Z"
-    },
-    "17297839": {
-      "title": "User:Sjkz",
-      "timestamp": "2026-12-25T00:05:44Z"
-    },
-    "17297841": {
-      "title": "User:Jf,bsvf",
-      "timestamp": "2026-12-25T00:06:07Z"
-    },
-    "17297844": {
-      "title": "User:Swwl shw",
-      "timestamp": "2026-12-25T00:06:31Z"
-    },
-    "17297854": {
-      "title": "User:Samantha r361",
-      "timestamp": "2026-12-25T00:23:50Z"
-    },
     "17297856": {
       "title": "User:折毛0",
       "timestamp": "2026-12-25T00:27:10Z"
@@ -5374,6 +5209,10 @@
     "17323197": {
       "title": "User:吉館大",
       "timestamp": "2026-12-31T15:46:07Z"
+    },
+    "17323233": {
+      "title": "User:Hahapeople",
+      "timestamp": "2026-12-31T16:03:26Z"
     }
   }
 }
