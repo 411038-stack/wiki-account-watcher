@@ -1,42 +1,6 @@
 {
-  "last_logid": 17322642,
+  "last_logid": 17322667,
   "recent_events": [
-    {
-      "logid": 17322260,
-      "title": "User:Zhu2136161773zhu",
-      "account_name": "Zhu2136161773zhu",
-      "timestamp": "2026-12-31T10:36:26Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zhu2136161773zhu"
-    },
-    {
-      "logid": 17322262,
-      "title": "User:數據先生",
-      "account_name": "數據先生",
-      "timestamp": "2026-12-31T10:37:02Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "數據先生"
-    },
-    {
-      "logid": 17322264,
-      "title": "User:方茜懿",
-      "account_name": "方茜懿",
-      "timestamp": "2026-12-31T10:37:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "方茜懿"
-    },
-    {
-      "logid": 17322273,
-      "title": "User:Az7627",
-      "account_name": "Az7627",
-      "timestamp": "2026-12-31T10:48:14Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Az7627"
-    },
     {
       "logid": 17322538,
       "title": "User:POPOLIII987",
@@ -108,19 +72,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "KeonigseggCCX"
+    },
+    {
+      "logid": 17322667,
+      "title": "User:Oliver29383663863",
+      "account_name": "Oliver29383663863",
+      "timestamp": "2026-12-31T11:56:11Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Oliver29383663863"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T07:09:46.734943+00:00",
-      "result": "normal",
-      "new_events": 5,
-      "eligible_events": 5,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 17
-    },
     {
       "at": "2026-12-31T07:24:48.137242+00:00",
       "result": "normal",
@@ -291,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
+    },
+    {
+      "at": "2026-12-31T12:09:44.753298+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5332,6 +5305,10 @@
     "17322642": {
       "title": "User:KeonigseggCCX",
       "timestamp": "2026-12-31T11:49:07Z"
+    },
+    "17322667": {
+      "title": "User:Oliver29383663863",
+      "timestamp": "2026-12-31T11:56:11Z"
     }
   }
 }
