@@ -1,33 +1,6 @@
 {
-  "last_logid": 17323099,
+  "last_logid": 17323149,
   "recent_events": [
-    {
-      "logid": 17322970,
-      "title": "User:塵緻",
-      "account_name": "塵緻",
-      "timestamp": "2026-12-31T13:53:24Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "塵緻"
-    },
-    {
-      "logid": 17322972,
-      "title": "User:Lzc2000",
-      "account_name": "Lzc2000",
-      "timestamp": "2026-12-31T13:54:04Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Lzc2000"
-    },
-    {
-      "logid": 17322982,
-      "title": "User:拾集",
-      "account_name": "拾集",
-      "timestamp": "2026-12-31T13:59:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "拾集"
-    },
     {
       "logid": 17322991,
       "title": "User:Jbroger",
@@ -81,19 +54,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "8左边的白马6"
+    },
+    {
+      "logid": 17323126,
+      "title": "User:Liam Carter liam",
+      "account_name": "Liam Carter liam",
+      "timestamp": "2026-12-31T15:11:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Liam Carter liam"
+    },
+    {
+      "logid": 17323129,
+      "title": "User:Nordvik304209",
+      "account_name": "Nordvik304209",
+      "timestamp": "2026-12-31T15:12:30Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Nordvik304209"
+    },
+    {
+      "logid": 17323133,
+      "title": "User:LouisLiu36",
+      "account_name": "LouisLiu36",
+      "timestamp": "2026-12-31T15:13:07Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "LouisLiu36"
+    },
+    {
+      "logid": 17323145,
+      "title": "User:苯苯酚酚的装醇",
+      "account_name": "苯苯酚酚的装醇",
+      "timestamp": "2026-12-31T15:19:18Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "苯苯酚酚的装醇"
+    },
+    {
+      "logid": 17323149,
+      "title": "User:Yuxian0228",
+      "account_name": "Yuxian0228",
+      "timestamp": "2026-12-31T15:19:27Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yuxian0228"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T10:24:46.940972+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 7
-    },
     {
       "at": "2026-12-31T10:39:42.219198+00:00",
       "result": "normal",
@@ -264,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2026-12-31T15:24:43.592495+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5337,6 +5355,26 @@
     "17323099": {
       "title": "User:8左边的白马6",
       "timestamp": "2026-12-31T14:55:27Z"
+    },
+    "17323126": {
+      "title": "User:Liam Carter liam",
+      "timestamp": "2026-12-31T15:11:53Z"
+    },
+    "17323129": {
+      "title": "User:Nordvik304209",
+      "timestamp": "2026-12-31T15:12:30Z"
+    },
+    "17323133": {
+      "title": "User:LouisLiu36",
+      "timestamp": "2026-12-31T15:13:07Z"
+    },
+    "17323145": {
+      "title": "User:苯苯酚酚的装醇",
+      "timestamp": "2026-12-31T15:19:18Z"
+    },
+    "17323149": {
+      "title": "User:Yuxian0228",
+      "timestamp": "2026-12-31T15:19:27Z"
     }
   }
 }
