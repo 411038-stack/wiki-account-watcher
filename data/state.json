@@ -1,24 +1,6 @@
 {
-  "last_logid": 17322895,
+  "last_logid": 17322916,
   "recent_events": [
-    {
-      "logid": 17322732,
-      "title": "User:大堂盛世",
-      "account_name": "大堂盛世",
-      "timestamp": "2026-12-31T12:11:17Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "大堂盛世"
-    },
-    {
-      "logid": 17322739,
-      "title": "User:沽名鱼",
-      "account_name": "沽名鱼",
-      "timestamp": "2026-12-31T12:14:01Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "沽名鱼"
-    },
     {
       "logid": 17322752,
       "title": "User:邑澄",
@@ -90,19 +72,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Lin40622"
+    },
+    {
+      "logid": 17322910,
+      "title": "User:Asdbnmlll",
+      "account_name": "Asdbnmlll",
+      "timestamp": "2026-12-31T13:25:31Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Asdbnmlll"
+    },
+    {
+      "logid": 17322912,
+      "title": "User:Pbh0925",
+      "account_name": "Pbh0925",
+      "timestamp": "2026-12-31T13:25:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Pbh0925"
+    },
+    {
+      "logid": 17322916,
+      "title": "User:Guochunchun",
+      "account_name": "Guochunchun",
+      "timestamp": "2026-12-31T13:27:00Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Guochunchun"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T08:39:44.477517+00:00",
-      "result": "normal",
-      "new_events": 8,
-      "eligible_events": 8,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 19
-    },
     {
       "at": "2026-12-31T08:54:41.237960+00:00",
       "result": "normal",
@@ -273,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2026-12-31T13:39:44.941488+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5358,6 +5367,18 @@
     "17322895": {
       "title": "User:Lin40622",
       "timestamp": "2026-12-31T13:19:31Z"
+    },
+    "17322910": {
+      "title": "User:Asdbnmlll",
+      "timestamp": "2026-12-31T13:25:31Z"
+    },
+    "17322912": {
+      "title": "User:Pbh0925",
+      "timestamp": "2026-12-31T13:25:42Z"
+    },
+    "17322916": {
+      "title": "User:Guochunchun",
+      "timestamp": "2026-12-31T13:27:00Z"
     }
   }
 }
