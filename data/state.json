@@ -1,33 +1,6 @@
 {
-  "last_logid": 17321312,
+  "last_logid": 17321375,
   "recent_events": [
-    {
-      "logid": 17321132,
-      "title": "User:Zxcvbnmklop",
-      "account_name": "Zxcvbnmklop",
-      "timestamp": "2026-12-31T01:58:51Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zxcvbnmklop"
-    },
-    {
-      "logid": 17321159,
-      "title": "User:Guowei2212",
-      "account_name": "Guowei2212",
-      "timestamp": "2026-12-31T02:04:08Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Guowei2212"
-    },
-    {
-      "logid": 17321163,
-      "title": "User:閩客族群",
-      "account_name": "閩客族群",
-      "timestamp": "2026-12-31T02:04:16Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "閩客族群"
-    },
     {
       "logid": 17321191,
       "title": "User:Wong sie sung",
@@ -108,19 +81,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Carlos sy lim"
+    },
+    {
+      "logid": 17321373,
+      "title": "User:ぴんいあん",
+      "account_name": "ぴんいあん",
+      "timestamp": "2026-12-31T03:13:12Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "ぴんいあん"
+    },
+    {
+      "logid": 17321375,
+      "title": "User:阿拉巴马",
+      "account_name": "阿拉巴马",
+      "timestamp": "2026-12-31T03:14:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "阿拉巴马"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T22:09:45.531752+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 1
-    },
     {
       "at": "2026-12-30T22:24:58.572230+00:00",
       "result": "normal",
@@ -291,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
+    },
+    {
+      "at": "2026-12-31T03:24:45.968382+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5144,6 +5135,14 @@
     "17321312": {
       "title": "User:Carlos sy lim",
       "timestamp": "2026-12-31T02:45:50Z"
+    },
+    "17321373": {
+      "title": "User:ぴんいあん",
+      "timestamp": "2026-12-31T03:13:12Z"
+    },
+    "17321375": {
+      "title": "User:阿拉巴马",
+      "timestamp": "2026-12-31T03:14:13Z"
     }
   }
 }
