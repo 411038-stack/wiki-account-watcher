@@ -1,5 +1,5 @@
 {
-  "last_logid": 17322205,
+  "last_logid": 17322264,
   "recent_events": [
     {
       "logid": 17322104,
@@ -63,19 +63,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Nanallyowo"
+    },
+    {
+      "logid": 17322219,
+      "title": "User:Sjshs",
+      "account_name": "Sjshs",
+      "timestamp": "2026-12-31T10:32:18Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Sjshs"
+    },
+    {
+      "logid": 17322260,
+      "title": "User:Zhu2136161773zhu",
+      "account_name": "Zhu2136161773zhu",
+      "timestamp": "2026-12-31T10:36:26Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zhu2136161773zhu"
+    },
+    {
+      "logid": 17322262,
+      "title": "User:數據先生",
+      "account_name": "數據先生",
+      "timestamp": "2026-12-31T10:37:02Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "數據先生"
+    },
+    {
+      "logid": 17322264,
+      "title": "User:方茜懿",
+      "account_name": "方茜懿",
+      "timestamp": "2026-12-31T10:37:06Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "方茜懿"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T05:40:02.049181+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-31T05:54:46.942780+00:00",
       "result": "normal",
@@ -246,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 7
+    },
+    {
+      "at": "2026-12-31T10:39:42.219198+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5235,6 +5271,22 @@
     "17322205": {
       "title": "User:Nanallyowo",
       "timestamp": "2026-12-31T10:24:01Z"
+    },
+    "17322219": {
+      "title": "User:Sjshs",
+      "timestamp": "2026-12-31T10:32:18Z"
+    },
+    "17322260": {
+      "title": "User:Zhu2136161773zhu",
+      "timestamp": "2026-12-31T10:36:26Z"
+    },
+    "17322262": {
+      "title": "User:數據先生",
+      "timestamp": "2026-12-31T10:37:02Z"
+    },
+    "17322264": {
+      "title": "User:方茜懿",
+      "timestamp": "2026-12-31T10:37:06Z"
     }
   }
 }
