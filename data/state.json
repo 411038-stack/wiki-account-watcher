@@ -1,5 +1,5 @@
 {
-  "last_logid": 17320929,
+  "last_logid": 17320948,
   "recent_events": [
     {
       "logid": 17320903,
@@ -18,19 +18,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "攔路雨偏似雪花"
+    },
+    {
+      "logid": 17320948,
+      "title": "User:雾屿2010",
+      "account_name": "雾屿2010",
+      "timestamp": "2026-12-31T00:29:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "雾屿2010"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-30T19:39:45.565610+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 6
-    },
     {
       "at": "2026-12-30T19:54:44.152118+00:00",
       "result": "normal",
@@ -201,6 +201,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 2
+    },
+    {
+      "at": "2026-12-31T00:39:48.633098+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 3
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4974,6 +4983,10 @@
     "17320929": {
       "title": "User:攔路雨偏似雪花",
       "timestamp": "2026-12-31T00:16:13Z"
+    },
+    "17320948": {
+      "title": "User:雾屿2010",
+      "timestamp": "2026-12-31T00:29:51Z"
     }
   }
 }
