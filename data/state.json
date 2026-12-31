@@ -1,15 +1,6 @@
 {
-  "last_logid": 17322264,
+  "last_logid": 17322273,
   "recent_events": [
-    {
-      "logid": 17322104,
-      "title": "User:BananeBen",
-      "account_name": "BananeBen",
-      "timestamp": "2026-12-31T09:30:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "BananeBen"
-    },
     {
       "logid": 17322122,
       "title": "User:Emmaiou",
@@ -99,19 +90,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "方茜懿"
+    },
+    {
+      "logid": 17322273,
+      "title": "User:Az7627",
+      "account_name": "Az7627",
+      "timestamp": "2026-12-31T10:48:14Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Az7627"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T05:54:46.942780+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-31T06:09:43.785705+00:00",
       "result": "normal",
@@ -279,6 +270,15 @@
       "result": "normal",
       "new_events": 4,
       "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
+    },
+    {
+      "at": "2026-12-31T10:55:04.600622+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
@@ -5287,6 +5287,10 @@
     "17322264": {
       "title": "User:方茜懿",
       "timestamp": "2026-12-31T10:37:06Z"
+    },
+    "17322273": {
+      "title": "User:Az7627",
+      "timestamp": "2026-12-31T10:48:14Z"
     }
   }
 }
