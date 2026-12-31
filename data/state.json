@@ -1,33 +1,6 @@
 {
-  "last_logid": 17321885,
+  "last_logid": 17321925,
   "recent_events": [
-    {
-      "logid": 17321708,
-      "title": "User:CN-YUCHEN GUO",
-      "account_name": "CN-YUCHEN GUO",
-      "timestamp": "2026-12-31T06:20:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "CN-YUCHEN GUO"
-    },
-    {
-      "logid": 17321710,
-      "title": "User:Enqaz",
-      "account_name": "Enqaz",
-      "timestamp": "2026-12-31T06:20:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Enqaz"
-    },
-    {
-      "logid": 17321731,
-      "title": "User:Yan Chuwei",
-      "account_name": "Yan Chuwei",
-      "timestamp": "2026-12-31T06:32:26Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yan Chuwei"
-    },
     {
       "logid": 17321749,
       "title": "User:Trolard",
@@ -180,19 +153,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Leyou2019"
+    },
+    {
+      "logid": 17321896,
+      "title": "User:Shiwenqing",
+      "account_name": "Shiwenqing",
+      "timestamp": "2026-12-31T07:40:58Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Shiwenqing"
+    },
+    {
+      "logid": 17321925,
+      "title": "User:Waynehaw164",
+      "account_name": "Waynehaw164",
+      "timestamp": "2026-12-31T07:54:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Waynehaw164"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T02:54:44.062198+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-31T03:09:46.163877+00:00",
       "result": "normal",
@@ -363,6 +345,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 20
+    },
+    {
+      "at": "2026-12-31T07:54:45.177819+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 19
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5400,6 +5391,14 @@
     "17321885": {
       "title": "User:Leyou2019",
       "timestamp": "2026-12-31T07:36:07Z"
+    },
+    "17321896": {
+      "title": "User:Shiwenqing",
+      "timestamp": "2026-12-31T07:40:58Z"
+    },
+    "17321925": {
+      "title": "User:Waynehaw164",
+      "timestamp": "2026-12-31T07:54:42Z"
     }
   }
 }
