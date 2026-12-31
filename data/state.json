@@ -1,15 +1,6 @@
 {
-  "last_logid": 17323275,
+  "last_logid": 17323317,
   "recent_events": [
-    {
-      "logid": 17323165,
-      "title": "User:Guiltyuu",
-      "account_name": "Guiltyuu",
-      "timestamp": "2026-12-31T15:30:31Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Guiltyuu"
-    },
     {
       "logid": 17323197,
       "title": "User:吉館大",
@@ -63,19 +54,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "廖禹棠"
+    },
+    {
+      "logid": 17323309,
+      "title": "User:哦哦安",
+      "account_name": "哦哦安",
+      "timestamp": "2026-12-31T16:49:02Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "哦哦安"
+    },
+    {
+      "logid": 17323317,
+      "title": "User:姿姿淇",
+      "account_name": "姿姿淇",
+      "timestamp": "2026-12-31T16:52:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "姿姿淇"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T11:54:46.166485+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2026-12-31T12:09:44.753298+00:00",
       "result": "normal",
@@ -246,6 +246,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 7
+    },
+    {
+      "at": "2026-12-31T16:54:47.505948+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 8
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5211,6 +5220,14 @@
     "17323275": {
       "title": "User:廖禹棠",
       "timestamp": "2026-12-31T16:20:42Z"
+    },
+    "17323309": {
+      "title": "User:哦哦安",
+      "timestamp": "2026-12-31T16:49:02Z"
+    },
+    "17323317": {
+      "title": "User:姿姿淇",
+      "timestamp": "2026-12-31T16:52:53Z"
     }
   }
 }
