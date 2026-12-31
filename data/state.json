@@ -1,24 +1,6 @@
 {
-  "last_logid": 17321807,
+  "last_logid": 17321853,
   "recent_events": [
-    {
-      "logid": 17321669,
-      "title": "User:DD235",
-      "account_name": "DD235",
-      "timestamp": "2026-12-31T05:52:24Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "DD235"
-    },
-    {
-      "logid": 17321676,
-      "title": "User:Feb23lu",
-      "account_name": "Feb23lu",
-      "timestamp": "2026-12-31T06:00:16Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Feb23lu"
-    },
     {
       "logid": 17321689,
       "title": "User:OAIXIUF",
@@ -153,19 +135,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "王里攮"
+    },
+    {
+      "logid": 17321819,
+      "title": "User:Huhai3318",
+      "account_name": "Huhai3318",
+      "timestamp": "2026-12-31T07:12:38Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Huhai3318"
+    },
+    {
+      "logid": 17321846,
+      "title": "User:取名太累了",
+      "account_name": "取名太累了",
+      "timestamp": "2026-12-31T07:20:59Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "取名太累了"
+    },
+    {
+      "logid": 17321850,
+      "title": "User:榕樹摔下來",
+      "account_name": "榕樹摔下來",
+      "timestamp": "2026-12-31T07:22:09Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "榕樹摔下來"
+    },
+    {
+      "logid": 17321853,
+      "title": "User:扎扎師騎寶馬",
+      "account_name": "扎扎師騎寶馬",
+      "timestamp": "2026-12-31T07:22:34Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "扎扎師騎寶馬"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T02:24:48.719647+00:00",
-      "result": "normal",
-      "new_events": 5,
-      "eligible_events": 5,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2026-12-31T02:40:02.889289+00:00",
       "result": "normal",
@@ -336,6 +345,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 17
+    },
+    {
+      "at": "2026-12-31T07:24:48.137242+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 19
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5337,6 +5355,22 @@
     "17321807": {
       "title": "User:王里攮",
       "timestamp": "2026-12-31T07:07:52Z"
+    },
+    "17321819": {
+      "title": "User:Huhai3318",
+      "timestamp": "2026-12-31T07:12:38Z"
+    },
+    "17321846": {
+      "title": "User:取名太累了",
+      "timestamp": "2026-12-31T07:20:59Z"
+    },
+    "17321850": {
+      "title": "User:榕樹摔下來",
+      "timestamp": "2026-12-31T07:22:09Z"
+    },
+    "17321853": {
+      "title": "User:扎扎師騎寶馬",
+      "timestamp": "2026-12-31T07:22:34Z"
     }
   }
 }
