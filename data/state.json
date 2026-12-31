@@ -1,15 +1,6 @@
 {
-  "last_logid": 17323358,
+  "last_logid": 17323370,
   "recent_events": [
-    {
-      "logid": 17323233,
-      "title": "User:Hahapeople",
-      "account_name": "Hahapeople",
-      "timestamp": "2026-12-31T16:03:26Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Hahapeople"
-    },
     {
       "logid": 17323247,
       "title": "User:67.67ya",
@@ -81,19 +72,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Ralot23"
+    },
+    {
+      "logid": 17323370,
+      "title": "User:Viforn",
+      "account_name": "Viforn",
+      "timestamp": "2026-12-31T17:15:04Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Viforn"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T12:24:43.195683+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2026-12-31T12:39:44.382625+00:00",
       "result": "normal",
@@ -261,6 +252,15 @@
       "result": "normal",
       "new_events": 2,
       "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
+    },
+    {
+      "at": "2026-12-31T17:24:39.856209+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
@@ -5245,6 +5245,10 @@
     "17323358": {
       "title": "User:Ralot23",
       "timestamp": "2026-12-31T17:06:48Z"
+    },
+    "17323370": {
+      "title": "User:Viforn",
+      "timestamp": "2026-12-31T17:15:04Z"
     }
   }
 }
