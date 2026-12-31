@@ -1,15 +1,6 @@
 {
-  "last_logid": 17322756,
+  "last_logid": 17322813,
   "recent_events": [
-    {
-      "logid": 17322604,
-      "title": "User:啾研院",
-      "account_name": "啾研院",
-      "timestamp": "2026-12-31T11:27:03Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "啾研院"
-    },
     {
       "logid": 17322629,
       "title": "User:Lixianglixiang",
@@ -72,19 +63,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Ainsley Chen"
+    },
+    {
+      "logid": 17322781,
+      "title": "User:Fewdfd",
+      "account_name": "Fewdfd",
+      "timestamp": "2026-12-31T12:40:06Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Fewdfd"
+    },
+    {
+      "logid": 17322813,
+      "title": "User:Syniala",
+      "account_name": "Syniala",
+      "timestamp": "2026-12-31T12:54:37Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Syniala"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T07:54:45.177819+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 19
-    },
     {
       "at": "2026-12-31T08:09:47.363390+00:00",
       "result": "normal",
@@ -255,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 8
+    },
+    {
+      "at": "2026-12-31T12:54:43.154072+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5316,6 +5325,14 @@
     "17322756": {
       "title": "User:Ainsley Chen",
       "timestamp": "2026-12-31T12:23:17Z"
+    },
+    "17322781": {
+      "title": "User:Fewdfd",
+      "timestamp": "2026-12-31T12:40:06Z"
+    },
+    "17322813": {
+      "title": "User:Syniala",
+      "timestamp": "2026-12-31T12:54:37Z"
     }
   }
 }
