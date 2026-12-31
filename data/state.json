@@ -1,24 +1,6 @@
 {
-  "last_logid": 17321577,
+  "last_logid": 17321607,
   "recent_events": [
-    {
-      "logid": 17321457,
-      "title": "User:Morrus",
-      "account_name": "Morrus",
-      "timestamp": "2026-12-31T03:54:12Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Morrus"
-    },
-    {
-      "logid": 17321464,
-      "title": "User:Coco2277",
-      "account_name": "Coco2277",
-      "timestamp": "2026-12-31T03:57:11Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Coco2277"
-    },
     {
       "logid": 17321507,
       "title": "User:Noob Doe",
@@ -72,19 +54,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Zxjjjcx237"
+    },
+    {
+      "logid": 17321599,
+      "title": "User:Hexiiiii",
+      "account_name": "Hexiiiii",
+      "timestamp": "2026-12-31T05:12:27Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Hexiiiii"
+    },
+    {
+      "logid": 17321607,
+      "title": "User:鮭魚卵小歐",
+      "account_name": "鮭魚卵小歐",
+      "timestamp": "2026-12-31T05:16:48Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "鮭魚卵小歐"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T00:09:49.772264+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 1
-    },
     {
       "at": "2026-12-31T00:24:47.564970+00:00",
       "result": "normal",
@@ -252,6 +243,15 @@
       "result": "normal",
       "new_events": 0,
       "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 8
+    },
+    {
+      "at": "2026-12-31T05:24:40.536472+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 8
@@ -5160,6 +5160,14 @@
     "17321577": {
       "title": "User:Zxjjjcx237",
       "timestamp": "2026-12-31T04:52:05Z"
+    },
+    "17321599": {
+      "title": "User:Hexiiiii",
+      "timestamp": "2026-12-31T05:12:27Z"
+    },
+    "17321607": {
+      "title": "User:鮭魚卵小歐",
+      "timestamp": "2026-12-31T05:16:48Z"
     }
   }
 }
