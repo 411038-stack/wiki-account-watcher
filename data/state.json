@@ -1,15 +1,6 @@
 {
-  "last_logid": 17322972,
+  "last_logid": 17322991,
   "recent_events": [
-    {
-      "logid": 17322781,
-      "title": "User:Fewdfd",
-      "account_name": "Fewdfd",
-      "timestamp": "2026-12-31T12:40:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Fewdfd"
-    },
     {
       "logid": 17322813,
       "title": "User:Syniala",
@@ -117,19 +108,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Lzc2000"
+    },
+    {
+      "logid": 17322982,
+      "title": "User:拾集",
+      "account_name": "拾集",
+      "timestamp": "2026-12-31T13:59:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "拾集"
+    },
+    {
+      "logid": 17322991,
+      "title": "User:Jbroger",
+      "account_name": "Jbroger",
+      "timestamp": "2026-12-31T14:08:04Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jbroger"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T09:09:41.658863+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2026-12-31T09:24:45.137529+00:00",
       "result": "normal",
@@ -300,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2026-12-31T14:09:42.920931+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5413,6 +5422,14 @@
     "17322972": {
       "title": "User:Lzc2000",
       "timestamp": "2026-12-31T13:54:04Z"
+    },
+    "17322982": {
+      "title": "User:拾集",
+      "timestamp": "2026-12-31T13:59:22Z"
+    },
+    "17322991": {
+      "title": "User:Jbroger",
+      "timestamp": "2026-12-31T14:08:04Z"
     }
   }
 }
