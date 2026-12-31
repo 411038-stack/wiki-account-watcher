@@ -1,69 +1,6 @@
 {
-  "last_logid": 17322015,
+  "last_logid": 17322038,
   "recent_events": [
-    {
-      "logid": 17321846,
-      "title": "User:取名太累了",
-      "account_name": "取名太累了",
-      "timestamp": "2026-12-31T07:20:59Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "取名太累了"
-    },
-    {
-      "logid": 17321850,
-      "title": "User:榕樹摔下來",
-      "account_name": "榕樹摔下來",
-      "timestamp": "2026-12-31T07:22:09Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "榕樹摔下來"
-    },
-    {
-      "logid": 17321853,
-      "title": "User:扎扎師騎寶馬",
-      "account_name": "扎扎師騎寶馬",
-      "timestamp": "2026-12-31T07:22:34Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "扎扎師騎寶馬"
-    },
-    {
-      "logid": 17321863,
-      "title": "User:Cdd2000x",
-      "account_name": "Cdd2000x",
-      "timestamp": "2026-12-31T07:27:54Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Cdd2000x"
-    },
-    {
-      "logid": 17321865,
-      "title": "User:IUFOAlX",
-      "account_name": "IUFOAlX",
-      "timestamp": "2026-12-31T07:28:10Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "IUFOAlX"
-    },
-    {
-      "logid": 17321868,
-      "title": "User:吕树的国产神机",
-      "account_name": "吕树的国产神机",
-      "timestamp": "2026-12-31T07:28:52Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "吕树的国产神机"
-    },
-    {
-      "logid": 17321872,
-      "title": "User:Equinox-Juer",
-      "account_name": "Equinox-Juer",
-      "timestamp": "2026-12-31T07:31:49Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Equinox-Juer"
-    },
     {
       "logid": 17321885,
       "title": "User:Leyou2019",
@@ -171,19 +108,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Keen2021"
+    },
+    {
+      "logid": 17322032,
+      "title": "User:素颜桐",
+      "account_name": "素颜桐",
+      "timestamp": "2026-12-31T08:44:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "素颜桐"
+    },
+    {
+      "logid": 17322036,
+      "title": "User:Ahxiaoyi",
+      "account_name": "Ahxiaoyi",
+      "timestamp": "2026-12-31T08:44:36Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ahxiaoyi"
+    },
+    {
+      "logid": 17322038,
+      "title": "User:Shuhai79",
+      "account_name": "Shuhai79",
+      "timestamp": "2026-12-31T08:45:25Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Shuhai79"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T03:54:44.832402+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2026-12-31T04:09:47.124283+00:00",
       "result": "normal",
@@ -354,6 +309,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 19
+    },
+    {
+      "at": "2026-12-31T08:54:41.237960+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 15
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5435,6 +5399,18 @@
     "17322015": {
       "title": "User:Keen2021",
       "timestamp": "2026-12-31T08:37:54Z"
+    },
+    "17322032": {
+      "title": "User:素颜桐",
+      "timestamp": "2026-12-31T08:44:22Z"
+    },
+    "17322036": {
+      "title": "User:Ahxiaoyi",
+      "timestamp": "2026-12-31T08:44:36Z"
+    },
+    "17322038": {
+      "title": "User:Shuhai79",
+      "timestamp": "2026-12-31T08:45:25Z"
     }
   }
 }
