@@ -1,33 +1,6 @@
 {
-  "last_logid": 17325639,
+  "last_logid": 17325687,
   "recent_events": [
-    {
-      "logid": 17325432,
-      "title": "User:Quanshui75",
-      "account_name": "Quanshui75",
-      "timestamp": "2027-01-01T12:20:05Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Quanshui75"
-    },
-    {
-      "logid": 17325436,
-      "title": "User:M0nesy780",
-      "account_name": "M0nesy780",
-      "timestamp": "2027-01-01T12:20:51Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "M0nesy780"
-    },
-    {
-      "logid": 17325441,
-      "title": "User:JW Chan Lam",
-      "account_name": "JW Chan Lam",
-      "timestamp": "2027-01-01T12:22:50Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "JW Chan Lam"
-    },
     {
       "logid": 17325514,
       "title": "User:游建榮",
@@ -126,19 +99,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Kevinliao0226"
+    },
+    {
+      "logid": 17325678,
+      "title": "User:碧落星辰",
+      "account_name": "碧落星辰",
+      "timestamp": "2027-01-01T13:41:23Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "碧落星辰"
+    },
+    {
+      "logid": 17325683,
+      "title": "User:AnnaCYChan2027",
+      "account_name": "AnnaCYChan2027",
+      "timestamp": "2027-01-01T13:43:33Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "AnnaCYChan2027"
+    },
+    {
+      "logid": 17325687,
+      "title": "User:Lhr35200",
+      "account_name": "Lhr35200",
+      "timestamp": "2027-01-01T13:47:06Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Lhr35200"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T08:54:39.429924+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2027-01-01T09:09:40.978759+00:00",
       "result": "normal",
@@ -306,6 +297,15 @@
       "result": "normal",
       "new_events": 4,
       "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
+    },
+    {
+      "at": "2027-01-01T13:54:43.264627+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 14
@@ -5058,6 +5058,18 @@
     "17325639": {
       "title": "User:Kevinliao0226",
       "timestamp": "2027-01-01T13:32:28Z"
+    },
+    "17325678": {
+      "title": "User:碧落星辰",
+      "timestamp": "2027-01-01T13:41:23Z"
+    },
+    "17325683": {
+      "title": "User:AnnaCYChan2027",
+      "timestamp": "2027-01-01T13:43:33Z"
+    },
+    "17325687": {
+      "title": "User:Lhr35200",
+      "timestamp": "2027-01-01T13:47:06Z"
     }
   }
 }
