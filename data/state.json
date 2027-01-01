@@ -1,24 +1,6 @@
 {
-  "last_logid": 17324352,
+  "last_logid": 17324364,
   "recent_events": [
-    {
-      "logid": 17324201,
-      "title": "User:憨逼",
-      "account_name": "憨逼",
-      "timestamp": "2027-01-01T03:21:20Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "憨逼"
-    },
-    {
-      "logid": 17324211,
-      "title": "User:ZicuanAce",
-      "account_name": "ZicuanAce",
-      "timestamp": "2027-01-01T03:27:07Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "ZicuanAce"
-    },
     {
       "logid": 17324220,
       "title": "User:Xvs1y",
@@ -90,19 +72,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Hua Li h"
+    },
+    {
+      "logid": 17324364,
+      "title": "User:許雪玲",
+      "account_name": "許雪玲",
+      "timestamp": "2027-01-01T04:48:14Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "許雪玲"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T23:54:43.692440+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 2
-    },
     {
       "at": "2027-01-01T00:09:40.461786+00:00",
       "result": "normal",
@@ -273,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2027-01-01T04:54:41.674235+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5170,6 +5161,10 @@
     "17324352": {
       "title": "User:Hua Li h",
       "timestamp": "2027-01-01T04:37:51Z"
+    },
+    "17324364": {
+      "title": "User:許雪玲",
+      "timestamp": "2027-01-01T04:48:14Z"
     }
   }
 }
