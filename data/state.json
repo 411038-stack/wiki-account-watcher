@@ -1,33 +1,6 @@
 {
-  "last_logid": 17324835,
+  "last_logid": 17324856,
   "recent_events": [
-    {
-      "logid": 17324717,
-      "title": "User:唐詠瑩",
-      "account_name": "唐詠瑩",
-      "timestamp": "2027-01-01T07:37:43Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "唐詠瑩"
-    },
-    {
-      "logid": 17324722,
-      "title": "User:俏皮馬呵乖",
-      "account_name": "俏皮馬呵乖",
-      "timestamp": "2027-01-01T07:41:19Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "俏皮馬呵乖"
-    },
-    {
-      "logid": 17324726,
-      "title": "User:迷了个路",
-      "account_name": "迷了个路",
-      "timestamp": "2027-01-01T07:44:03Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "迷了个路"
-    },
     {
       "logid": 17324766,
       "title": "User:Caiwenhao994",
@@ -99,19 +72,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "卡比之王"
+    },
+    {
+      "logid": 17324846,
+      "title": "User:Wojiumeikuguo",
+      "account_name": "Wojiumeikuguo",
+      "timestamp": "2027-01-01T09:01:21Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wojiumeikuguo"
+    },
+    {
+      "logid": 17324853,
+      "title": "User:Arc1225shiki",
+      "account_name": "Arc1225shiki",
+      "timestamp": "2027-01-01T09:06:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Arc1225shiki"
+    },
+    {
+      "logid": 17324856,
+      "title": "User:李璟岳",
+      "account_name": "李璟岳",
+      "timestamp": "2027-01-01T09:08:03Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "李璟岳"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T04:09:46.389134+00:00",
-      "result": "normal",
-      "new_events": 5,
-      "eligible_events": 5,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2027-01-01T04:24:42.634694+00:00",
       "result": "normal",
@@ -279,6 +270,15 @@
       "result": "normal",
       "new_events": 4,
       "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
+    },
+    {
+      "at": "2027-01-01T09:09:40.978759+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
@@ -4875,6 +4875,18 @@
     "17324835": {
       "title": "User:卡比之王",
       "timestamp": "2027-01-01T08:53:51Z"
+    },
+    "17324846": {
+      "title": "User:Wojiumeikuguo",
+      "timestamp": "2027-01-01T09:01:21Z"
+    },
+    "17324853": {
+      "title": "User:Arc1225shiki",
+      "timestamp": "2027-01-01T09:06:51Z"
+    },
+    "17324856": {
+      "title": "User:李璟岳",
+      "timestamp": "2027-01-01T09:08:03Z"
     }
   }
 }
