@@ -1,5 +1,5 @@
 {
-  "last_logid": 17324067,
+  "last_logid": 17324144,
   "recent_events": [
     {
       "logid": 17323942,
@@ -81,19 +81,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Lobiselulu1"
+    },
+    {
+      "logid": 17324144,
+      "title": "User:Carfanchris",
+      "account_name": "Carfanchris",
+      "timestamp": "2027-01-01T03:00:21Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Carfanchris"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T22:09:42.595442+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-31T22:24:43.799205+00:00",
       "result": "normal",
@@ -264,6 +264,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2027-01-01T03:09:40.847658+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 10
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5117,6 +5126,10 @@
     "17324067": {
       "title": "User:Lobiselulu1",
       "timestamp": "2027-01-01T02:47:46Z"
+    },
+    "17324144": {
+      "title": "User:Carfanchris",
+      "timestamp": "2027-01-01T03:00:21Z"
     }
   }
 }
