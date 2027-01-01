@@ -1,5 +1,5 @@
 {
-  "last_logid": 17323962,
+  "last_logid": 17323991,
   "recent_events": [
     {
       "logid": 17323942,
@@ -27,19 +27,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Duyuheng"
+    },
+    {
+      "logid": 17323991,
+      "title": "User:DoBeBetter",
+      "account_name": "DoBeBetter",
+      "timestamp": "2027-01-01T02:30:39Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "DoBeBetter"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T21:39:43.681170+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-31T21:54:39.765891+00:00",
       "result": "normal",
@@ -210,6 +210,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 3
+    },
+    {
+      "at": "2027-01-01T02:39:39.562717+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 4
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5039,6 +5048,10 @@
     "17323962": {
       "title": "User:Duyuheng",
       "timestamp": "2027-01-01T02:12:07Z"
+    },
+    "17323991": {
+      "title": "User:DoBeBetter",
+      "timestamp": "2027-01-01T02:30:39Z"
     }
   }
 }
