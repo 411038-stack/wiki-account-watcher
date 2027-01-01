@@ -1,15 +1,6 @@
 {
-  "last_logid": 17326523,
+  "last_logid": 17326556,
   "recent_events": [
-    {
-      "logid": 17326432,
-      "title": "User:Jry1113",
-      "account_name": "Jry1113",
-      "timestamp": "2027-01-01T18:02:36Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jry1113"
-    },
     {
       "logid": 17326439,
       "title": "User:不带你玩儿",
@@ -54,19 +45,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Qwertypoint225"
+    },
+    {
+      "logid": 17326542,
+      "title": "User:Hu17739767613",
+      "account_name": "Hu17739767613",
+      "timestamp": "2027-01-01T19:11:31Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Hu17739767613"
+    },
+    {
+      "logid": 17326545,
+      "title": "User:Ruyichangan",
+      "account_name": "Ruyichangan",
+      "timestamp": "2027-01-01T19:13:59Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ruyichangan"
+    },
+    {
+      "logid": 17326551,
+      "title": "User:Araragi0712",
+      "account_name": "Araragi0712",
+      "timestamp": "2027-01-01T19:20:09Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Araragi0712"
+    },
+    {
+      "logid": 17326556,
+      "title": "User:Dongfa67",
+      "account_name": "Dongfa67",
+      "timestamp": "2027-01-01T19:24:25Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Dongfa67"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T14:24:55.904110+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 17
-    },
     {
       "at": "2027-01-01T14:39:58.063832+00:00",
       "result": "normal",
@@ -237,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 6
+    },
+    {
+      "at": "2027-01-01T19:24:42.474071+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5182,6 +5209,22 @@
     "17326523": {
       "title": "User:Qwertypoint225",
       "timestamp": "2027-01-01T18:57:45Z"
+    },
+    "17326542": {
+      "title": "User:Hu17739767613",
+      "timestamp": "2027-01-01T19:11:31Z"
+    },
+    "17326545": {
+      "title": "User:Ruyichangan",
+      "timestamp": "2027-01-01T19:13:59Z"
+    },
+    "17326551": {
+      "title": "User:Araragi0712",
+      "timestamp": "2027-01-01T19:20:09Z"
+    },
+    "17326556": {
+      "title": "User:Dongfa67",
+      "timestamp": "2027-01-01T19:24:25Z"
     }
   }
 }
