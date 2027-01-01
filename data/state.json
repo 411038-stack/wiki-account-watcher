@@ -1,15 +1,6 @@
 {
-  "last_logid": 17324717,
+  "last_logid": 17324726,
   "recent_events": [
-    {
-      "logid": 17324551,
-      "title": "User:Mfsrzzzzzz",
-      "account_name": "Mfsrzzzzzz",
-      "timestamp": "2027-01-01T06:22:17Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Mfsrzzzzzz"
-    },
     {
       "logid": 17324581,
       "title": "User:MapleAcer",
@@ -90,19 +81,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "唐詠瑩"
+    },
+    {
+      "logid": 17324722,
+      "title": "User:俏皮馬呵乖",
+      "account_name": "俏皮馬呵乖",
+      "timestamp": "2027-01-01T07:41:19Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "俏皮馬呵乖"
+    },
+    {
+      "logid": 17324726,
+      "title": "User:迷了个路",
+      "account_name": "迷了个路",
+      "timestamp": "2027-01-01T07:44:03Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "迷了个路"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T02:54:41.967845+00:00",
-      "result": "normal",
-      "new_events": 5,
-      "eligible_events": 5,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2027-01-01T03:09:40.847658+00:00",
       "result": "normal",
@@ -273,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2027-01-01T07:54:41.059167+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4826,6 +4835,14 @@
     "17324717": {
       "title": "User:唐詠瑩",
       "timestamp": "2027-01-01T07:37:43Z"
+    },
+    "17324722": {
+      "title": "User:俏皮馬呵乖",
+      "timestamp": "2027-01-01T07:41:19Z"
+    },
+    "17324726": {
+      "title": "User:迷了个路",
+      "timestamp": "2027-01-01T07:44:03Z"
     }
   }
 }
