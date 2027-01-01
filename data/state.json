@@ -1,15 +1,6 @@
 {
-  "last_logid": 17324144,
+  "last_logid": 17324201,
   "recent_events": [
-    {
-      "logid": 17323942,
-      "title": "User:Jacklamyankit2027",
-      "account_name": "Jacklamyankit2027",
-      "timestamp": "2027-01-01T01:58:26Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jacklamyankit2027"
-    },
     {
       "logid": 17323955,
       "title": "User:あめね",
@@ -90,19 +81,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Carfanchris"
+    },
+    {
+      "logid": 17324201,
+      "title": "User:憨逼",
+      "account_name": "憨逼",
+      "timestamp": "2027-01-01T03:21:20Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "憨逼"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T22:24:43.799205+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 3
-    },
     {
       "at": "2026-12-31T22:39:42.205582+00:00",
       "result": "normal",
@@ -267,6 +258,15 @@
     },
     {
       "at": "2027-01-01T03:09:40.847658+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 10
+    },
+    {
+      "at": "2027-01-01T03:24:42.761475+00:00",
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
@@ -5130,6 +5130,10 @@
     "17324144": {
       "title": "User:Carfanchris",
       "timestamp": "2027-01-01T03:00:21Z"
+    },
+    "17324201": {
+      "title": "User:憨逼",
+      "timestamp": "2027-01-01T03:21:20Z"
     }
   }
 }
