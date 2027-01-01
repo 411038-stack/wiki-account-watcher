@@ -1,5 +1,5 @@
 {
-  "last_logid": 17326785,
+  "last_logid": 17326797,
   "recent_events": [
     {
       "logid": 17326760,
@@ -27,19 +27,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Egfhhg"
+    },
+    {
+      "logid": 17326797,
+      "title": "User:LUYIFANGD",
+      "account_name": "LUYIFANGD",
+      "timestamp": "2027-01-01T23:42:26Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "LUYIFANGD"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T18:54:42.062257+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 5
-    },
     {
       "at": "2027-01-01T19:09:41.933224+00:00",
       "result": "normal",
@@ -210,6 +210,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 3
+    },
+    {
+      "at": "2027-01-01T23:54:42.985382+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 4
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4955,6 +4964,10 @@
     "17326785": {
       "title": "User:Egfhhg",
       "timestamp": "2027-01-01T23:32:15Z"
+    },
+    "17326797": {
+      "title": "User:LUYIFANGD",
+      "timestamp": "2027-01-01T23:42:26Z"
     }
   }
 }
