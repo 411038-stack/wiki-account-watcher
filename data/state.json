@@ -1,5 +1,5 @@
 {
-  "last_logid": 17325131,
+  "last_logid": 17325268,
   "recent_events": [
     {
       "logid": 17324932,
@@ -81,19 +81,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Alphata"
+    },
+    {
+      "logid": 17325165,
+      "title": "User:Ryaoo",
+      "account_name": "Ryaoo",
+      "timestamp": "2027-01-01T10:56:12Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ryaoo"
+    },
+    {
+      "logid": 17325219,
+      "title": "User:Fscfecfscs",
+      "account_name": "Fscfecfscs",
+      "timestamp": "2027-01-01T10:57:50Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Fscfecfscs"
+    },
+    {
+      "logid": 17325260,
+      "title": "User:May0033",
+      "account_name": "May0033",
+      "timestamp": "2027-01-01T11:06:17Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "May0033"
+    },
+    {
+      "logid": 17325268,
+      "title": "User:Jt1811",
+      "account_name": "Jt1811",
+      "timestamp": "2027-01-01T11:08:35Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jt1811"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T06:09:40.899920+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 10
-    },
     {
       "at": "2027-01-01T06:24:40.569529+00:00",
       "result": "normal",
@@ -264,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2027-01-01T11:09:41.962025+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4909,6 +4945,22 @@
     "17325131": {
       "title": "User:Alphata",
       "timestamp": "2027-01-01T10:53:37Z"
+    },
+    "17325165": {
+      "title": "User:Ryaoo",
+      "timestamp": "2027-01-01T10:56:12Z"
+    },
+    "17325219": {
+      "title": "User:Fscfecfscs",
+      "timestamp": "2027-01-01T10:57:50Z"
+    },
+    "17325260": {
+      "title": "User:May0033",
+      "timestamp": "2027-01-01T11:06:17Z"
+    },
+    "17325268": {
+      "title": "User:Jt1811",
+      "timestamp": "2027-01-01T11:08:35Z"
     }
   }
 }
