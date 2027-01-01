@@ -1,42 +1,6 @@
 {
-  "last_logid": 17325614,
+  "last_logid": 17325639,
   "recent_events": [
-    {
-      "logid": 17325405,
-      "title": "User:Stats live",
-      "account_name": "Stats live",
-      "timestamp": "2027-01-01T12:09:20Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Stats live"
-    },
-    {
-      "logid": 17325411,
-      "title": "User:Yuanjzhao",
-      "account_name": "Yuanjzhao",
-      "timestamp": "2027-01-01T12:11:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yuanjzhao"
-    },
-    {
-      "logid": 17325416,
-      "title": "User:浅色333",
-      "account_name": "浅色333",
-      "timestamp": "2027-01-01T12:14:04Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "浅色333"
-    },
-    {
-      "logid": 17325426,
-      "title": "User:佘冉",
-      "account_name": "佘冉",
-      "timestamp": "2027-01-01T12:17:31Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "佘冉"
-    },
     {
       "logid": 17325432,
       "title": "User:Quanshui75",
@@ -126,19 +90,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Torky77709"
+    },
+    {
+      "logid": 17325617,
+      "title": "User:Miao135",
+      "account_name": "Miao135",
+      "timestamp": "2027-01-01T13:26:16Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Miao135"
+    },
+    {
+      "logid": 17325623,
+      "title": "User:JIAN LEI TANG",
+      "account_name": "JIAN LEI TANG",
+      "timestamp": "2027-01-01T13:28:10Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "JIAN LEI TANG"
+    },
+    {
+      "logid": 17325635,
+      "title": "User:AlexLin67",
+      "account_name": "AlexLin67",
+      "timestamp": "2027-01-01T13:31:55Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "AlexLin67"
+    },
+    {
+      "logid": 17325639,
+      "title": "User:Kevinliao0226",
+      "account_name": "Kevinliao0226",
+      "timestamp": "2027-01-01T13:32:28Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Kevinliao0226"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T08:39:39.672429+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 10
-    },
     {
       "at": "2027-01-01T08:54:39.429924+00:00",
       "result": "normal",
@@ -303,6 +294,15 @@
     },
     {
       "at": "2027-01-01T13:25:02.840881+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
+    },
+    {
+      "at": "2027-01-01T13:39:41.637452+00:00",
       "result": "normal",
       "new_events": 4,
       "eligible_events": 4,
@@ -5042,6 +5042,22 @@
     "17325614": {
       "title": "User:Torky77709",
       "timestamp": "2027-01-01T13:24:46Z"
+    },
+    "17325617": {
+      "title": "User:Miao135",
+      "timestamp": "2027-01-01T13:26:16Z"
+    },
+    "17325623": {
+      "title": "User:JIAN LEI TANG",
+      "timestamp": "2027-01-01T13:28:10Z"
+    },
+    "17325635": {
+      "title": "User:AlexLin67",
+      "timestamp": "2027-01-01T13:31:55Z"
+    },
+    "17325639": {
+      "title": "User:Kevinliao0226",
+      "timestamp": "2027-01-01T13:32:28Z"
     }
   }
 }
