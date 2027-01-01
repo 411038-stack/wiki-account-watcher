@@ -1,15 +1,6 @@
 {
-  "last_logid": 17324364,
+  "last_logid": 17324390,
   "recent_events": [
-    {
-      "logid": 17324220,
-      "title": "User:Xvs1y",
-      "account_name": "Xvs1y",
-      "timestamp": "2027-01-01T03:37:53Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Xvs1y"
-    },
     {
       "logid": 17324241,
       "title": "User:李战",
@@ -81,19 +72,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "許雪玲"
+    },
+    {
+      "logid": 17324390,
+      "title": "User:Zhangzhenyong",
+      "account_name": "Zhangzhenyong",
+      "timestamp": "2027-01-01T05:03:55Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zhangzhenyong"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T00:09:40.461786+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 3
-    },
     {
       "at": "2027-01-01T00:24:42.802369+00:00",
       "result": "normal",
@@ -258,6 +249,15 @@
     },
     {
       "at": "2027-01-01T04:54:41.674235+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
+    },
+    {
+      "at": "2027-01-01T05:09:39.936186+00:00",
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
@@ -5165,6 +5165,10 @@
     "17324364": {
       "title": "User:許雪玲",
       "timestamp": "2027-01-01T04:48:14Z"
+    },
+    "17324390": {
+      "title": "User:Zhangzhenyong",
+      "timestamp": "2027-01-01T05:03:55Z"
     }
   }
 }
