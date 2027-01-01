@@ -2,15 +2,6 @@
   "last_logid": 17326646,
   "recent_events": [
     {
-      "logid": 17326590,
-      "title": "User:Brian Kan2708",
-      "account_name": "Brian Kan2708",
-      "timestamp": "2027-01-01T19:49:16Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Brian Kan2708"
-    },
-    {
       "logid": 17326626,
       "title": "User:Jeenty",
       "account_name": "Jeenty",
@@ -40,15 +31,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T16:10:00.140659+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2027-01-01T16:24:41.915272+00:00",
       "result": "normal",
@@ -219,6 +201,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 4
+    },
+    {
+      "at": "2027-01-01T21:09:41.759978+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 3
     }
   ],
   "legacy_v20_sent_alerts": {
