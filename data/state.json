@@ -1,24 +1,6 @@
 {
-  "last_logid": 17325521,
+  "last_logid": 17325614,
   "recent_events": [
-    {
-      "logid": 17325371,
-      "title": "User:Linbt",
-      "account_name": "Linbt",
-      "timestamp": "2027-01-01T11:53:12Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Linbt"
-    },
-    {
-      "logid": 17325384,
-      "title": "User:愛台灣的人",
-      "account_name": "愛台灣的人",
-      "timestamp": "2027-01-01T11:59:20Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "愛台灣的人"
-    },
     {
       "logid": 17325405,
       "title": "User:Stats live",
@@ -108,19 +90,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Cgp668001"
+    },
+    {
+      "logid": 17325557,
+      "title": "User:Kakopoon518",
+      "account_name": "Kakopoon518",
+      "timestamp": "2027-01-01T13:11:09Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Kakopoon518"
+    },
+    {
+      "logid": 17325563,
+      "title": "User:找轮滚暖手",
+      "account_name": "找轮滚暖手",
+      "timestamp": "2027-01-01T13:12:00Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "找轮滚暖手"
+    },
+    {
+      "logid": 17325603,
+      "title": "User:北極熊67",
+      "account_name": "北極熊67",
+      "timestamp": "2027-01-01T13:20:08Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "北極熊67"
+    },
+    {
+      "logid": 17325614,
+      "title": "User:Torky77709",
+      "account_name": "Torky77709",
+      "timestamp": "2027-01-01T13:24:46Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Torky77709"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T08:24:40.773519+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 7
-    },
     {
       "at": "2027-01-01T08:39:39.672429+00:00",
       "result": "normal",
@@ -291,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
+    },
+    {
+      "at": "2027-01-01T13:25:02.840881+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5008,6 +5026,22 @@
     "17325521": {
       "title": "User:Cgp668001",
       "timestamp": "2027-01-01T12:55:52Z"
+    },
+    "17325557": {
+      "title": "User:Kakopoon518",
+      "timestamp": "2027-01-01T13:11:09Z"
+    },
+    "17325563": {
+      "title": "User:找轮滚暖手",
+      "timestamp": "2027-01-01T13:12:00Z"
+    },
+    "17325603": {
+      "title": "User:北極熊67",
+      "timestamp": "2027-01-01T13:20:08Z"
+    },
+    "17325614": {
+      "title": "User:Torky77709",
+      "timestamp": "2027-01-01T13:24:46Z"
     }
   }
 }
