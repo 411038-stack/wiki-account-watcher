@@ -1,33 +1,6 @@
 {
-  "last_logid": 17325840,
+  "last_logid": 17325886,
   "recent_events": [
-    {
-      "logid": 17325678,
-      "title": "User:碧落星辰",
-      "account_name": "碧落星辰",
-      "timestamp": "2027-01-01T13:41:23Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "碧落星辰"
-    },
-    {
-      "logid": 17325683,
-      "title": "User:AnnaCYChan2027",
-      "account_name": "AnnaCYChan2027",
-      "timestamp": "2027-01-01T13:43:33Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "AnnaCYChan2027"
-    },
-    {
-      "logid": 17325687,
-      "title": "User:Lhr35200",
-      "account_name": "Lhr35200",
-      "timestamp": "2027-01-01T13:47:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Lhr35200"
-    },
     {
       "logid": 17325705,
       "title": "User:Liushiyu2011",
@@ -153,19 +126,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Yeahkai"
+    },
+    {
+      "logid": 17325861,
+      "title": "User:周东波",
+      "account_name": "周东波",
+      "timestamp": "2027-01-01T14:59:54Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "周东波"
+    },
+    {
+      "logid": 17325886,
+      "title": "User:Yh3124962yh",
+      "account_name": "Yh3124962yh",
+      "timestamp": "2027-01-01T15:07:57Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yh3124962yh"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T10:09:46.064631+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 10
-    },
     {
       "at": "2027-01-01T10:24:41.551570+00:00",
       "result": "normal",
@@ -336,6 +318,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 17
+    },
+    {
+      "at": "2027-01-01T15:09:39.654616+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 16
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5153,6 +5144,14 @@
     "17325840": {
       "title": "User:Yeahkai",
       "timestamp": "2027-01-01T14:52:16Z"
+    },
+    "17325861": {
+      "title": "User:周东波",
+      "timestamp": "2027-01-01T14:59:54Z"
+    },
+    "17325886": {
+      "title": "User:Yh3124962yh",
+      "timestamp": "2027-01-01T15:07:57Z"
     }
   }
 }
