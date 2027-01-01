@@ -1,33 +1,6 @@
 {
-  "last_logid": 17324808,
+  "last_logid": 17324835,
   "recent_events": [
-    {
-      "logid": 17324699,
-      "title": "User:Wanglewe",
-      "account_name": "Wanglewe",
-      "timestamp": "2027-01-01T07:21:07Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wanglewe"
-    },
-    {
-      "logid": 17324704,
-      "title": "User:Littlice",
-      "account_name": "Littlice",
-      "timestamp": "2027-01-01T07:27:51Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Littlice"
-    },
-    {
-      "logid": 17324706,
-      "title": "User:Xilucn20",
-      "account_name": "Xilucn20",
-      "timestamp": "2027-01-01T07:28:14Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Xilucn20"
-    },
     {
       "logid": 17324717,
       "title": "User:唐詠瑩",
@@ -90,19 +63,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Manbolo140908"
+    },
+    {
+      "logid": 17324815,
+      "title": "User:Gsbhwhhs",
+      "account_name": "Gsbhwhhs",
+      "timestamp": "2027-01-01T08:43:28Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Gsbhwhhs"
+    },
+    {
+      "logid": 17324829,
+      "title": "User:Hồ Ngọc Phi",
+      "account_name": "Hồ Ngọc Phi",
+      "timestamp": "2027-01-01T08:52:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Hồ Ngọc Phi"
+    },
+    {
+      "logid": 17324832,
+      "title": "User:Linjun5731",
+      "account_name": "Linjun5731",
+      "timestamp": "2027-01-01T08:53:33Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Linjun5731"
+    },
+    {
+      "logid": 17324835,
+      "title": "User:卡比之王",
+      "account_name": "卡比之王",
+      "timestamp": "2027-01-01T08:53:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "卡比之王"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T03:54:43.176065+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2027-01-01T04:09:46.389134+00:00",
       "result": "normal",
@@ -273,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2027-01-01T08:54:39.429924+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4850,6 +4859,22 @@
     "17324808": {
       "title": "User:Manbolo140908",
       "timestamp": "2027-01-01T08:38:12Z"
+    },
+    "17324815": {
+      "title": "User:Gsbhwhhs",
+      "timestamp": "2027-01-01T08:43:28Z"
+    },
+    "17324829": {
+      "title": "User:Hồ Ngọc Phi",
+      "timestamp": "2027-01-01T08:52:42Z"
+    },
+    "17324832": {
+      "title": "User:Linjun5731",
+      "timestamp": "2027-01-01T08:53:33Z"
+    },
+    "17324835": {
+      "title": "User:卡比之王",
+      "timestamp": "2027-01-01T08:53:51Z"
     }
   }
 }
