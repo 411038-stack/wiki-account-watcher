@@ -1,15 +1,6 @@
 {
-  "last_logid": 17324856,
+  "last_logid": 17324880,
   "recent_events": [
-    {
-      "logid": 17324766,
-      "title": "User:Caiwenhao994",
-      "account_name": "Caiwenhao994",
-      "timestamp": "2027-01-01T08:14:33Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Caiwenhao994"
-    },
     {
       "logid": 17324788,
       "title": "User:Ksjas4n",
@@ -99,19 +90,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "李璟岳"
+    },
+    {
+      "logid": 17324880,
+      "title": "User:幹好好笑",
+      "account_name": "幹好好笑",
+      "timestamp": "2027-01-01T09:27:32Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "幹好好笑"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T04:39:40.784169+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 10
-    },
     {
       "at": "2027-01-01T04:54:41.674235+00:00",
       "result": "normal",
@@ -279,6 +270,15 @@
       "result": "normal",
       "new_events": 0,
       "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
+    },
+    {
+      "at": "2027-01-01T09:39:39.945574+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
@@ -4887,6 +4887,10 @@
     "17324856": {
       "title": "User:李璟岳",
       "timestamp": "2027-01-01T09:08:03Z"
+    },
+    "17324880": {
+      "title": "User:幹好好笑",
+      "timestamp": "2027-01-01T09:27:32Z"
     }
   }
 }
