@@ -2,33 +2,6 @@
   "last_logid": 17324726,
   "recent_events": [
     {
-      "logid": 17324581,
-      "title": "User:MapleAcer",
-      "account_name": "MapleAcer",
-      "timestamp": "2027-01-01T06:34:55Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "MapleAcer"
-    },
-    {
-      "logid": 17324603,
-      "title": "User:Cecilia Wellsley",
-      "account_name": "Cecilia Wellsley",
-      "timestamp": "2027-01-01T06:43:02Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Cecilia Wellsley"
-    },
-    {
-      "logid": 17324610,
-      "title": "User:Sylvia He",
-      "account_name": "Sylvia He",
-      "timestamp": "2027-01-01T06:49:31Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Sylvia He"
-    },
-    {
       "logid": 17324622,
       "title": "User:Z j sZ jZ",
       "account_name": "Z j sZ jZ",
@@ -103,15 +76,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T03:09:40.847658+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 10
-    },
     {
       "at": "2027-01-01T03:24:42.761475+00:00",
       "result": "normal",
@@ -282,6 +246,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2027-01-01T08:09:46.353811+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 8
     }
   ],
   "legacy_v20_sent_alerts": {
