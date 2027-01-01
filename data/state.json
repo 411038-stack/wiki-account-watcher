@@ -1,15 +1,6 @@
 {
-  "last_logid": 17324699,
+  "last_logid": 17324717,
   "recent_events": [
-    {
-      "logid": 17324541,
-      "title": "User:奧田宥暉",
-      "account_name": "奧田宥暉",
-      "timestamp": "2027-01-01T06:17:45Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "奧田宥暉"
-    },
     {
       "logid": 17324551,
       "title": "User:Mfsrzzzzzz",
@@ -72,19 +63,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Wanglewe"
+    },
+    {
+      "logid": 17324704,
+      "title": "User:Littlice",
+      "account_name": "Littlice",
+      "timestamp": "2027-01-01T07:27:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Littlice"
+    },
+    {
+      "logid": 17324706,
+      "title": "User:Xilucn20",
+      "account_name": "Xilucn20",
+      "timestamp": "2027-01-01T07:28:14Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Xilucn20"
+    },
+    {
+      "logid": 17324717,
+      "title": "User:唐詠瑩",
+      "account_name": "唐詠瑩",
+      "timestamp": "2027-01-01T07:37:43Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "唐詠瑩"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T02:39:39.562717+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2027-01-01T02:54:41.967845+00:00",
       "result": "normal",
@@ -255,6 +264,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 8
+    },
+    {
+      "at": "2027-01-01T07:39:43.276586+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 10
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4796,6 +4814,18 @@
     "17324699": {
       "title": "User:Wanglewe",
       "timestamp": "2027-01-01T07:21:07Z"
+    },
+    "17324704": {
+      "title": "User:Littlice",
+      "timestamp": "2027-01-01T07:27:51Z"
+    },
+    "17324706": {
+      "title": "User:Xilucn20",
+      "timestamp": "2027-01-01T07:28:14Z"
+    },
+    "17324717": {
+      "title": "User:唐詠瑩",
+      "timestamp": "2027-01-01T07:37:43Z"
     }
   }
 }
