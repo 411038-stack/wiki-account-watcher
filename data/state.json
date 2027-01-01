@@ -1,5 +1,5 @@
 {
-  "last_logid": 17323991,
+  "last_logid": 17324067,
   "recent_events": [
     {
       "logid": 17323942,
@@ -36,19 +36,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "DoBeBetter"
+    },
+    {
+      "logid": 17324023,
+      "title": "User:Janeli20261118",
+      "account_name": "Janeli20261118",
+      "timestamp": "2027-01-01T02:41:14Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Janeli20261118"
+    },
+    {
+      "logid": 17324038,
+      "title": "User:Shuang.114514",
+      "account_name": "Shuang.114514",
+      "timestamp": "2027-01-01T02:44:49Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Shuang.114514"
+    },
+    {
+      "logid": 17324062,
+      "title": "User:KINGWANG2028",
+      "account_name": "KINGWANG2028",
+      "timestamp": "2027-01-01T02:46:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "KINGWANG2028"
+    },
+    {
+      "logid": 17324064,
+      "title": "User:Bldjly",
+      "account_name": "Bldjly",
+      "timestamp": "2027-01-01T02:47:03Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Bldjly"
+    },
+    {
+      "logid": 17324067,
+      "title": "User:Lobiselulu1",
+      "account_name": "Lobiselulu1",
+      "timestamp": "2027-01-01T02:47:46Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Lobiselulu1"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T21:54:39.765891+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-31T22:09:42.595442+00:00",
       "result": "normal",
@@ -219,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 4
+    },
+    {
+      "at": "2027-01-01T02:54:41.967845+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5052,6 +5097,26 @@
     "17323991": {
       "title": "User:DoBeBetter",
       "timestamp": "2027-01-01T02:30:39Z"
+    },
+    "17324023": {
+      "title": "User:Janeli20261118",
+      "timestamp": "2027-01-01T02:41:14Z"
+    },
+    "17324038": {
+      "title": "User:Shuang.114514",
+      "timestamp": "2027-01-01T02:44:49Z"
+    },
+    "17324062": {
+      "title": "User:KINGWANG2028",
+      "timestamp": "2027-01-01T02:46:53Z"
+    },
+    "17324064": {
+      "title": "User:Bldjly",
+      "timestamp": "2027-01-01T02:47:03Z"
+    },
+    "17324067": {
+      "title": "User:Lobiselulu1",
+      "timestamp": "2027-01-01T02:47:46Z"
     }
   }
 }
