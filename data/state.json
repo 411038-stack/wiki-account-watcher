@@ -1,15 +1,6 @@
 {
-  "last_logid": 17325371,
+  "last_logid": 17325405,
   "recent_events": [
-    {
-      "logid": 17325022,
-      "title": "User:AdAddAddd",
-      "account_name": "AdAddAddd",
-      "timestamp": "2027-01-01T10:36:08Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "AdAddAddd"
-    },
     {
       "logid": 17325131,
       "title": "User:Alphata",
@@ -81,19 +72,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Linbt"
+    },
+    {
+      "logid": 17325384,
+      "title": "User:愛台灣的人",
+      "account_name": "愛台灣的人",
+      "timestamp": "2027-01-01T11:59:20Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "愛台灣的人"
+    },
+    {
+      "logid": 17325405,
+      "title": "User:Stats live",
+      "account_name": "Stats live",
+      "timestamp": "2027-01-01T12:09:20Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Stats live"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T07:09:39.614509+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2027-01-01T07:24:41.962023+00:00",
       "result": "normal",
@@ -264,6 +264,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2027-01-01T12:09:40.668970+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 10
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4937,6 +4946,14 @@
     "17325371": {
       "title": "User:Linbt",
       "timestamp": "2027-01-01T11:53:12Z"
+    },
+    "17325384": {
+      "title": "User:愛台灣的人",
+      "timestamp": "2027-01-01T11:59:20Z"
+    },
+    "17325405": {
+      "title": "User:Stats live",
+      "timestamp": "2027-01-01T12:09:20Z"
     }
   }
 }
