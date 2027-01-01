@@ -1,24 +1,6 @@
 {
-  "last_logid": 17326006,
+  "last_logid": 17326066,
   "recent_events": [
-    {
-      "logid": 17325772,
-      "title": "User:John.Kaohsiung",
-      "account_name": "John.Kaohsiung",
-      "timestamp": "2027-01-01T14:25:48Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "John.Kaohsiung"
-    },
-    {
-      "logid": 17325794,
-      "title": "User:尹炜杰",
-      "account_name": "尹炜杰",
-      "timestamp": "2027-01-01T14:34:37Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "尹炜杰"
-    },
     {
       "logid": 17325798,
       "title": "User:Zioff",
@@ -126,19 +108,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Lucy Mark 23"
+    },
+    {
+      "logid": 17326025,
+      "title": "User:維斯塔潘",
+      "account_name": "維斯塔潘",
+      "timestamp": "2027-01-01T15:44:04Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "維斯塔潘"
+    },
+    {
+      "logid": 17326028,
+      "title": "User:Randy331",
+      "account_name": "Randy331",
+      "timestamp": "2027-01-01T15:44:41Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Randy331"
+    },
+    {
+      "logid": 17326066,
+      "title": "User:WongLapyip",
+      "account_name": "WongLapyip",
+      "timestamp": "2027-01-01T15:54:18Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "WongLapyip"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T10:54:41.705604+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2027-01-01T11:09:41.962025+00:00",
       "result": "normal",
@@ -309,6 +309,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 14
+    },
+    {
+      "at": "2027-01-01T15:54:41.117351+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 15
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5150,6 +5159,18 @@
     "17326006": {
       "title": "User:Lucy Mark 23",
       "timestamp": "2027-01-01T15:39:15Z"
+    },
+    "17326025": {
+      "title": "User:維斯塔潘",
+      "timestamp": "2027-01-01T15:44:04Z"
+    },
+    "17326028": {
+      "title": "User:Randy331",
+      "timestamp": "2027-01-01T15:44:41Z"
+    },
+    "17326066": {
+      "title": "User:WongLapyip",
+      "timestamp": "2027-01-01T15:54:18Z"
     }
   }
 }
