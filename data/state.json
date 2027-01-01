@@ -1,5 +1,5 @@
 {
-  "last_logid": 17325687,
+  "last_logid": 17325744,
   "recent_events": [
     {
       "logid": 17325514,
@@ -126,19 +126,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Lhr35200"
+    },
+    {
+      "logid": 17325705,
+      "title": "User:Liushiyu2011",
+      "account_name": "Liushiyu2011",
+      "timestamp": "2027-01-01T13:56:35Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Liushiyu2011"
+    },
+    {
+      "logid": 17325710,
+      "title": "User:Qq267",
+      "account_name": "Qq267",
+      "timestamp": "2027-01-01T13:58:32Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Qq267"
+    },
+    {
+      "logid": 17325718,
+      "title": "User:2zzz233",
+      "account_name": "2zzz233",
+      "timestamp": "2027-01-01T14:01:21Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "2zzz233"
+    },
+    {
+      "logid": 17325744,
+      "title": "User:古壐",
+      "account_name": "古壐",
+      "timestamp": "2027-01-01T14:08:58Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "古壐"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T09:09:40.978759+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2027-01-01T09:24:40.637796+00:00",
       "result": "normal",
@@ -309,6 +336,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 14
+    },
+    {
+      "at": "2027-01-01T14:09:42.875290+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 18
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5070,6 +5106,22 @@
     "17325687": {
       "title": "User:Lhr35200",
       "timestamp": "2027-01-01T13:47:06Z"
+    },
+    "17325705": {
+      "title": "User:Liushiyu2011",
+      "timestamp": "2027-01-01T13:56:35Z"
+    },
+    "17325710": {
+      "title": "User:Qq267",
+      "timestamp": "2027-01-01T13:58:32Z"
+    },
+    "17325718": {
+      "title": "User:2zzz233",
+      "timestamp": "2027-01-01T14:01:21Z"
+    },
+    "17325744": {
+      "title": "User:古壐",
+      "timestamp": "2027-01-01T14:08:58Z"
     }
   }
 }
