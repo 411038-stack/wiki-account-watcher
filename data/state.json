@@ -1,15 +1,6 @@
 {
-  "last_logid": 17325441,
+  "last_logid": 17325517,
   "recent_events": [
-    {
-      "logid": 17325305,
-      "title": "User:KM360",
-      "account_name": "KM360",
-      "timestamp": "2027-01-01T11:27:35Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "KM360"
-    },
     {
       "logid": 17325326,
       "title": "User:Chiennengho",
@@ -99,19 +90,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "JW Chan Lam"
+    },
+    {
+      "logid": 17325514,
+      "title": "User:游建榮",
+      "account_name": "游建榮",
+      "timestamp": "2027-01-01T12:52:04Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "游建榮"
+    },
+    {
+      "logid": 17325517,
+      "title": "User:Noeastnowest",
+      "account_name": "Noeastnowest",
+      "timestamp": "2027-01-01T12:53:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Noeastnowest"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T07:54:41.059167+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2027-01-01T08:09:46.353811+00:00",
       "result": "normal",
@@ -282,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2027-01-01T12:54:43.403747+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4987,6 +4996,14 @@
     "17325441": {
       "title": "User:JW Chan Lam",
       "timestamp": "2027-01-01T12:22:50Z"
+    },
+    "17325514": {
+      "title": "User:游建榮",
+      "timestamp": "2027-01-01T12:52:04Z"
+    },
+    "17325517": {
+      "title": "User:Noeastnowest",
+      "timestamp": "2027-01-01T12:53:42Z"
     }
   }
 }
