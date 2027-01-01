@@ -1,5 +1,5 @@
 {
-  "last_logid": 17326646,
+  "last_logid": 17326675,
   "recent_events": [
     {
       "logid": 17326626,
@@ -27,19 +27,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Wjj33333"
+    },
+    {
+      "logid": 17326666,
+      "title": "User:GML Kai wen",
+      "account_name": "GML Kai wen",
+      "timestamp": "2027-01-01T21:09:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "GML Kai wen"
+    },
+    {
+      "logid": 17326675,
+      "title": "User:BNQS",
+      "account_name": "BNQS",
+      "timestamp": "2027-01-01T21:23:00Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "BNQS"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T16:24:41.915272+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2027-01-01T16:39:42.004442+00:00",
       "result": "normal",
@@ -210,6 +219,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 3
+    },
+    {
+      "at": "2027-01-01T21:24:40.980313+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 5
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4935,6 +4953,14 @@
     "17326646": {
       "title": "User:Wjj33333",
       "timestamp": "2027-01-01T20:46:03Z"
+    },
+    "17326666": {
+      "title": "User:GML Kai wen",
+      "timestamp": "2027-01-01T21:09:42Z"
+    },
+    "17326675": {
+      "title": "User:BNQS",
+      "timestamp": "2027-01-01T21:23:00Z"
     }
   }
 }
