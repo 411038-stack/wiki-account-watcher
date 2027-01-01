@@ -1,51 +1,6 @@
 {
-  "last_logid": 17324220,
+  "last_logid": 17324259,
   "recent_events": [
-    {
-      "logid": 17324023,
-      "title": "User:Janeli20261118",
-      "account_name": "Janeli20261118",
-      "timestamp": "2027-01-01T02:41:14Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Janeli20261118"
-    },
-    {
-      "logid": 17324038,
-      "title": "User:Shuang.114514",
-      "account_name": "Shuang.114514",
-      "timestamp": "2027-01-01T02:44:49Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Shuang.114514"
-    },
-    {
-      "logid": 17324062,
-      "title": "User:KINGWANG2028",
-      "account_name": "KINGWANG2028",
-      "timestamp": "2027-01-01T02:46:53Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "KINGWANG2028"
-    },
-    {
-      "logid": 17324064,
-      "title": "User:Bldjly",
-      "account_name": "Bldjly",
-      "timestamp": "2027-01-01T02:47:03Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Bldjly"
-    },
-    {
-      "logid": 17324067,
-      "title": "User:Lobiselulu1",
-      "account_name": "Lobiselulu1",
-      "timestamp": "2027-01-01T02:47:46Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Lobiselulu1"
-    },
     {
       "logid": 17324144,
       "title": "User:Carfanchris",
@@ -81,19 +36,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Xvs1y"
+    },
+    {
+      "logid": 17324241,
+      "title": "User:李战",
+      "account_name": "李战",
+      "timestamp": "2027-01-01T03:57:40Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "李战"
+    },
+    {
+      "logid": 17324243,
+      "title": "User:Matthiassong",
+      "account_name": "Matthiassong",
+      "timestamp": "2027-01-01T03:58:05Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Matthiassong"
+    },
+    {
+      "logid": 17324253,
+      "title": "User:Hugostar212",
+      "account_name": "Hugostar212",
+      "timestamp": "2027-01-01T04:00:47Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Hugostar212"
+    },
+    {
+      "logid": 17324255,
+      "title": "User:鐘婉綺",
+      "account_name": "鐘婉綺",
+      "timestamp": "2027-01-01T04:01:49Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "鐘婉綺"
+    },
+    {
+      "logid": 17324259,
+      "title": "User:海鹽湖",
+      "account_name": "海鹽湖",
+      "timestamp": "2027-01-01T04:06:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "海鹽湖"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T23:09:43.688197+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 2
-    },
     {
       "at": "2026-12-31T23:24:44.050884+00:00",
       "result": "normal",
@@ -261,6 +252,15 @@
       "result": "normal",
       "new_events": 0,
       "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
+    },
+    {
+      "at": "2027-01-01T04:09:46.389134+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
@@ -5133,6 +5133,26 @@
     "17324220": {
       "title": "User:Xvs1y",
       "timestamp": "2027-01-01T03:37:53Z"
+    },
+    "17324241": {
+      "title": "User:李战",
+      "timestamp": "2027-01-01T03:57:40Z"
+    },
+    "17324243": {
+      "title": "User:Matthiassong",
+      "timestamp": "2027-01-01T03:58:05Z"
+    },
+    "17324253": {
+      "title": "User:Hugostar212",
+      "timestamp": "2027-01-01T04:00:47Z"
+    },
+    "17324255": {
+      "title": "User:鐘婉綺",
+      "timestamp": "2027-01-01T04:01:49Z"
+    },
+    "17324259": {
+      "title": "User:海鹽湖",
+      "timestamp": "2027-01-01T04:06:51Z"
     }
   }
 }
