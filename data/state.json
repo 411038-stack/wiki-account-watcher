@@ -2,24 +2,6 @@
   "last_logid": 17323854,
   "recent_events": [
     {
-      "logid": 17323813,
-      "title": "User:新輝叄退役，廁所板打爛",
-      "account_name": "新輝叄退役，廁所板打爛",
-      "timestamp": "2027-01-01T00:08:45Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "新輝叄退役，廁所板打爛"
-    },
-    {
-      "logid": 17323825,
-      "title": "User:Sheermellyping",
-      "account_name": "Sheermellyping",
-      "timestamp": "2027-01-01T00:17:31Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Sheermellyping"
-    },
-    {
       "logid": 17323840,
       "title": "User:GlennSun1966",
       "account_name": "GlennSun1966",
@@ -40,15 +22,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T20:39:40.745886+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 1
-    },
     {
       "at": "2026-12-31T20:54:46.262275+00:00",
       "result": "normal",
@@ -219,6 +192,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 4
+    },
+    {
+      "at": "2027-01-01T01:39:43.706093+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 2
     }
   ],
   "legacy_v20_sent_alerts": {
