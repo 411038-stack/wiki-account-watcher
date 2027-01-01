@@ -1,33 +1,6 @@
 {
-  "last_logid": 17325405,
+  "last_logid": 17325441,
   "recent_events": [
-    {
-      "logid": 17325131,
-      "title": "User:Alphata",
-      "account_name": "Alphata",
-      "timestamp": "2027-01-01T10:53:37Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Alphata"
-    },
-    {
-      "logid": 17325165,
-      "title": "User:Ryaoo",
-      "account_name": "Ryaoo",
-      "timestamp": "2027-01-01T10:56:12Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ryaoo"
-    },
-    {
-      "logid": 17325219,
-      "title": "User:Fscfecfscs",
-      "account_name": "Fscfecfscs",
-      "timestamp": "2027-01-01T10:57:50Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Fscfecfscs"
-    },
     {
       "logid": 17325260,
       "title": "User:May0033",
@@ -90,19 +63,64 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Stats live"
+    },
+    {
+      "logid": 17325411,
+      "title": "User:Yuanjzhao",
+      "account_name": "Yuanjzhao",
+      "timestamp": "2027-01-01T12:11:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yuanjzhao"
+    },
+    {
+      "logid": 17325416,
+      "title": "User:浅色333",
+      "account_name": "浅色333",
+      "timestamp": "2027-01-01T12:14:04Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "浅色333"
+    },
+    {
+      "logid": 17325426,
+      "title": "User:佘冉",
+      "account_name": "佘冉",
+      "timestamp": "2027-01-01T12:17:31Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "佘冉"
+    },
+    {
+      "logid": 17325432,
+      "title": "User:Quanshui75",
+      "account_name": "Quanshui75",
+      "timestamp": "2027-01-01T12:20:05Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Quanshui75"
+    },
+    {
+      "logid": 17325436,
+      "title": "User:M0nesy780",
+      "account_name": "M0nesy780",
+      "timestamp": "2027-01-01T12:20:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "M0nesy780"
+    },
+    {
+      "logid": 17325441,
+      "title": "User:JW Chan Lam",
+      "account_name": "JW Chan Lam",
+      "timestamp": "2027-01-01T12:22:50Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "JW Chan Lam"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T07:24:41.962023+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 8
-    },
     {
       "at": "2027-01-01T07:39:43.276586+00:00",
       "result": "normal",
@@ -273,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2027-01-01T12:24:43.736334+00:00",
+      "result": "normal",
+      "new_events": 6,
+      "eligible_events": 6,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4954,6 +4981,30 @@
     "17325405": {
       "title": "User:Stats live",
       "timestamp": "2027-01-01T12:09:20Z"
+    },
+    "17325411": {
+      "title": "User:Yuanjzhao",
+      "timestamp": "2027-01-01T12:11:13Z"
+    },
+    "17325416": {
+      "title": "User:浅色333",
+      "timestamp": "2027-01-01T12:14:04Z"
+    },
+    "17325426": {
+      "title": "User:佘冉",
+      "timestamp": "2027-01-01T12:17:31Z"
+    },
+    "17325432": {
+      "title": "User:Quanshui75",
+      "timestamp": "2027-01-01T12:20:05Z"
+    },
+    "17325436": {
+      "title": "User:M0nesy780",
+      "timestamp": "2027-01-01T12:20:51Z"
+    },
+    "17325441": {
+      "title": "User:JW Chan Lam",
+      "timestamp": "2027-01-01T12:22:50Z"
     }
   }
 }
