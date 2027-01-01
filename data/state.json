@@ -1,24 +1,6 @@
 {
-  "last_logid": 17326626,
+  "last_logid": 17326631,
   "recent_events": [
-    {
-      "logid": 17326542,
-      "title": "User:Hu17739767613",
-      "account_name": "Hu17739767613",
-      "timestamp": "2027-01-01T19:11:31Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Hu17739767613"
-    },
-    {
-      "logid": 17326545,
-      "title": "User:Ruyichangan",
-      "account_name": "Ruyichangan",
-      "timestamp": "2027-01-01T19:13:59Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ruyichangan"
-    },
     {
       "logid": 17326551,
       "title": "User:Araragi0712",
@@ -54,19 +36,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Jeenty"
+    },
+    {
+      "logid": 17326631,
+      "title": "User:Nanshizi",
+      "account_name": "Nanshizi",
+      "timestamp": "2027-01-01T20:28:37Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Nanshizi"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T15:39:41.472818+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2027-01-01T15:54:41.117351+00:00",
       "result": "normal",
@@ -237,6 +219,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 6
+    },
+    {
+      "at": "2027-01-01T20:39:40.123888+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 5
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4954,6 +4945,10 @@
     "17326626": {
       "title": "User:Jeenty",
       "timestamp": "2027-01-01T20:21:02Z"
+    },
+    "17326631": {
+      "title": "User:Nanshizi",
+      "timestamp": "2027-01-01T20:28:37Z"
     }
   }
 }
