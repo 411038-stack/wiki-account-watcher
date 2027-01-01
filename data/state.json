@@ -1,24 +1,6 @@
 {
-  "last_logid": 17324417,
+  "last_logid": 17324478,
   "recent_events": [
-    {
-      "logid": 17324259,
-      "title": "User:海鹽湖",
-      "account_name": "海鹽湖",
-      "timestamp": "2027-01-01T04:06:51Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "海鹽湖"
-    },
-    {
-      "logid": 17324274,
-      "title": "User:!$7ueu",
-      "account_name": "!$7ueu",
-      "timestamp": "2027-01-01T04:13:23Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "!$7ueu"
-    },
     {
       "logid": 17324352,
       "title": "User:Hua Li h",
@@ -81,19 +63,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Hunterrek2026"
+    },
+    {
+      "logid": 17324462,
+      "title": "User:80大叔",
+      "account_name": "80大叔",
+      "timestamp": "2027-01-01T05:25:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "80大叔"
+    },
+    {
+      "logid": 17324478,
+      "title": "User:A8766",
+      "account_name": "A8766",
+      "timestamp": "2027-01-01T05:37:24Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "A8766"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T00:39:40.207200+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 5
-    },
     {
       "at": "2027-01-01T00:54:40.372672+00:00",
       "result": "normal",
@@ -261,6 +252,15 @@
       "result": "normal",
       "new_events": 4,
       "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
+    },
+    {
+      "at": "2027-01-01T05:39:42.764535+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
@@ -5185,6 +5185,14 @@
     "17324417": {
       "title": "User:Hunterrek2026",
       "timestamp": "2027-01-01T05:17:51Z"
+    },
+    "17324462": {
+      "title": "User:80大叔",
+      "timestamp": "2027-01-01T05:25:42Z"
+    },
+    "17324478": {
+      "title": "User:A8766",
+      "timestamp": "2027-01-01T05:37:24Z"
     }
   }
 }
