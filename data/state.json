@@ -1,27 +1,8 @@
 {
   "last_logid": 17326675,
-  "recent_events": [
-    {
-      "logid": 17326675,
-      "title": "User:BNQS",
-      "account_name": "BNQS",
-      "timestamp": "2027-01-01T21:23:00Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "BNQS"
-    }
-  ],
+  "recent_events": [],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T17:55:04.863038+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 8
-    },
     {
       "at": "2027-01-01T18:09:39.947956+00:00",
       "result": "normal",
@@ -192,6 +173,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 1
+    },
+    {
+      "at": "2027-01-01T22:54:41.022446+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 0
     }
   ],
   "legacy_v20_sent_alerts": {
