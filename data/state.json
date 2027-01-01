@@ -1,24 +1,6 @@
 {
-  "last_logid": 17325751,
+  "last_logid": 17325808,
   "recent_events": [
-    {
-      "logid": 17325557,
-      "title": "User:Kakopoon518",
-      "account_name": "Kakopoon518",
-      "timestamp": "2027-01-01T13:11:09Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Kakopoon518"
-    },
-    {
-      "logid": 17325563,
-      "title": "User:找轮滚暖手",
-      "account_name": "找轮滚暖手",
-      "timestamp": "2027-01-01T13:12:00Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "找轮滚暖手"
-    },
     {
       "logid": 17325603,
       "title": "User:北極熊67",
@@ -153,19 +135,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Xjun5520"
+    },
+    {
+      "logid": 17325772,
+      "title": "User:John.Kaohsiung",
+      "account_name": "John.Kaohsiung",
+      "timestamp": "2027-01-01T14:25:48Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "John.Kaohsiung"
+    },
+    {
+      "logid": 17325794,
+      "title": "User:尹炜杰",
+      "account_name": "尹炜杰",
+      "timestamp": "2027-01-01T14:34:37Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "尹炜杰"
+    },
+    {
+      "logid": 17325798,
+      "title": "User:Zioff",
+      "account_name": "Zioff",
+      "timestamp": "2027-01-01T14:35:00Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zioff"
+    },
+    {
+      "logid": 17325808,
+      "title": "User:GDJFAW",
+      "account_name": "GDJFAW",
+      "timestamp": "2027-01-01T14:39:01Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "GDJFAW"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T09:39:39.945574+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2027-01-01T09:54:40.137911+00:00",
       "result": "normal",
@@ -336,6 +345,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 17
+    },
+    {
+      "at": "2027-01-01T14:39:58.063832+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 19
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5121,6 +5139,22 @@
     "17325751": {
       "title": "User:Xjun5520",
       "timestamp": "2027-01-01T14:11:33Z"
+    },
+    "17325772": {
+      "title": "User:John.Kaohsiung",
+      "timestamp": "2027-01-01T14:25:48Z"
+    },
+    "17325794": {
+      "title": "User:尹炜杰",
+      "timestamp": "2027-01-01T14:34:37Z"
+    },
+    "17325798": {
+      "title": "User:Zioff",
+      "timestamp": "2027-01-01T14:35:00Z"
+    },
+    "17325808": {
+      "title": "User:GDJFAW",
+      "timestamp": "2027-01-01T14:39:01Z"
     }
   }
 }
