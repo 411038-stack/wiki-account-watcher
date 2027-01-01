@@ -1,15 +1,6 @@
 {
-  "last_logid": 17326493,
+  "last_logid": 17326515,
   "recent_events": [
-    {
-      "logid": 17326350,
-      "title": "User:Felix1001gg",
-      "account_name": "Felix1001gg",
-      "timestamp": "2027-01-01T17:24:37Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Felix1001gg"
-    },
     {
       "logid": 17326432,
       "title": "User:Jry1113",
@@ -45,19 +36,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Ferdinand Douglas"
+    },
+    {
+      "logid": 17326515,
+      "title": "User:Stevenson10275",
+      "account_name": "Stevenson10275",
+      "timestamp": "2027-01-01T18:52:05Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Stevenson10275"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T13:54:43.264627+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2027-01-01T14:09:42.875290+00:00",
       "result": "normal",
@@ -225,6 +216,15 @@
       "result": "normal",
       "new_events": 2,
       "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 5
+    },
+    {
+      "at": "2027-01-01T18:54:42.062257+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 5
@@ -5165,6 +5165,10 @@
     "17326493": {
       "title": "User:Ferdinand Douglas",
       "timestamp": "2027-01-01T18:39:27Z"
+    },
+    "17326515": {
+      "title": "User:Stevenson10275",
+      "timestamp": "2027-01-01T18:52:05Z"
     }
   }
 }
