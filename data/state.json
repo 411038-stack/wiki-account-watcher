@@ -1,24 +1,6 @@
 {
-  "last_logid": 17324610,
+  "last_logid": 17324641,
   "recent_events": [
-    {
-      "logid": 17324478,
-      "title": "User:A8766",
-      "account_name": "A8766",
-      "timestamp": "2027-01-01T05:37:24Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "A8766"
-    },
-    {
-      "logid": 17324494,
-      "title": "User:皮卡丘之",
-      "account_name": "皮卡丘之",
-      "timestamp": "2027-01-01T05:46:35Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "皮卡丘之"
-    },
     {
       "logid": 17324504,
       "title": "User:Xosshy",
@@ -81,19 +63,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Sylvia He"
+    },
+    {
+      "logid": 17324622,
+      "title": "User:Z j sZ jZ",
+      "account_name": "Z j sZ jZ",
+      "timestamp": "2027-01-01T06:55:36Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Z j sZ jZ"
+    },
+    {
+      "logid": 17324641,
+      "title": "User:ジ・蔡廋北",
+      "account_name": "ジ・蔡廋北",
+      "timestamp": "2027-01-01T07:03:57Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "ジ・蔡廋北"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T02:09:40.501196+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 2
-    },
     {
       "at": "2027-01-01T02:24:45.524760+00:00",
       "result": "normal",
@@ -258,6 +249,15 @@
     },
     {
       "at": "2027-01-01T06:54:42.491542+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
+    },
+    {
+      "at": "2027-01-01T07:09:39.614509+00:00",
       "result": "normal",
       "new_events": 2,
       "eligible_events": 2,
@@ -5225,6 +5225,14 @@
     "17324610": {
       "title": "User:Sylvia He",
       "timestamp": "2027-01-01T06:49:31Z"
+    },
+    "17324622": {
+      "title": "User:Z j sZ jZ",
+      "timestamp": "2027-01-01T06:55:36Z"
+    },
+    "17324641": {
+      "title": "User:ジ・蔡廋北",
+      "timestamp": "2027-01-01T07:03:57Z"
     }
   }
 }
