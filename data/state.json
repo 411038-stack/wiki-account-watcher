@@ -1,42 +1,6 @@
 {
-  "last_logid": 17326094,
+  "last_logid": 17326146,
   "recent_events": [
-    {
-      "logid": 17325833,
-      "title": "User:Chongmoi",
-      "account_name": "Chongmoi",
-      "timestamp": "2027-01-01T14:50:48Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Chongmoi"
-    },
-    {
-      "logid": 17325836,
-      "title": "User:Mmnplli",
-      "account_name": "Mmnplli",
-      "timestamp": "2027-01-01T14:51:46Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Mmnplli"
-    },
-    {
-      "logid": 17325840,
-      "title": "User:Yeahkai",
-      "account_name": "Yeahkai",
-      "timestamp": "2027-01-01T14:52:16Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yeahkai"
-    },
-    {
-      "logid": 17325861,
-      "title": "User:周东波",
-      "account_name": "周东波",
-      "timestamp": "2027-01-01T14:59:54Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "周东波"
-    },
     {
       "logid": 17325886,
       "title": "User:Yh3124962yh",
@@ -135,19 +99,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "YINlovedurian"
+    },
+    {
+      "logid": 17326113,
+      "title": "User:Shen Chengji",
+      "account_name": "Shen Chengji",
+      "timestamp": "2027-01-01T16:12:07Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Shen Chengji"
+    },
+    {
+      "logid": 17326115,
+      "title": "User:Msiiei",
+      "account_name": "Msiiei",
+      "timestamp": "2027-01-01T16:13:50Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Msiiei"
+    },
+    {
+      "logid": 17326117,
+      "title": "User:Anlingu1212",
+      "account_name": "Anlingu1212",
+      "timestamp": "2027-01-01T16:14:06Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Anlingu1212"
+    },
+    {
+      "logid": 17326146,
+      "title": "User:Wjc400895",
+      "account_name": "Wjc400895",
+      "timestamp": "2027-01-01T16:21:41Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wjc400895"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T11:24:42.454929+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2027-01-01T11:39:39.189680+00:00",
       "result": "normal",
@@ -315,6 +306,15 @@
       "result": "normal",
       "new_events": 3,
       "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 15
+    },
+    {
+      "at": "2027-01-01T16:24:41.915272+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 15
@@ -5183,6 +5183,22 @@
     "17326094": {
       "title": "User:YINlovedurian",
       "timestamp": "2027-01-01T16:07:43Z"
+    },
+    "17326113": {
+      "title": "User:Shen Chengji",
+      "timestamp": "2027-01-01T16:12:07Z"
+    },
+    "17326115": {
+      "title": "User:Msiiei",
+      "timestamp": "2027-01-01T16:13:50Z"
+    },
+    "17326117": {
+      "title": "User:Anlingu1212",
+      "timestamp": "2027-01-01T16:14:06Z"
+    },
+    "17326146": {
+      "title": "User:Wjc400895",
+      "timestamp": "2027-01-01T16:21:41Z"
     }
   }
 }
