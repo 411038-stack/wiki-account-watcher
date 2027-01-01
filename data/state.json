@@ -1,33 +1,6 @@
 {
-  "last_logid": 17325886,
+  "last_logid": 17326006,
   "recent_events": [
-    {
-      "logid": 17325744,
-      "title": "User:古壐",
-      "account_name": "古壐",
-      "timestamp": "2027-01-01T14:08:58Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "古壐"
-    },
-    {
-      "logid": 17325749,
-      "title": "User:Enguyu",
-      "account_name": "Enguyu",
-      "timestamp": "2027-01-01T14:10:08Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Enguyu"
-    },
-    {
-      "logid": 17325751,
-      "title": "User:Xjun5520",
-      "account_name": "Xjun5520",
-      "timestamp": "2027-01-01T14:11:33Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Xjun5520"
-    },
     {
       "logid": 17325772,
       "title": "User:John.Kaohsiung",
@@ -117,19 +90,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Yh3124962yh"
+    },
+    {
+      "logid": 17325949,
+      "title": "User:Zhlprince",
+      "account_name": "Zhlprince",
+      "timestamp": "2027-01-01T15:28:11Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zhlprince"
+    },
+    {
+      "logid": 17325959,
+      "title": "User:Alphaghg",
+      "account_name": "Alphaghg",
+      "timestamp": "2027-01-01T15:30:33Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Alphaghg"
+    },
+    {
+      "logid": 17325988,
+      "title": "User:LJQing",
+      "account_name": "LJQing",
+      "timestamp": "2027-01-01T15:35:14Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "LJQing"
+    },
+    {
+      "logid": 17326006,
+      "title": "User:Lucy Mark 23",
+      "account_name": "Lucy Mark 23",
+      "timestamp": "2027-01-01T15:39:15Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Lucy Mark 23"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T10:39:40.582673+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2027-01-01T10:54:41.705604+00:00",
       "result": "normal",
@@ -300,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2027-01-01T15:39:41.472818+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5125,6 +5134,22 @@
     "17325886": {
       "title": "User:Yh3124962yh",
       "timestamp": "2027-01-01T15:07:57Z"
+    },
+    "17325949": {
+      "title": "User:Zhlprince",
+      "timestamp": "2027-01-01T15:28:11Z"
+    },
+    "17325959": {
+      "title": "User:Alphaghg",
+      "timestamp": "2027-01-01T15:30:33Z"
+    },
+    "17325988": {
+      "title": "User:LJQing",
+      "timestamp": "2027-01-01T15:35:14Z"
+    },
+    "17326006": {
+      "title": "User:Lucy Mark 23",
+      "timestamp": "2027-01-01T15:39:15Z"
     }
   }
 }
