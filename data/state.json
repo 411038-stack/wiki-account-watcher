@@ -1,15 +1,6 @@
 {
-  "last_logid": 17325517,
+  "last_logid": 17325521,
   "recent_events": [
-    {
-      "logid": 17325326,
-      "title": "User:Chiennengho",
-      "account_name": "Chiennengho",
-      "timestamp": "2027-01-01T11:35:48Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Chiennengho"
-    },
     {
       "logid": 17325371,
       "title": "User:Linbt",
@@ -108,19 +99,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Noeastnowest"
+    },
+    {
+      "logid": 17325521,
+      "title": "User:Cgp668001",
+      "account_name": "Cgp668001",
+      "timestamp": "2027-01-01T12:55:52Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Cgp668001"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T08:09:46.353811+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 8
-    },
     {
       "at": "2027-01-01T08:24:40.773519+00:00",
       "result": "normal",
@@ -288,6 +279,15 @@
       "result": "normal",
       "new_events": 2,
       "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
+    },
+    {
+      "at": "2027-01-01T13:09:42.227633+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
@@ -5004,6 +5004,10 @@
     "17325517": {
       "title": "User:Noeastnowest",
       "timestamp": "2027-01-01T12:53:42Z"
+    },
+    "17325521": {
+      "title": "User:Cgp668001",
+      "timestamp": "2027-01-01T12:55:52Z"
     }
   }
 }
