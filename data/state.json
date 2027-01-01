@@ -1,15 +1,6 @@
 {
-  "last_logid": 17325022,
+  "last_logid": 17325131,
   "recent_events": [
-    {
-      "logid": 17324880,
-      "title": "User:幹好好笑",
-      "account_name": "幹好好笑",
-      "timestamp": "2027-01-01T09:27:32Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "幹好好笑"
-    },
     {
       "logid": 17324932,
       "title": "User:Yiduoduo",
@@ -81,19 +72,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "AdAddAddd"
+    },
+    {
+      "logid": 17325131,
+      "title": "User:Alphata",
+      "account_name": "Alphata",
+      "timestamp": "2027-01-01T10:53:37Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Alphata"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T05:54:47.281992+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2027-01-01T06:09:40.899920+00:00",
       "result": "normal",
@@ -261,6 +252,15 @@
       "result": "normal",
       "new_events": 3,
       "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
+    },
+    {
+      "at": "2027-01-01T10:54:41.705604+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
@@ -4905,6 +4905,10 @@
     "17325022": {
       "title": "User:AdAddAddd",
       "timestamp": "2027-01-01T10:36:08Z"
+    },
+    "17325131": {
+      "title": "User:Alphata",
+      "timestamp": "2027-01-01T10:53:37Z"
     }
   }
 }
