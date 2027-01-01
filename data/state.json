@@ -1,27 +1,27 @@
 {
-  "last_logid": 17323854,
+  "last_logid": 17323955,
   "recent_events": [
     {
-      "logid": 17323854,
-      "title": "User:FlorGardeniaence",
-      "account_name": "FlorGardeniaence",
-      "timestamp": "2027-01-01T00:48:20Z",
+      "logid": 17323942,
+      "title": "User:Jacklamyankit2027",
+      "account_name": "Jacklamyankit2027",
+      "timestamp": "2027-01-01T01:58:26Z",
       "event_type": "newusers",
       "event_action": "create",
-      "log_user": "FlorGardeniaence"
+      "log_user": "Jacklamyankit2027"
+    },
+    {
+      "logid": 17323955,
+      "title": "User:あめね",
+      "account_name": "あめね",
+      "timestamp": "2027-01-01T02:07:59Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "あめね"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T21:09:43.526403+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2026-12-31T21:24:45.690241+00:00",
       "result": "normal",
@@ -192,6 +192,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 1
+    },
+    {
+      "at": "2027-01-01T02:09:40.501196+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 2
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5009,6 +5018,14 @@
     "17323854": {
       "title": "User:FlorGardeniaence",
       "timestamp": "2027-01-01T00:48:20Z"
+    },
+    "17323942": {
+      "title": "User:Jacklamyankit2027",
+      "timestamp": "2027-01-01T01:58:26Z"
+    },
+    "17323955": {
+      "title": "User:あめね",
+      "timestamp": "2027-01-01T02:07:59Z"
     }
   }
 }
