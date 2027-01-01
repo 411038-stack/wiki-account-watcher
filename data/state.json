@@ -1,60 +1,6 @@
 {
-  "last_logid": 17325808,
+  "last_logid": 17325840,
   "recent_events": [
-    {
-      "logid": 17325603,
-      "title": "User:北極熊67",
-      "account_name": "北極熊67",
-      "timestamp": "2027-01-01T13:20:08Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "北極熊67"
-    },
-    {
-      "logid": 17325614,
-      "title": "User:Torky77709",
-      "account_name": "Torky77709",
-      "timestamp": "2027-01-01T13:24:46Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Torky77709"
-    },
-    {
-      "logid": 17325617,
-      "title": "User:Miao135",
-      "account_name": "Miao135",
-      "timestamp": "2027-01-01T13:26:16Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Miao135"
-    },
-    {
-      "logid": 17325623,
-      "title": "User:JIAN LEI TANG",
-      "account_name": "JIAN LEI TANG",
-      "timestamp": "2027-01-01T13:28:10Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "JIAN LEI TANG"
-    },
-    {
-      "logid": 17325635,
-      "title": "User:AlexLin67",
-      "account_name": "AlexLin67",
-      "timestamp": "2027-01-01T13:31:55Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "AlexLin67"
-    },
-    {
-      "logid": 17325639,
-      "title": "User:Kevinliao0226",
-      "account_name": "Kevinliao0226",
-      "timestamp": "2027-01-01T13:32:28Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Kevinliao0226"
-    },
     {
       "logid": 17325678,
       "title": "User:碧落星辰",
@@ -171,19 +117,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "GDJFAW"
+    },
+    {
+      "logid": 17325814,
+      "title": "User:がへい",
+      "account_name": "がへい",
+      "timestamp": "2027-01-01T14:41:21Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "がへい"
+    },
+    {
+      "logid": 17325833,
+      "title": "User:Chongmoi",
+      "account_name": "Chongmoi",
+      "timestamp": "2027-01-01T14:50:48Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Chongmoi"
+    },
+    {
+      "logid": 17325836,
+      "title": "User:Mmnplli",
+      "account_name": "Mmnplli",
+      "timestamp": "2027-01-01T14:51:46Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Mmnplli"
+    },
+    {
+      "logid": 17325840,
+      "title": "User:Yeahkai",
+      "account_name": "Yeahkai",
+      "timestamp": "2027-01-01T14:52:16Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yeahkai"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T09:54:40.137911+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 10
-    },
     {
       "at": "2027-01-01T10:09:46.064631+00:00",
       "result": "normal",
@@ -354,6 +327,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 19
+    },
+    {
+      "at": "2027-01-01T14:54:40.899333+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 17
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5155,6 +5137,22 @@
     "17325808": {
       "title": "User:GDJFAW",
       "timestamp": "2027-01-01T14:39:01Z"
+    },
+    "17325814": {
+      "title": "User:がへい",
+      "timestamp": "2027-01-01T14:41:21Z"
+    },
+    "17325833": {
+      "title": "User:Chongmoi",
+      "timestamp": "2027-01-01T14:50:48Z"
+    },
+    "17325836": {
+      "title": "User:Mmnplli",
+      "timestamp": "2027-01-01T14:51:46Z"
+    },
+    "17325840": {
+      "title": "User:Yeahkai",
+      "timestamp": "2027-01-01T14:52:16Z"
     }
   }
 }
