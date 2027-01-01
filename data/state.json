@@ -1,24 +1,6 @@
 {
-  "last_logid": 17324932,
+  "last_logid": 17324959,
   "recent_events": [
-    {
-      "logid": 17324808,
-      "title": "User:Manbolo140908",
-      "account_name": "Manbolo140908",
-      "timestamp": "2027-01-01T08:38:12Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Manbolo140908"
-    },
-    {
-      "logid": 17324815,
-      "title": "User:Gsbhwhhs",
-      "account_name": "Gsbhwhhs",
-      "timestamp": "2027-01-01T08:43:28Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Gsbhwhhs"
-    },
     {
       "logid": 17324829,
       "title": "User:Hồ Ngọc Phi",
@@ -90,19 +72,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Yiduoduo"
+    },
+    {
+      "logid": 17324939,
+      "title": "User:只是只",
+      "account_name": "只是只",
+      "timestamp": "2027-01-01T09:55:12Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "只是只"
+    },
+    {
+      "logid": 17324959,
+      "title": "User:Aerlys",
+      "account_name": "Aerlys",
+      "timestamp": "2027-01-01T10:07:07Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Aerlys"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T05:09:39.936186+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2027-01-01T05:24:40.025827+00:00",
       "result": "normal",
@@ -270,6 +261,15 @@
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 10
+    },
+    {
+      "at": "2027-01-01T10:09:46.064631+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
@@ -4886,6 +4886,14 @@
     "17324932": {
       "title": "User:Yiduoduo",
       "timestamp": "2027-01-01T09:50:23Z"
+    },
+    "17324939": {
+      "title": "User:只是只",
+      "timestamp": "2027-01-01T09:55:12Z"
+    },
+    "17324959": {
+      "title": "User:Aerlys",
+      "timestamp": "2027-01-01T10:07:07Z"
     }
   }
 }
