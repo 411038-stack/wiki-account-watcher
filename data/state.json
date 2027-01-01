@@ -1,42 +1,6 @@
 {
-  "last_logid": 17324390,
+  "last_logid": 17324417,
   "recent_events": [
-    {
-      "logid": 17324241,
-      "title": "User:李战",
-      "account_name": "李战",
-      "timestamp": "2027-01-01T03:57:40Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "李战"
-    },
-    {
-      "logid": 17324243,
-      "title": "User:Matthiassong",
-      "account_name": "Matthiassong",
-      "timestamp": "2027-01-01T03:58:05Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Matthiassong"
-    },
-    {
-      "logid": 17324253,
-      "title": "User:Hugostar212",
-      "account_name": "Hugostar212",
-      "timestamp": "2027-01-01T04:00:47Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Hugostar212"
-    },
-    {
-      "logid": 17324255,
-      "title": "User:鐘婉綺",
-      "account_name": "鐘婉綺",
-      "timestamp": "2027-01-01T04:01:49Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "鐘婉綺"
-    },
     {
       "logid": 17324259,
       "title": "User:海鹽湖",
@@ -81,19 +45,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Zhangzhenyong"
+    },
+    {
+      "logid": 17324400,
+      "title": "User:Typhoon609",
+      "account_name": "Typhoon609",
+      "timestamp": "2027-01-01T05:13:27Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Typhoon609"
+    },
+    {
+      "logid": 17324403,
+      "title": "User:舒克1",
+      "account_name": "舒克1",
+      "timestamp": "2027-01-01T05:13:37Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "舒克1"
+    },
+    {
+      "logid": 17324412,
+      "title": "User:Plenthorize",
+      "account_name": "Plenthorize",
+      "timestamp": "2027-01-01T05:16:59Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Plenthorize"
+    },
+    {
+      "logid": 17324417,
+      "title": "User:Hunterrek2026",
+      "account_name": "Hunterrek2026",
+      "timestamp": "2027-01-01T05:17:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Hunterrek2026"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T00:24:42.802369+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2027-01-01T00:39:40.207200+00:00",
       "result": "normal",
@@ -261,6 +252,15 @@
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
+    },
+    {
+      "at": "2027-01-01T05:24:40.025827+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
@@ -5169,6 +5169,22 @@
     "17324390": {
       "title": "User:Zhangzhenyong",
       "timestamp": "2027-01-01T05:03:55Z"
+    },
+    "17324400": {
+      "title": "User:Typhoon609",
+      "timestamp": "2027-01-01T05:13:27Z"
+    },
+    "17324403": {
+      "title": "User:舒克1",
+      "timestamp": "2027-01-01T05:13:37Z"
+    },
+    "17324412": {
+      "title": "User:Plenthorize",
+      "timestamp": "2027-01-01T05:16:59Z"
+    },
+    "17324417": {
+      "title": "User:Hunterrek2026",
+      "timestamp": "2027-01-01T05:17:51Z"
     }
   }
 }
