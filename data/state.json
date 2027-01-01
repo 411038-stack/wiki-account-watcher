@@ -2,15 +2,6 @@
   "last_logid": 17326590,
   "recent_events": [
     {
-      "logid": 17326493,
-      "title": "User:Ferdinand Douglas",
-      "account_name": "Ferdinand Douglas",
-      "timestamp": "2027-01-01T18:39:27Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ferdinand Douglas"
-    },
-    {
       "logid": 17326515,
       "title": "User:Stevenson10275",
       "account_name": "Stevenson10275",
@@ -76,15 +67,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T15:09:39.654616+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 16
-    },
     {
       "at": "2027-01-01T15:25:06.903197+00:00",
       "result": "normal",
@@ -255,6 +237,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 8
+    },
+    {
+      "at": "2027-01-01T20:09:39.635855+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 7
     }
   ],
   "legacy_v20_sent_alerts": {
