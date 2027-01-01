@@ -1,5 +1,5 @@
 {
-  "last_logid": 17323781,
+  "last_logid": 17323813,
   "recent_events": [
     {
       "logid": 17323771,
@@ -18,19 +18,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Miposhwx"
+    },
+    {
+      "logid": 17323813,
+      "title": "User:新輝叄退役，廁所板打爛",
+      "account_name": "新輝叄退役，廁所板打爛",
+      "timestamp": "2027-01-01T00:08:45Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "新輝叄退役，廁所板打爛"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T19:09:44.250436+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 7
-    },
     {
       "at": "2026-12-31T19:24:41.184017+00:00",
       "result": "normal",
@@ -201,6 +201,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 2
+    },
+    {
+      "at": "2027-01-01T00:09:40.461786+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 3
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5254,6 +5263,10 @@
     "17323781": {
       "title": "User:Miposhwx",
       "timestamp": "2026-12-31T23:40:32Z"
+    },
+    "17323813": {
+      "title": "User:新輝叄退役，廁所板打爛",
+      "timestamp": "2027-01-01T00:08:45Z"
     }
   }
 }
