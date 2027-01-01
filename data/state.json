@@ -2,15 +2,6 @@
   "last_logid": 17324220,
   "recent_events": [
     {
-      "logid": 17323991,
-      "title": "User:DoBeBetter",
-      "account_name": "DoBeBetter",
-      "timestamp": "2027-01-01T02:30:39Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "DoBeBetter"
-    },
-    {
       "logid": 17324023,
       "title": "User:Janeli20261118",
       "account_name": "Janeli20261118",
@@ -94,15 +85,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2026-12-31T22:54:39.860142+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 2
-    },
     {
       "at": "2026-12-31T23:09:43.688197+00:00",
       "result": "normal",
@@ -273,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2027-01-01T03:54:43.176065+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
