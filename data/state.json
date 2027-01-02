@@ -1,24 +1,6 @@
 {
-  "last_logid": 17328567,
+  "last_logid": 17328618,
   "recent_events": [
-    {
-      "logid": 17328244,
-      "title": "User:猪仔尿",
-      "account_name": "猪仔尿",
-      "timestamp": "2027-01-02T10:24:53Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "猪仔尿"
-    },
-    {
-      "logid": 17328250,
-      "title": "User:Wow.66",
-      "account_name": "Wow.66",
-      "timestamp": "2027-01-02T10:30:38Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wow.66"
-    },
     {
       "logid": 17328259,
       "title": "User:Billzhangzjn",
@@ -153,19 +135,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Moobigogo"
+    },
+    {
+      "logid": 17328586,
+      "title": "User:Hwd648889599",
+      "account_name": "Hwd648889599",
+      "timestamp": "2027-01-02T11:43:56Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Hwd648889599"
+    },
+    {
+      "logid": 17328590,
+      "title": "User:Jovian Young",
+      "account_name": "Jovian Young",
+      "timestamp": "2027-01-02T11:45:21Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jovian Young"
+    },
+    {
+      "logid": 17328602,
+      "title": "User:Zjianning",
+      "account_name": "Zjianning",
+      "timestamp": "2027-01-02T11:48:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zjianning"
+    },
+    {
+      "logid": 17328618,
+      "title": "User:TW proverb",
+      "account_name": "TW proverb",
+      "timestamp": "2027-01-02T11:52:06Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "TW proverb"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T06:54:54.566612+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 16
-    },
     {
       "at": "2027-01-02T07:09:41.229283+00:00",
       "result": "normal",
@@ -336,6 +345,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 17
+    },
+    {
+      "at": "2027-01-02T11:54:43.280560+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 19
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5301,6 +5319,22 @@
     "17328567": {
       "title": "User:Moobigogo",
       "timestamp": "2027-01-02T11:35:27Z"
+    },
+    "17328586": {
+      "title": "User:Hwd648889599",
+      "timestamp": "2027-01-02T11:43:56Z"
+    },
+    "17328590": {
+      "title": "User:Jovian Young",
+      "timestamp": "2027-01-02T11:45:21Z"
+    },
+    "17328602": {
+      "title": "User:Zjianning",
+      "timestamp": "2027-01-02T11:48:51Z"
+    },
+    "17328618": {
+      "title": "User:TW proverb",
+      "timestamp": "2027-01-02T11:52:06Z"
     }
   }
 }
