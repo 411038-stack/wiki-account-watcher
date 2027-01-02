@@ -1,15 +1,6 @@
 {
-  "last_logid": 17327780,
+  "last_logid": 17327819,
   "recent_events": [
-    {
-      "logid": 17327556,
-      "title": "User:KimiCkl",
-      "account_name": "KimiCkl",
-      "timestamp": "2027-01-02T05:33:30Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "KimiCkl"
-    },
     {
       "logid": 17327559,
       "title": "User:PerryLawwwww",
@@ -135,19 +126,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Usernls"
+    },
+    {
+      "logid": 17327790,
+      "title": "User:Huibright",
+      "account_name": "Huibright",
+      "timestamp": "2027-01-02T06:42:26Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Huibright"
+    },
+    {
+      "logid": 17327819,
+      "title": "User:Monica6767",
+      "account_name": "Monica6767",
+      "timestamp": "2027-01-02T06:53:34Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Monica6767"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T01:54:38.628515+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2027-01-02T02:09:40.990298+00:00",
       "result": "normal",
@@ -318,6 +318,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 15
+    },
+    {
+      "at": "2027-01-02T06:54:54.566612+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 16
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5247,6 +5256,14 @@
     "17327780": {
       "title": "User:Usernls",
       "timestamp": "2027-01-02T06:31:29Z"
+    },
+    "17327790": {
+      "title": "User:Huibright",
+      "timestamp": "2027-01-02T06:42:26Z"
+    },
+    "17327819": {
+      "title": "User:Monica6767",
+      "timestamp": "2027-01-02T06:53:34Z"
     }
   }
 }
