@@ -1,15 +1,6 @@
 {
-  "last_logid": 17326909,
+  "last_logid": 17326924,
   "recent_events": [
-    {
-      "logid": 17326814,
-      "title": "User:Vokda2333",
-      "account_name": "Vokda2333",
-      "timestamp": "2027-01-01T23:55:20Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Vokda2333"
-    },
     {
       "logid": 17326822,
       "title": "User:Carswong95",
@@ -81,19 +72,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Ayuff"
+    },
+    {
+      "logid": 17326916,
+      "title": "User:Zhaohailiang",
+      "account_name": "Zhaohailiang",
+      "timestamp": "2027-01-02T01:16:00Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zhaohailiang"
+    },
+    {
+      "logid": 17326924,
+      "title": "User:Yanggo",
+      "account_name": "Yanggo",
+      "timestamp": "2027-01-02T01:23:08Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yanggo"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T20:24:39.902240+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 6
-    },
     {
       "at": "2027-01-01T20:39:40.123888+00:00",
       "result": "normal",
@@ -264,6 +264,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2027-01-02T01:24:41.240802+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 10
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5049,6 +5058,14 @@
     "17326909": {
       "title": "User:Ayuff",
       "timestamp": "2027-01-02T01:08:00Z"
+    },
+    "17326916": {
+      "title": "User:Zhaohailiang",
+      "timestamp": "2027-01-02T01:16:00Z"
+    },
+    "17326924": {
+      "title": "User:Yanggo",
+      "timestamp": "2027-01-02T01:23:08Z"
     }
   }
 }
