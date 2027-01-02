@@ -1,24 +1,6 @@
 {
-  "last_logid": 17327362,
+  "last_logid": 17327397,
   "recent_events": [
-    {
-      "logid": 17327062,
-      "title": "User:AfterVoyage0330",
-      "account_name": "AfterVoyage0330",
-      "timestamp": "2027-01-02T02:51:00Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "AfterVoyage0330"
-    },
-    {
-      "logid": 17327110,
-      "title": "User:Ununfortunate",
-      "account_name": "Ununfortunate",
-      "timestamp": "2027-01-02T03:04:22Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ununfortunate"
-    },
     {
       "logid": 17327150,
       "title": "User:Cosmos6503",
@@ -144,19 +126,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "张祁山"
+    },
+    {
+      "logid": 17327376,
+      "title": "User:Carlojuantito",
+      "account_name": "Carlojuantito",
+      "timestamp": "2027-01-02T04:14:32Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Carlojuantito"
+    },
+    {
+      "logid": 17327392,
+      "title": "User:慧通",
+      "account_name": "慧通",
+      "timestamp": "2027-01-02T04:19:06Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "慧通"
+    },
+    {
+      "logid": 17327397,
+      "title": "User:WhZhangjunkai",
+      "account_name": "WhZhangjunkai",
+      "timestamp": "2027-01-02T04:20:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "WhZhangjunkai"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T23:24:39.206953+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 2
-    },
     {
       "at": "2027-01-01T23:39:40.167611+00:00",
       "result": "normal",
@@ -327,6 +327,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 16
+    },
+    {
+      "at": "2027-01-02T04:24:41.039673+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 17
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5224,6 +5233,18 @@
     "17327362": {
       "title": "User:张祁山",
       "timestamp": "2027-01-02T04:07:45Z"
+    },
+    "17327376": {
+      "title": "User:Carlojuantito",
+      "timestamp": "2027-01-02T04:14:32Z"
+    },
+    "17327392": {
+      "title": "User:慧通",
+      "timestamp": "2027-01-02T04:19:06Z"
+    },
+    "17327397": {
+      "title": "User:WhZhangjunkai",
+      "timestamp": "2027-01-02T04:20:42Z"
     }
   }
 }
