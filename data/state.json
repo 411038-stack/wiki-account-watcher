@@ -1,24 +1,6 @@
 {
-  "last_logid": 17328189,
+  "last_logid": 17328224,
   "recent_events": [
-    {
-      "logid": 17328032,
-      "title": "User:林時植陶藝",
-      "account_name": "林時植陶藝",
-      "timestamp": "2027-01-02T08:50:10Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "林時植陶藝"
-    },
-    {
-      "logid": 17328043,
-      "title": "User:Huhiyuan",
-      "account_name": "Huhiyuan",
-      "timestamp": "2027-01-02T08:59:28Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Huhiyuan"
-    },
     {
       "logid": 17328052,
       "title": "User:Houhaisu",
@@ -162,19 +144,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Asssa.Chen"
+    },
+    {
+      "logid": 17328224,
+      "title": "User:EugeneQiang",
+      "account_name": "EugeneQiang",
+      "timestamp": "2027-01-02T10:13:57Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "EugeneQiang"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T05:24:43.800117+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2027-01-02T05:39:57.172968+00:00",
       "result": "normal",
@@ -345,6 +327,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 18
+    },
+    {
+      "at": "2027-01-02T10:24:42.626624+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 17
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5238,6 +5229,10 @@
     "17328189": {
       "title": "User:Asssa.Chen",
       "timestamp": "2027-01-02T09:59:42Z"
+    },
+    "17328224": {
+      "title": "User:EugeneQiang",
+      "timestamp": "2027-01-02T10:13:57Z"
     }
   }
 }
