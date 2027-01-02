@@ -1,42 +1,6 @@
 {
-  "last_logid": 17328100,
+  "last_logid": 17328130,
   "recent_events": [
-    {
-      "logid": 17327970,
-      "title": "User:Suiyuechushi",
-      "account_name": "Suiyuechushi",
-      "timestamp": "2027-01-02T08:06:32Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Suiyuechushi"
-    },
-    {
-      "logid": 17327980,
-      "title": "User:Max20170223",
-      "account_name": "Max20170223",
-      "timestamp": "2027-01-02T08:13:38Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Max20170223"
-    },
-    {
-      "logid": 17327982,
-      "title": "User:DebbieShi",
-      "account_name": "DebbieShi",
-      "timestamp": "2027-01-02T08:14:59Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "DebbieShi"
-    },
-    {
-      "logid": 17327986,
-      "title": "User:Chengnana",
-      "account_name": "Chengnana",
-      "timestamp": "2027-01-02T08:16:48Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Chengnana"
-    },
     {
       "logid": 17328013,
       "title": "User:反炜",
@@ -135,19 +99,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Shdali"
+    },
+    {
+      "logid": 17328106,
+      "title": "User:迎接光明",
+      "account_name": "迎接光明",
+      "timestamp": "2027-01-02T09:27:25Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "迎接光明"
+    },
+    {
+      "logid": 17328118,
+      "title": "User:海的呢喃",
+      "account_name": "海的呢喃",
+      "timestamp": "2027-01-02T09:31:10Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "海的呢喃"
+    },
+    {
+      "logid": 17328124,
+      "title": "User:Hui95zz",
+      "account_name": "Hui95zz",
+      "timestamp": "2027-01-02T09:32:32Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Hui95zz"
+    },
+    {
+      "logid": 17328130,
+      "title": "User:Shawqi Wu",
+      "account_name": "Shawqi Wu",
+      "timestamp": "2027-01-02T09:34:54Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Shawqi Wu"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T04:39:59.895070+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2027-01-02T04:54:40.846000+00:00",
       "result": "normal",
@@ -315,6 +306,15 @@
       "result": "normal",
       "new_events": 5,
       "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 15
+    },
+    {
+      "at": "2027-01-02T09:39:41.699915+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 15
@@ -5175,6 +5175,22 @@
     "17328100": {
       "title": "User:Shdali",
       "timestamp": "2027-01-02T09:23:43Z"
+    },
+    "17328106": {
+      "title": "User:迎接光明",
+      "timestamp": "2027-01-02T09:27:25Z"
+    },
+    "17328118": {
+      "title": "User:海的呢喃",
+      "timestamp": "2027-01-02T09:31:10Z"
+    },
+    "17328124": {
+      "title": "User:Hui95zz",
+      "timestamp": "2027-01-02T09:32:32Z"
+    },
+    "17328130": {
+      "title": "User:Shawqi Wu",
+      "timestamp": "2027-01-02T09:34:54Z"
     }
   }
 }
