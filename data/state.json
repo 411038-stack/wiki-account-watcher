@@ -1,24 +1,6 @@
 {
-  "last_logid": 17327742,
+  "last_logid": 17327780,
   "recent_events": [
-    {
-      "logid": 17327499,
-      "title": "User:Huang928",
-      "account_name": "Huang928",
-      "timestamp": "2027-01-02T05:11:39Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Huang928"
-    },
-    {
-      "logid": 17327523,
-      "title": "User:HzsDting",
-      "account_name": "HzsDting",
-      "timestamp": "2027-01-02T05:19:30Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "HzsDting"
-    },
     {
       "logid": 17327556,
       "title": "User:KimiCkl",
@@ -126,19 +108,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "龍傑朱"
+    },
+    {
+      "logid": 17327775,
+      "title": "User:27stroge",
+      "account_name": "27stroge",
+      "timestamp": "2027-01-02T06:30:24Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "27stroge"
+    },
+    {
+      "logid": 17327777,
+      "title": "User:Toothguard2013",
+      "account_name": "Toothguard2013",
+      "timestamp": "2027-01-02T06:30:29Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Toothguard2013"
+    },
+    {
+      "logid": 17327780,
+      "title": "User:Usernls",
+      "account_name": "Usernls",
+      "timestamp": "2027-01-02T06:31:29Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Usernls"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T01:39:43.432388+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 10
-    },
     {
       "at": "2027-01-02T01:54:38.628515+00:00",
       "result": "normal",
@@ -309,6 +309,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 14
+    },
+    {
+      "at": "2027-01-02T06:40:00.605707+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 15
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5226,6 +5235,18 @@
     "17327742": {
       "title": "User:龍傑朱",
       "timestamp": "2027-01-02T06:16:42Z"
+    },
+    "17327775": {
+      "title": "User:27stroge",
+      "timestamp": "2027-01-02T06:30:24Z"
+    },
+    "17327777": {
+      "title": "User:Toothguard2013",
+      "timestamp": "2027-01-02T06:30:29Z"
+    },
+    "17327780": {
+      "title": "User:Usernls",
+      "timestamp": "2027-01-02T06:31:29Z"
     }
   }
 }
