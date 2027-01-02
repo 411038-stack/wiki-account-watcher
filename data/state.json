@@ -1,15 +1,6 @@
 {
-  "last_logid": 17328168,
+  "last_logid": 17328189,
   "recent_events": [
-    {
-      "logid": 17328017,
-      "title": "User:Zhengjz6288",
-      "account_name": "Zhengjz6288",
-      "timestamp": "2027-01-02T08:34:51Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zhengjz6288"
-    },
     {
       "logid": 17328032,
       "title": "User:林時植陶藝",
@@ -153,19 +144,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "滕成登"
+    },
+    {
+      "logid": 17328184,
+      "title": "User:Terminator7211",
+      "account_name": "Terminator7211",
+      "timestamp": "2027-01-02T09:57:56Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Terminator7211"
+    },
+    {
+      "logid": 17328189,
+      "title": "User:Asssa.Chen",
+      "account_name": "Asssa.Chen",
+      "timestamp": "2027-01-02T09:59:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Asssa.Chen"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T05:09:45.335154+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2027-01-02T05:24:43.800117+00:00",
       "result": "normal",
@@ -336,6 +336,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 17
+    },
+    {
+      "at": "2027-01-02T10:09:45.396944+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 18
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5221,6 +5230,14 @@
     "17328168": {
       "title": "User:滕成登",
       "timestamp": "2027-01-02T09:51:01Z"
+    },
+    "17328184": {
+      "title": "User:Terminator7211",
+      "timestamp": "2027-01-02T09:57:56Z"
+    },
+    "17328189": {
+      "title": "User:Asssa.Chen",
+      "timestamp": "2027-01-02T09:59:42Z"
     }
   }
 }
