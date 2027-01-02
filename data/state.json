@@ -1,15 +1,6 @@
 {
-  "last_logid": 17328545,
+  "last_logid": 17328567,
   "recent_events": [
-    {
-      "logid": 17328224,
-      "title": "User:EugeneQiang",
-      "account_name": "EugeneQiang",
-      "timestamp": "2027-01-02T10:13:57Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "EugeneQiang"
-    },
     {
       "logid": 17328244,
       "title": "User:猪仔尿",
@@ -144,19 +135,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Yunwu6666"
+    },
+    {
+      "logid": 17328556,
+      "title": "User:Zhkty",
+      "account_name": "Zhkty",
+      "timestamp": "2027-01-02T11:30:40Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zhkty"
+    },
+    {
+      "logid": 17328567,
+      "title": "User:Moobigogo",
+      "account_name": "Moobigogo",
+      "timestamp": "2027-01-02T11:35:27Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Moobigogo"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T06:40:00.605707+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2027-01-02T06:54:54.566612+00:00",
       "result": "normal",
@@ -327,6 +327,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 16
+    },
+    {
+      "at": "2027-01-02T11:39:40.283652+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 17
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5284,6 +5293,14 @@
     "17328545": {
       "title": "User:Yunwu6666",
       "timestamp": "2027-01-02T11:22:54Z"
+    },
+    "17328556": {
+      "title": "User:Zhkty",
+      "timestamp": "2027-01-02T11:30:40Z"
+    },
+    "17328567": {
+      "title": "User:Moobigogo",
+      "timestamp": "2027-01-02T11:35:27Z"
     }
   }
 }
