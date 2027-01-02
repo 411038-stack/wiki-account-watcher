@@ -1,15 +1,6 @@
 {
-  "last_logid": 17329394,
+  "last_logid": 17329401,
   "recent_events": [
-    {
-      "logid": 17329282,
-      "title": "User:Kuhuoguo",
-      "account_name": "Kuhuoguo",
-      "timestamp": "2027-01-02T17:06:58Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Kuhuoguo"
-    },
     {
       "logid": 17329316,
       "title": "User:Yalong-0410",
@@ -90,19 +81,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Fangjune"
+    },
+    {
+      "logid": 17329397,
+      "title": "User:Makoto998",
+      "account_name": "Makoto998",
+      "timestamp": "2027-01-02T18:27:19Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Makoto998"
+    },
+    {
+      "logid": 17329401,
+      "title": "User:Jhza",
+      "account_name": "Jhza",
+      "timestamp": "2027-01-02T18:31:48Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jhza"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T13:39:43.220479+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 19
-    },
     {
       "at": "2027-01-02T13:54:39.928243+00:00",
       "result": "normal",
@@ -273,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2027-01-02T18:39:39.998580+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4990,6 +4999,14 @@
     "17329394": {
       "title": "User:Fangjune",
       "timestamp": "2027-01-02T18:22:10Z"
+    },
+    "17329397": {
+      "title": "User:Makoto998",
+      "timestamp": "2027-01-02T18:27:19Z"
+    },
+    "17329401": {
+      "title": "User:Jhza",
+      "timestamp": "2027-01-02T18:31:48Z"
     }
   }
 }
