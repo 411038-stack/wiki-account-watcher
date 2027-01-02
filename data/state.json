@@ -1,33 +1,6 @@
 {
-  "last_logid": 17328367,
+  "last_logid": 17328527,
   "recent_events": [
-    {
-      "logid": 17328130,
-      "title": "User:Shawqi Wu",
-      "account_name": "Shawqi Wu",
-      "timestamp": "2027-01-02T09:34:54Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Shawqi Wu"
-    },
-    {
-      "logid": 17328148,
-      "title": "User:加瓦斯奎普特大师",
-      "account_name": "加瓦斯奎普特大师",
-      "timestamp": "2027-01-02T09:41:53Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "加瓦斯奎普特大师"
-    },
-    {
-      "logid": 17328152,
-      "title": "User:Wingjeb",
-      "account_name": "Wingjeb",
-      "timestamp": "2027-01-02T09:46:02Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wingjeb"
-    },
     {
       "logid": 17328168,
       "title": "User:滕成登",
@@ -135,19 +108,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "今晚可惜了"
+    },
+    {
+      "logid": 17328506,
+      "title": "User:杨志平先生",
+      "account_name": "杨志平先生",
+      "timestamp": "2027-01-02T10:59:26Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "杨志平先生"
+    },
+    {
+      "logid": 17328510,
+      "title": "User:Sohop",
+      "account_name": "Sohop",
+      "timestamp": "2027-01-02T11:00:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Sohop"
+    },
+    {
+      "logid": 17328513,
+      "title": "User:Jack6767678",
+      "account_name": "Jack6767678",
+      "timestamp": "2027-01-02T11:01:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jack6767678"
+    },
+    {
+      "logid": 17328527,
+      "title": "User:Zjx19670520",
+      "account_name": "Zjx19670520",
+      "timestamp": "2027-01-02T11:06:55Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zjx19670520"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T06:10:01.994905+00:00",
-      "result": "normal",
-      "new_events": 6,
-      "eligible_events": 6,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2027-01-02T06:24:39.893642+00:00",
       "result": "normal",
@@ -318,6 +318,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 15
+    },
+    {
+      "at": "2027-01-02T11:09:39.328835+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 16
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5247,6 +5256,22 @@
     "17328367": {
       "title": "User:今晚可惜了",
       "timestamp": "2027-01-02T10:50:21Z"
+    },
+    "17328506": {
+      "title": "User:杨志平先生",
+      "timestamp": "2027-01-02T10:59:26Z"
+    },
+    "17328510": {
+      "title": "User:Sohop",
+      "timestamp": "2027-01-02T11:00:42Z"
+    },
+    "17328513": {
+      "title": "User:Jack6767678",
+      "timestamp": "2027-01-02T11:01:13Z"
+    },
+    "17328527": {
+      "title": "User:Zjx19670520",
+      "timestamp": "2027-01-02T11:06:55Z"
     }
   }
 }
