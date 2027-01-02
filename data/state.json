@@ -2,15 +2,6 @@
   "last_logid": 17329214,
   "recent_events": [
     {
-      "logid": 17329099,
-      "title": "User:Wpt250924",
-      "account_name": "Wpt250924",
-      "timestamp": "2027-01-02T15:34:24Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Wpt250924"
-    },
-    {
       "logid": 17329109,
       "title": "User:LittleArchive",
       "account_name": "LittleArchive",
@@ -103,15 +94,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T11:54:43.280560+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 19
-    },
     {
       "at": "2027-01-02T12:09:40.512822+00:00",
       "result": "normal",
@@ -282,6 +264,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2027-01-02T16:54:41.476063+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 10
     }
   ],
   "legacy_v20_sent_alerts": {
