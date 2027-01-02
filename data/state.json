@@ -1,42 +1,6 @@
 {
-  "last_logid": 17328935,
+  "last_logid": 17328954,
   "recent_events": [
-    {
-      "logid": 17328746,
-      "title": "User:Yy291594831",
-      "account_name": "Yy291594831",
-      "timestamp": "2027-01-02T12:49:42Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yy291594831"
-    },
-    {
-      "logid": 17328756,
-      "title": "User:沐昊",
-      "account_name": "沐昊",
-      "timestamp": "2027-01-02T12:57:58Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "沐昊"
-    },
-    {
-      "logid": 17328759,
-      "title": "User:Youngzer",
-      "account_name": "Youngzer",
-      "timestamp": "2027-01-02T12:58:57Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Youngzer"
-    },
-    {
-      "logid": 17328771,
-      "title": "User:Annteng2233",
-      "account_name": "Annteng2233",
-      "timestamp": "2027-01-02T13:04:12Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Annteng2233"
-    },
     {
       "logid": 17328777,
       "title": "User:AIPC BIOS",
@@ -108,19 +72,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "盒子橙"
+    },
+    {
+      "logid": 17328954,
+      "title": "User:Colbycolbycolbycolby",
+      "account_name": "Colbycolbycolbycolby",
+      "timestamp": "2027-01-02T14:14:32Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Colbycolbycolbycolby"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T09:24:44.114529+00:00",
-      "result": "normal",
-      "new_events": 5,
-      "eligible_events": 5,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2027-01-02T09:39:41.699915+00:00",
       "result": "normal",
@@ -291,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
+    },
+    {
+      "at": "2027-01-02T14:24:41.065016+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5108,6 +5081,10 @@
     "17328935": {
       "title": "User:盒子橙",
       "timestamp": "2027-01-02T14:07:58Z"
+    },
+    "17328954": {
+      "title": "User:Colbycolbycolbycolby",
+      "timestamp": "2027-01-02T14:14:32Z"
     }
   }
 }
