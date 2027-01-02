@@ -2,42 +2,6 @@
   "last_logid": 17328640,
   "recent_events": [
     {
-      "logid": 17328367,
-      "title": "User:今晚可惜了",
-      "account_name": "今晚可惜了",
-      "timestamp": "2027-01-02T10:50:21Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "今晚可惜了"
-    },
-    {
-      "logid": 17328506,
-      "title": "User:杨志平先生",
-      "account_name": "杨志平先生",
-      "timestamp": "2027-01-02T10:59:26Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "杨志平先生"
-    },
-    {
-      "logid": 17328510,
-      "title": "User:Sohop",
-      "account_name": "Sohop",
-      "timestamp": "2027-01-02T11:00:42Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Sohop"
-    },
-    {
-      "logid": 17328513,
-      "title": "User:Jack6767678",
-      "account_name": "Jack6767678",
-      "timestamp": "2027-01-02T11:01:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jack6767678"
-    },
-    {
       "logid": 17328527,
       "title": "User:Zjx19670520",
       "account_name": "Zjx19670520",
@@ -148,15 +112,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T07:24:52.511526+00:00",
-      "result": "normal",
-      "new_events": 5,
-      "eligible_events": 5,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 17
-    },
     {
       "at": "2027-01-02T07:39:39.551625+00:00",
       "result": "normal",
@@ -327,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 16
+    },
+    {
+      "at": "2027-01-02T12:24:39.848449+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -341,22 +305,6 @@
   },
   "schema_version": 4,
   "name_filter_pending": {
-    "17302558": {
-      "title": "User:Yzxb67",
-      "timestamp": "2026-12-26T12:13:42Z"
-    },
-    "17302572": {
-      "title": "User:Nero6407",
-      "timestamp": "2026-12-26T12:19:14Z"
-    },
-    "17302589": {
-      "title": "User:Oranje65",
-      "timestamp": "2026-12-26T12:22:23Z"
-    },
-    "17302600": {
-      "title": "User:DipsyLI",
-      "timestamp": "2026-12-26T12:24:22Z"
-    },
     "17302619": {
       "title": "User:Zjr12345678",
       "timestamp": "2026-12-26T12:33:47Z"
