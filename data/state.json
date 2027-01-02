@@ -1,15 +1,6 @@
 {
-  "last_logid": 17326869,
+  "last_logid": 17326909,
   "recent_events": [
-    {
-      "logid": 17326797,
-      "title": "User:LUYIFANGD",
-      "account_name": "LUYIFANGD",
-      "timestamp": "2027-01-01T23:42:26Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "LUYIFANGD"
-    },
     {
       "logid": 17326814,
       "title": "User:Vokda2333",
@@ -63,19 +54,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Xixititi"
+    },
+    {
+      "logid": 17326886,
+      "title": "User:Zacao10",
+      "account_name": "Zacao10",
+      "timestamp": "2027-01-02T00:57:32Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zacao10"
+    },
+    {
+      "logid": 17326890,
+      "title": "User:YiNuan90",
+      "account_name": "YiNuan90",
+      "timestamp": "2027-01-02T00:59:30Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "YiNuan90"
+    },
+    {
+      "logid": 17326909,
+      "title": "User:Ayuff",
+      "account_name": "Ayuff",
+      "timestamp": "2027-01-02T01:08:00Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ayuff"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T20:09:39.635855+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 7
-    },
     {
       "at": "2027-01-01T20:24:39.902240+00:00",
       "result": "normal",
@@ -246,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 7
+    },
+    {
+      "at": "2027-01-02T01:09:41.629351+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5019,6 +5037,18 @@
     "17326869": {
       "title": "User:Xixititi",
       "timestamp": "2027-01-02T00:40:49Z"
+    },
+    "17326886": {
+      "title": "User:Zacao10",
+      "timestamp": "2027-01-02T00:57:32Z"
+    },
+    "17326890": {
+      "title": "User:YiNuan90",
+      "timestamp": "2027-01-02T00:59:30Z"
+    },
+    "17326909": {
+      "title": "User:Ayuff",
+      "timestamp": "2027-01-02T01:08:00Z"
     }
   }
 }
