@@ -1,24 +1,6 @@
 {
-  "last_logid": 17327162,
+  "last_logid": 17327202,
   "recent_events": [
-    {
-      "logid": 17326960,
-      "title": "User:Imvipboy",
-      "account_name": "Imvipboy",
-      "timestamp": "2027-01-02T01:54:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Imvipboy"
-    },
-    {
-      "logid": 17326970,
-      "title": "User:李函紋",
-      "account_name": "李函紋",
-      "timestamp": "2027-01-02T02:01:10Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "李函紋"
-    },
     {
       "logid": 17326981,
       "title": "User:Tomorinaosis",
@@ -108,19 +90,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "WilliamValeries"
+    },
+    {
+      "logid": 17327180,
+      "title": "User:Sensittie",
+      "account_name": "Sensittie",
+      "timestamp": "2027-01-02T03:14:13Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Sensittie"
+    },
+    {
+      "logid": 17327183,
+      "title": "User:赵颖儿",
+      "account_name": "赵颖儿",
+      "timestamp": "2027-01-02T03:15:14Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "赵颖儿"
+    },
+    {
+      "logid": 17327202,
+      "title": "User:Rwlly",
+      "account_name": "Rwlly",
+      "timestamp": "2027-01-02T03:19:00Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Rwlly"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T22:25:02.457888+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 2
-    },
     {
       "at": "2027-01-01T22:39:40.972448+00:00",
       "result": "normal",
@@ -291,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
+    },
+    {
+      "at": "2027-01-02T03:24:45.863788+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5140,6 +5149,18 @@
     "17327162": {
       "title": "User:WilliamValeries",
       "timestamp": "2027-01-02T03:07:31Z"
+    },
+    "17327180": {
+      "title": "User:Sensittie",
+      "timestamp": "2027-01-02T03:14:13Z"
+    },
+    "17327183": {
+      "title": "User:赵颖儿",
+      "timestamp": "2027-01-02T03:15:14Z"
+    },
+    "17327202": {
+      "title": "User:Rwlly",
+      "timestamp": "2027-01-02T03:19:00Z"
     }
   }
 }
