@@ -1,42 +1,6 @@
 {
-  "last_logid": 17327523,
+  "last_logid": 17327567,
   "recent_events": [
-    {
-      "logid": 17327360,
-      "title": "User:Aduck9341",
-      "account_name": "Aduck9341",
-      "timestamp": "2027-01-02T04:07:20Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Aduck9341"
-    },
-    {
-      "logid": 17327362,
-      "title": "User:张祁山",
-      "account_name": "张祁山",
-      "timestamp": "2027-01-02T04:07:45Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "张祁山"
-    },
-    {
-      "logid": 17327376,
-      "title": "User:Carlojuantito",
-      "account_name": "Carlojuantito",
-      "timestamp": "2027-01-02T04:14:32Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Carlojuantito"
-    },
-    {
-      "logid": 17327392,
-      "title": "User:慧通",
-      "account_name": "慧通",
-      "timestamp": "2027-01-02T04:19:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "慧通"
-    },
     {
       "logid": 17327397,
       "title": "User:WhZhangjunkai",
@@ -108,19 +72,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "HzsDting"
+    },
+    {
+      "logid": 17327556,
+      "title": "User:KimiCkl",
+      "account_name": "KimiCkl",
+      "timestamp": "2027-01-02T05:33:30Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "KimiCkl"
+    },
+    {
+      "logid": 17327559,
+      "title": "User:PerryLawwwww",
+      "account_name": "PerryLawwwww",
+      "timestamp": "2027-01-02T05:35:27Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "PerryLawwwww"
+    },
+    {
+      "logid": 17327561,
+      "title": "User:这不完蛋了嘛",
+      "account_name": "这不完蛋了嘛",
+      "timestamp": "2027-01-02T05:35:41Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "这不完蛋了嘛"
+    },
+    {
+      "logid": 17327567,
+      "title": "User:Mlix",
+      "account_name": "Mlix",
+      "timestamp": "2027-01-02T05:38:33Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Mlix"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T00:39:40.421641+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 7
-    },
     {
       "at": "2027-01-02T00:54:42.332266+00:00",
       "result": "normal",
@@ -288,6 +279,15 @@
       "result": "normal",
       "new_events": 2,
       "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
+    },
+    {
+      "at": "2027-01-02T05:39:57.172968+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
@@ -5228,6 +5228,22 @@
     "17327523": {
       "title": "User:HzsDting",
       "timestamp": "2027-01-02T05:19:30Z"
+    },
+    "17327556": {
+      "title": "User:KimiCkl",
+      "timestamp": "2027-01-02T05:33:30Z"
+    },
+    "17327559": {
+      "title": "User:PerryLawwwww",
+      "timestamp": "2027-01-02T05:35:27Z"
+    },
+    "17327561": {
+      "title": "User:这不完蛋了嘛",
+      "timestamp": "2027-01-02T05:35:41Z"
+    },
+    "17327567": {
+      "title": "User:Mlix",
+      "timestamp": "2027-01-02T05:38:33Z"
     }
   }
 }
