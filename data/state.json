@@ -1,15 +1,6 @@
 {
-  "last_logid": 17329160,
+  "last_logid": 17329178,
   "recent_events": [
-    {
-      "logid": 17329006,
-      "title": "User:Djeivj",
-      "account_name": "Djeivj",
-      "timestamp": "2027-01-02T14:38:17Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Djeivj"
-    },
     {
       "logid": 17329024,
       "title": "User:EvanWinston",
@@ -99,19 +90,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Mzyyyyy"
+    },
+    {
+      "logid": 17329178,
+      "title": "User:Ttttbq",
+      "account_name": "Ttttbq",
+      "timestamp": "2027-01-02T16:03:57Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ttttbq"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T11:09:39.328835+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 16
-    },
     {
       "at": "2027-01-02T11:24:40.125018+00:00",
       "result": "normal",
@@ -279,6 +270,15 @@
       "result": "normal",
       "new_events": 4,
       "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
+    },
+    {
+      "at": "2027-01-02T16:09:40.390207+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
@@ -4935,6 +4935,10 @@
     "17329160": {
       "title": "User:Mzyyyyy",
       "timestamp": "2027-01-02T15:51:03Z"
+    },
+    "17329178": {
+      "title": "User:Ttttbq",
+      "timestamp": "2027-01-02T16:03:57Z"
     }
   }
 }
