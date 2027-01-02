@@ -1,33 +1,6 @@
 {
-  "last_logid": 17328954,
+  "last_logid": 17329006,
   "recent_events": [
-    {
-      "logid": 17328777,
-      "title": "User:AIPC BIOS",
-      "account_name": "AIPC BIOS",
-      "timestamp": "2027-01-02T13:05:53Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "AIPC BIOS"
-    },
-    {
-      "logid": 17328779,
-      "title": "User:Chugam",
-      "account_name": "Chugam",
-      "timestamp": "2027-01-02T13:06:02Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Chugam"
-    },
-    {
-      "logid": 17328799,
-      "title": "User:Clark123456789",
-      "account_name": "Clark123456789",
-      "timestamp": "2027-01-02T13:15:03Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Clark123456789"
-    },
     {
       "logid": 17328816,
       "title": "User:Youanshanzhu",
@@ -81,19 +54,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Colbycolbycolbycolby"
+    },
+    {
+      "logid": 17328982,
+      "title": "User:Dusjq",
+      "account_name": "Dusjq",
+      "timestamp": "2027-01-02T14:26:24Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Dusjq"
+    },
+    {
+      "logid": 17328986,
+      "title": "User:Xc4912367",
+      "account_name": "Xc4912367",
+      "timestamp": "2027-01-02T14:27:32Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Xc4912367"
+    },
+    {
+      "logid": 17328993,
+      "title": "User:Zerocjs",
+      "account_name": "Zerocjs",
+      "timestamp": "2027-01-02T14:29:47Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zerocjs"
+    },
+    {
+      "logid": 17328999,
+      "title": "User:Dorian Xie",
+      "account_name": "Dorian Xie",
+      "timestamp": "2027-01-02T14:32:24Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Dorian Xie"
+    },
+    {
+      "logid": 17329006,
+      "title": "User:Djeivj",
+      "account_name": "Djeivj",
+      "timestamp": "2027-01-02T14:38:17Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Djeivj"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T09:39:41.699915+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2027-01-02T09:54:42.881065+00:00",
       "result": "normal",
@@ -264,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2027-01-02T14:39:41.640205+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5085,6 +5103,26 @@
     "17328954": {
       "title": "User:Colbycolbycolbycolby",
       "timestamp": "2027-01-02T14:14:32Z"
+    },
+    "17328982": {
+      "title": "User:Dusjq",
+      "timestamp": "2027-01-02T14:26:24Z"
+    },
+    "17328986": {
+      "title": "User:Xc4912367",
+      "timestamp": "2027-01-02T14:27:32Z"
+    },
+    "17328993": {
+      "title": "User:Zerocjs",
+      "timestamp": "2027-01-02T14:29:47Z"
+    },
+    "17328999": {
+      "title": "User:Dorian Xie",
+      "timestamp": "2027-01-02T14:32:24Z"
+    },
+    "17329006": {
+      "title": "User:Djeivj",
+      "timestamp": "2027-01-02T14:38:17Z"
     }
   }
 }
