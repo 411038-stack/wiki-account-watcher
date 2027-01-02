@@ -1,42 +1,6 @@
 {
-  "last_logid": 17327888,
+  "last_logid": 17327908,
   "recent_events": [
-    {
-      "logid": 17327671,
-      "title": "User:Hyshennn",
-      "account_name": "Hyshennn",
-      "timestamp": "2027-01-02T06:05:08Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Hyshennn"
-    },
-    {
-      "logid": 17327689,
-      "title": "User:Mfc1120",
-      "account_name": "Mfc1120",
-      "timestamp": "2027-01-02T06:07:17Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Mfc1120"
-    },
-    {
-      "logid": 17327701,
-      "title": "User:Imfjj",
-      "account_name": "Imfjj",
-      "timestamp": "2027-01-02T06:10:39Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Imfjj"
-    },
-    {
-      "logid": 17327742,
-      "title": "User:龍傑朱",
-      "account_name": "龍傑朱",
-      "timestamp": "2027-01-02T06:16:42Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "龍傑朱"
-    },
     {
       "logid": 17327775,
       "title": "User:27stroge",
@@ -153,19 +117,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "下過雨之後"
+    },
+    {
+      "logid": 17327896,
+      "title": "User:Yidiandianber",
+      "account_name": "Yidiandianber",
+      "timestamp": "2027-01-02T07:26:08Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yidiandianber"
+    },
+    {
+      "logid": 17327908,
+      "title": "User:Saint70318-CZ",
+      "account_name": "Saint70318-CZ",
+      "timestamp": "2027-01-02T07:36:52Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Saint70318-CZ"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T02:39:42.146169+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2027-01-02T02:54:39.143553+00:00",
       "result": "normal",
@@ -336,6 +309,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 17
+    },
+    {
+      "at": "2027-01-02T07:39:39.551625+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 15
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5305,6 +5287,14 @@
     "17327888": {
       "title": "User:下過雨之後",
       "timestamp": "2027-01-02T07:24:07Z"
+    },
+    "17327896": {
+      "title": "User:Yidiandianber",
+      "timestamp": "2027-01-02T07:26:08Z"
+    },
+    "17327908": {
+      "title": "User:Saint70318-CZ",
+      "timestamp": "2027-01-02T07:36:52Z"
     }
   }
 }
