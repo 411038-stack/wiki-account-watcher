@@ -1,15 +1,6 @@
 {
-  "last_logid": 17328816,
+  "last_logid": 17328838,
   "recent_events": [
-    {
-      "logid": 17328640,
-      "title": "User:Ceilia Timecube",
-      "account_name": "Ceilia Timecube",
-      "timestamp": "2027-01-02T12:07:57Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ceilia Timecube"
-    },
     {
       "logid": 17328664,
       "title": "User:Wei858201862",
@@ -162,19 +153,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Youanshanzhu"
+    },
+    {
+      "logid": 17328834,
+      "title": "User:Yafoo",
+      "account_name": "Yafoo",
+      "timestamp": "2027-01-02T13:35:37Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yafoo"
+    },
+    {
+      "logid": 17328838,
+      "title": "User:Jiuxiao6669",
+      "account_name": "Jiuxiao6669",
+      "timestamp": "2027-01-02T13:36:57Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jiuxiao6669"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T08:39:44.270172+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2027-01-02T08:54:39.350095+00:00",
       "result": "normal",
@@ -345,6 +345,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 18
+    },
+    {
+      "at": "2027-01-02T13:39:43.220479+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 19
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5146,6 +5155,14 @@
     "17328816": {
       "title": "User:Youanshanzhu",
       "timestamp": "2027-01-02T13:23:58Z"
+    },
+    "17328834": {
+      "title": "User:Yafoo",
+      "timestamp": "2027-01-02T13:35:37Z"
+    },
+    "17328838": {
+      "title": "User:Jiuxiao6669",
+      "timestamp": "2027-01-02T13:36:57Z"
     }
   }
 }
