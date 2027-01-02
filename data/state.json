@@ -1,51 +1,6 @@
 {
-  "last_logid": 17328618,
+  "last_logid": 17328640,
   "recent_events": [
-    {
-      "logid": 17328259,
-      "title": "User:Billzhangzjn",
-      "account_name": "Billzhangzjn",
-      "timestamp": "2027-01-02T10:35:29Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Billzhangzjn"
-    },
-    {
-      "logid": 17328261,
-      "title": "User:我超威",
-      "account_name": "我超威",
-      "timestamp": "2027-01-02T10:35:31Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "我超威"
-    },
-    {
-      "logid": 17328275,
-      "title": "User:Qilin892",
-      "account_name": "Qilin892",
-      "timestamp": "2027-01-02T10:44:35Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Qilin892"
-    },
-    {
-      "logid": 17328279,
-      "title": "User:浴雨长风",
-      "account_name": "浴雨长风",
-      "timestamp": "2027-01-02T10:45:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "浴雨长风"
-    },
-    {
-      "logid": 17328297,
-      "title": "User:Alfie1101",
-      "account_name": "Alfie1101",
-      "timestamp": "2027-01-02T10:49:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Alfie1101"
-    },
     {
       "logid": 17328367,
       "title": "User:今晚可惜了",
@@ -171,19 +126,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "TW proverb"
+    },
+    {
+      "logid": 17328633,
+      "title": "User:Shuiyue00",
+      "account_name": "Shuiyue00",
+      "timestamp": "2027-01-02T12:00:58Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Shuiyue00"
+    },
+    {
+      "logid": 17328640,
+      "title": "User:Ceilia Timecube",
+      "account_name": "Ceilia Timecube",
+      "timestamp": "2027-01-02T12:07:57Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ceilia Timecube"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T07:09:41.229283+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 16
-    },
     {
       "at": "2027-01-02T07:24:52.511526+00:00",
       "result": "normal",
@@ -354,6 +318,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 19
+    },
+    {
+      "at": "2027-01-02T12:09:40.512822+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 16
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5335,6 +5308,14 @@
     "17328618": {
       "title": "User:TW proverb",
       "timestamp": "2027-01-02T11:52:06Z"
+    },
+    "17328633": {
+      "title": "User:Shuiyue00",
+      "timestamp": "2027-01-02T12:00:58Z"
+    },
+    "17328640": {
+      "title": "User:Ceilia Timecube",
+      "timestamp": "2027-01-02T12:07:57Z"
     }
   }
 }
