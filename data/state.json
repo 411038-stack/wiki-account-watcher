@@ -1,15 +1,6 @@
 {
-  "last_logid": 17328130,
+  "last_logid": 17328168,
   "recent_events": [
-    {
-      "logid": 17328013,
-      "title": "User:反炜",
-      "account_name": "反炜",
-      "timestamp": "2027-01-02T08:32:44Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "反炜"
-    },
     {
       "logid": 17328017,
       "title": "User:Zhengjz6288",
@@ -135,19 +126,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Shawqi Wu"
+    },
+    {
+      "logid": 17328148,
+      "title": "User:加瓦斯奎普特大师",
+      "account_name": "加瓦斯奎普特大师",
+      "timestamp": "2027-01-02T09:41:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "加瓦斯奎普特大师"
+    },
+    {
+      "logid": 17328152,
+      "title": "User:Wingjeb",
+      "account_name": "Wingjeb",
+      "timestamp": "2027-01-02T09:46:02Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wingjeb"
+    },
+    {
+      "logid": 17328168,
+      "title": "User:滕成登",
+      "account_name": "滕成登",
+      "timestamp": "2027-01-02T09:51:01Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "滕成登"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T04:54:40.846000+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2027-01-02T05:09:45.335154+00:00",
       "result": "normal",
@@ -318,6 +327,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 15
+    },
+    {
+      "at": "2027-01-02T09:54:42.881065+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 17
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5191,6 +5209,18 @@
     "17328130": {
       "title": "User:Shawqi Wu",
       "timestamp": "2027-01-02T09:34:54Z"
+    },
+    "17328148": {
+      "title": "User:加瓦斯奎普特大师",
+      "timestamp": "2027-01-02T09:41:53Z"
+    },
+    "17328152": {
+      "title": "User:Wingjeb",
+      "timestamp": "2027-01-02T09:46:02Z"
+    },
+    "17328168": {
+      "title": "User:滕成登",
+      "timestamp": "2027-01-02T09:51:01Z"
     }
   }
 }
