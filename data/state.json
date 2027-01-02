@@ -1,33 +1,6 @@
 {
-  "last_logid": 17329401,
+  "last_logid": 17329446,
   "recent_events": [
-    {
-      "logid": 17329344,
-      "title": "User:Octobezato",
-      "account_name": "Octobezato",
-      "timestamp": "2027-01-02T17:52:01Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Octobezato"
-    },
-    {
-      "logid": 17329350,
-      "title": "User:白小佐",
-      "account_name": "白小佐",
-      "timestamp": "2027-01-02T18:00:23Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "白小佐"
-    },
-    {
-      "logid": 17329354,
-      "title": "User:Мечтаз",
-      "account_name": "Мечтаз",
-      "timestamp": "2027-01-02T18:01:23Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Мечтаз"
-    },
     {
       "logid": 17329359,
       "title": "User:Problem0391",
@@ -72,19 +45,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Jhza"
+    },
+    {
+      "logid": 17329446,
+      "title": "User:得吃",
+      "account_name": "得吃",
+      "timestamp": "2027-01-02T19:15:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "得吃"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T14:24:41.065016+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2027-01-02T14:39:41.640205+00:00",
       "result": "normal",
@@ -255,6 +228,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 8
+    },
+    {
+      "at": "2027-01-02T19:24:40.766713+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 6
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4980,6 +4962,10 @@
     "17329401": {
       "title": "User:Jhza",
       "timestamp": "2027-01-02T18:31:48Z"
+    },
+    "17329446": {
+      "title": "User:得吃",
+      "timestamp": "2027-01-02T19:15:22Z"
     }
   }
 }
