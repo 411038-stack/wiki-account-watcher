@@ -1,33 +1,6 @@
 {
-  "last_logid": 17327819,
+  "last_logid": 17327843,
   "recent_events": [
-    {
-      "logid": 17327559,
-      "title": "User:PerryLawwwww",
-      "account_name": "PerryLawwwww",
-      "timestamp": "2027-01-02T05:35:27Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "PerryLawwwww"
-    },
-    {
-      "logid": 17327561,
-      "title": "User:这不完蛋了嘛",
-      "account_name": "这不完蛋了嘛",
-      "timestamp": "2027-01-02T05:35:41Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "这不完蛋了嘛"
-    },
-    {
-      "logid": 17327567,
-      "title": "User:Mlix",
-      "account_name": "Mlix",
-      "timestamp": "2027-01-02T05:38:33Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Mlix"
-    },
     {
       "logid": 17327600,
       "title": "User:RIver.sssl",
@@ -144,19 +117,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Monica6767"
+    },
+    {
+      "logid": 17327837,
+      "title": "User:孙光凯",
+      "account_name": "孙光凯",
+      "timestamp": "2027-01-02T07:01:36Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "孙光凯"
+    },
+    {
+      "logid": 17327840,
+      "title": "User:J9z vv",
+      "account_name": "J9z vv",
+      "timestamp": "2027-01-02T07:05:29Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "J9z vv"
+    },
+    {
+      "logid": 17327843,
+      "title": "User:LeiSW0901",
+      "account_name": "LeiSW0901",
+      "timestamp": "2027-01-02T07:05:46Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "LeiSW0901"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T02:09:40.990298+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 10
-    },
     {
       "at": "2027-01-02T02:25:04.808216+00:00",
       "result": "normal",
@@ -324,6 +315,15 @@
       "result": "normal",
       "new_events": 2,
       "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 16
+    },
+    {
+      "at": "2027-01-02T07:09:41.229283+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 16
@@ -5264,6 +5264,18 @@
     "17327819": {
       "title": "User:Monica6767",
       "timestamp": "2027-01-02T06:53:34Z"
+    },
+    "17327837": {
+      "title": "User:孙光凯",
+      "timestamp": "2027-01-02T07:01:36Z"
+    },
+    "17327840": {
+      "title": "User:J9z vv",
+      "timestamp": "2027-01-02T07:05:29Z"
+    },
+    "17327843": {
+      "title": "User:LeiSW0901",
+      "timestamp": "2027-01-02T07:05:46Z"
     }
   }
 }
