@@ -1,51 +1,6 @@
 {
-  "last_logid": 17328224,
+  "last_logid": 17328261,
   "recent_events": [
-    {
-      "logid": 17328052,
-      "title": "User:Houhaisu",
-      "account_name": "Houhaisu",
-      "timestamp": "2027-01-02T09:05:07Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Houhaisu"
-    },
-    {
-      "logid": 17328054,
-      "title": "User:Margo.gilson",
-      "account_name": "Margo.gilson",
-      "timestamp": "2027-01-02T09:06:09Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Margo.gilson"
-    },
-    {
-      "logid": 17328066,
-      "title": "User:无尽能源",
-      "account_name": "无尽能源",
-      "timestamp": "2027-01-02T09:09:55Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "无尽能源"
-    },
-    {
-      "logid": 17328075,
-      "title": "User:永不停止的袜子",
-      "account_name": "永不停止的袜子",
-      "timestamp": "2027-01-02T09:13:49Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "永不停止的袜子"
-    },
-    {
-      "logid": 17328080,
-      "title": "User:Kelvinjams",
-      "account_name": "Kelvinjams",
-      "timestamp": "2027-01-02T09:16:02Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Kelvinjams"
-    },
     {
       "logid": 17328098,
       "title": "User:Bruce727",
@@ -153,19 +108,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "EugeneQiang"
+    },
+    {
+      "logid": 17328244,
+      "title": "User:猪仔尿",
+      "account_name": "猪仔尿",
+      "timestamp": "2027-01-02T10:24:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "猪仔尿"
+    },
+    {
+      "logid": 17328250,
+      "title": "User:Wow.66",
+      "account_name": "Wow.66",
+      "timestamp": "2027-01-02T10:30:38Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wow.66"
+    },
+    {
+      "logid": 17328259,
+      "title": "User:Billzhangzjn",
+      "account_name": "Billzhangzjn",
+      "timestamp": "2027-01-02T10:35:29Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Billzhangzjn"
+    },
+    {
+      "logid": 17328261,
+      "title": "User:我超威",
+      "account_name": "我超威",
+      "timestamp": "2027-01-02T10:35:31Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "我超威"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T05:39:57.172968+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2027-01-02T05:54:41.210193+00:00",
       "result": "normal",
@@ -336,6 +318,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 17
+    },
+    {
+      "at": "2027-01-02T10:39:38.772867+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 16
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5233,6 +5224,22 @@
     "17328224": {
       "title": "User:EugeneQiang",
       "timestamp": "2027-01-02T10:13:57Z"
+    },
+    "17328244": {
+      "title": "User:猪仔尿",
+      "timestamp": "2027-01-02T10:24:53Z"
+    },
+    "17328250": {
+      "title": "User:Wow.66",
+      "timestamp": "2027-01-02T10:30:38Z"
+    },
+    "17328259": {
+      "title": "User:Billzhangzjn",
+      "timestamp": "2027-01-02T10:35:29Z"
+    },
+    "17328261": {
+      "title": "User:我超威",
+      "timestamp": "2027-01-02T10:35:31Z"
     }
   }
 }
