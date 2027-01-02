@@ -1,15 +1,6 @@
 {
-  "last_logid": 17326861,
+  "last_logid": 17326869,
   "recent_events": [
-    {
-      "logid": 17326785,
-      "title": "User:Egfhhg",
-      "account_name": "Egfhhg",
-      "timestamp": "2027-01-01T23:32:15Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Egfhhg"
-    },
     {
       "logid": 17326797,
       "title": "User:LUYIFANGD",
@@ -63,19 +54,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Li2004++"
+    },
+    {
+      "logid": 17326869,
+      "title": "User:Xixititi",
+      "account_name": "Xixititi",
+      "timestamp": "2027-01-02T00:40:49Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Xixititi"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T19:54:40.391443+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 8
-    },
     {
       "at": "2027-01-01T20:09:39.635855+00:00",
       "result": "normal",
@@ -243,6 +234,15 @@
       "result": "normal",
       "new_events": 2,
       "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 7
+    },
+    {
+      "at": "2027-01-02T00:54:42.332266+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 7
@@ -5015,6 +5015,10 @@
     "17326861": {
       "title": "User:Li2004++",
       "timestamp": "2027-01-02T00:33:29Z"
+    },
+    "17326869": {
+      "title": "User:Xixititi",
+      "timestamp": "2027-01-02T00:40:49Z"
     }
   }
 }
