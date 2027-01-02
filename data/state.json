@@ -1,24 +1,6 @@
 {
-  "last_logid": 17328681,
+  "last_logid": 17328746,
   "recent_events": [
-    {
-      "logid": 17328545,
-      "title": "User:Yunwu6666",
-      "account_name": "Yunwu6666",
-      "timestamp": "2027-01-02T11:22:54Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yunwu6666"
-    },
-    {
-      "logid": 17328556,
-      "title": "User:Zhkty",
-      "account_name": "Zhkty",
-      "timestamp": "2027-01-02T11:30:40Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zhkty"
-    },
     {
       "logid": 17328567,
       "title": "User:Moobigogo",
@@ -117,19 +99,64 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Zzzlllzz"
+    },
+    {
+      "logid": 17328707,
+      "title": "User:Perfunctory213",
+      "account_name": "Perfunctory213",
+      "timestamp": "2027-01-02T12:43:52Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Perfunctory213"
+    },
+    {
+      "logid": 17328715,
+      "title": "User:梅雪斋不白",
+      "account_name": "梅雪斋不白",
+      "timestamp": "2027-01-02T12:45:14Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "梅雪斋不白"
+    },
+    {
+      "logid": 17328724,
+      "title": "User:Samlau0086",
+      "account_name": "Samlau0086",
+      "timestamp": "2027-01-02T12:47:07Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Samlau0086"
+    },
+    {
+      "logid": 17328727,
+      "title": "User:Yy261594831",
+      "account_name": "Yy261594831",
+      "timestamp": "2027-01-02T12:47:38Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yy261594831"
+    },
+    {
+      "logid": 17328730,
+      "title": "User:XinxingStudio",
+      "account_name": "XinxingStudio",
+      "timestamp": "2027-01-02T12:48:03Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "XinxingStudio"
+    },
+    {
+      "logid": 17328746,
+      "title": "User:Yy291594831",
+      "account_name": "Yy291594831",
+      "timestamp": "2027-01-02T12:49:42Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yy291594831"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T07:54:41.542304+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2027-01-02T08:09:40.115350+00:00",
       "result": "normal",
@@ -300,6 +327,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2027-01-02T12:54:41.422055+00:00",
+      "result": "normal",
+      "new_events": 6,
+      "eligible_events": 6,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 17
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5049,6 +5085,30 @@
     "17328681": {
       "title": "User:Zzzlllzz",
       "timestamp": "2027-01-02T12:34:37Z"
+    },
+    "17328707": {
+      "title": "User:Perfunctory213",
+      "timestamp": "2027-01-02T12:43:52Z"
+    },
+    "17328715": {
+      "title": "User:梅雪斋不白",
+      "timestamp": "2027-01-02T12:45:14Z"
+    },
+    "17328724": {
+      "title": "User:Samlau0086",
+      "timestamp": "2027-01-02T12:47:07Z"
+    },
+    "17328727": {
+      "title": "User:Yy261594831",
+      "timestamp": "2027-01-02T12:47:38Z"
+    },
+    "17328730": {
+      "title": "User:XinxingStudio",
+      "timestamp": "2027-01-02T12:48:03Z"
+    },
+    "17328746": {
+      "title": "User:Yy291594831",
+      "timestamp": "2027-01-02T12:49:42Z"
     }
   }
 }
