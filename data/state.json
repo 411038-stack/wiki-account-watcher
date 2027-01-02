@@ -1,42 +1,6 @@
 {
-  "last_logid": 17328746,
+  "last_logid": 17328779,
   "recent_events": [
-    {
-      "logid": 17328567,
-      "title": "User:Moobigogo",
-      "account_name": "Moobigogo",
-      "timestamp": "2027-01-02T11:35:27Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Moobigogo"
-    },
-    {
-      "logid": 17328586,
-      "title": "User:Hwd648889599",
-      "account_name": "Hwd648889599",
-      "timestamp": "2027-01-02T11:43:56Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Hwd648889599"
-    },
-    {
-      "logid": 17328590,
-      "title": "User:Jovian Young",
-      "account_name": "Jovian Young",
-      "timestamp": "2027-01-02T11:45:21Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jovian Young"
-    },
-    {
-      "logid": 17328602,
-      "title": "User:Zjianning",
-      "account_name": "Zjianning",
-      "timestamp": "2027-01-02T11:48:51Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zjianning"
-    },
     {
       "logid": 17328618,
       "title": "User:TW proverb",
@@ -153,19 +117,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Yy291594831"
+    },
+    {
+      "logid": 17328756,
+      "title": "User:沐昊",
+      "account_name": "沐昊",
+      "timestamp": "2027-01-02T12:57:58Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "沐昊"
+    },
+    {
+      "logid": 17328759,
+      "title": "User:Youngzer",
+      "account_name": "Youngzer",
+      "timestamp": "2027-01-02T12:58:57Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Youngzer"
+    },
+    {
+      "logid": 17328771,
+      "title": "User:Annteng2233",
+      "account_name": "Annteng2233",
+      "timestamp": "2027-01-02T13:04:12Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Annteng2233"
+    },
+    {
+      "logid": 17328777,
+      "title": "User:AIPC BIOS",
+      "account_name": "AIPC BIOS",
+      "timestamp": "2027-01-02T13:05:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "AIPC BIOS"
+    },
+    {
+      "logid": 17328779,
+      "title": "User:Chugam",
+      "account_name": "Chugam",
+      "timestamp": "2027-01-02T13:06:02Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Chugam"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T08:09:40.115350+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 17
-    },
     {
       "at": "2027-01-02T08:24:41.847797+00:00",
       "result": "normal",
@@ -336,6 +336,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 17
+    },
+    {
+      "at": "2027-01-02T13:09:39.579925+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 18
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5109,6 +5118,26 @@
     "17328746": {
       "title": "User:Yy291594831",
       "timestamp": "2027-01-02T12:49:42Z"
+    },
+    "17328756": {
+      "title": "User:沐昊",
+      "timestamp": "2027-01-02T12:57:58Z"
+    },
+    "17328759": {
+      "title": "User:Youngzer",
+      "timestamp": "2027-01-02T12:58:57Z"
+    },
+    "17328771": {
+      "title": "User:Annteng2233",
+      "timestamp": "2027-01-02T13:04:12Z"
+    },
+    "17328777": {
+      "title": "User:AIPC BIOS",
+      "timestamp": "2027-01-02T13:05:53Z"
+    },
+    "17328779": {
+      "title": "User:Chugam",
+      "timestamp": "2027-01-02T13:06:02Z"
     }
   }
 }
