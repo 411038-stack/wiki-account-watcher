@@ -1,15 +1,6 @@
 {
-  "last_logid": 17326924,
+  "last_logid": 17326930,
   "recent_events": [
-    {
-      "logid": 17326822,
-      "title": "User:Carswong95",
-      "account_name": "Carswong95",
-      "timestamp": "2027-01-02T00:05:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Carswong95"
-    },
     {
       "logid": 17326834,
       "title": "User:Chaohgin",
@@ -90,19 +81,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Yanggo"
+    },
+    {
+      "logid": 17326930,
+      "title": "User:抄起板砖",
+      "account_name": "抄起板砖",
+      "timestamp": "2027-01-02T01:25:40Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "抄起板砖"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T20:39:40.123888+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 5
-    },
     {
       "at": "2027-01-01T20:54:40.075810+00:00",
       "result": "normal",
@@ -270,6 +261,15 @@
       "result": "normal",
       "new_events": 2,
       "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 10
+    },
+    {
+      "at": "2027-01-02T01:39:43.432388+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
@@ -5066,6 +5066,10 @@
     "17326924": {
       "title": "User:Yanggo",
       "timestamp": "2027-01-02T01:23:08Z"
+    },
+    "17326930": {
+      "title": "User:抄起板砖",
+      "timestamp": "2027-01-02T01:25:40Z"
     }
   }
 }
