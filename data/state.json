@@ -1,15 +1,6 @@
 {
-  "last_logid": 17329329,
+  "last_logid": 17329344,
   "recent_events": [
-    {
-      "logid": 17329214,
-      "title": "User:Asfhxvggjj",
-      "account_name": "Asfhxvggjj",
-      "timestamp": "2027-01-02T16:21:33Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Asfhxvggjj"
-    },
     {
       "logid": 17329269,
       "title": "User:ReginAlucky",
@@ -54,19 +45,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Domos2001"
+    },
+    {
+      "logid": 17329344,
+      "title": "User:Octobezato",
+      "account_name": "Octobezato",
+      "timestamp": "2027-01-02T17:52:01Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Octobezato"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T12:54:41.422055+00:00",
-      "result": "normal",
-      "new_events": 6,
-      "eligible_events": 6,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 17
-    },
     {
       "at": "2027-01-02T13:09:39.579925+00:00",
       "result": "normal",
@@ -234,6 +225,15 @@
       "result": "normal",
       "new_events": 3,
       "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 6
+    },
+    {
+      "at": "2027-01-02T17:54:39.919131+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 6
@@ -4930,6 +4930,10 @@
     "17329329": {
       "title": "User:Domos2001",
       "timestamp": "2027-01-02T17:34:34Z"
+    },
+    "17329344": {
+      "title": "User:Octobezato",
+      "timestamp": "2027-01-02T17:52:01Z"
     }
   }
 }
