@@ -1,42 +1,6 @@
 {
-  "last_logid": 17327843,
+  "last_logid": 17327888,
   "recent_events": [
-    {
-      "logid": 17327600,
-      "title": "User:RIver.sssl",
-      "account_name": "RIver.sssl",
-      "timestamp": "2027-01-02T05:55:25Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "RIver.sssl"
-    },
-    {
-      "logid": 17327604,
-      "title": "User:Romulotysean",
-      "account_name": "Romulotysean",
-      "timestamp": "2027-01-02T05:56:24Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Romulotysean"
-    },
-    {
-      "logid": 17327608,
-      "title": "User:YOwUTxAJtUN",
-      "account_name": "YOwUTxAJtUN",
-      "timestamp": "2027-01-02T05:58:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "YOwUTxAJtUN"
-    },
-    {
-      "logid": 17327614,
-      "title": "User:Logic Liu lyz",
-      "account_name": "Logic Liu lyz",
-      "timestamp": "2027-01-02T06:00:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Logic Liu lyz"
-    },
     {
       "logid": 17327671,
       "title": "User:Hyshennn",
@@ -144,19 +108,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "LeiSW0901"
+    },
+    {
+      "logid": 17327857,
+      "title": "User:Kemnor",
+      "account_name": "Kemnor",
+      "timestamp": "2027-01-02T07:13:05Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Kemnor"
+    },
+    {
+      "logid": 17327859,
+      "title": "User:飯田船橋",
+      "account_name": "飯田船橋",
+      "timestamp": "2027-01-02T07:13:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "飯田船橋"
+    },
+    {
+      "logid": 17327868,
+      "title": "User:Lemoonki",
+      "account_name": "Lemoonki",
+      "timestamp": "2027-01-02T07:15:05Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Lemoonki"
+    },
+    {
+      "logid": 17327881,
+      "title": "User:Dusky8",
+      "account_name": "Dusky8",
+      "timestamp": "2027-01-02T07:20:35Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Dusky8"
+    },
+    {
+      "logid": 17327888,
+      "title": "User:下過雨之後",
+      "account_name": "下過雨之後",
+      "timestamp": "2027-01-02T07:24:07Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "下過雨之後"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T02:25:04.808216+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2027-01-02T02:39:42.146169+00:00",
       "result": "normal",
@@ -327,6 +327,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 16
+    },
+    {
+      "at": "2027-01-02T07:24:52.511526+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 17
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5276,6 +5285,26 @@
     "17327843": {
       "title": "User:LeiSW0901",
       "timestamp": "2027-01-02T07:05:46Z"
+    },
+    "17327857": {
+      "title": "User:Kemnor",
+      "timestamp": "2027-01-02T07:13:05Z"
+    },
+    "17327859": {
+      "title": "User:飯田船橋",
+      "timestamp": "2027-01-02T07:13:53Z"
+    },
+    "17327868": {
+      "title": "User:Lemoonki",
+      "timestamp": "2027-01-02T07:15:05Z"
+    },
+    "17327881": {
+      "title": "User:Dusky8",
+      "timestamp": "2027-01-02T07:20:35Z"
+    },
+    "17327888": {
+      "title": "User:下過雨之後",
+      "timestamp": "2027-01-02T07:24:07Z"
     }
   }
 }
