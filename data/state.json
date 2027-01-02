@@ -2,33 +2,6 @@
   "last_logid": 17327567,
   "recent_events": [
     {
-      "logid": 17327397,
-      "title": "User:WhZhangjunkai",
-      "account_name": "WhZhangjunkai",
-      "timestamp": "2027-01-02T04:20:42Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "WhZhangjunkai"
-    },
-    {
-      "logid": 17327407,
-      "title": "User:Yuchiwangmusician",
-      "account_name": "Yuchiwangmusician",
-      "timestamp": "2027-01-02T04:27:19Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yuchiwangmusician"
-    },
-    {
-      "logid": 17327417,
-      "title": "User:Jijifir",
-      "account_name": "Jijifir",
-      "timestamp": "2027-01-02T04:30:02Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jijifir"
-    },
-    {
       "logid": 17327451,
       "title": "User:Cyrussumi2009",
       "account_name": "Cyrussumi2009",
@@ -112,15 +85,6 @@
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T00:54:42.332266+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 7
-    },
     {
       "at": "2027-01-02T01:09:41.629351+00:00",
       "result": "normal",
@@ -291,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
+    },
+    {
+      "at": "2027-01-02T05:54:41.210193+00:00",
+      "result": "normal",
+      "new_events": 0,
+      "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
