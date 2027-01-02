@@ -1,33 +1,6 @@
 {
-  "last_logid": 17328527,
+  "last_logid": 17328545,
   "recent_events": [
-    {
-      "logid": 17328168,
-      "title": "User:滕成登",
-      "account_name": "滕成登",
-      "timestamp": "2027-01-02T09:51:01Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "滕成登"
-    },
-    {
-      "logid": 17328184,
-      "title": "User:Terminator7211",
-      "account_name": "Terminator7211",
-      "timestamp": "2027-01-02T09:57:56Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Terminator7211"
-    },
-    {
-      "logid": 17328189,
-      "title": "User:Asssa.Chen",
-      "account_name": "Asssa.Chen",
-      "timestamp": "2027-01-02T09:59:42Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Asssa.Chen"
-    },
     {
       "logid": 17328224,
       "title": "User:EugeneQiang",
@@ -144,19 +117,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Zjx19670520"
+    },
+    {
+      "logid": 17328534,
+      "title": "User:Jszagyn",
+      "account_name": "Jszagyn",
+      "timestamp": "2027-01-02T11:13:52Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jszagyn"
+    },
+    {
+      "logid": 17328536,
+      "title": "User:竹北光明頂",
+      "account_name": "竹北光明頂",
+      "timestamp": "2027-01-02T11:14:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "竹北光明頂"
+    },
+    {
+      "logid": 17328545,
+      "title": "User:Yunwu6666",
+      "account_name": "Yunwu6666",
+      "timestamp": "2027-01-02T11:22:54Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yunwu6666"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T06:24:39.893642+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 14
-    },
     {
       "at": "2027-01-02T06:40:00.605707+00:00",
       "result": "normal",
@@ -324,6 +315,15 @@
       "result": "normal",
       "new_events": 4,
       "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 16
+    },
+    {
+      "at": "2027-01-02T11:24:40.125018+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 16
@@ -5272,6 +5272,18 @@
     "17328527": {
       "title": "User:Zjx19670520",
       "timestamp": "2027-01-02T11:06:55Z"
+    },
+    "17328534": {
+      "title": "User:Jszagyn",
+      "timestamp": "2027-01-02T11:13:52Z"
+    },
+    "17328536": {
+      "title": "User:竹北光明頂",
+      "timestamp": "2027-01-02T11:14:51Z"
+    },
+    "17328545": {
+      "title": "User:Yunwu6666",
+      "timestamp": "2027-01-02T11:22:54Z"
     }
   }
 }
