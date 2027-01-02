@@ -1,15 +1,6 @@
 {
-  "last_logid": 17326960,
+  "last_logid": 17326981,
   "recent_events": [
-    {
-      "logid": 17326869,
-      "title": "User:Xixititi",
-      "account_name": "Xixititi",
-      "timestamp": "2027-01-02T00:40:49Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Xixititi"
-    },
     {
       "logid": 17326886,
       "title": "User:Zacao10",
@@ -81,19 +72,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Imvipboy"
+    },
+    {
+      "logid": 17326970,
+      "title": "User:李函紋",
+      "account_name": "李函紋",
+      "timestamp": "2027-01-02T02:01:10Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "李函紋"
+    },
+    {
+      "logid": 17326981,
+      "title": "User:Tomorinaosis",
+      "account_name": "Tomorinaosis",
+      "timestamp": "2027-01-02T02:05:10Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Tomorinaosis"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T21:09:41.759978+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 3
-    },
     {
       "at": "2027-01-01T21:24:40.980313+00:00",
       "result": "normal",
@@ -264,6 +264,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2027-01-02T02:09:40.990298+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 10
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5069,6 +5078,14 @@
     "17326960": {
       "title": "User:Imvipboy",
       "timestamp": "2027-01-02T01:54:06Z"
+    },
+    "17326970": {
+      "title": "User:李函紋",
+      "timestamp": "2027-01-02T02:01:10Z"
+    },
+    "17326981": {
+      "title": "User:Tomorinaosis",
+      "timestamp": "2027-01-02T02:05:10Z"
     }
   }
 }
