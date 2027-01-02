@@ -1,42 +1,6 @@
 {
-  "last_logid": 17329109,
+  "last_logid": 17329160,
   "recent_events": [
-    {
-      "logid": 17328982,
-      "title": "User:Dusjq",
-      "account_name": "Dusjq",
-      "timestamp": "2027-01-02T14:26:24Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Dusjq"
-    },
-    {
-      "logid": 17328986,
-      "title": "User:Xc4912367",
-      "account_name": "Xc4912367",
-      "timestamp": "2027-01-02T14:27:32Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Xc4912367"
-    },
-    {
-      "logid": 17328993,
-      "title": "User:Zerocjs",
-      "account_name": "Zerocjs",
-      "timestamp": "2027-01-02T14:29:47Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Zerocjs"
-    },
-    {
-      "logid": 17328999,
-      "title": "User:Dorian Xie",
-      "account_name": "Dorian Xie",
-      "timestamp": "2027-01-02T14:32:24Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Dorian Xie"
-    },
     {
       "logid": 17329006,
       "title": "User:Djeivj",
@@ -99,19 +63,46 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "LittleArchive"
+    },
+    {
+      "logid": 17329128,
+      "title": "User:Lby0602",
+      "account_name": "Lby0602",
+      "timestamp": "2027-01-02T15:42:40Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Lby0602"
+    },
+    {
+      "logid": 17329131,
+      "title": "User:Logan Shu",
+      "account_name": "Logan Shu",
+      "timestamp": "2027-01-02T15:44:05Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Logan Shu"
+    },
+    {
+      "logid": 17329157,
+      "title": "User:Zhongs0217",
+      "account_name": "Zhongs0217",
+      "timestamp": "2027-01-02T15:50:55Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zhongs0217"
+    },
+    {
+      "logid": 17329160,
+      "title": "User:Mzyyyyy",
+      "account_name": "Mzyyyyy",
+      "timestamp": "2027-01-02T15:51:03Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Mzyyyyy"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T10:54:41.594006+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2027-01-02T11:09:39.328835+00:00",
       "result": "normal",
@@ -282,6 +273,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
+    },
+    {
+      "at": "2027-01-02T15:54:41.545408+00:00",
+      "result": "normal",
+      "new_events": 4,
+      "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -296,234 +296,6 @@
   },
   "schema_version": 4,
   "name_filter_pending": {
-    "17303077": {
-      "title": "User:折毛折毛折毛折毛",
-      "timestamp": "2026-12-26T15:42:26Z"
-    },
-    "17303080": {
-      "title": "User:穗娅",
-      "timestamp": "2026-12-26T15:44:55Z"
-    },
-    "17303103": {
-      "title": "User:故国三千",
-      "timestamp": "2026-12-26T15:57:26Z"
-    },
-    "17303113": {
-      "title": "User:Inki39",
-      "timestamp": "2026-12-26T16:02:12Z"
-    },
-    "17303124": {
-      "title": "User:晋兰人",
-      "timestamp": "2026-12-26T16:07:18Z"
-    },
-    "17303128": {
-      "title": "User:邓博仁",
-      "timestamp": "2026-12-26T16:09:13Z"
-    },
-    "17303142": {
-      "title": "User:寒岳",
-      "timestamp": "2026-12-26T16:17:37Z"
-    },
-    "17303154": {
-      "title": "User:XyaLeu",
-      "timestamp": "2026-12-26T16:20:15Z"
-    },
-    "17303169": {
-      "title": "User:39fans",
-      "timestamp": "2026-12-26T16:28:04Z"
-    },
-    "17303174": {
-      "title": "User:Cleverzzz",
-      "timestamp": "2026-12-26T16:29:59Z"
-    },
-    "17303197": {
-      "title": "User:Nio 1224",
-      "timestamp": "2026-12-26T16:37:15Z"
-    },
-    "17303202": {
-      "title": "User:Qingyixuan",
-      "timestamp": "2026-12-26T16:40:55Z"
-    },
-    "17303214": {
-      "title": "User:Micschau",
-      "timestamp": "2026-12-26T16:45:39Z"
-    },
-    "17303218": {
-      "title": "User:AA 09340259102",
-      "timestamp": "2026-12-26T16:47:48Z"
-    },
-    "17303220": {
-      "title": "User:QGZGM",
-      "timestamp": "2026-12-26T16:48:22Z"
-    },
-    "17303277": {
-      "title": "User:Kkjjnj",
-      "timestamp": "2026-12-26T17:12:42Z"
-    },
-    "17303279": {
-      "title": "User:M8889365046",
-      "timestamp": "2026-12-26T17:13:22Z"
-    },
-    "17303283": {
-      "title": "User:Lucasisme333",
-      "timestamp": "2026-12-26T17:16:44Z"
-    },
-    "17303287": {
-      "title": "User:Micelina",
-      "timestamp": "2026-12-26T17:18:00Z"
-    },
-    "17303289": {
-      "title": "User:Thisisketone",
-      "timestamp": "2026-12-26T17:18:30Z"
-    },
-    "17303316": {
-      "title": "User:Xuxu is yueyue",
-      "timestamp": "2026-12-26T17:29:35Z"
-    },
-    "17303344": {
-      "title": "User:Byb1788",
-      "timestamp": "2026-12-26T17:36:07Z"
-    },
-    "17303349": {
-      "title": "User:阴散人",
-      "timestamp": "2026-12-26T17:37:22Z"
-    },
-    "17303378": {
-      "title": "User:王西早",
-      "timestamp": "2026-12-26T17:55:51Z"
-    },
-    "17303381": {
-      "title": "User:Wanomi",
-      "timestamp": "2026-12-26T17:57:06Z"
-    },
-    "17303384": {
-      "title": "User:Tiantiandehai",
-      "timestamp": "2026-12-26T17:57:32Z"
-    },
-    "17303391": {
-      "title": "User:秃头叶醇",
-      "timestamp": "2026-12-26T18:02:04Z"
-    },
-    "17303402": {
-      "title": "User:Rio2351",
-      "timestamp": "2026-12-26T18:06:14Z"
-    },
-    "17303451": {
-      "title": "User:CQW 888",
-      "timestamp": "2026-12-26T18:41:06Z"
-    },
-    "17303472": {
-      "title": "User:Wazyq",
-      "timestamp": "2026-12-26T18:56:14Z"
-    },
-    "17303477": {
-      "title": "User:Raven su",
-      "timestamp": "2026-12-26T18:58:51Z"
-    },
-    "17303490": {
-      "title": "User:Liuyuanqian",
-      "timestamp": "2026-12-26T19:10:36Z"
-    },
-    "17303608": {
-      "title": "User:Dongtomand",
-      "timestamp": "2026-12-26T20:03:11Z"
-    },
-    "17303617": {
-      "title": "User:Saozhu995",
-      "timestamp": "2026-12-26T20:11:46Z"
-    },
-    "17303631": {
-      "title": "User:Skyyeah0",
-      "timestamp": "2026-12-26T20:22:11Z"
-    },
-    "17303635": {
-      "title": "User:Barroso jaime",
-      "timestamp": "2026-12-26T20:31:16Z"
-    },
-    "17303646": {
-      "title": "User:Popgfgjtffh",
-      "timestamp": "2026-12-26T20:49:14Z"
-    },
-    "17303648": {
-      "title": "User:AmorFati9966",
-      "timestamp": "2026-12-26T20:49:51Z"
-    },
-    "17303679": {
-      "title": "User:Afafafjjd91",
-      "timestamp": "2026-12-26T21:23:38Z"
-    },
-    "17303753": {
-      "title": "User:Xiaohaodong",
-      "timestamp": "2026-12-26T22:42:31Z"
-    },
-    "17303769": {
-      "title": "User:尊榮",
-      "timestamp": "2026-12-26T22:50:59Z"
-    },
-    "17303777": {
-      "title": "User:CnAokai",
-      "timestamp": "2026-12-26T22:59:38Z"
-    },
-    "17303804": {
-      "title": "User:Xia jXiaXiXX",
-      "timestamp": "2026-12-26T23:31:13Z"
-    },
-    "17303835": {
-      "title": "User:愛自已",
-      "timestamp": "2026-12-27T00:00:40Z"
-    },
-    "17303868": {
-      "title": "User:蔡仙珠小姐",
-      "timestamp": "2026-12-27T00:12:30Z"
-    },
-    "17304044": {
-      "title": "User:劫缘",
-      "timestamp": "2026-12-27T01:28:56Z"
-    },
-    "17304048": {
-      "title": "User:Suthree",
-      "timestamp": "2026-12-27T01:33:18Z"
-    },
-    "17304069": {
-      "title": "User:Cuute1234",
-      "timestamp": "2026-12-27T01:48:22Z"
-    },
-    "17304102": {
-      "title": "User:Conor1523",
-      "timestamp": "2026-12-27T02:09:58Z"
-    },
-    "17304131": {
-      "title": "User:陈鸿辉",
-      "timestamp": "2026-12-27T02:22:05Z"
-    },
-    "17304133": {
-      "title": "User:Xiaochuo2006",
-      "timestamp": "2026-12-27T02:22:10Z"
-    },
-    "17304152": {
-      "title": "User:Santohu",
-      "timestamp": "2026-12-27T02:36:41Z"
-    },
-    "17304158": {
-      "title": "User:避免使用真實姓名",
-      "timestamp": "2026-12-27T02:42:39Z"
-    },
-    "17304166": {
-      "title": "User:Qwsteven",
-      "timestamp": "2026-12-27T02:47:02Z"
-    },
-    "17304174": {
-      "title": "User:Man.sea0823",
-      "timestamp": "2026-12-27T02:56:16Z"
-    },
-    "17304186": {
-      "title": "User:Luca2004621",
-      "timestamp": "2026-12-27T03:01:38Z"
-    },
-    "17304191": {
-      "title": "User:Lihai3968",
-      "timestamp": "2026-12-27T03:03:17Z"
-    },
     "17304198": {
       "title": "User:Foxy.bott",
       "timestamp": "2026-12-27T03:05:57Z"
@@ -5147,6 +4919,22 @@
     "17329109": {
       "title": "User:LittleArchive",
       "timestamp": "2027-01-02T15:37:07Z"
+    },
+    "17329128": {
+      "title": "User:Lby0602",
+      "timestamp": "2027-01-02T15:42:40Z"
+    },
+    "17329131": {
+      "title": "User:Logan Shu",
+      "timestamp": "2027-01-02T15:44:05Z"
+    },
+    "17329157": {
+      "title": "User:Zhongs0217",
+      "timestamp": "2027-01-02T15:50:55Z"
+    },
+    "17329160": {
+      "title": "User:Mzyyyyy",
+      "timestamp": "2027-01-02T15:51:03Z"
     }
   }
 }
