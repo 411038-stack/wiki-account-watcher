@@ -1,15 +1,6 @@
 {
-  "last_logid": 17327062,
+  "last_logid": 17327162,
   "recent_events": [
-    {
-      "logid": 17326946,
-      "title": "User:惊奇海洋",
-      "account_name": "惊奇海洋",
-      "timestamp": "2027-01-02T01:40:40Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "惊奇海洋"
-    },
     {
       "logid": 17326960,
       "title": "User:Imvipboy",
@@ -90,19 +81,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "AfterVoyage0330"
+    },
+    {
+      "logid": 17327110,
+      "title": "User:Ununfortunate",
+      "account_name": "Ununfortunate",
+      "timestamp": "2027-01-02T03:04:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Ununfortunate"
+    },
+    {
+      "logid": 17327150,
+      "title": "User:Cosmos6503",
+      "account_name": "Cosmos6503",
+      "timestamp": "2027-01-02T03:06:04Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Cosmos6503"
+    },
+    {
+      "logid": 17327162,
+      "title": "User:WilliamValeries",
+      "account_name": "WilliamValeries",
+      "timestamp": "2027-01-02T03:07:31Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "WilliamValeries"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T22:09:41.762671+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 2
-    },
     {
       "at": "2027-01-01T22:25:02.457888+00:00",
       "result": "normal",
@@ -273,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2027-01-02T03:09:43.832693+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5110,6 +5128,18 @@
     "17327062": {
       "title": "User:AfterVoyage0330",
       "timestamp": "2027-01-02T02:51:00Z"
+    },
+    "17327110": {
+      "title": "User:Ununfortunate",
+      "timestamp": "2027-01-02T03:04:22Z"
+    },
+    "17327150": {
+      "title": "User:Cosmos6503",
+      "timestamp": "2027-01-02T03:06:04Z"
+    },
+    "17327162": {
+      "title": "User:WilliamValeries",
+      "timestamp": "2027-01-02T03:07:31Z"
     }
   }
 }
