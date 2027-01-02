@@ -1,51 +1,6 @@
 {
-  "last_logid": 17328838,
+  "last_logid": 17328935,
   "recent_events": [
-    {
-      "logid": 17328707,
-      "title": "User:Perfunctory213",
-      "account_name": "Perfunctory213",
-      "timestamp": "2027-01-02T12:43:52Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Perfunctory213"
-    },
-    {
-      "logid": 17328715,
-      "title": "User:梅雪斋不白",
-      "account_name": "梅雪斋不白",
-      "timestamp": "2027-01-02T12:45:14Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "梅雪斋不白"
-    },
-    {
-      "logid": 17328724,
-      "title": "User:Samlau0086",
-      "account_name": "Samlau0086",
-      "timestamp": "2027-01-02T12:47:07Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Samlau0086"
-    },
-    {
-      "logid": 17328727,
-      "title": "User:Yy261594831",
-      "account_name": "Yy261594831",
-      "timestamp": "2027-01-02T12:47:38Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yy261594831"
-    },
-    {
-      "logid": 17328730,
-      "title": "User:XinxingStudio",
-      "account_name": "XinxingStudio",
-      "timestamp": "2027-01-02T12:48:03Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "XinxingStudio"
-    },
     {
       "logid": 17328746,
       "title": "User:Yy291594831",
@@ -135,19 +90,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Jiuxiao6669"
+    },
+    {
+      "logid": 17328901,
+      "title": "User:洋葱大师",
+      "account_name": "洋葱大师",
+      "timestamp": "2027-01-02T13:59:22Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "洋葱大师"
+    },
+    {
+      "logid": 17328935,
+      "title": "User:盒子橙",
+      "account_name": "盒子橙",
+      "timestamp": "2027-01-02T14:07:58Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "盒子橙"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T09:09:41.121427+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 15
-    },
     {
       "at": "2027-01-02T09:24:44.114529+00:00",
       "result": "normal",
@@ -318,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 15
+    },
+    {
+      "at": "2027-01-02T14:09:41.319800+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5127,6 +5100,14 @@
     "17328838": {
       "title": "User:Jiuxiao6669",
       "timestamp": "2027-01-02T13:36:57Z"
+    },
+    "17328901": {
+      "title": "User:洋葱大师",
+      "timestamp": "2027-01-02T13:59:22Z"
+    },
+    "17328935": {
+      "title": "User:盒子橙",
+      "timestamp": "2027-01-02T14:07:58Z"
     }
   }
 }
