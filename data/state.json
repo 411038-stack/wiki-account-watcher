@@ -1,42 +1,6 @@
 {
-  "last_logid": 17327202,
+  "last_logid": 17327281,
   "recent_events": [
-    {
-      "logid": 17326981,
-      "title": "User:Tomorinaosis",
-      "account_name": "Tomorinaosis",
-      "timestamp": "2027-01-02T02:05:10Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Tomorinaosis"
-    },
-    {
-      "logid": 17326990,
-      "title": "User:Ting27.06",
-      "account_name": "Ting27.06",
-      "timestamp": "2027-01-02T02:09:44Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ting27.06"
-    },
-    {
-      "logid": 17327003,
-      "title": "User:Leeeee9532",
-      "account_name": "Leeeee9532",
-      "timestamp": "2027-01-02T02:17:19Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Leeeee9532"
-    },
-    {
-      "logid": 17327010,
-      "title": "User:Ljh15963",
-      "account_name": "Ljh15963",
-      "timestamp": "2027-01-02T02:19:39Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ljh15963"
-    },
     {
       "logid": 17327019,
       "title": "User:Forrest0123",
@@ -117,19 +81,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Rwlly"
+    },
+    {
+      "logid": 17327235,
+      "title": "User:菠萝蛋糕派",
+      "account_name": "菠萝蛋糕派",
+      "timestamp": "2027-01-02T03:26:08Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "菠萝蛋糕派"
+    },
+    {
+      "logid": 17327243,
+      "title": "User:PULSAR-997",
+      "account_name": "PULSAR-997",
+      "timestamp": "2027-01-02T03:27:18Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "PULSAR-997"
+    },
+    {
+      "logid": 17327281,
+      "title": "User:燕知春",
+      "account_name": "燕知春",
+      "timestamp": "2027-01-02T03:36:06Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "燕知春"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T22:39:40.972448+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 1
-    },
     {
       "at": "2027-01-01T22:54:41.022446+00:00",
       "result": "normal",
@@ -300,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 13
+    },
+    {
+      "at": "2027-01-02T03:39:40.449049+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5161,6 +5152,18 @@
     "17327202": {
       "title": "User:Rwlly",
       "timestamp": "2027-01-02T03:19:00Z"
+    },
+    "17327235": {
+      "title": "User:菠萝蛋糕派",
+      "timestamp": "2027-01-02T03:26:08Z"
+    },
+    "17327243": {
+      "title": "User:PULSAR-997",
+      "timestamp": "2027-01-02T03:27:18Z"
+    },
+    "17327281": {
+      "title": "User:燕知春",
+      "timestamp": "2027-01-02T03:36:06Z"
     }
   }
 }
