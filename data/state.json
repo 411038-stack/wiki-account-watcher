@@ -1,24 +1,6 @@
 {
-  "last_logid": 17328779,
+  "last_logid": 17328816,
   "recent_events": [
-    {
-      "logid": 17328618,
-      "title": "User:TW proverb",
-      "account_name": "TW proverb",
-      "timestamp": "2027-01-02T11:52:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "TW proverb"
-    },
-    {
-      "logid": 17328633,
-      "title": "User:Shuiyue00",
-      "account_name": "Shuiyue00",
-      "timestamp": "2027-01-02T12:00:58Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Shuiyue00"
-    },
     {
       "logid": 17328640,
       "title": "User:Ceilia Timecube",
@@ -162,19 +144,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Chugam"
+    },
+    {
+      "logid": 17328799,
+      "title": "User:Clark123456789",
+      "account_name": "Clark123456789",
+      "timestamp": "2027-01-02T13:15:03Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Clark123456789"
+    },
+    {
+      "logid": 17328816,
+      "title": "User:Youanshanzhu",
+      "account_name": "Youanshanzhu",
+      "timestamp": "2027-01-02T13:23:58Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Youanshanzhu"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T08:24:41.847797+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 18
-    },
     {
       "at": "2027-01-02T08:39:44.270172+00:00",
       "result": "normal",
@@ -342,6 +333,15 @@
       "result": "normal",
       "new_events": 5,
       "eligible_events": 5,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 18
+    },
+    {
+      "at": "2027-01-02T13:24:39.895846+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 18
@@ -5138,6 +5138,14 @@
     "17328779": {
       "title": "User:Chugam",
       "timestamp": "2027-01-02T13:06:02Z"
+    },
+    "17328799": {
+      "title": "User:Clark123456789",
+      "timestamp": "2027-01-02T13:15:03Z"
+    },
+    "17328816": {
+      "title": "User:Youanshanzhu",
+      "timestamp": "2027-01-02T13:23:58Z"
     }
   }
 }
