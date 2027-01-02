@@ -1,33 +1,6 @@
 {
-  "last_logid": 17327453,
+  "last_logid": 17327484,
   "recent_events": [
-    {
-      "logid": 17327281,
-      "title": "User:燕知春",
-      "account_name": "燕知春",
-      "timestamp": "2027-01-02T03:36:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "燕知春"
-    },
-    {
-      "logid": 17327300,
-      "title": "User:Exnessliuzong",
-      "account_name": "Exnessliuzong",
-      "timestamp": "2027-01-02T03:43:42Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Exnessliuzong"
-    },
-    {
-      "logid": 17327303,
-      "title": "User:Jondoon",
-      "account_name": "Jondoon",
-      "timestamp": "2027-01-02T03:45:24Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Jondoon"
-    },
     {
       "logid": 17327332,
       "title": "User:AotianZhang",
@@ -126,19 +99,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "HCooper888"
+    },
+    {
+      "logid": 17327484,
+      "title": "User:Max yec",
+      "account_name": "Max yec",
+      "timestamp": "2027-01-02T05:02:16Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Max yec"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T00:09:42.267205+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 6
-    },
     {
       "at": "2027-01-02T00:24:40.813858+00:00",
       "result": "normal",
@@ -309,6 +282,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 14
+    },
+    {
+      "at": "2027-01-02T05:09:45.335154+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5234,6 +5216,10 @@
     "17327453": {
       "title": "User:HCooper888",
       "timestamp": "2027-01-02T04:43:34Z"
+    },
+    "17327484": {
+      "title": "User:Max yec",
+      "timestamp": "2027-01-02T05:02:16Z"
     }
   }
 }
