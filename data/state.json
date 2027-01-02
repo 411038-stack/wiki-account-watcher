@@ -1,5 +1,5 @@
 {
-  "last_logid": 17329493,
+  "last_logid": 17329517,
   "recent_events": [
     {
       "logid": 17329446,
@@ -27,19 +27,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Michael1136"
+    },
+    {
+      "logid": 17329517,
+      "title": "User:Kongbais123",
+      "account_name": "Kongbais123",
+      "timestamp": "2027-01-02T20:19:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Kongbais123"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T15:24:54.995955+00:00",
-      "result": "normal",
-      "new_events": 0,
-      "eligible_events": 0,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 11
-    },
     {
       "at": "2027-01-02T15:39:41.052266+00:00",
       "result": "normal",
@@ -210,6 +210,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 3
+    },
+    {
+      "at": "2027-01-02T20:24:42.533963+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 4
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4947,6 +4956,10 @@
     "17329493": {
       "title": "User:Michael1136",
       "timestamp": "2027-01-02T20:04:07Z"
+    },
+    "17329517": {
+      "title": "User:Kongbais123",
+      "timestamp": "2027-01-02T20:19:53Z"
     }
   }
 }
