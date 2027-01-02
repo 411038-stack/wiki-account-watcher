@@ -1,24 +1,6 @@
 {
-  "last_logid": 17329053,
+  "last_logid": 17329109,
   "recent_events": [
-    {
-      "logid": 17328935,
-      "title": "User:盒子橙",
-      "account_name": "盒子橙",
-      "timestamp": "2027-01-02T14:07:58Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "盒子橙"
-    },
-    {
-      "logid": 17328954,
-      "title": "User:Colbycolbycolbycolby",
-      "account_name": "Colbycolbycolbycolby",
-      "timestamp": "2027-01-02T14:14:32Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Colbycolbycolbycolby"
-    },
     {
       "logid": 17328982,
       "title": "User:Dusjq",
@@ -99,19 +81,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Hyanbo"
+    },
+    {
+      "logid": 17329099,
+      "title": "User:Wpt250924",
+      "account_name": "Wpt250924",
+      "timestamp": "2027-01-02T15:34:24Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Wpt250924"
+    },
+    {
+      "logid": 17329109,
+      "title": "User:LittleArchive",
+      "account_name": "LittleArchive",
+      "timestamp": "2027-01-02T15:37:07Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "LittleArchive"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T10:39:38.772867+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 16
-    },
     {
       "at": "2027-01-02T10:54:41.594006+00:00",
       "result": "normal",
@@ -279,6 +270,15 @@
       "result": "normal",
       "new_events": 0,
       "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 11
+    },
+    {
+      "at": "2027-01-02T15:39:41.052266+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 11
@@ -5139,6 +5139,14 @@
     "17329053": {
       "title": "User:Hyanbo",
       "timestamp": "2027-01-02T15:08:47Z"
+    },
+    "17329099": {
+      "title": "User:Wpt250924",
+      "timestamp": "2027-01-02T15:34:24Z"
+    },
+    "17329109": {
+      "title": "User:LittleArchive",
+      "timestamp": "2027-01-02T15:37:07Z"
     }
   }
 }
