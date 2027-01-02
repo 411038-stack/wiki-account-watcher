@@ -1,51 +1,6 @@
 {
-  "last_logid": 17327986,
+  "last_logid": 17328017,
   "recent_events": [
-    {
-      "logid": 17327840,
-      "title": "User:J9z vv",
-      "account_name": "J9z vv",
-      "timestamp": "2027-01-02T07:05:29Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "J9z vv"
-    },
-    {
-      "logid": 17327843,
-      "title": "User:LeiSW0901",
-      "account_name": "LeiSW0901",
-      "timestamp": "2027-01-02T07:05:46Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "LeiSW0901"
-    },
-    {
-      "logid": 17327857,
-      "title": "User:Kemnor",
-      "account_name": "Kemnor",
-      "timestamp": "2027-01-02T07:13:05Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Kemnor"
-    },
-    {
-      "logid": 17327859,
-      "title": "User:飯田船橋",
-      "account_name": "飯田船橋",
-      "timestamp": "2027-01-02T07:13:53Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "飯田船橋"
-    },
-    {
-      "logid": 17327868,
-      "title": "User:Lemoonki",
-      "account_name": "Lemoonki",
-      "timestamp": "2027-01-02T07:15:05Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Lemoonki"
-    },
     {
       "logid": 17327881,
       "title": "User:Dusky8",
@@ -162,19 +117,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Chengnana"
+    },
+    {
+      "logid": 17328013,
+      "title": "User:反炜",
+      "account_name": "反炜",
+      "timestamp": "2027-01-02T08:32:44Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "反炜"
+    },
+    {
+      "logid": 17328017,
+      "title": "User:Zhengjz6288",
+      "account_name": "Zhengjz6288",
+      "timestamp": "2027-01-02T08:34:51Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Zhengjz6288"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T03:39:40.449049+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2027-01-02T03:54:38.856565+00:00",
       "result": "normal",
@@ -345,6 +309,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 18
+    },
+    {
+      "at": "2027-01-02T08:39:44.270172+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 15
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5158,6 +5131,14 @@
     "17327986": {
       "title": "User:Chengnana",
       "timestamp": "2027-01-02T08:16:48Z"
+    },
+    "17328013": {
+      "title": "User:反炜",
+      "timestamp": "2027-01-02T08:32:44Z"
+    },
+    "17328017": {
+      "title": "User:Zhengjz6288",
+      "timestamp": "2027-01-02T08:34:51Z"
     }
   }
 }
