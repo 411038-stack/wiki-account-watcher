@@ -1,33 +1,6 @@
 {
-  "last_logid": 17328017,
+  "last_logid": 17328032,
   "recent_events": [
-    {
-      "logid": 17327881,
-      "title": "User:Dusky8",
-      "account_name": "Dusky8",
-      "timestamp": "2027-01-02T07:20:35Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Dusky8"
-    },
-    {
-      "logid": 17327888,
-      "title": "User:下過雨之後",
-      "account_name": "下過雨之後",
-      "timestamp": "2027-01-02T07:24:07Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "下過雨之後"
-    },
-    {
-      "logid": 17327896,
-      "title": "User:Yidiandianber",
-      "account_name": "Yidiandianber",
-      "timestamp": "2027-01-02T07:26:08Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Yidiandianber"
-    },
     {
       "logid": 17327908,
       "title": "User:Saint70318-CZ",
@@ -135,19 +108,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Zhengjz6288"
+    },
+    {
+      "logid": 17328032,
+      "title": "User:林時植陶藝",
+      "account_name": "林時植陶藝",
+      "timestamp": "2027-01-02T08:50:10Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "林時植陶藝"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T03:54:38.856565+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2027-01-02T04:09:58.954578+00:00",
       "result": "normal",
@@ -318,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 15
+    },
+    {
+      "at": "2027-01-02T08:54:39.350095+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5139,6 +5121,10 @@
     "17328017": {
       "title": "User:Zhengjz6288",
       "timestamp": "2027-01-02T08:34:51Z"
+    },
+    "17328032": {
+      "title": "User:林時植陶藝",
+      "timestamp": "2027-01-02T08:50:10Z"
     }
   }
 }
