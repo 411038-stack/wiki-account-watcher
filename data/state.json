@@ -1,51 +1,6 @@
 {
-  "last_logid": 17328054,
+  "last_logid": 17328100,
   "recent_events": [
-    {
-      "logid": 17327926,
-      "title": "User:Asdfgbnmppp",
-      "account_name": "Asdfgbnmppp",
-      "timestamp": "2027-01-02T07:51:07Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Asdfgbnmppp"
-    },
-    {
-      "logid": 17327928,
-      "title": "User:Ying1123734689",
-      "account_name": "Ying1123734689",
-      "timestamp": "2027-01-02T07:51:31Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Ying1123734689"
-    },
-    {
-      "logid": 17327932,
-      "title": "User:Silentcalm",
-      "account_name": "Silentcalm",
-      "timestamp": "2027-01-02T07:52:29Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Silentcalm"
-    },
-    {
-      "logid": 17327946,
-      "title": "User:Nucky60",
-      "account_name": "Nucky60",
-      "timestamp": "2027-01-02T07:54:53Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Nucky60"
-    },
-    {
-      "logid": 17327958,
-      "title": "User:Choncghongz",
-      "account_name": "Choncghongz",
-      "timestamp": "2027-01-02T08:01:56Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Choncghongz"
-    },
     {
       "logid": 17327970,
       "title": "User:Suiyuechushi",
@@ -135,19 +90,55 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Margo.gilson"
+    },
+    {
+      "logid": 17328066,
+      "title": "User:无尽能源",
+      "account_name": "无尽能源",
+      "timestamp": "2027-01-02T09:09:55Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "无尽能源"
+    },
+    {
+      "logid": 17328075,
+      "title": "User:永不停止的袜子",
+      "account_name": "永不停止的袜子",
+      "timestamp": "2027-01-02T09:13:49Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "永不停止的袜子"
+    },
+    {
+      "logid": 17328080,
+      "title": "User:Kelvinjams",
+      "account_name": "Kelvinjams",
+      "timestamp": "2027-01-02T09:16:02Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Kelvinjams"
+    },
+    {
+      "logid": 17328098,
+      "title": "User:Bruce727",
+      "account_name": "Bruce727",
+      "timestamp": "2027-01-02T09:23:23Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Bruce727"
+    },
+    {
+      "logid": 17328100,
+      "title": "User:Shdali",
+      "account_name": "Shdali",
+      "timestamp": "2027-01-02T09:23:43Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Shdali"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T04:24:41.039673+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 17
-    },
     {
       "at": "2027-01-02T04:39:59.895070+00:00",
       "result": "normal",
@@ -315,6 +306,15 @@
       "result": "normal",
       "new_events": 3,
       "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 15
+    },
+    {
+      "at": "2027-01-02T09:24:44.114529+00:00",
+      "result": "normal",
+      "new_events": 5,
+      "eligible_events": 5,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 15
@@ -5155,6 +5155,26 @@
     "17328054": {
       "title": "User:Margo.gilson",
       "timestamp": "2027-01-02T09:06:09Z"
+    },
+    "17328066": {
+      "title": "User:无尽能源",
+      "timestamp": "2027-01-02T09:09:55Z"
+    },
+    "17328075": {
+      "title": "User:永不停止的袜子",
+      "timestamp": "2027-01-02T09:13:49Z"
+    },
+    "17328080": {
+      "title": "User:Kelvinjams",
+      "timestamp": "2027-01-02T09:16:02Z"
+    },
+    "17328098": {
+      "title": "User:Bruce727",
+      "timestamp": "2027-01-02T09:23:23Z"
+    },
+    "17328100": {
+      "title": "User:Shdali",
+      "timestamp": "2027-01-02T09:23:43Z"
     }
   }
 }
