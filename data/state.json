@@ -1,15 +1,6 @@
 {
-  "last_logid": 17329364,
+  "last_logid": 17329394,
   "recent_events": [
-    {
-      "logid": 17329269,
-      "title": "User:ReginAlucky",
-      "account_name": "ReginAlucky",
-      "timestamp": "2027-01-02T17:00:44Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "ReginAlucky"
-    },
     {
       "logid": 17329282,
       "title": "User:Kuhuoguo",
@@ -90,19 +81,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "㥧"
+    },
+    {
+      "logid": 17329394,
+      "title": "User:Fangjune",
+      "account_name": "Fangjune",
+      "timestamp": "2027-01-02T18:22:10Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Fangjune"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T13:24:39.895846+00:00",
-      "result": "normal",
-      "new_events": 2,
-      "eligible_events": 2,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 18
-    },
     {
       "at": "2027-01-02T13:39:43.220479+00:00",
       "result": "normal",
@@ -270,6 +261,15 @@
       "result": "normal",
       "new_events": 4,
       "eligible_events": 4,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 10
+    },
+    {
+      "at": "2027-01-02T18:24:42.127418+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
@@ -4986,6 +4986,10 @@
     "17329364": {
       "title": "User:㥧",
       "timestamp": "2027-01-02T18:08:58Z"
+    },
+    "17329394": {
+      "title": "User:Fangjune",
+      "timestamp": "2027-01-02T18:22:10Z"
     }
   }
 }
