@@ -1,24 +1,6 @@
 {
-  "last_logid": 17327417,
+  "last_logid": 17327453,
   "recent_events": [
-    {
-      "logid": 17327235,
-      "title": "User:菠萝蛋糕派",
-      "account_name": "菠萝蛋糕派",
-      "timestamp": "2027-01-02T03:26:08Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "菠萝蛋糕派"
-    },
-    {
-      "logid": 17327243,
-      "title": "User:PULSAR-997",
-      "account_name": "PULSAR-997",
-      "timestamp": "2027-01-02T03:27:18Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "PULSAR-997"
-    },
     {
       "logid": 17327281,
       "title": "User:燕知春",
@@ -126,19 +108,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Jijifir"
+    },
+    {
+      "logid": 17327451,
+      "title": "User:Cyrussumi2009",
+      "account_name": "Cyrussumi2009",
+      "timestamp": "2027-01-02T04:42:52Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Cyrussumi2009"
+    },
+    {
+      "logid": 17327453,
+      "title": "User:HCooper888",
+      "account_name": "HCooper888",
+      "timestamp": "2027-01-02T04:43:34Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "HCooper888"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T23:54:42.985382+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2027-01-02T00:09:42.267205+00:00",
       "result": "normal",
@@ -303,6 +294,15 @@
     },
     {
       "at": "2027-01-02T04:39:59.895070+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
+    },
+    {
+      "at": "2027-01-02T04:54:40.846000+00:00",
       "result": "normal",
       "new_events": 2,
       "eligible_events": 2,
@@ -5226,6 +5226,14 @@
     "17327417": {
       "title": "User:Jijifir",
       "timestamp": "2027-01-02T04:30:02Z"
+    },
+    "17327451": {
+      "title": "User:Cyrussumi2009",
+      "timestamp": "2027-01-02T04:42:52Z"
+    },
+    "17327453": {
+      "title": "User:HCooper888",
+      "timestamp": "2027-01-02T04:43:34Z"
     }
   }
 }
