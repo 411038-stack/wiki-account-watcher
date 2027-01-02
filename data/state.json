@@ -1,33 +1,6 @@
 {
-  "last_logid": 17329282,
+  "last_logid": 17329329,
   "recent_events": [
-    {
-      "logid": 17329183,
-      "title": "User:Donquijote050394",
-      "account_name": "Donquijote050394",
-      "timestamp": "2027-01-02T16:10:06Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Donquijote050394"
-    },
-    {
-      "logid": 17329189,
-      "title": "User:Lim you soon",
-      "account_name": "Lim you soon",
-      "timestamp": "2027-01-02T16:13:33Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Lim you soon"
-    },
-    {
-      "logid": 17329203,
-      "title": "User:普天之下",
-      "account_name": "普天之下",
-      "timestamp": "2027-01-02T16:18:51Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "普天之下"
-    },
     {
       "logid": 17329214,
       "title": "User:Asfhxvggjj",
@@ -54,19 +27,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Kuhuoguo"
+    },
+    {
+      "logid": 17329316,
+      "title": "User:Yalong-0410",
+      "account_name": "Yalong-0410",
+      "timestamp": "2027-01-02T17:28:59Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yalong-0410"
+    },
+    {
+      "logid": 17329319,
+      "title": "User:Lixiyong",
+      "account_name": "Lixiyong",
+      "timestamp": "2027-01-02T17:29:54Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Lixiyong"
+    },
+    {
+      "logid": 17329329,
+      "title": "User:Domos2001",
+      "account_name": "Domos2001",
+      "timestamp": "2027-01-02T17:34:34Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Domos2001"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T12:39:40.753649+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 13
-    },
     {
       "at": "2027-01-02T12:54:41.422055+00:00",
       "result": "normal",
@@ -234,6 +225,15 @@
       "result": "normal",
       "new_events": 0,
       "eligible_events": 0,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 6
+    },
+    {
+      "at": "2027-01-02T17:39:41.008759+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 6
@@ -4918,6 +4918,18 @@
     "17329282": {
       "title": "User:Kuhuoguo",
       "timestamp": "2027-01-02T17:06:58Z"
+    },
+    "17329316": {
+      "title": "User:Yalong-0410",
+      "timestamp": "2027-01-02T17:28:59Z"
+    },
+    "17329319": {
+      "title": "User:Lixiyong",
+      "timestamp": "2027-01-02T17:29:54Z"
+    },
+    "17329329": {
+      "title": "User:Domos2001",
+      "timestamp": "2027-01-02T17:34:34Z"
     }
   }
 }
