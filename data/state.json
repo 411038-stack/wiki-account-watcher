@@ -1,24 +1,6 @@
 {
-  "last_logid": 17327567,
+  "last_logid": 17327689,
   "recent_events": [
-    {
-      "logid": 17327451,
-      "title": "User:Cyrussumi2009",
-      "account_name": "Cyrussumi2009",
-      "timestamp": "2027-01-02T04:42:52Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Cyrussumi2009"
-    },
-    {
-      "logid": 17327453,
-      "title": "User:HCooper888",
-      "account_name": "HCooper888",
-      "timestamp": "2027-01-02T04:43:34Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "HCooper888"
-    },
     {
       "logid": 17327484,
       "title": "User:Max yec",
@@ -81,19 +63,64 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Mlix"
+    },
+    {
+      "logid": 17327600,
+      "title": "User:RIver.sssl",
+      "account_name": "RIver.sssl",
+      "timestamp": "2027-01-02T05:55:25Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "RIver.sssl"
+    },
+    {
+      "logid": 17327604,
+      "title": "User:Romulotysean",
+      "account_name": "Romulotysean",
+      "timestamp": "2027-01-02T05:56:24Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Romulotysean"
+    },
+    {
+      "logid": 17327608,
+      "title": "User:YOwUTxAJtUN",
+      "account_name": "YOwUTxAJtUN",
+      "timestamp": "2027-01-02T05:58:06Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "YOwUTxAJtUN"
+    },
+    {
+      "logid": 17327614,
+      "title": "User:Logic Liu lyz",
+      "account_name": "Logic Liu lyz",
+      "timestamp": "2027-01-02T06:00:06Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Logic Liu lyz"
+    },
+    {
+      "logid": 17327671,
+      "title": "User:Hyshennn",
+      "account_name": "Hyshennn",
+      "timestamp": "2027-01-02T06:05:08Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Hyshennn"
+    },
+    {
+      "logid": 17327689,
+      "title": "User:Mfc1120",
+      "account_name": "Mfc1120",
+      "timestamp": "2027-01-02T06:07:17Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Mfc1120"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T01:09:41.629351+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2027-01-02T01:24:41.240802+00:00",
       "result": "normal",
@@ -264,6 +291,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 9
+    },
+    {
+      "at": "2027-01-02T06:10:01.994905+00:00",
+      "result": "normal",
+      "new_events": 6,
+      "eligible_events": 6,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 13
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5217,6 +5253,30 @@
     "17327567": {
       "title": "User:Mlix",
       "timestamp": "2027-01-02T05:38:33Z"
+    },
+    "17327600": {
+      "title": "User:RIver.sssl",
+      "timestamp": "2027-01-02T05:55:25Z"
+    },
+    "17327604": {
+      "title": "User:Romulotysean",
+      "timestamp": "2027-01-02T05:56:24Z"
+    },
+    "17327608": {
+      "title": "User:YOwUTxAJtUN",
+      "timestamp": "2027-01-02T05:58:06Z"
+    },
+    "17327614": {
+      "title": "User:Logic Liu lyz",
+      "timestamp": "2027-01-02T06:00:06Z"
+    },
+    "17327671": {
+      "title": "User:Hyshennn",
+      "timestamp": "2027-01-02T06:05:08Z"
+    },
+    "17327689": {
+      "title": "User:Mfc1120",
+      "timestamp": "2027-01-02T06:07:17Z"
     }
   }
 }
