@@ -1,5 +1,5 @@
 {
-  "last_logid": 17326822,
+  "last_logid": 17326834,
   "recent_events": [
     {
       "logid": 17326760,
@@ -54,19 +54,19 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Carswong95"
+    },
+    {
+      "logid": 17326834,
+      "title": "User:Chaohgin",
+      "account_name": "Chaohgin",
+      "timestamp": "2027-01-02T00:21:04Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Chaohgin"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T19:24:42.474071+00:00",
-      "result": "normal",
-      "new_events": 4,
-      "eligible_events": 4,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 9
-    },
     {
       "at": "2027-01-01T19:39:40.979797+00:00",
       "result": "normal",
@@ -237,6 +237,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 6
+    },
+    {
+      "at": "2027-01-02T00:24:40.813858+00:00",
+      "result": "normal",
+      "new_events": 1,
+      "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 7
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -4994,6 +5003,10 @@
     "17326822": {
       "title": "User:Carswong95",
       "timestamp": "2027-01-02T00:05:13Z"
+    },
+    "17326834": {
+      "title": "User:Chaohgin",
+      "timestamp": "2027-01-02T00:21:04Z"
     }
   }
 }
