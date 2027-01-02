@@ -1,15 +1,6 @@
 {
-  "last_logid": 17327932,
+  "last_logid": 17327970,
   "recent_events": [
-    {
-      "logid": 17327790,
-      "title": "User:Huibright",
-      "account_name": "Huibright",
-      "timestamp": "2027-01-02T06:42:26Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Huibright"
-    },
     {
       "logid": 17327819,
       "title": "User:Monica6767",
@@ -135,19 +126,37 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Silentcalm"
+    },
+    {
+      "logid": 17327946,
+      "title": "User:Nucky60",
+      "account_name": "Nucky60",
+      "timestamp": "2027-01-02T07:54:53Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Nucky60"
+    },
+    {
+      "logid": 17327958,
+      "title": "User:Choncghongz",
+      "account_name": "Choncghongz",
+      "timestamp": "2027-01-02T08:01:56Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Choncghongz"
+    },
+    {
+      "logid": 17327970,
+      "title": "User:Suiyuechushi",
+      "account_name": "Suiyuechushi",
+      "timestamp": "2027-01-02T08:06:32Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Suiyuechushi"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T03:09:43.832693+00:00",
-      "result": "normal",
-      "new_events": 3,
-      "eligible_events": 3,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 12
-    },
     {
       "at": "2027-01-02T03:24:45.863788+00:00",
       "result": "normal",
@@ -318,6 +327,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 15
+    },
+    {
+      "at": "2027-01-02T08:09:40.115350+00:00",
+      "result": "normal",
+      "new_events": 3,
+      "eligible_events": 3,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 17
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -332,206 +350,6 @@
   },
   "schema_version": 4,
   "name_filter_pending": {
-    "17301855": {
-      "title": "User:Niuge2679",
-      "timestamp": "2026-12-26T07:58:32Z"
-    },
-    "17301871": {
-      "title": "User:Azothaqua",
-      "timestamp": "2026-12-26T08:04:53Z"
-    },
-    "17301873": {
-      "title": "User:Eugene201426",
-      "timestamp": "2026-12-26T08:05:33Z"
-    },
-    "17301922": {
-      "title": "User:Wong seng wye",
-      "timestamp": "2026-12-26T08:30:17Z"
-    },
-    "17301960": {
-      "title": "User:Wiwsjjs",
-      "timestamp": "2026-12-26T08:39:27Z"
-    },
-    "17301999": {
-      "title": "User:丘斯文",
-      "timestamp": "2026-12-26T08:57:32Z"
-    },
-    "17302001": {
-      "title": "User:叶利",
-      "timestamp": "2026-12-26T08:57:39Z"
-    },
-    "17302003": {
-      "title": "User:Rggdnt",
-      "timestamp": "2026-12-26T08:58:08Z"
-    },
-    "17302005": {
-      "title": "User:Bolt1573",
-      "timestamp": "2026-12-26T08:58:15Z"
-    },
-    "17302034": {
-      "title": "User:Voteyesornot",
-      "timestamp": "2026-12-26T09:07:39Z"
-    },
-    "17302045": {
-      "title": "User:Renamed user 9827ff2248e6849e6c33735a31cddb2d",
-      "timestamp": "2026-12-26T09:15:13Z"
-    },
-    "17302050": {
-      "title": "User:SYW06",
-      "timestamp": "2026-12-26T09:16:05Z"
-    },
-    "17302052": {
-      "title": "User:Johnnyfanpl",
-      "timestamp": "2026-12-26T09:16:42Z"
-    },
-    "17302054": {
-      "title": "User:LovR0221",
-      "timestamp": "2026-12-26T09:17:05Z"
-    },
-    "17302056": {
-      "title": "User:HuaHua16",
-      "timestamp": "2026-12-26T09:17:32Z"
-    },
-    "17302083": {
-      "title": "User:Hgsshh",
-      "timestamp": "2026-12-26T09:27:49Z"
-    },
-    "17302086": {
-      "title": "User:PEPER-BAI",
-      "timestamp": "2026-12-26T09:28:32Z"
-    },
-    "17302088": {
-      "title": "User:Fhng",
-      "timestamp": "2026-12-26T09:28:56Z"
-    },
-    "17302095": {
-      "title": "User:我野",
-      "timestamp": "2026-12-26T09:32:28Z"
-    },
-    "17302122": {
-      "title": "User:Xjiyu-",
-      "timestamp": "2026-12-26T09:47:30Z"
-    },
-    "17302126": {
-      "title": "User:Floraserein",
-      "timestamp": "2026-12-26T09:49:31Z"
-    },
-    "17302135": {
-      "title": "User:Tianwen1",
-      "timestamp": "2026-12-26T09:54:56Z"
-    },
-    "17302172": {
-      "title": "User:Mmyhuu",
-      "timestamp": "2026-12-26T10:04:12Z"
-    },
-    "17302181": {
-      "title": "User:铃木杏子",
-      "timestamp": "2026-12-26T10:06:27Z"
-    },
-    "17302184": {
-      "title": "User:Xkr0406",
-      "timestamp": "2026-12-26T10:06:42Z"
-    },
-    "17302190": {
-      "title": "User:Oscar20141108",
-      "timestamp": "2026-12-26T10:10:21Z"
-    },
-    "17302221": {
-      "title": "User:Kxloveyou",
-      "timestamp": "2026-12-26T10:20:16Z"
-    },
-    "17302236": {
-      "title": "User:Hiihyw",
-      "timestamp": "2026-12-26T10:25:54Z"
-    },
-    "17302238": {
-      "title": "User:大狗嚼",
-      "timestamp": "2026-12-26T10:26:23Z"
-    },
-    "17302242": {
-      "title": "User:杨书伦",
-      "timestamp": "2026-12-26T10:29:29Z"
-    },
-    "17302251": {
-      "title": "User:Liyichen0904855",
-      "timestamp": "2026-12-26T10:35:08Z"
-    },
-    "17302253": {
-      "title": "User:Dawn z larkin",
-      "timestamp": "2026-12-26T10:35:13Z"
-    },
-    "17302390": {
-      "title": "User:Yep 0811",
-      "timestamp": "2026-12-26T10:58:21Z"
-    },
-    "17302393": {
-      "title": "User:XTravelleryOWO",
-      "timestamp": "2026-12-26T11:00:08Z"
-    },
-    "17302398": {
-      "title": "User:Juno3000",
-      "timestamp": "2026-12-26T11:02:49Z"
-    },
-    "17302408": {
-      "title": "User:Cheewel",
-      "timestamp": "2026-12-26T11:05:23Z"
-    },
-    "17302421": {
-      "title": "User:Abian4587",
-      "timestamp": "2026-12-26T11:12:17Z"
-    },
-    "17302427": {
-      "title": "User:Vegalm",
-      "timestamp": "2026-12-26T11:15:55Z"
-    },
-    "17302431": {
-      "title": "User:Zerlineus",
-      "timestamp": "2026-12-26T11:18:18Z"
-    },
-    "17302439": {
-      "title": "User:Ljhgyh",
-      "timestamp": "2026-12-26T11:21:43Z"
-    },
-    "17302442": {
-      "title": "User:紅色的茶",
-      "timestamp": "2026-12-26T11:25:00Z"
-    },
-    "17302468": {
-      "title": "User:殇春",
-      "timestamp": "2026-12-26T11:47:42Z"
-    },
-    "17302481": {
-      "title": "User:Zhangguilong",
-      "timestamp": "2026-12-26T11:52:38Z"
-    },
-    "17302483": {
-      "title": "User:Tp65p",
-      "timestamp": "2026-12-26T11:53:27Z"
-    },
-    "17302497": {
-      "title": "User:Tuba39",
-      "timestamp": "2026-12-26T12:00:08Z"
-    },
-    "17302499": {
-      "title": "User:Bander SATI ALBURAIDI",
-      "timestamp": "2026-12-26T12:00:45Z"
-    },
-    "17302502": {
-      "title": "User:五台山人",
-      "timestamp": "2026-12-26T12:01:34Z"
-    },
-    "17302536": {
-      "title": "User:Lan1419080",
-      "timestamp": "2026-12-26T12:09:52Z"
-    },
-    "17302538": {
-      "title": "User:Ehuroya",
-      "timestamp": "2026-12-26T12:10:17Z"
-    },
-    "17302552": {
-      "title": "User:Mike00130",
-      "timestamp": "2026-12-26T12:11:53Z"
-    },
     "17302558": {
       "title": "User:Yzxb67",
       "timestamp": "2026-12-26T12:13:42Z"
@@ -5307,6 +5125,18 @@
     "17327932": {
       "title": "User:Silentcalm",
       "timestamp": "2027-01-02T07:52:29Z"
+    },
+    "17327946": {
+      "title": "User:Nucky60",
+      "timestamp": "2027-01-02T07:54:53Z"
+    },
+    "17327958": {
+      "title": "User:Choncghongz",
+      "timestamp": "2027-01-02T08:01:56Z"
+    },
+    "17327970": {
+      "title": "User:Suiyuechushi",
+      "timestamp": "2027-01-02T08:06:32Z"
     }
   }
 }
