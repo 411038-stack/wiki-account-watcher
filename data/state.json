@@ -1,51 +1,6 @@
 {
-  "last_logid": 17327397,
+  "last_logid": 17327417,
   "recent_events": [
-    {
-      "logid": 17327150,
-      "title": "User:Cosmos6503",
-      "account_name": "Cosmos6503",
-      "timestamp": "2027-01-02T03:06:04Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Cosmos6503"
-    },
-    {
-      "logid": 17327162,
-      "title": "User:WilliamValeries",
-      "account_name": "WilliamValeries",
-      "timestamp": "2027-01-02T03:07:31Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "WilliamValeries"
-    },
-    {
-      "logid": 17327180,
-      "title": "User:Sensittie",
-      "account_name": "Sensittie",
-      "timestamp": "2027-01-02T03:14:13Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Sensittie"
-    },
-    {
-      "logid": 17327183,
-      "title": "User:赵颖儿",
-      "account_name": "赵颖儿",
-      "timestamp": "2027-01-02T03:15:14Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "赵颖儿"
-    },
-    {
-      "logid": 17327202,
-      "title": "User:Rwlly",
-      "account_name": "Rwlly",
-      "timestamp": "2027-01-02T03:19:00Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Rwlly"
-    },
     {
       "logid": 17327235,
       "title": "User:菠萝蛋糕派",
@@ -153,19 +108,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "WhZhangjunkai"
+    },
+    {
+      "logid": 17327407,
+      "title": "User:Yuchiwangmusician",
+      "account_name": "Yuchiwangmusician",
+      "timestamp": "2027-01-02T04:27:19Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Yuchiwangmusician"
+    },
+    {
+      "logid": 17327417,
+      "title": "User:Jijifir",
+      "account_name": "Jijifir",
+      "timestamp": "2027-01-02T04:30:02Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Jijifir"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T23:39:40.167611+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 3
-    },
     {
       "at": "2027-01-01T23:54:42.985382+00:00",
       "result": "normal",
@@ -336,6 +300,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 17
+    },
+    {
+      "at": "2027-01-02T04:39:59.895070+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 14
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5245,6 +5218,14 @@
     "17327397": {
       "title": "User:WhZhangjunkai",
       "timestamp": "2027-01-02T04:20:42Z"
+    },
+    "17327407": {
+      "title": "User:Yuchiwangmusician",
+      "timestamp": "2027-01-02T04:27:19Z"
+    },
+    "17327417": {
+      "title": "User:Jijifir",
+      "timestamp": "2027-01-02T04:30:02Z"
     }
   }
 }
