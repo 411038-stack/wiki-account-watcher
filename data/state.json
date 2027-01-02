@@ -1,33 +1,6 @@
 {
-  "last_logid": 17326930,
+  "last_logid": 17326960,
   "recent_events": [
-    {
-      "logid": 17326834,
-      "title": "User:Chaohgin",
-      "account_name": "Chaohgin",
-      "timestamp": "2027-01-02T00:21:04Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Chaohgin"
-    },
-    {
-      "logid": 17326841,
-      "title": "User:Chin Ek Kong",
-      "account_name": "Chin Ek Kong",
-      "timestamp": "2027-01-02T00:24:43Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Chin Ek Kong"
-    },
-    {
-      "logid": 17326861,
-      "title": "User:Li2004++",
-      "account_name": "Li2004++",
-      "timestamp": "2027-01-02T00:33:29Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Li2004++"
-    },
     {
       "logid": 17326869,
       "title": "User:Xixititi",
@@ -90,19 +63,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "抄起板砖"
+    },
+    {
+      "logid": 17326946,
+      "title": "User:惊奇海洋",
+      "account_name": "惊奇海洋",
+      "timestamp": "2027-01-02T01:40:40Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "惊奇海洋"
+    },
+    {
+      "logid": 17326960,
+      "title": "User:Imvipboy",
+      "account_name": "Imvipboy",
+      "timestamp": "2027-01-02T01:54:06Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Imvipboy"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-01T20:54:40.075810+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 4
-    },
     {
       "at": "2027-01-01T21:09:41.759978+00:00",
       "result": "normal",
@@ -273,6 +255,15 @@
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 10
+    },
+    {
+      "at": "2027-01-02T01:54:38.628515+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 9
     }
   ],
   "legacy_v20_sent_alerts": {
@@ -5070,6 +5061,14 @@
     "17326930": {
       "title": "User:抄起板砖",
       "timestamp": "2027-01-02T01:25:40Z"
+    },
+    "17326946": {
+      "title": "User:惊奇海洋",
+      "timestamp": "2027-01-02T01:40:40Z"
+    },
+    "17326960": {
+      "title": "User:Imvipboy",
+      "timestamp": "2027-01-02T01:54:06Z"
     }
   }
 }
