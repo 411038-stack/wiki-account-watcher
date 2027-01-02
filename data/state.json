@@ -1,24 +1,6 @@
 {
-  "last_logid": 17327484,
+  "last_logid": 17327523,
   "recent_events": [
-    {
-      "logid": 17327332,
-      "title": "User:AotianZhang",
-      "account_name": "AotianZhang",
-      "timestamp": "2027-01-02T03:51:42Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "AotianZhang"
-    },
-    {
-      "logid": 17327343,
-      "title": "User:Floatudio",
-      "account_name": "Floatudio",
-      "timestamp": "2027-01-02T03:56:33Z",
-      "event_type": "newusers",
-      "event_action": "create",
-      "log_user": "Floatudio"
-    },
     {
       "logid": 17327360,
       "title": "User:Aduck9341",
@@ -108,19 +90,28 @@
       "event_type": "newusers",
       "event_action": "create",
       "log_user": "Max yec"
+    },
+    {
+      "logid": 17327499,
+      "title": "User:Huang928",
+      "account_name": "Huang928",
+      "timestamp": "2027-01-02T05:11:39Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "Huang928"
+    },
+    {
+      "logid": 17327523,
+      "title": "User:HzsDting",
+      "account_name": "HzsDting",
+      "timestamp": "2027-01-02T05:19:30Z",
+      "event_type": "newusers",
+      "event_action": "create",
+      "log_user": "HzsDting"
     }
   ],
   "alerts": {},
   "run_history": [
-    {
-      "at": "2027-01-02T00:24:40.813858+00:00",
-      "result": "normal",
-      "new_events": 1,
-      "eligible_events": 1,
-      "filter": "newusers/create;exclude-temporary",
-      "name_filter": "deferred",
-      "retained_events": 7
-    },
     {
       "at": "2027-01-02T00:39:40.421641+00:00",
       "result": "normal",
@@ -288,6 +279,15 @@
       "result": "normal",
       "new_events": 1,
       "eligible_events": 1,
+      "filter": "newusers/create;exclude-temporary",
+      "name_filter": "deferred",
+      "retained_events": 12
+    },
+    {
+      "at": "2027-01-02T05:24:43.800117+00:00",
+      "result": "normal",
+      "new_events": 2,
+      "eligible_events": 2,
       "filter": "newusers/create;exclude-temporary",
       "name_filter": "deferred",
       "retained_events": 12
@@ -5220,6 +5220,14 @@
     "17327484": {
       "title": "User:Max yec",
       "timestamp": "2027-01-02T05:02:16Z"
+    },
+    "17327499": {
+      "title": "User:Huang928",
+      "timestamp": "2027-01-02T05:11:39Z"
+    },
+    "17327523": {
+      "title": "User:HzsDting",
+      "timestamp": "2027-01-02T05:19:30Z"
     }
   }
 }
